@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="452" viewBox="0 0 1060 452" role="img" aria-labelledby="title desc">
+<title id="title">How a pause opens new paths for light</title>
+<desc id="desc">Three cross sections of the positions at time zero of light rays that meet a ball during two equal work periods. As the gap increases, their swept volumes overlap less, becoming disjoint in volume at twice the radius divided by light speed.</desc>
+<rect width="1060" height="452" rx="20" fill="#0b1624"/>
+<g font-family="Arial, sans-serif" fill="#f5f6ef">
+<text x="35" y="50" font-weight="bold" font-size="28">Same energy. Same hours. A longer pause.</text>
+<text x="35" y="82" font-size="18" fill="#c1d4e3">Each capsule shows where one window’s rays cross a common time slice, for one direction.</text>
+<rect x="36" y="107" height="13" width="13" rx="3" fill="#53cabe"/>
+<rect x="209" y="107" height="13" width="13" rx="3" fill="#92a4ff"/>
+<rect x="405" y="107" height="13" width="13" rx="3" fill="#ffd47e"/>
+<g font-size="16"><text x="59" y="120">First window</text><text x="232" y="120">Second window</text><text x="428" y="120">Rays counted twice</text></g>
+<path d="M354 158v190 M706 158v190" stroke="#415164"/>
+<defs><rect id="c" x="0" y="0" width="135" height="90" rx="45"/>
+<clipPath id="l"><rect x="0" y="0" width="135" height="90" rx="45"/></clipPath></defs>
+<g transform="translate(88 188)"><use href="#c" fill="#53cabe"/><use href="#c" x="45" fill="#92a4ff"/><g clip-path="url(#l)"><use href="#c" x="45" fill="#ffd47e"/></g></g>
+<g transform="translate(417.5 188)"><use href="#c" fill="#53cabe"/><use href="#c" x="90" fill="#92a4ff"/><g clip-path="url(#l)"><use href="#c" x="90" fill="#ffd47e"/></g></g>
+<g transform="translate(747 188)"><use href="#c" fill="#53cabe"/><use href="#c" x="135" fill="#92a4ff"/></g>
+<g font-size="19" text-anchor="middle" font-weight="bold">
+<text x="178" y="168">No pause</text><text x="530" y="168">Pause of R/c</text><text x="882" y="168">Pause of 2R/c</text>
+</g>
+<g font-size="21" text-anchor="middle" fill="#ffd47e">
+<text x="178" y="322">1 ball</text><text x="530" y="322">5/16 of a ball</text><text x="882" y="322">No overlap in volume</text>
+</g>
+<path d="M35 357h990" stroke="#415164"/>
+<g font-size="17" fill="#c1d4e3">
+<text x="35" y="391">Labels give the overlap in three dimensions. Each window lasts R/c in this illustration.</text>
+<text x="35" y="420">The geometry is exact. Its proposed link to quantum entropy capacity remains unproved.</text>
+</g></g></svg>

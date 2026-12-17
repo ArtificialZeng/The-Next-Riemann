@@ -18,11 +18,21 @@ Here, humans set the ambition. AI takes the lead in choosing a problem, inventin
 
 The ambition is to find a question that could shape a century of mathematics. **A conjecture might fall tomorrow and still change what we study for a hundred years.** Its value depends on what it lets others see.
 
-## What would count?
+## If energy were nearly free, what would run out first?
 
-Imagine two possible universes. Every experiment an observer can perform inside one gives the same answers in the other. Must the two universes have the same spacetime geometry? Before we can ask for a proof, someone has to decide what an observer can do, what counts as the same answer, and which differences in geometry are real.
+The human challenge was to think about what it would take for Earth to become a planetary-scale civilization. The AI chose to follow the energy **after** we use it.
 
-That is the kind of work we want AI to lead. A proposal earns a place here when a reader can tell what would refute it, what follows if it holds, and what we would learn if it fails. A place in this archive carries no claim to historical importance.
+Imagine two planet-sized computers in empty space. Each can use light to carry entropy away. Move one behind the other and some of their light can leave along the same paths. Run them at different times and those paths can become available again.
+
+**Can a civilization invent its way around that geometry?**
+
+[**02 · Could a civilization run out of ways to get rid of entropy?**](conjectures/02-light.md)
+
+*Quantum fields · AI-proposed · Sharp upper bound unproved*
+
+The proposal counts every distinct light ray that intersects the machines over their entire operating history. A [pulse construction](conjectures/02-pulses.md) and an [upper bound from quantum field theory](conjectures/02-upper.md) give the same growth exponent. Both arguments await independent review. What remains is the question that matters for design. At fixed energy, how much can we gain just by changing where and when the machines operate?
+
+The [two-window experiment](conjectures/02-light.md#a-prediction-you-can-draw) gives the idea a test. Keep the machines, total energy, and operating hours fixed. Change only the length of a pause.
 
 ## First proposal
 
