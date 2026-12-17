@@ -1,0 +1,5 @@
+packet.py c7ae4b9360538d99c7733348288de2eb6d8f9ee08672d834a4a7e4c1eebd4745
+packet.json 2c85416ab5b7276f33049676922f82964ca0dc82fb866fd77cefcfa8a0efd660
+radial 1536/5005 512/77 65/3
+diagnostics only: p, nats per bit, coefficient of the packing bound 0.15865525393145705 0.2557139396328262 0.12861730245209588
+one epoch at cT = 2R, packing lower coefficient / conjectured coefficient 0.05953897915075971

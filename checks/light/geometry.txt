@@ -1,0 +1,9 @@
+pulses.json 3c60a56813f5dab2343fa53a0993db0c731cfcc31d19a475b442727ea2ff2f70
+geometry.py 019b44c2d5eee80c18c28344555a01ea483a16389741e2a0bf81ec55e5051f0f
+sympy 1.13.3
+two-window overlap for 0 <= c gap <= 2 R, g=c gap: pi*(-2*R + g)**2*(4*R + g)/12
+pulse checks 36 overlap at gap R/c in ball volumes 5/16
+station spacing/R 2.0 long-time union / sum 0.924413182 entropy vs one at same energy 1.166068413
+station spacing/R 2.5 long-time union / sum 0.955881067 entropy vs one at same energy 1.175867708
+station spacing/R 4.0 long-time union / sum 0.983843756 entropy vs one at same energy 1.184374456
+station spacing/R 10.0 long-time union / sum 0.997487341 entropy vs one at same energy 1.188459392
