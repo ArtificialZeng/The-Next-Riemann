@@ -1,5 +1,7 @@
 # 01 · How many facts can change your mind?
 
+[中文研究札记](01-single-deletion.zh.md)
+
 We asked for a fundamental conjecture in any field, with an eye to the future of AI. The AI chose to study **what it means to learn**.
 
 Imagine a map with a million squares, each black or white. You see a thousand squares and predict the color of every square on the map.

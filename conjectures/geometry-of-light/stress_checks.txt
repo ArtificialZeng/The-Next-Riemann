@@ -1,0 +1,13 @@
+3.13.5 numpy 2.4.2 scipy 1.15.3 sympy 1.13.3
+Symbolic: both stress diagonals and determinant residuals vanish.
+Symbolic: compactness, both tanh stress components and pressure ratio squared verified.
+Exact: cross-ratio derivatives, integration kernel, primitive and rational margins verified.
+Numerical checks only: k, exact-family lower bound, subvolume, subvolume/k, order difference
+   8  1.88248e-08  1.066480497  0.133310062  2.22e-16
+  16  3.76496e-08  2.634478980  0.164654936  2.66e-15
+  32  7.52991e-08  5.767186168  0.180224568  3.55e-15
+  64  1.50598e-07  12.030002818  0.187968794  2.84e-14
+ 128  3.01196e-07  24.554638972  0.191833117  5.68e-14
+ 256  6.02393e-07  49.603462915  0.193763527  7.11e-14
+ 512  1.20479e-06  99.700896776  0.194728314  9.81e-13
+Passed. These tests do not certify the geometric arguments.

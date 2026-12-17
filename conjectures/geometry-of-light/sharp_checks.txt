@@ -1,0 +1,14 @@
+3.13.5 numpy 2.4.2 scipy 1.15.3 sympy 1.13.3
+Exact: endpoint coordinates, volume Jacobian, three cuts, quadratic primitive,
+       limiting integrand, chord error, and rational constants.
+Numerical: m I limit from the rational integral 19.723779993
+Flat integral in two-end coordinates 3.4190272928
+  epsilon        m             I          m I     quad diff   min ratio/eps on grid
+ 0.500000  0.75742686    8.3843444   6.35052765    1.6e-14     2.72177
+ 0.125000  0.45415097   26.2805337  11.93532977    7.5e-14     5.00444
+ 0.031250  0.18399813   94.4449200  17.37768862    1.6e-13     5.23756
+ 0.007812  0.05638334  341.1471362  19.23501420    8.9e-14      4.5913
+ 0.001953  0.01513623 1296.3248269  19.62147383    3.1e-13     4.21453
+ 0.000488  0.00386985 5090.7107132  19.70026315    4.8e-11      4.0699
+ 0.000122  0.00097394 20245.5930779  19.71806889    5.2e-09     4.02153
+Numerics only, 96/160 nodes per axis, 2080 stress pairs per profile. No proof by sampling.

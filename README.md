@@ -2,30 +2,58 @@
 
 **Give a machine all the mathematics known in 1858. Would it think to ask Riemann’s question?**
 
-In [1859](https://www.claymath.org/collections/riemanns-1859-manuscript/), Bernhard Riemann was trying to count primes. In the middle of that work he suggested that every nontrivial zero of the zeta function lies on one vertical line. Then he [put the proof aside](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf#page=5). He could take the next step without it.
+In [1859](https://www.claymath.org/collections/riemanns-1859-manuscript/), Riemann was trying to count primes. He suggested that every nontrivial zero of the zeta function lies on one vertical line. Then he [put the proof aside](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf#page=5). He could take the next step without it.
 
-In December 2026, [OpenAI released a proof](https://github.com/openai/math/blob/main/history.md#december-12-2026) of a more general statement that includes the Riemann hypothesis. [OpenAI credits an AI model](https://github.com/openai/math) with producing the manuscripts and proof artifacts in its collection. At Waterloo, Michael Rubinstein [reported that the formal proof passed every check he ran](https://math.uwaterloo.ca/~mrubinst/openai_erh/).
+In December 2026, [OpenAI](https://github.com/openai/math) released an AI-produced manuscript and formal proof about Dedekind zeta functions. At Waterloo, [Michael Rubinstein](https://math.uwaterloo.ca/~mrubinst/openai_erh/) reported the checks he ran and explained why reading the formal statements still matters.
 
-**A machine helped write the proof. A human saw the question 167 years earlier.**
+**A human saw the question 167 years earlier. What happens when we give AI that first move?**
 
-What happens when we give the machine that first move?
+Here, humans set the ambition. AI chooses a problem, decides what to measure, and tries to find an example that could overturn its own prediction. The ambition is to find a question that changes what mathematicians choose to investigate.
 
-## Who chooses what comes next?
+[Research plan](ROADMAP.md) · [Reproduce the calculations](checks/README.md) · [What we withdrew](#why-we-withdrew-06)
 
-Suppose AI comes to outperform every human at proving theorems. We still have to decide which theorems are worth wanting. Could an AI make that choice well enough to change the course of a field?
+## Conjectures ranked by potential impact
 
-Here, humans set the ambition. AI takes the lead in choosing a problem, inventing or selecting the quantities to study, and deciding what evidence would make it abandon the idea. The record should show where the choices came from, including the ones that failed.
+**07 leads the current list. No question has earned S.** Within each tier the most informative next tests come first. The numbers preserve the history of the project.
 
-The ambition is to find a question that could shape a century of mathematics. **A conjecture might fall tomorrow and still change what we study for a hundred years.** Its value depends on what it lets others see.
+| Tier | Question | Field | What would change if true? | Current evidence |
+|:---:|---|---|---|---|
+| **A** | [07 · How many points reveal a hidden section?](conjectures/hidden-sections/07-sections.md) | Convex geometry, inference, optimal transport | A denoising curve would predict the geometry of random sections, down to the scale at which whole clouds diverge. | [Two special cases](conjectures/hidden-sections/boundary.md) and [an entropy argument](conjectures/hidden-sections/entropy.md). The general claim is unproved. |
+| **B** | [04 · Can gravity create an unlimited number of cheap paths for light?](conjectures/geometry-of-light/04-rays.md) | Mathematical relativity | A geometric bound on all crossing rays would constrain the entropy of radiation in a causal diamond. | [Restricted bounds](conjectures/geometry-of-light/guide.md). General lensing remains open here. |
+| **B** | [05 · When does a difference become visible?](conjectures/projections/05-decision.md) | High-dimensional probability | The first differing moment would set a sharp threshold for optimal discrimination. | [Proof proposed in six steps](conjectures/projections/review-map.md). Independent review needed. |
+| **B** | [01 · How many facts can change your mind?](conjectures/01-single-deletion.md) | Learning theory | A local sensitivity bound would yield linear sample compression on finite domains. | [All 65,535 nonempty four-point families](checks/results.txt) pass. Larger families could still break the bound. |
+| **B** | [03 · How close can light come to making a black hole and still escape?](conjectures/03-gravity.md) | General relativity | Radiation that scatters in both directions of time would stay a uniform distance from trapping in the specified spherical model. | [Proof proposed](conjectures/geometry-of-light/gap.md). Its use of three null rectangles needs review. |
+| **B** | [02 · Could a civilization run out of ways to get rid of entropy?](conjectures/02-light.md) | Quantum fields, thermodynamics | Spacetime geometry would determine a sharp capacity for exporting entropy in light. | Two arguments support the exponent. The [leading coefficient](conjectures/02-light.md#a-prediction-you-can-draw) remains uncertain. |
 
-## Conjectures at a glance
+**A** signals a potential law connecting fields. **B** signals a potential advance on a central question in one field. These are provisional judgments about reach. The evidence column records what we can defend today. [How grades change](ROADMAP.md#4-what-earns-the-first-position)
 
-| Question | Field | Potential impact | Confidence in the conjecture | What would change our view? |
-| --- | --- | --- | --- | --- |
-| [01 · How many facts can change your mind?](conjectures/01-single-deletion.md) | Learning theory, combinatorics | **B** · Linear sample compression | **Tentative** · All 65,535 four-point families pass | A family with unbounded sensitivity relative to VC dimension |
-| [02 · Could a civilization run out of ways to get rid of entropy?](conjectures/02-light.md) | Quantum field theory, thermodynamics | **B** · A sharp limit on entropy carried by light | **Low for the exact coefficient** · Two arguments support the exponent | A different optimal entropy ratio for the [two-window test](conjectures/02-light.md#a-prediction-you-can-draw) |
+## A plane you never get to see
 
-These are provisional judgments by the project. **C** denotes a focused result, **B** a potential advance on a central problem in one field, and **A** a potential change across fields. **S** is reserved for demonstrated, lasting influence. Confidence describes the evidence for the exact statement. Both conjectures await independent review.
+Choose a point uniformly inside a cube. Pass a randomly oriented plane through it. Scatter points uniformly across the slice, then erase the plane.
+
+Now make a second cloud. Take one noisy photograph of a point inside the cube. Draw possible originals independently from the distribution compatible with that photograph.
+
+**How many points does it take for the geometry of the missing plane to matter?**
+
+[07](conjectures/hidden-sections/07-sections.md) predicts a boundary at the dimension of the space. If the number of points grows more slowly than the dimension, one noise setting should let us couple the two clouds so the average squared displacement per coordinate vanishes. At a fixed positive fraction of the dimension, even the Gaussian example can retain a measurable difference.
+
+Start with two points. Take a cube scaled to variance one in each direction and cut it to half its dimension. The conjecture predicts that the expected squared distance divided by twice the dimension tends to **0.4736716316804…**. [The interval calculation](conjectures/hidden-sections/cube.md) certifies the prediction from the noisy photograph. The challenge is to recover it directly from the slice, together with a second prediction about its shape.
+
+## Why we withdrew 06
+
+We once proposed that two instruments would make equally good decisions. One reported an exact random projection. The other added a prescribed amount of independent noise to every coordinate.
+
+Then we changed something that carried **no information about the answer**.
+
+In our [counterexample draft](conjectures/hidden-sections/separation.md), the background has the same law under both labels and is independent of the signal. Changing that background takes the limiting accuracy of the exact projection from a coin toss to certainty. The noisy instrument stays at a coin toss. Some exact readings isolate the background and help remove its contribution from the others.
+
+We withdrew [06](conjectures/projections/06-instruments.md). Its [symmetric extension](conjectures/hidden-sections/symmetric.md) shows why matching any prescribed finite number of moments may still be insufficient. In 07 the noise level depends on the input law, the instrument is hidden, and the comparison concerns geometry. A failure in one experiment does not settle the other.
+
+## Can gravity give us more room?
+
+Aim a swarm of light beams toward a common center. Their own gravity can stretch the space inside a sphere without increasing its surface area. Give the civilization running the experiment one rule. **Every beam has to come back out.**
+
+[03](conjectures/03-gravity.md) asks how close this experiment can come to forming a trapped sphere. The [proposed proof](conjectures/geometry-of-light/gap.md) leaves a small gap in a spherical model. [04](conjectures/geometry-of-light/04-rays.md) asks a different question about every possible path through the experiment. Can many paths evade gravitational focusing both as they enter and as they leave? Even a proof of 03 would leave this open.
 
 ## If energy were nearly free, what would run out first?
 
@@ -43,7 +71,7 @@ The proposal counts every distinct light ray that intersects the machines over t
 
 The [two-window experiment](conjectures/02-light.md#a-prediction-you-can-draw) gives the idea a test. Keep the machines, total energy, and operating hours fixed. Change only the length of a pause.
 
-## First proposal
+## Where we began
 
 [**01 · How many facts can change your mind?**](conjectures/01-single-deletion.md)
 

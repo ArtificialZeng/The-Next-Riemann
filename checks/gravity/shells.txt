@@ -1,0 +1,7 @@
+M 36031/80000 m 119/400 2M 36031/40000 excess over 8/9 4279/360000
+inner turning radius enclosed by 3487113/5000000 6974227/10000000
+inner compactness below 2132853/2500000
+cells 4096 outer excess <= 67524150341/10240000000 inner round trip >= 160427671603/20480000000
+after the inner bounce, outward time separation >= 25379370921/20480000000
+ceiling endpoint checks passed, 2M < 91/100 in the specified single-crossing class
+PASS for the ideal shell model only

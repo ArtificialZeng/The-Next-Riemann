@@ -1,0 +1,17 @@
+Python 3.13.5 NumPy 2.4.2 SymPy 1.13.3
+Hellinger curvature, Gaussian-smoothed sign likelihood and 99 radial limits passed
+Half-dimensional ball vs normal: P 0.5830320375, N 0.5347454431
+Matched v=1 0.8413447461, altered noise 0.7279187853, skew pair 0.5476015711
+Compression remainder and summability exponents d=3,...,32 passed
+Bivariate Appell integration against a degree-five test, rational check passed
+Both telescoping identities k=1,...,27 passed
+Mixed sine coefficient at a diagonal projection block, 18 direct checks passed
+Oscillating-input transform vs Gauss-Hermite integration, nine checks passed
+log(n)  q       n*scalar signal energy   modified energy   n*3rd cumulant^2
+   100    94.082   0.9979511655              0.4233815807      133.768
+   400   401.863   0.9999998980              0.3841139894      0.242529
+  1600  1619.469   1.0000000000              0.3725139076      2.21541e-08
+  6400  6456.927   1.0000000000              0.3691916395      4.76841e-24
+ 25600 25734.290   1.0000000000              0.3682467923      4.79631e-57
+The last column compares one scalar input law with the Gaussian reference.
+Arithmetic checks only. No proof certification or independent review.

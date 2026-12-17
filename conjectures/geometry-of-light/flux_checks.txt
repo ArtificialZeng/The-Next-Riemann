@@ -1,0 +1,10 @@
+Python 3.13.5 SymPy 1.13.3
+Polar momentum, both null directions, both weighted currents for symbolic m: passed
+Stress remainder, angular variance, energy, angular drift and equality event: passed
+Exact rational bounds for cone and single-ray clocks: passed
+Orbit square, turn Jacobian, moving section, high-cost integral: passed
+Flat trajectory, curvature primitive, endpoints and product: passed
+FLRW C = log((v + 1)**2/(4*v)) and differentiated integral: passed
+FLRW B = log(2*v/(v + 1)) - 1/2 + 1/(2*v) and differentiated integral: passed
+Algebraic equality checks: 52
+These checks do not verify the global conjecture or the geometric comparison arguments.

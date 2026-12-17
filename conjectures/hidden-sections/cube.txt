@@ -1,0 +1,7 @@
+python-flint 0.9.0 bits 200
+truncated J(b)-1/2 at [1.77953667026390360 +/- 3e-22] [6.9841e-17 +/- 2.93e-22]
+truncated J(b)-1/2 at [1.77953667026390400 +/- 3e-22] [-3.1194e-17 +/- 8.33e-23]
+truncated fourth moment at lower endpoint [2.8017741172171884 +/- 6.04e-18]
+error allowance for shifting to the exact root [4.0000e-13 +/- 1.01e-20]
+certified predicted trace per dimension in (0.47367163168043, 0.47367163168044)
+certified predicted fourth moment in (2.801774117216, 2.801774117218)
