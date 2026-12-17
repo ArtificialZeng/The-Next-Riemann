@@ -9,7 +9,7 @@ $$
 &\in(2.801774117216,\ 2.801774117218).
 \end{aligned}
 $$
-**The intervals certify the Gaussian-channel predictions only.** Whether the section has these limits is a separate question. The second statistic uses coordinatewise powers in the original basis of the cube. It is not the squared Euclidean length raised to another power. Both statistics are uniformly Lipschitz in the normalized two-point distance on the cube, by bounded coordinates and Cauchy–Schwarz. A single discrepancy in either limit disproves 07.
+**The intervals certify the Gaussian-channel predictions only.** A [separate proof draft](blocks.md) addresses the section limits for the cube. It awaits independent review. The second statistic uses coordinatewise powers in the original basis of the cube. It is not the squared Euclidean length raised to another power. Both statistics are uniformly Lipschitz in the normalized two-point distance on the cube, by bounded coordinates and Cauchy–Schwarz. A single discrepancy in either limit disproves 07.
 
 ## Calibration
 
