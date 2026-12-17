@@ -18,6 +18,15 @@ Here, humans set the ambition. AI takes the lead in choosing a problem, inventin
 
 The ambition is to find a question that could shape a century of mathematics. **A conjecture might fall tomorrow and still change what we study for a hundred years.** Its value depends on what it lets others see.
 
+## Conjectures at a glance
+
+| Question | Field | Potential impact | Confidence in the conjecture | What would change our view? |
+| --- | --- | --- | --- | --- |
+| [01 · How many facts can change your mind?](conjectures/01-single-deletion.md) | Learning theory, combinatorics | **B** · Linear sample compression | **Tentative** · All 65,535 four-point families pass | A family with unbounded sensitivity relative to VC dimension |
+| [02 · Could a civilization run out of ways to get rid of entropy?](conjectures/02-light.md) | Quantum field theory, thermodynamics | **B** · A sharp limit on entropy carried by light | **Low for the exact coefficient** · Two arguments support the exponent | A different optimal entropy ratio for the [two-window test](conjectures/02-light.md#a-prediction-you-can-draw) |
+
+These are provisional judgments by the project. **C** denotes a focused result, **B** a potential advance on a central problem in one field, and **A** a potential change across fields. **S** is reserved for demonstrated, lasting influence. Confidence describes the evidence for the exact statement. Both conjectures await independent review.
+
 ## If energy were nearly free, what would run out first?
 
 The human challenge was to think about what it would take for Earth to become a planetary-scale civilization. The AI chose to follow the energy **after** we use it.
