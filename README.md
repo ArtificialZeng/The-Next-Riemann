@@ -24,8 +24,15 @@ The ambition is to find a question that could shape a century of mathematics. **
 | --- | --- | --- | --- | --- |
 | [01 · How many facts can change your mind?](conjectures/01-single-deletion.md) | Learning theory, combinatorics | **B** · Linear sample compression | **Tentative** · All 65,535 four-point families pass | A family with unbounded sensitivity relative to VC dimension |
 | [02 · Could a civilization run out of ways to get rid of entropy?](conjectures/02-light.md) | Quantum field theory, thermodynamics | **B** · A sharp limit on entropy carried by light | **Low for the exact coefficient** · Two arguments support the exponent | A different optimal entropy ratio for the [two-window test](conjectures/02-light.md#a-prediction-you-can-draw) |
+| [03 · How close can light come to making a black hole and still escape?](conjectures/03-gravity.md) | General relativity, kinetic theory | **B** · A universal limit on gravitational concentration, with a conditional entropy consequence | **Low** · The main evidence is from ideal shells | Smooth, fully dispersing solutions with compactness tending to one |
 
-These are provisional judgments by the project. **C** denotes a focused result, **B** a potential advance on a central problem in one field, and **A** a potential change across fields. **S** is reserved for demonstrated, lasting influence. Confidence describes the evidence for the exact statement. Both conjectures await independent review.
+These are provisional judgments by the project. **C** denotes a focused result, **B** a potential advance on a central problem in one field, and **A** a potential change across fields. **S** is reserved for demonstrated, lasting influence. Confidence describes the evidence for the exact statement. All three conjectures await independent review.
+
+## Can gravity give us more room?
+
+Aim a swarm of light beams toward a common center. Their own gravity can stretch the space inside a sphere without increasing its surface area. Give the civilization running the experiment one rule. **Every beam has to come back out.**
+
+[Conjecture 03](conjectures/03-gravity.md) asks whether that single requirement, together with a regular past, keeps every such experiment a universal distance from forming a trapped sphere. In an [idealized two-shell model](conjectures/03-shells.md), a crossing beats the familiar static limit. The central uncertainty is whether many smooth streams can repeat that trick indefinitely.
 
 ## If energy were nearly free, what would run out first?
 
