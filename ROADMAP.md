@@ -2,9 +2,11 @@
 
 **Research decision, 18 December 2026.** We have let a promising calculation choose the next problem too often. Three questions followed light and gravity. Three more followed random observation. The work produced two proposed proofs and one withdrawal. It has yet to identify a principle with consequences on the scale of the Riemann hypothesis.
 
-The next decision is whether a single geometric law can explain both the size and the shape of a random section. At the same time, we need to put ideas from unrelated areas in direct competition with that law. The project has no target number of conjectures.
+The first test concerns both the size and the shape of a random section. At the same time, we need to put ideas from unrelated areas in direct competition with that law. The project has no target number of conjectures.
 
-## 1. Decide what 07 really predicts
+## 1. Test 07 against actual sections
+
+**Progress.** A [new proof draft](conjectures/hidden-sections/blocks.md) addresses both cube limits and the two-block test at fixed cloud size. Its main step compares the realized variance before and after restoring a few hidden coordinates. Check equations (3) and (4) and the transfer between nearby row counts. The genuinely growing cloud and globally dependent inputs remain the distinguishing tests. The original targets follow.
 
 Take an even-dimensional cube with coordinates between $-\sqrt3$ and $\sqrt3$. Choose a uniform point and pass a randomly oriented half-dimensional plane through it. Draw two independent uniform points from the section. The leading proposal predicts two observable numbers from a one-dimensional noisy channel.
 
@@ -15,7 +17,7 @@ Take an even-dimensional cube with coordinates between $-\sqrt3$ and $\sqrt3$. C
 
 [The calculation](conjectures/hidden-sections/cube.md) bounds only the predictions. To test them directly, expose the Gaussian measurement matrix one column at a time. Rotate the readings so one row contains the selected coordinate. The other rows constrain only the remaining coordinates. Determine whether the unseen contribution to the last row is Gaussian at a predictable variance after the other readings are known. The difficult step is proving that this variance concentrates, or replacing concentration with a closed equation for its possible limits.
 
-Then try a body made of two large blocks with different laws. Predict the two block variances separately. Correct total variance can hide opposite errors. For a genuinely growing cloud, look for a statistic with bounded sensitivity to normalized displacement that sees a difference when the number of points is $\lfloor n^{2/3}\rfloor$.
+The next adversarial case couples two large blocks through a shared convex constraint. Compare their posterior variances separately. Correct total variance can hide opposite errors. For a genuinely growing cloud, look for a statistic with bounded sensitivity to normalized displacement that sees a difference when the number of points is $\lfloor n^{2/3}\rfloor$.
 
 **Decision.** Withdraw the universal claim on one valid counterexample. If a known theorem already gives the two cube limits, cite it and move immediately to dependent blocks or growing clouds. If only the scalar law survives, retain that narrower result under its own name. Reproducing additional decimal places has no bearing on the ranking.
 

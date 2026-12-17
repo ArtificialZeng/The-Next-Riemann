@@ -1,6 +1,6 @@
 # 07 · How many points reveal a hidden section?
 
-[Two quantitative predictions](cube.md) · [Boundary proofs](boundary.md) · [Entropy argument](entropy.md) · [中文综述](README.md)
+[Two quantitative predictions](cube.md) · [Fixed clouds on products](blocks.md) · [Boundary proofs](boundary.md) · [Entropy argument](entropy.md) · [中文综述](README.md)
 
 **Proposed conjecture, 18 December 2026.** The open part of this proposal concerns arbitrary sequences of isotropic log-concave laws. The [two boundary arguments](boundary.md) are proof drafts. Priority, general validity and historical significance remain undetermined.
 
@@ -64,4 +64,4 @@ $$
 $$
 is 1-Lipschitz in the normalized two-point distance. A persistent difference in this expectation would refute the conjecture directly. A discrepancy confined to a vanishing fraction of the total squared displacement needs additional amplification.
 
-The [boundary proof](boundary.md) verifies the positive direction for rotationally invariant laws. A different [conditional transport argument](entropy.md) gives both directions for every sequence with sublinear relative entropy to the standard Gaussian. Neither argument covers the [cube test](cube.md). The [literature and test plan](context.md) separates known results, the calibration heuristic and the unresolved issue. No estimate of time to solution or claim of external review is made.
+The [boundary proof](boundary.md) verifies the positive direction for rotationally invariant laws. A different [conditional transport argument](entropy.md) gives both directions for every sequence with sublinear relative entropy to the standard Gaussian. A [third argument](blocks.md) addresses the [cube test](cube.md) and products of finitely many fixed compact block types for a fixed number of points. It leaves growing clouds on the cube open. The [literature and test plan](context.md) separates known results, the calibration heuristic and the unresolved issue. No estimate of time to solution or claim of external review is made.
