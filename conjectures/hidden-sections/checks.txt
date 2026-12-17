@@ -1,0 +1,15 @@
+Python 3.13.5 SymPy 1.13.3 NumPy 2.4.2
+06 exact exponential residual energy on rank-2 projector 159458/83349
+06 cubic correction against standardized uniform, exact fourth cumulant -6/5
+06 exact finite-difference and interpolation identities, L=2..8
+06 observed correction equals latent expression to 1e-11, seed 91007
+06 sine shift, 96-node Gauss-Hermite product quadrature to 1e-12
+06 ideal log(s*delta^2*attenuation^2), no floors, no simulation
+r=0.100  raw=-20.714  corrected=-17.934
+r=0.030  raw=-31.648  corrected=-23.056
+r=0.010  raw=-44.561  corrected=-19.308
+r=0.003  raw=-68.761  corrected=14.823
+r=0.001  raw=-119.213  corrected=131.037
+07 direct exact Gaussian monomial sums for Gram powers 2 and 3, all d,m=1..5
+07 lower bound for k=n/2, l=n, t=0, limit 1/352
+All finite checks passed. No general conjecture was tested exhaustively.

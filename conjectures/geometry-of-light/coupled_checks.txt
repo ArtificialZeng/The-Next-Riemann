@@ -1,0 +1,20 @@
+3.13.5 sympy 1.13.3
+Exact: radial derivatives, fixed-u derivative, and stress determinant.
+Exact: radial product derivative, pressure and pressure-free terms.
+Pressure endpoint squared slack 11079/2500000000
+Strip 0 degrees (7, 9) coefficients 80 minimum 38934521599/332288000000
+Strip 1 degrees (7, 9) coefficients 80 minimum 448905063/6645760000
+Strip 2 degrees (7, 9) coefficients 80 minimum 376274332079/21266432000000
+Strip 3 degrees (7, 9) coefficients 80 minimum 1289778641/1495296000000
+Global lower bound for x B0 1289778641/1495296000000
+Affine exponent 349/100 overlap exponent 149/49 max compactness 22/25
+The polynomial is certified on the entire square. The geometric proof needs separate review.
+8/9 certificate: derivative checked with the five-term polynomial.
+q reduced positive across the rectangle. Leaves 1 max depth 0
+H coefficient reduced positive across the rectangle. Leaves 6 max depth 4
+x B0 positive across the rectangle. Leaves 5 max depth 4
+T or discriminant positive across the rectangle. Leaves 25 max depth 10
+8/9 certified for the algebraic sign test, including equality.
+Rejected 9/10 fit at x=1,b=3/5: reduced H coefficient -7660219/31250000000
+Stationary algebraic obstruction verified, with endpoint zero at F=1/12.
+Slab momentum cancellation and proper-time coefficient verified.

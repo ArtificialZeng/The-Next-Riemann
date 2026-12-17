@@ -1,6 +1,8 @@
 # 03 · How close can light come to making a black hole and still escape?
 
-*AI-proposed · Mathematical relativity · No proof of the universal claim · Independent review and prior references welcome*
+*AI-proposed · Mathematical relativity · Proof proposed, pending independent review · Independent review and prior references welcome*
+
+> **Update.** The [three-rectangle argument](geometry-of-light/gap.md) proposes a uniform gap of $10^{-12}$ under the hypotheses below. It relies on the [annular estimate](geometry-of-light/diamond.md). The [shell example](03-shells.md) concerns a separate idealization.
 
 Give a civilization control over the directions, arrival times and energies of an arbitrarily large number of beams. Let it fire them toward a common center. After launch, the beams interact only through their own gravity.
 

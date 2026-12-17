@@ -1,0 +1,5 @@
+Collar model: normalized radius, expansion error, transverse derivative, flat area
+Collar test: square completion, threshold equation, near-ray integral
+Winding: primitive, boundary term, signed integral derivative, orbit identities
+Winding: signed and positive quadrature agree within 1e-9 for R/m = 7,12,60,120
+These tests cover local identities and numerical examples only.

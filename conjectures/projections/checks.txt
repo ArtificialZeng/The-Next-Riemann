@@ -1,0 +1,18 @@
+Python 3.13.5 NumPy 2.4.2 SymPy 1.13.3
+Integrated regret and triangular discrimination, rational check passed, R = 1081/5400
+Two continuation increments, covariance identity d=3,...,9 passed
+Gaussian two-copy kernel, determinant identities and beta-law Jacobian passed
+Hermite mixed term at rI for d=3,...,9 passed
+Appell statistic (D) vs conditional expansion (E), exact rational d=3,...,7 passed
+Two perturbed coordinates n=8,k=4, beta mixture vs direct Wick contractions passed
+Exact averaged likelihood second moment = 1 + 1704/245 eps^2 + 1498720/77077 eps^4
+Equal first three cumulants and fourth gap 75/64 passed
+Predicted asymptotic accuracy d=3 delta=2 at c=1,2 0.6584543 0.87589346
+Predicted asymptotic accuracy d=4 delta=-1.2 at c=1,2 0.54873837 0.68789694
+Predicted asymptotic accuracy d=4 delta=1.17188 at c=1,2 0.54760157 0.68382291
+Direct subset vs optimized polynomial, including reference cumulants, passed
+Finite diagnostic, seed 512181 4 instruments x 512 draws per law, c=1
+exp 512 64 accuracies [0.62402, 0.6084, 0.62598, 0.60645] mean 0.61621
+cube 256 64 accuracies [0.54297, 0.50684, 0.54785, 0.54688] mean 0.53613
+skew_pair 256 64 accuracies [0.51074, 0.52246, 0.51074, 0.52344] mean 0.51685
+These finite tests cannot bound the optimal classifier or certify any asymptotic claim.
