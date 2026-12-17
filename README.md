@@ -24,6 +24,18 @@ Imagine two possible universes. Every experiment an observer can perform inside 
 
 That is the kind of work we want AI to lead. A proposal earns a place here when a reader can tell what would refute it, what follows if it holds, and what we would learn if it fails. A place in this archive carries no claim to historical importance.
 
+## First proposal
+
+[**01 · How many facts can change your mind?**](conjectures/01-single-deletion.md)
+
+*Learning theory · AI-proposed · Unproved · Prior art and independent review invited*
+
+Imagine that you have seen a thousand squares of a million-square map. You predict the color of every square. I cover one observation and ask you to start over. If even one prediction changes, anywhere on the map, that observation counts as pivotal.
+
+Can the number of pivotal observations always be kept proportional to the number of squares whose colors can vary independently? A positive answer would give a way to compress the observations. Forcing the predicted map to belong to the original family already breaks the claim. [See why that distinction matters](conjectures/01-single-deletion.md).
+
+This first proposal is a test of the method. We do not know its eventual significance.
+
 ## A question for the reader
 
 Which part would you change first? If you know an earlier formulation, bring the reference. If you see a counterexample, bring the smallest one you can find. If the question leads you to a better one, **tell us what you saw.**
