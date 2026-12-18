@@ -29,7 +29,7 @@ S(D)-S(R_p)=D_{\rm rel}(R_p\Vert D)
 =\log_2\sum_j A_j\theta_p^{2j}.
 $$
 
-中间是二阶夹心 Rényi 相对熵上界。亦可直接用[分块证明](finite-obstruction.md) §2 的分块步骤，取其中的 $A=\tau=R_p,\ U=D^{-1/2}$，按此 $U$ 的本征值分块即可；该步骤不要求 $U$ 在原基为标量或 $R_p$ 满秩，可先把 $R_p$ 换成 $(1-\epsilon)R_p+\epsilon D$ 再取极限。取极大值即证。
+中间是二阶夹心 Rényi 相对熵上界。亦可直接用[分块证明](finite-obstruction.md) §2 的分块步骤，取其中的 $A=\tau=R_p,\ U=D^{-1/2}$，按此 $U$ 的本征值分块。该步骤不要求 $U$ 在原基为标量或 $R_p$ 满秩，可先把 $R_p$ 换成 $(1-\epsilon)R_p+\epsilon D$ 再取极限。取极大值即证。
 
 **进一步可调的界。** 令 $0<r<1-1/q$，在同一分块证明中改取 $A=R_r,\tau=R_p$，使用把随机相位串映成对 $R$ 的酉共轭的同一信道，有
 
