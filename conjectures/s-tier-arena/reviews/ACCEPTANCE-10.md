@@ -5,7 +5,7 @@
 **审阅对象：**
 * [`deliverables/DELIV-10.md`](../deliverables/DELIV-10.md)、[`deliverables/verify_10.py`](../deliverables/verify_10.py)、[`deliverables/verify_10.txt`](../deliverables/verify_10.txt)
 * [`deliverables/communication-tradeoff.md`](../deliverables/communication-tradeoff.md)（新增第 `10` 题差核版的经典与纠缠辅助量子通信精确指数权衡与充要等价判据）
-* 同步修订核验：[`outputs/riemann-08/response-to-review.md`](../../riemann-08/response-to-review.md)（补入分格无放回超几何配对导出 $1/c$ 与有限分割亏损 $\|h-\mathbb E_M[h\mid\mathcal P]\|_2^2/c^2$）
+* 同步修订核验：`outputs/riemann-08/response-to-review.md`（补入分格无放回超几何配对导出 $1/c$ 与有限分割亏损 $\|h-\mathbb E_M[h\mid\mathcal P]\|_2^2/c^2$）
 
 ---
 

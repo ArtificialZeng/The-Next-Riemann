@@ -1,6 +1,6 @@
 # 第 10 题 · 素数域上的局部平方根律
 
-[英文主命题](10-square-root-law.md) · [作者中文短版](10-local-square-root.zh.md) · [英文独立定理专论：全特征 $q^{-1/2}$ 正则性](algebraic-regularity-1-2.md) · [经典–量子通信容量权衡](communication-tradeoff.md) · [单项差核拉回 $\Omega(p^2)$ 障碍与 BSSZ §7.3 封口](../s-tier-arena/deliverables/DELIV-10.md) · [局部近似矩阵刚性](../s-tier-arena/deliverables/DELIV-09.md) · [终审验收报告](../s-tier-arena/reviews/ACCEPTANCE-10.md)
+[英文主命题](10-square-root-law.md) · [作者中文短版](10-local-square-root.zh.md) · [英文专论 I：全特征 $q^{-1/2}$ 正则性](algebraic-regularity-1-2.md) · [英文专论 II：局部近似刚性、量子通信权衡与拉回障碍](local-rigidity-and-communication.md) · [48 组精确通信协议记录](verify_11.txt) · [终审验收报告](../s-tier-arena/reviews/ACCEPTANCE-11A.md)
 
 **在素数域 $\mathbb F_p$ 上，把任意一条固定的一阶环公式（允许嵌套量词与域参数）算出的函数套上任意乘性特征，扣除有界多个秩一退化项之后，Weil–Deligne 的平方根谱抵消能否遗传到每一个微观与介观子矩阵？**
 
@@ -38,4 +38,4 @@ $$
 
 ## 本地一键复核
 
-在本目录可直接运行 `python3 certify_06.py`（192 位 Arb 认证 $p=1009$ 量词核下界）、`python3 variance_05.py`（穷举核验直至 $p=13$ 的 $6.20\times 10^{10}$ 组子集三元组精确极值 $D_p$）、`python3 verify_07.py`（八次域 $\mathbb Q(\sqrt 2,\sqrt 3,\sqrt 5)$ 碰撞拆解）与 `python3 verify_08.py small`（三项单位方程 384 位 Arb 精确归约与退化/非退化穷举验证；完整 16 次域 $\mathbb Q(\sqrt 2,\sqrt 3,\sqrt 5,\sqrt 7)$、15 方向 $g=32,768$、$p=4,001,639$ 记录 $\Upsilon \approx 0.000876$ 见 [`units_mod_08.txt`](units_mod_08.txt) 与 [`DELIV-08.md`](../s-tier-arena/deliverables/DELIV-08.md)）。
+在本目录可直接运行 `python3 certify_06.py`（192 位 Arb 认证 $p=1009$ 量词核下界）、`python3 variance_05.py`（穷举核验直至 $p=13$ 的 $6.20\times 10^{10}$ 组子集三元组精确极值 $D_p$）、`python3 verify_07.py`（八次域 $\mathbb Q(\sqrt 2,\sqrt 3,\sqrt 5)$ 碰撞拆解）、`python3 verify_08.py small`（三项单位方程 384 位 Arb 精确归约与退化/非退化穷举验证；完整 16 次域 $\mathbb Q(\sqrt 2,\sqrt 3,\sqrt 5,\sqrt 7)$、15 方向 $g=32,768$、$p=4,001,639$ 记录 $\Upsilon \approx 0.000876$ 见 [`units_mod_08.txt`](units_mod_08.txt) 与 [`DELIV-08.md`](../s-tier-arena/deliverables/DELIV-08.md)）、`python3 verify_10.py`（三阶射影轨道 Gram 与三次核 $P_3$ 障碍）与 `python3 verify_11.py`（48 组零浮点精确有理数经典协议树与 $\gamma_2$ 量子通信界复算）。
