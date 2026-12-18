@@ -16,7 +16,7 @@
 
      $$\Vert K \circ \overline{H}\Vert _ {2\to 2} \ \le \ C_d \sqrt{p} \quad ?$$
 
-     *两条可选证明路径（任取最干净的一条，或若对某些特殊 $H$ 确有秩 $\le r(d)$ 尖峰则精确刻画之！）：*
+     **两条可选证明路径（任取最干净的一条，或若对某些特殊 $H$ 确有秩 $\le r(d)$ 尖峰则精确刻画之！）：**
      * **路径 1（秩一可分离试验向量排除法）：** 已知 $\Vert M - D\Vert _ {2\to 2} \le C_d\sqrt p$ 且 $\mathrm{rank} D \le r_d$ 。若 $\Vert M\Vert _ {2\to 2} \gg \sqrt p$ ，则 $D$ 的奇异向量给出单位向量 $u,v$ ；或者注意在 `algebraic-regularity-1-2.md` 定理 2 的证明中，低秩项 $D$ 仅来源于核层在 $\mathbb A^2 _ {x,y}$ 上的**几何可分离秩一不可约直和项 $F_1(x)\boxtimes F_2(y)$**（以及至多 $O_d(1)$ 条退化水平/竖直线）。检验三次非交换覆盖 $y = -w^3 - xw$ 推前层扭转 $\overline{H}$ 后是否绝不可能包含几何秩一直和项 $F_1(x)\boxtimes F_2(y)$ （单行纤维在 $t=0$ 三个无分歧点处仅一点出现 $\eta(w)$ 的奇数阶消失，而任何 $F_1(x)F_2(y)$ 在固定好行上从 $y$ 拉回在三点惯性相同！），从而 $D$ 仅可能支撑在 $O_d(1)$ 条坏线上，而每条线上 $|M _ {xy}|\le 1$ 贡献算子范数仅 $\le \sqrt p$ ，故 $\Vert M\Vert _ {2\to 2} \le C_d\sqrt p$ ！
      * **路径 2（直接推论）：** 一旦 $\Vert K \circ \overline{H_l}\Vert _ {2\to 2} \le C_d \sqrt p$ 成立，对任意 $U(x,y) = \sum _ {l=1}^R a_l(x)b_l(y) H_l(x,y)$ 均有
 

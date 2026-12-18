@@ -13,7 +13,7 @@
 在 [`local-rigidity-and-communication.md`](deliverables/local-rigidity-and-communication.md) §4 中，已证明无量词有理/多项式核 $\eta((y-x)((1-x)y-1))$ 距任何**单项**任意映射差核拉回加秩 $r$ 有 $\ge \delta_r p^2$ 个位置的数值误差 $\ge \delta_r$ 。
 
 审视第 `10` 题主猜想 `(L)` 的完整一阶环公式表述 $\Phi(x,y,z;\mathbf c) \in \mathcal L _ {\mathrm{ring}}$ ，最核心的结构合法性问题是：
-> *“在素数域 $\mathbb F_p$ 上引入一阶量词 $\exists, \forall$ 是否真的严格扩大了特征核矩阵类？还是任何一阶环公式特征核 $K _ {xy} = \chi(f(x,y))$ 其实都可以被**有界多个无量词固定次数多项式特征核的线性组合加有界秩扰动** $D _ {xy} + \sum _ {j=1}^J c_j \chi_j(P_j(x,y))$ （甚至单项任意映射差核拉回）逐点逼近？”*
+> **“在素数域 $\mathbb F_p$ 上引入一阶量词 $\exists, \forall$ 是否真的严格扩大了特征核矩阵类？还是任何一阶环公式特征核 $K _ {xy} = \chi(f(x,y))$ 其实都可以被**有界多个无量词固定次数多项式特征核的线性组合加有界秩扰动** $D _ {xy} + \sum _ {j=1}^J c_j \chi_j(P_j(x,y))$ （甚至单项任意映射差核拉回）逐点逼近？”**
 
 请你考察第 6 轮已引入的纯一阶环公式**唯一有理三次根核**（对 $p > 3$ ）：
 

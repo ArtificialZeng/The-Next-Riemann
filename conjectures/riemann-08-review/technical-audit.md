@@ -24,7 +24,7 @@
 
 ### Issue A (Substantive heuristic gap): `trees.md` §1, line 16 — Why the limit has $1/c$ and not $1/c^2$
 
-In `trees.md` line 16, the factor $1/c$ in $\Phi(e^s A_m/c)$ is motivated by starting the backward tree from *"an initially constant small changed fraction $p$"* (projecting the constant function $1$ onto $h$ gives $(e^{tL}1)(v)\sim \frac1c e^{\lambda t}h(v){}$) and then substituting $A_m$ for the forward amplitude.
+In `trees.md` line 16, the factor $1/c$ in $\Phi(e^s A_m/c)$ is motivated by starting the backward tree from **"an initially constant small changed fraction $p$"** (projecting the constant function $1$ onto $h$ gives $(e^{tL}1)(v)\sim \frac1c e^{\lambda t}h(v){}$) and then substituting $A_m$ for the forward amplitude.
 
 **Why a referee will flag this:** In the forward tree $F$, $W_F$ weights particles by $h(v)$, not $1$. By multi-type Kesten–Stigum theory, the **unweighted** number of changed trajectories at an intermediate time $t_1$ is
 
@@ -48,8 +48,8 @@ so the scalar fraction of disrupted labels in each gas at $t_1$ is $p(t_1) \appr
 
 ### Issue B (Minor precision): Positivity argument in `trees.md` §2 (line 52) & domain of $v$ in `proposal.md` (line 34)
 
-* **`trees.md` line 52:** *"The positive off-diagonal kernel of $K$ makes the Rayleigh quotient strictly increase under absolute values..."* Note that Eq. (1) **cannot** be used here because $[|u'|+|u _ {\ast}'|-|u|-|u _ {\ast}|]^2$ can exceed $[u'+u _ {\ast}'-u-u _ {\ast}]^2$ (e.g. $u'=1,u _ {\ast}'=-1,u=u _ {\ast}=0$). State explicitly that $\langle |u|,L|u|\rangle_M > \langle u,Lu\rangle_M$ uses $L = G + K - \nu$ together with **both** the positivity of Carleman's kernel for $G$ (lines 37–39) and the strict positivity of the kernel of $K$ (while $u\in D(\nu^{1/2})\iff |u|\in D(\nu^{1/2})$ holds automatically for a multiplication form domain).
-* **`proposal.md` line 34:** `trees.md` §4 proves $L^2$ convergence of $e^{-\lambda t}\sum_j h(v_j(t))$ under initial law $M$, which defines $W_F(v), W_B(v)$ for **$M$-almost every $v$** (note that the one-step density $g_1(v,\cdot)/m$ is not in $L^2(M)$ for fixed $v$). Either add *"for $M$-almost every $v$"* in `proposal.md` line 34, or note that Povzner's negative drift $L(1+|v|^{10})\le C _ {10}(1+|v|^{10})$ gives pointwise $L^2$ convergence for all $v\in\mathbb R^3$.
+* **`trees.md` line 52:** **"The positive off-diagonal kernel of $K$ makes the Rayleigh quotient strictly increase under absolute values..."** Note that Eq. (1) **cannot** be used here because $[|u'|+|u _ {\ast}'|-|u|-|u _ {\ast}|]^2$ can exceed $[u'+u _ {\ast}'-u-u _ {\ast}]^2$ (e.g. $u'=1,u _ {\ast}'=-1,u=u _ {\ast}=0$). State explicitly that $\langle |u|,L|u|\rangle_M > \langle u,Lu\rangle_M$ uses $L = G + K - \nu$ together with **both** the positivity of Carleman's kernel for $G$ (lines 37–39) and the strict positivity of the kernel of $K$ (while $u\in D(\nu^{1/2})\iff |u|\in D(\nu^{1/2})$ holds automatically for a multiplication form domain).
+* **`proposal.md` line 34:** `trees.md` §4 proves $L^2$ convergence of $e^{-\lambda t}\sum_j h(v_j(t))$ under initial law $M$, which defines $W_F(v), W_B(v)$ for **$M$-almost every $v$** (note that the one-step density $g_1(v,\cdot)/m$ is not in $L^2(M)$ for fixed $v$). Either add **"for $M$-almost every $v$"** in `proposal.md` line 34, or note that Povzner's negative drift $L(1+|v|^{10})\le C _ {10}(1+|v|^{10})$ gives pointwise $L^2$ convergence for all $v\in\mathbb R^3$.
 
 ---
 
