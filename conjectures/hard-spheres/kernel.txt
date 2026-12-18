@@ -1,0 +1,27 @@
+grid n=25 vmax=7 cosines=8x10 ds=0.1 s=[-14,16]
+lambda=14.7432503 c=1.0358240 mean_collision_rate=7.0901255 width=0.1959647 centered_median_many_seeds=0.0819563
+slow=0.7951570 fast=1.4076739 delta=0.0387401
+m= 1 log_shift=0.6432308 predicted_centered_mean_T50=0.7251871 end_integrand=5.67e-07
+m=16 log_shift=0.0346927 predicted_centered_mean_T50=0.1166490 end_integrand=1.14e-100
+m=32 log_shift=0.0172512 predicted_centered_mean_T50=0.0992074 end_integrand=1.29e-200
+m=64 log_shift=0.0086035 predicted_centered_mean_T50=0.0905598 end_integrand=0
+m=128 log_shift=0.0042977 predicted_centered_mean_T50=0.0862540 end_integrand=0
+shape quantiles (s for 80%, 50%, 20% overlap) -1.3726785 0.0467591 1.5164776
+grid n=41 vmax=8 cosines=12x16 ds=0.08 s=[-16,20]
+lambda=14.7366339 c=1.0358408 mean_collision_rate=7.0898823 width=0.1960041 centered_median_many_seeds=0.0816238
+slow=0.7951357 fast=1.4077977 delta=0.0387652
+m= 1 log_shift=0.6428464 predicted_centered_mean_T50=0.7244702 end_integrand=2.36e-08
+m=16 log_shift=0.0346694 predicted_centered_mean_T50=0.1162932 end_integrand=9.5e-123
+m=32 log_shift=0.0172386 predicted_centered_mean_T50=0.0988624 end_integrand=9.03e-245
+m=64 log_shift=0.0085964 predicted_centered_mean_T50=0.0902202 end_integrand=0
+m=128 log_shift=0.0042935 predicted_centered_mean_T50=0.0859173 end_integrand=0
+shape quantiles (s for 80%, 50%, 20% overlap) -1.3727928 0.0464104 1.5156479
+grid n=57 vmax=8 cosines=16x22 ds=0.06 s=[-18,24]
+lambda=14.7338911 c=1.0358486 mean_collision_rate=7.0898376 width=0.1960194 centered_median_many_seeds=0.0814803
+slow=0.7951202 fast=1.4078493 delta=0.0387763
+m= 1 log_shift=0.6426785 predicted_centered_mean_T50=0.7241588 end_integrand=1.04e-09
+m=16 log_shift=0.0346583 predicted_centered_mean_T50=0.1161386 end_integrand=2.02e-144
+m=32 log_shift=0.0172321 predicted_centered_mean_T50=0.0987124 end_integrand=4.06e-288
+m=64 log_shift=0.0085922 predicted_centered_mean_T50=0.0900725 end_integrand=0
+m=128 log_shift=0.0042906 predicted_centered_mean_T50=0.0857709 end_integrand=0
+shape quantiles (s for 80%, 50%, 20% overlap) -1.3728401 0.0462593 1.5152888

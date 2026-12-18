@@ -1,0 +1,46 @@
+N 256 trials 160 censored pairs 0
+comparison   d80      d50      d20    se50   shifted50   signed50   signedSE
+context     0.16760  0.20814  0.27066  0.00814  0.96292  0.00470  0.00989
+compose     0.22050  0.21943  0.24004  0.00898  0.71951  0.18478  0.01156
+distant     0.22702  0.23132  0.26207  0.00902  0.72767  0.19069  0.01181
+choice      0.17622  0.18496  0.21934  0.01048  0.77607 -0.01047  0.01383
+maximum     0.48201  0.48193  0.48907  0.01792  0.78792  0.47756  0.01821
+N 1024 trials 96 censored pairs 0
+comparison   d80      d50      d20    se50   shifted50   signed50   signedSE
+context     0.11575  0.13516  0.15699  0.00729  1.02104 -0.00831  0.00810
+compose     0.15577  0.17260  0.18548  0.00953  0.72764  0.16197  0.01062
+distant     0.16183  0.17957  0.18970  0.00902  0.73355  0.15886  0.01092
+choice      0.12019  0.13509  0.14758  0.01208  0.77072 -0.01300  0.01639
+maximum     0.42982  0.44088  0.44899  0.02043  0.77485  0.44083  0.02043
+N 4096 trials 48 censored pairs 0
+comparison   d80      d50      d20    se50   shifted50   signed50   signedSE
+context     0.06996  0.07845  0.09530  0.00937  1.04699  0.00062  0.01036
+compose     0.13091  0.14086  0.14938  0.00892  0.77038  0.13494  0.01057
+distant     0.12992  0.13822  0.14822  0.00905  0.76722  0.12598  0.01173
+choice      0.07568  0.08370  0.08757  0.01100  0.79858  0.01299  0.01428
+maximum     0.44709  0.45527  0.45899  0.02615  0.82829  0.45514  0.02619
+N 16384 trials 20 censored pairs 0
+comparison   d80      d50      d20    se50   shifted50   signed50   signedSE
+context     0.04570  0.05136  0.05824  0.01253  0.94563  0.00553  0.00865
+compose     0.07512  0.08953  0.09758  0.01122  0.68704  0.07798  0.01431
+distant     0.07576  0.08953  0.09775  0.01163  0.68176  0.08325  0.01238
+choice      0.04135  0.04368  0.04807  0.00710  0.81645  0.00236  0.00863
+maximum     0.38039  0.39361  0.40236  0.04063  0.79782  0.39050  0.04144
+context smaller at largest: True smaller than broken: True
+compose smaller at largest: True smaller than broken: True
+distant smaller at largest: True smaller than broken: True
+choice smaller at largest: True smaller than broken: True
+Sensitivity: N 16384 rate 14.7265637
+comparison   d80      d50      d20    se50   shifted50   signed50   signedSE
+context     0.04568  0.05133  0.05821  0.01253  0.94534  0.00553  0.00864
+compose     0.07485  0.08925  0.09732  0.01120  0.68675  0.07769  0.01430
+distant     0.07549  0.08926  0.09749  0.01161  0.68145  0.08296  0.01236
+choice      0.04130  0.04365  0.04804  0.00710  0.81613  0.00233  0.00863
+maximum     0.38021  0.39342  0.40217  0.04061  0.79752  0.39032  0.04143
+Sensitivity: N 16384 rate 15.390598
+comparison   d80      d50      d20    se50   shifted50   signed50   signedSE
+context     0.04768  0.05359  0.06078  0.01305  0.97122  0.00581  0.00900
+compose     0.09942  0.11442  0.12193  0.01261  0.71347  0.10346  0.01578
+distant     0.10019  0.11445  0.12246  0.01313  0.70861  0.10887  0.01390
+choice      0.04553  0.04696  0.05114  0.00742  0.84496  0.00488  0.00930
+maximum     0.39635  0.41006  0.41911  0.04225  0.82439  0.40682  0.04310

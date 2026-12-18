@@ -1,0 +1,9 @@
+Rayleigh compression / (8 sqrt(pi))
+[[ 1.          0.20412415]
+ [ 0.20412415 -0.04166667]]
+lower 14.726563734929194 upper 15.390597961942367
+Jensen example: log-crossings and widths
+[-1.38629436e+00 -3.12749826e-13  1.38629436e+00] 2.7725887222397545
+[-1.22991457  0.24734812  1.41703716] 2.6469517281309685
+residual slopes conditional on target [0.2720711  0.32139683]
+three-point exact geometric fit: ratio, implied exponent, asymptote 0.7847343477176347 0.17486187336754253 0.027047998841251534

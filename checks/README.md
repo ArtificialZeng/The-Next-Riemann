@@ -7,16 +7,18 @@ python -m pip install -r checks/requirements.txt
 python checks/replay.py
 ~~~
 
-To select a question, run `python checks/replay.py 07`. Shared checks run once. The runner compares each program's standard output byte for byte with its record and shows differences. It never replaces a record. Different library versions, floating point implementations and checkout line endings can change the bytes. The light experiments also print hashes of their source files.
+To select a specific entry, pass its ID, such as `python checks/replay.py 09` or `python checks/replay.py 08`. Shared checks run once. The runner compares each program's standard output byte for byte with its committed record and prints any diff without overwriting records. Entries below are listed in impact-ranking order.
 
-| ID | What the programs check | What remains outside the programs |
+| Rank & ID | What the programs check | What remains outside the programs |
 |---|---|---|
-| 07 | [Gram matrix moments](../conjectures/hidden-sections/checks.txt) and [interval arithmetic](../conjectures/hidden-sections/cube.txt) | The two limits on actual cube sections and the general transport statement |
-| 04 | [Geometry](../conjectures/geometry-of-light/checks.txt), [stress](../conjectures/geometry-of-light/stress_checks.txt), [sharp estimates](../conjectures/geometry-of-light/sharp_checks.txt), [coupling](../conjectures/geometry-of-light/coupled_checks.txt), [flux](../conjectures/geometry-of-light/flux_checks.txt) and [propagation](../conjectures/geometry-of-light/propagation_checks.txt) | The global ray inequality |
-| 05 | [Finite algebra and simulations](../conjectures/projections/checks.txt), [coefficients and comparisons](../conjectures/projections/review.txt) | The limit of optimal accuracy over all classifiers |
-| 01 | [Single deletions](results.txt) for all nonempty four-point families up to symmetry, plus selected examples | A universal bound for all families |
-| 03 | [Ideal shells](gravity/shells.txt) and [rectangle constants](../conjectures/geometry-of-light/checks.txt) | Smooth scattering solutions in both time directions |
-| 02 | [Geometry and packet tests](light/README.md) | Optimization over all admissible control protocols |
-| 06 · withdrawn | [Moments and the observable correction](../conjectures/hidden-sections/checks.txt), [earlier calibration tests](../conjectures/projections/review.txt) | The full asymptotic separation argument |
+| **1 · 09** (`A+`) | [241 non-uniform Löwner–Heinz recovery checks + 24 180-bit Arb interval certificates](../conjectures/distance-and-decoherence/replay_04.txt), [501 critical pairs + 150 complex-matrix regressions for Obstruction Theorem `(T)`](../conjectures/distance-and-decoherence/check_obstruction.txt), and [192-bit Arb anisotropic / Pauli block-duality checks](../conjectures/distance-and-decoherence/local_entropy.txt) | Asymptotic upper bound $F_n(\delta,p) \le [1-h(\delta)-h(p)]_+ + o(1)$ in the open noise window $(p_*(\delta),\, \frac12 - \sqrt{\delta(1-\delta)}]$ |
+| **2 · 07** (`B+`) | [Gram matrix moments](../conjectures/hidden-sections/checks.txt) and [interval arithmetic for the two cube section predictions](../conjectures/hidden-sections/cube.txt) | Growing clouds $l_n \to \infty$ with $l_n = o(n)$ on general isotropic log-concave laws |
+| **3 · 08** (`B`) | [SHA-256 package digests, local markdown links, 1,314 paired hard-sphere gas runs, 124 quad-precision replays, tube overlap integral & tape check](../conjectures/hard-spheres/verify.txt), plus [Rayleigh lower bound `14.72656` & Jensen width counterexample](../conjectures/hard-spheres/review-checks.txt) | Rigorous derivation of the dual branching limit and recollision control from deterministic Newtonian trajectories |
+| **4 · 04** (`B`) | [Geometry](../conjectures/geometry-of-light/checks.txt), [stress](../conjectures/geometry-of-light/stress_checks.txt), [sharp estimates](../conjectures/geometry-of-light/sharp_checks.txt), [coupling](../conjectures/geometry-of-light/coupled_checks.txt), [flux](../conjectures/geometry-of-light/flux_checks.txt) and [propagation](../conjectures/geometry-of-light/propagation_checks.txt) | The global slice-independent ray inequality without collar assumptions |
+| **5 · 05** (`B`) | [Finite algebra and simulations](../conjectures/projections/checks.txt), [coefficients and comparisons](../conjectures/projections/review.txt) | Asymptotic optimal risk across all classifiers |
+| **6 · 01** (`B`) | [Exhaustive single-deletion verification](results.txt) for all 65,535 nonempty four-point families up to symmetry, plus selected examples | Universal $O(d)$ improper single-deletion bound on arbitrary finite domains |
+| **7 · 03** (`B`) | [Ideal two-shell encounters](gravity/shells.txt) and [null-rectangle constants](../conjectures/geometry-of-light/checks.txt) | Smooth time-symmetric scattering solutions |
+| **8 · 02** (`B`) | [Spacetime geometry and wave-packet tests](light/README.md) | Optimization over all admissible operating protocols |
+| **06 · withdrawn** | [Moments and observable background correction](../conjectures/hidden-sections/checks.txt), [earlier calibration tests](../conjectures/projections/review.txt) | Full asymptotic proof audit of the background separation |
 
-One record may mix exact symbolic checks with numerical illustrations. The individual scripts and notes identify which is which. A matching transcript establishes reproducibility of that run only.
+One record may combine exact interval certificates (`python-flint` Arb/Acb ball arithmetic) with floating-point regression diagnostics; each script labels certified interval assertions explicitly. A matching transcript establishes reproducibility of that computation only.

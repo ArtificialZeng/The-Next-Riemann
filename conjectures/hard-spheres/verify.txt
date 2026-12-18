@@ -1,0 +1,2 @@
+C from angular integral and series 2.7154122157696015 2.715412215769599
+OK. Hashed inputs, local links, 1314 gas pairs, 124 precision replays, tube summary, sampler bounds, compression matrix and tape example.

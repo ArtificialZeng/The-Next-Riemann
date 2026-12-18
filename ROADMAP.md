@@ -1,55 +1,52 @@
-# How we choose the next question
+# How we choose and test questions
 
-**Research decision, 18 December 2026.** We have let a promising calculation choose the next problem too often. Three questions followed light and gravity. Three more followed random observation. The work produced two proposed proofs and one withdrawal. It has yet to identify a principle with consequences on the scale of the Riemann hypothesis.
+**Research decision, 18 December 2026.** After eight sequential proposals—three on light and gravity, four on random projections and sections, and one on deterministic hard-sphere scrambling—an [independent strategic audit](conjectures/riemann-08-review/strategy-and-rubric.md) showed why picking a tractable calculation first repeatedly stalls at **B-tier** single-field problems. We froze sequential numbering after `08` and switched to an **adversarial backward-reduction protocol** ([`S-TIER-PROTOCOL.md`](conjectures/riemann-08-review/S-TIER-PROTOCOL.md)): a candidate earns a number only if it survives active counterexample attacks and yields falsifiable consequences across independent mathematical fields without conjoining unrelated hypotheses.
 
-The first test concerns both the size and the shape of a random section. At the same time, we need to put ideas from unrelated areas in direct competition with that law. The project has no target number of conjectures.
+Four rounds of red-team elimination ([archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-04.md)) pruned three corridors—symplectic Koopman invariants, noisy graph `FPC` equivalence, and uniformly-samplable conditional low-degree hardness—and forged [**09 · Distance and Decoherence**](conjectures/distance-and-decoherence/09-decoherence.md), our current **A+** front-runner.
 
-## 1. Test 07 against actual sections
+## 1. Attack the open window of 09 (`A+`)
 
-**Progress.** A [new proof draft](conjectures/hidden-sections/blocks.md) addresses both cube limits and the two-block test at fixed cloud size. Its main step compares the realized variance before and after restoring a few hidden coordinates. Check equations (3) and (4) and the transfer between nearby row counts. The genuinely growing cloud and globally dependent inputs remain the distinguishing tests. The original targets follow.
+Fix $0 < \delta < 1/2$ and let $p_*(\delta)$ solve $h(p_*) + h(\delta) = 1$, while $p_{\mathrm{LP}}(\delta) = \frac12 - \sqrt{\delta(1-\delta)}$ marks the Delsarte/Krawtchouk spectral threshold proved in [`spectral-smoothing.md`](conjectures/distance-and-decoherence/spectral-smoothing.md). For $\delta = 0.1$, the entire conjecture reduces to closing the gap
 
-Take an even-dimensional cube with coordinates between $-\sqrt3$ and $\sqrt3$. Choose a uniform point and pass a randomly oriented half-dimensional plane through it. Draw two independent uniform points from the section. The leading proposal predicts two observable numbers from a one-dimensional noisy channel.
+$$
+p \in \big(0.12057\ldots,\ 0.2\big] .
+$$
 
-| Quantity | Predicted limit | What would change the decision |
-|---|---:|---|
-| Expected squared distance divided by twice the dimension | 0.4736716316804… | A different limit rules out even the proposed radius law. |
-| Expected average of fourth powers of coordinate differences | 2.801774117217… | A different limit with the right radius would isolate a failure of shape. |
-
-[The calculation](conjectures/hidden-sections/cube.md) bounds only the predictions. To test them directly, expose the Gaussian measurement matrix one column at a time. Rotate the readings so one row contains the selected coordinate. The other rows constrain only the remaining coordinates. Determine whether the unseen contribution to the last row is Gaussian at a predictable variance after the other readings are known. The difficult step is proving that this variance concentrates, or replacing concentration with a closed equation for its possible limits.
-
-The next adversarial case couples two large blocks through a shared convex constraint. Compare their posterior variances separately. Correct total variance can hide opposite errors. For a genuinely growing cloud, look for a statistic with bounded sensitivity to normalized displacement that sees a difference when the number of points is $\lfloor n^{2/3}\rfloor$.
-
-**Decision.** Withdraw the universal claim on one valid counterexample. If a known theorem already gives the two cube limits, cite it and move immediately to dependent blocks or growing clouds. If only the scalar law survives, retain that narrower result under its own name. Reproducing additional decimal places has no bearing on the ranking.
-
-## 2. Compare three independent starting points before naming 08
-
-We will begin with phenomena that need an explanation. These are questions for investigation. None has an assigned conjecture number.
-
-| Starting point | First comparison | Reason to abandon this formulation |
+| Established milestone | Status | Implication for the next step |
 |---|---|---|
-| **Mathematical learning.** How much can a local change force a global model to reorganize? | Compare the single-deletion problem in [01](conjectures/01-single-deletion.md) with the recursive families used in [stable compression lower bounds](https://arxiv.org/abs/2612.23478). Track whether a lower bound survives when predictions outside the family are allowed. | The argument needs simultaneous deletion or predictions inside the family. Neither restriction belongs to 01. |
-| **Dynamics.** Which features of an irreversible law can be recovered from repeated observations of reversible motion? | Compare the same coarse observable in a periodic system, a mixing system and a product of the two. Require a prediction at two observation scales that survives a change of coordinates. | The proposed invariant is already determined by the entropy rate, or it changes under a harmless relabeling. |
-| **Geometry and inference.** Do sharp constraints leave a universal trace even when coordinate independence disappears? | Match the full denoising curve as closely as possible for two very different bodies. Seek a discrepancy in a geometric quantity predicted by [07](conjectures/hidden-sections/07-sections.md). | The only distinction uses the hidden instrument, or a perturbation of vanishing normalized transport cost. |
+| Finite-length channel identities `(A)` & `(B)` | Proved in [`DELIV-04.md`](conjectures/s-tier-arena/deliverables/DELIV-04.md) | `09` is equivalent to vanishing quantum capacity at $p_*(\delta)$ for distance-gapped Schur channels $\Phi_{G,p}$, and to vanishing diamond-norm distance from complete dephasing $D$ for all $p > p_*(\delta)$. |
+| Non-uniform whole-string recovery | Proved in [`entropy-to-error.md`](conjectures/distance-and-decoherence/entropy-to-error.md) | Löwner–Heinz local ball compression removes all prior-commutativity assumptions ($P_e^* \le \frac{4\ln 2}{sd} H(X\mid V)$). Sublinear coherent information at $p_*$ immediately forces trace-norm collapse above $p_*$. |
+| Greedy block amplification `(5)` | Closed by [Theorem `(T)`](conjectures/distance-and-decoherence/finite-obstruction.md) | Single-block type-class greedy independent sets satisfy $J_b^\perp \le L(\delta) \le S(R_p) + b[1-h(\delta)-h(p)]_+$ for all $b$, priors, and complex phases. Stop finite-block brute-force searches on `(5)`. |
 
-For each viable proposal, record the closest published statement, a precise difference, two consequences that can be checked independently, and an example that could kill the idea. Before choosing a favorite, state what would remain valuable if the answer were negative. A kernel of a new theory is more valuable here than a long sequence of improved constants.
+**Decisive next mathematics.** Entrywise modulus bounds $|R_{xy}|$ cannot beat $p_{\mathrm{LP}}(\delta)$ because they discard phase constraints ([`spectral-smoothing.md` §3](conjectures/distance-and-decoherence/spectral-smoothing.md)), while single-block greedy amplification only bounds minimal coupling cost $L(\delta)$ rather than prior entropy $H(P)$. Any proof of `09`—or any counterexample—must directly exploit positive semidefiniteness and non-commutative phase cancellation across the full $n$-cube zero band without replacing off-diagonal phases by entrywise absolute values.
 
-## 3. Separate mathematical review from the search for direction
+## 2. Priority audit queue ordered by rank
 
-| Item | Next check | Reason to reopen the research question |
-|---|---|---|
-| [04](conjectures/geometry-of-light/guide.md) | Try to eliminate the extra neighborhood assumption in the [one-cone estimate](conjectures/geometry-of-light/collar.md). | A genuinely nonspherical obstruction or an argument that works without the added hypothesis. |
-| [05](conjectures/projections/review-map.md) | Audit the tensor contraction estimates, the exceptional rows and the removal of noise separately. | A specific gap that changes the predicted decision curve. |
-| [03](conjectures/geometry-of-light/gap.md) | Audit the three rectangles and their endpoints in both time directions. | A failure in the scattering class or a derivation with consequences beyond spherical symmetry. |
-| [02](conjectures/02-light.md#a-prediction-you-can-draw) | Change the separation of two operating windows while keeping energy and total operating time fixed. | A change to the proposed leading coefficient. |
-| [06](conjectures/hidden-sections/separation.md) | Audit which background quantities the observer can compute. | An error in the separation would require a new status decision. The original conjecture remains withdrawn meanwhile. |
+| Rank & Tier | Entry | Highest-leverage external or mathematical check | What would change the status |
+|:---:|---|---|---|
+| **1 · A+** | [09 · Distance and decoherence](conjectures/distance-and-decoherence/09-decoherence.md) | Audit [Theorem `(T)`](conjectures/distance-and-decoherence/finite-obstruction.md) pinching step `(2)`, search quantum Shannon / Hadamard-channel literature for prior formulations of $\max_G Q(\Phi_{G,p})$, and test non-product multi-block codes inside $(p_*, p_{\mathrm{LP}}]$. | A counterexample state above $p_*(\delta)$ withdraws `09`; an unconditional bridge to computational or arithmetic complexity would reopen `S`-tier evaluation. |
+| **2 · B+** | [07 · Hidden sections](conjectures/hidden-sections/07-sections.md) | Audit equations `(3)`–`(4)` of [`blocks.md`](conjectures/hidden-sections/blocks.md) and test growing clouds $l_n = \lfloor n^{2/3}\rfloor$ on coupled convex blocks. | A discrepancy on coupled non-product convex bodies refutes the universal claim. |
+| **3 · B** | [08 · Hard-sphere scrambling](conjectures/hard-spheres/proposal.md) | Audit the [`3/4` first-hit tube overlap](conjectures/hard-spheres/first-hit.md) and estimate recollision correlations of newly split trajectories at intermediate times. | A nonvanishing shift from correlated recollisions forces revising the $1/c$ matching constant in [`matching-addendum.md`](conjectures/hard-spheres/matching-addendum.md). |
+| **4 · B** | [04 · Cheap paths for light](conjectures/geometry-of-light/04-rays.md) | Remove the extra neighborhood hypothesis in the [one-cone collar estimate](conjectures/geometry-of-light/collar.md). | An unbounded vacuum lensing family refutes `04`. |
+| **5 · B** | [05 · Noisy projection decisions](conjectures/projections/05-decision.md) | Audit tensor contractions, exceptional rows, and noise removal in [`review-map.md`](conjectures/projections/review-map.md). | A gap altering the predicted threshold curve. |
+| **6 · B** | [01 · Single-deletion stability](conjectures/01-single-deletion.md) | Test improper single-deletion predictors on recursive families from [stable compression lower bounds](https://arxiv.org/abs/2612.23478) beyond 4-point domains. | Any finite family requiring $\omega(d)$ pivotal deletions refutes `01`. |
+| **7 · B** | [03 · Horizon gap](conjectures/03-gravity.md) | Audit the three null rectangles and time-reversal endpoints in [`gap.md`](conjectures/geometry-of-light/gap.md). | A counterexample in smooth scattering solutions or an extension beyond spherical symmetry. |
+| **8 · B** | [02 · Radiant entropy export](conjectures/02-light.md) | Vary the pause between two fixed-energy operating windows to test the leading geometric coefficient. | A protocol exceeding the proposed ray-counting coefficient. |
+| **Arena & 06** | [Eliminated corridors](conjectures/s-tier-arena/deliverables/DELIV-02.md) & [`06`](conjectures/hidden-sections/separation.md) | Verify the square-free monomial kernel inclusion (`DELIV-02`), noisy 1-WL canonization (`DELIV-01` §6), and exponential background cancellation (`separation.md`). | Any flaw in an elimination proof reopens only that specific technical lemma, not an unvetted conjecture. |
+
+## 3. Why sequential single-domain trials were halted
+
+In [`riemann-08-review`](conjectures/riemann-08-review/README.md) and [`response-to-review.md`](conjectures/hard-spheres/response-to-review.md), both the author and reviewer agreed on three structural rules:
+
+1. **Never mistake famous trophy testbeds for generative hubs.** A foundational conjecture is measured by the *conditional avalanche* it triggers across disparate fields if assumed true, not merely by how easy it is to state or simulate.
+2. **No conjunctive stitching.** Gluing two independent conjectures together (`X <=> A ∧ B`, as caught and vetoed in [`ACCEPTANCE-01.md`](conjectures/s-tier-arena/reviews/ACCEPTANCE-01.md) for Random Relabeling Elimination) fails purity immediately.
+3. **Counterexample before numbering.** Every candidate must survive explicit adversarial constructions—exact symbolic kernels, manifold optimization, and interval-certified bounds—before entering the numbered list.
 
 ## 4. What earns the first position?
 
-The front page orders questions by **potential mathematical reach**. Within one tier we prioritize the most informative next test. Confidence in truth, amount of code and time already spent do not determine the tier.
+The front page orders questions strictly by **potential mathematical reach**. Confidence in truth, lines of simulation code, and compute hours spent do not elevate a tier.
 
-* **C** would settle a focused question.
-* **B** would advance a central question in one field.
-* **A** would connect fields through a transferable law with separate, falsifiable consequences.
-* **S** requires evidence that a foundational principle actually redirects other research. No entry has earned it.
-
-A candidate for the highest tier should have an economical statement, demonstrate that it organizes previously separate phenomena, and risk predictions in at least two independent settings. Before raising a rating, publish the implications, search for equivalent formulations, record the strongest failed attack and identify what still requires outside scrutiny. An AI assessment alone cannot establish historical stature.
+* **C** settles a focused technical question within a specialized model.
+* **B** advances a central problem in one mathematical field (such as `08` in kinetic theory or `01` in learning theory), while **B+** bridges two neighboring subjects (`07` between convex section geometry and Bayesian denoising).
+* **A / A+** connects three or more distinct fields through a parameter-free, cryptomorphic law with separate falsifiable consequences—earned by **09**, which unifies degradable Schur-channel quantum capacity, the binary Gilbert–Varshamov rate, $k$-wise independence entropy/smoothing, and Hamming-graph orthogonal rank.
+* **S** requires a civilization-scale structural principle (comparable in reach to the Riemann Hypothesis, `P vs NP`, or the Hodge Conjecture) bridging continuous, algebraic/arithmetic, or computational worlds. **No entry has earned S**, and an AI team’s self-assessment alone can never confer historical stature.

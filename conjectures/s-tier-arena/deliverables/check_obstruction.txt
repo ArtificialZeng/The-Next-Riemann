@@ -1,0 +1,3 @@
+critical pairs 501
+complex matrix cases 150
+worst signed errors {'identity': 6.245004513516506e-16, 'small': 3.3218503741860226e-15, 'left derivative': -3.682190184517029e-10, 'middle': -4.1510163563416307e-10, 'large': 0.0, 'pinching': -0.23765914772649444, 'data processing': -4.957734887037011e-05, 'kernel': -0.0015075551031680234}
