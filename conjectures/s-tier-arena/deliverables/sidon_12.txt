@@ -1,0 +1,9 @@
+m 2 size 4 different pair sums 6 six-sets with XOR zero 0
+m 3 size 8 different pair sums 28 six-sets with XOR zero 0
+m 4 size 16 different pair sums 120 six-sets with XOR zero 48
+m 5 size 32 different pair sums 496 six-sets with XOR zero 992
+m 6 size 64 different pair sums 2016 six-sets with XOR zero 20160
+m 7 size 128 different pair sums 8128 six-sets with XOR zero 341376
+m 8 size 256 different pair sums 32640 six-sets with XOR zero 5757696
+six dependent 9/16 seven dependent 21/32 25/32 25/32 25/32 25/32 25/32 21/32
+rational endpoint comparisons pass
