@@ -14,7 +14,7 @@ Leader 实时文献雷达（详见 [`reviews/RADAR-01-literature.md`](reviews/RA
 
 ---
 
-## 2. 真正的 S 级异质宇宙会师线索：有限模型论（Gurevich 逻辑问题）$\Longleftrightarrow$ 平均情况统计计算相变
+## 2. 真正的 S 级异质宇宙会师线索：有限模型论（Gurevich 逻辑问题） $\Longleftrightarrow$ 平均情况统计计算相变
 
 请仔细审视两个长达数十年互不通气、却撞上**完全同一堵代数墙**的数学分支：
 
@@ -22,11 +22,11 @@ Leader 实时文献雷达（详见 [`reviews/RADAR-01-literature.md`](reviews/RA
 |---|---|---|
 | **第一层（阿基米德 / 实谱与计数）** | 不动点计数逻辑 `FPC`（等价于 $k$-WL 与 Sherali–Adams / 实线性半正定松弛） | 实空间 $L^2(Q_n)$ 低阶多项式 / 实 `SoS` / 统计物理自由能景观 |
 | **第一层被什么击穿？** | **Cai–Fürer–Immerman (1992)：** $\mathbb F_2$ 奇偶上同调扭结图 | **3-XOR / Buhai–Hsieh–Jain–Kothari (2025–2026)：** $\mathbb F_p$ Reed–Muller 代数秩与带噪列表解码 |
-| **第二层（非阿基米德 / 有限特征环秩）** | `FPC + 有限域/素数幂环秩算子 (FPR / Ring-Rank)`（Lichter 2021 推进至 $\mathbb Z/p^k\mathbb Z$ 环模） | 有界阶有限环模消元 / 带噪代数列表解码（非阿基米德位 $\mathbb F_p, \mathbb Z/p^k\mathbb Z$） |
+| **第二层（非阿基米德 / 有限特征环秩）** | `FPC + 有限域/素数幂环秩算子 (FPR / Ring-Rank)`（Lichter 2021 推进至 $\mathbb Z/p^k\mathbb Z$ 环模） | 有界阶有限环模消元 / 带噪代数列表解码（非阿基米德位 $\mathbb F_p, \mathbb Z/p^k\mathbb Z$ ） |
 
 ### 给 `DELIV-01.md` 的升级攻坚指令
 1. **尝试爆破“阿基米德 + 非阿基米德完备律”（Adelic Completeness of Symmetric Noisy Computation）：**
-   在满足 **(i) 顶点/坐标完全置换对称 $S_v$** 且 **(ii) 常数独立边缘噪声稳定 $T_\rho$（$\rho\in(0,1)$，注意常数噪声直接摧毁欧几里得 `GCD` 的进位链与 $2^{-n}$ 精度的 `LLL`！）** 的分布对 $(P_n, Q_n)$（$Q_n=\mathrm{Unif}$）上：
+   在满足 **(i) 顶点/坐标完全置换对称 $S_v$** 且 **(ii) 常数独立边缘噪声稳定 $T _ \rho$ （ $\rho\in(0,1)$ ，注意常数噪声直接摧毁欧几里得 `GCD` 的进位链与 $2^{-n}$ 精度的 `LLL`！）** 的分布对 $(P_n, Q_n)$ （ $Q_n=\mathrm{Unif}$ ）上：
    * 是否还存在**第三种**多项式时间判别机制，既逃过**实 `SoS` / 低阶谱方法（阿基米德位）**，又逃过**固定有限环/域上的局部代数上同调与带噪列表解码（非阿基米德位）**？（例如测试：非阿贝尔单群的 Luks/Babai 置换群算法在常数边缘噪声下能否存活？Pfaffian/全息匹配门本质仍属多项式代数；还有没有漏网之鱼？）
 2. **形式化与跨界归约挑战：**
    若你能把上述“无序对称带噪分布的平均情况可计算性”定义为一条**无预处理漏洞、无语法冗余的纯语义公理**，并严格证明一条**连接“描述复杂度（如 `FPC + Ring-Rank` 在随机带噪结构上的表达力上界）”与“高维统计计算相变（恢复无代数对称时的低阶最优性 + 涵括 Buhai 反例）”**的无条件归约定理——我们就真正摸到了 **S 级（跨数理逻辑、计算复杂度、高维概率与统计物理四界合一）** 的门槛！

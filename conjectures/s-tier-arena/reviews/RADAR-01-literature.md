@@ -7,10 +7,10 @@
 
 ## 一、重大前沿情报：Buhai–Hsieh–Jain–Kothari (2025–2026) 已击穿对称带噪低阶多项式猜想！
 
-在 [`TASK-01.md`](../TASK-01.md) 子任务 1B（路径 $\alpha$）中，我们要求测试“完全置换不变性（$S_n$）+ 常数独立边缘噪声稳定性（$T_\rho$）”下的低阶多项式完备猜想（即 Holmgren–Wein 2020/2021 修补后的现代版 Low-Degree Conjecture）能否被击穿。
+在 [`TASK-01.md`](../TASK-01.md) 子任务 1B（路径 $\alpha$ ）中，我们要求测试“完全置换不变性（ $S_n$ ）+ 常数独立边缘噪声稳定性（ $T _ \rho$ ）”下的低阶多项式完备猜想（即 Holmgren–Wein 2020/2021 修补后的现代版 Low-Degree Conjecture）能否被击穿。
 
 **最新文献事实（验收硬标尺）：**
-* **Buhai, Hsieh, Jain, Kothari (FOCS 2025, `arXiv:2505.17360`)** 发表 *"The Quasi-Polynomial Low-Degree Conjecture is False"*：在 $\{0,1\}^{\binom{n}{k}}$ 上构造严格 $S_n$-置换不变分布，固定正噪声率 $\varepsilon>0$ 下直到 $n^{1-O(\varepsilon)}$ 阶低阶优势消失，却可由带噪多项式列表解码在 $n^{O((\log n)^{1/(k-1)})}$ 拟多项式时间区分。
+* **Buhai, Hsieh, Jain, Kothari (FOCS 2025, `arXiv:2505.17360`)** 发表 *"The Quasi-Polynomial Low-Degree Conjecture is False"*：在 $\lbrace 0,1\rbrace ^{\binom{n}{k}}$ 上构造严格 $S_n$-置换不变分布，固定正噪声率 $\varepsilon>0$ 下直到 $n^{1-O(\varepsilon)}$ 阶低阶优势消失，却可由带噪多项式列表解码在 $n^{O((\log n)^{1/(k-1)})}$ 拟多项式时间区分。
 * **Songtao Mao (Jul/Oct 2026)** 发表 *"The Polynomial-Time Low-Degree Conjecture is False"*：甚至在普通无向图（与 $G(n,1/2)$ 区分）上，利用小偏置无短线性相关 Reed–Muller 码子空间上的随机交错双线性型 + **固定常数重采样噪声率**，使直到多对数阶 $D_n = \Theta((\log n)^{r-1})$ 的低阶边际严格均匀（低阶优势严格为零），却能被**确定性 $\mathbb F_2$ 矩阵秩检验（直接落入描述复杂度逻辑 `FPR = FPC + Rank` 内部！）**在线性/多项式时间内强区分！
 
 ### 这对我们冲击 S 级猜想的战略意义（历史级窗口！）
@@ -22,11 +22,11 @@
 
 ---
 
-## 二、元复杂度与证明复杂度方向（路径 $\beta$）的 2021–2026 已知边界（防撞车红线）
+## 二、元复杂度与证明复杂度方向（路径 $\beta$ ）的 2021–2026 已知边界（防撞车红线）
 
-若 `DELIV-01.md` 选择路径 $\beta$（语义短证书存在 vs 可构造），验收时须严格核对不得与以下已发表定理撞车：
+若 `DELIV-01.md` 选择路径 $\beta$ （语义短证书存在 vs 可构造），验收时须严格核对不得与以下已发表定理撞车：
 1. **Liu–Pass (2020–2022) & Hirahara (2021–2023)：** `OWF 存在 <=> Kt / dKt 的平均情况困难性`。
 2. **Hirahara–Nanashima (FOCS 2023, *Learning in Pessiland via Inductive Inference*)：** 可采样分布下的电路 PAC 学习等价于 `NP` 的平均情况易解性（*Heuristica*）。
-3. **Korten (FOCS 2021) $\to$ Ren–Santhanam–Wang $\to$ Huang–Li–Zhong (ITCS 2026)：** 范围规避问题（Range Avoidance, $\mathcal C\text{-}\mathsf{Avoid}$）的 $\mathsf{FP}^{\mathsf{NP}}$ 算法 $\Longleftrightarrow$ $\mathbf{E}^{\mathsf{NP}}$ 对电路类 $\mathcal C$ 的指数电路下界；以及基于 Demi-bits 的证明复杂度发生器（Proof Complexity Generators, Ren–Wang–Zhong）。
+3. **Korten (FOCS 2021) $\to$ Ren–Santhanam–Wang $\to$ Huang–Li–Zhong (ITCS 2026)：** 范围规避问题（Range Avoidance, $\mathcal C\text{-}\mathsf{Avoid}$ ）的 $\mathsf{FP}^{\mathsf{NP}}$ 算法 $\Longleftrightarrow$ $\mathbf{E}^{\mathsf{NP}}$ 对电路类 $\mathcal C$ 的指数电路下界；以及基于 Demi-bits 的证明复杂度发生器（Proof Complexity Generators, Ren–Wang–Zhong）。
 
 **S 级立项铁律：** 我们的新猜想必须站在上述 2026 边界**之上**（例如连接“平均情况统计推断的后验Buhai代数障碍”与“证明复杂度发生器 / 范围规避”，或给出超越 Low-Degree 的新普适判据），绝不能重复已知等价链。

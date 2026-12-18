@@ -21,8 +21,8 @@ This question begins *after* the engineering of collection, transmission and sto
 Work in one inertial frame in flat spacetime. Let $W$ record all the places and times at which a controller may act on the electromagnetic field. For each direction $n$ on the unit sphere, trace every light ray through $W$ back or forward to time zero. Take the volume of the **union** of its intersection points at that time. Average over directions.
 
 $$
-V(W)=\frac{1}{4\pi}\int_{S^2}
-\operatorname{Vol}_3\{x-ctn:(t,x)\in W\}\,d\Omega(n).
+V(W)=\frac{1}{4\pi}\int _ {S^2}
+\mathrm{Vol} _ 3\lbrace x-ctn:(t,x)\in W\rbrace \thinspace d\Omega(n).
 $$
 
 Each point of this three-dimensional set labels a whole ray with a specified direction and timing. Choosing another reference time merely translates the set for each direction. The measure has units of volume. The energy and the measure are both evaluated in the specified frame.
@@ -34,7 +34,7 @@ Let $N(W,E)$ denote the largest possible entropy, as a supremum in nats, of all 
 > For every nonempty finite union of bounded open spatial balls times bounded open time intervals, and every fixed $E>0$, scale all lengths and durations by the same factor $L$. Under the control rules below,
 >
 > $$
-> \lim_{L\to\infty}\frac{N(LW,E)}{\left[E^3V(LW)/(\hbar c)^3\right]^{1/4}}
+> \lim _ {L\to\infty}\frac{N(LW,E)}{\left[E^3V(LW)/(\hbar c)^3\right]^{1/4}}
 > =\frac43\left(\frac{\pi^2}{15}\right)^{1/4}.
 > $$
 
@@ -66,7 +66,7 @@ $$
 Now run the same ball twice, leaving a gap $\tau$ between the windows. Write $g=c\tau$. To add the two separately computed volumes, first subtract their overlap
 
 $$
-\Delta V=\frac{\pi}{12}(4R+g)\,(2R-g)_+^2,\qquad y_+=\max(y,0).
+\Delta V=\frac{\pi}{12}(4R+g)\thinspace(2R-g) _ +^2,\qquad y _ +=\max(y,0).
 $$
 
 At a gap of $R/c$ the repeated volume is exactly **5/16 of one ball**, independent of either window's length. At $2R/c$ it vanishes. This follows by intersecting the endpoint balls or by integrating the duplicated chord lengths. **Only the geometric overlap is proved.** The conjecture says that it also predicts the leading entropy loss at fixed *total* energy. The fraction 5/16 is not a fractional entropy loss.
@@ -77,7 +77,7 @@ A spatial version offers another test. Take two identical stationary balls in si
 
 ## Why this coefficient? Why might it be wrong?
 
-A ray count suggests $V(W)k^2\,dk/\pi^2$ independent photon modes in a wave-number shell, including both polarizations. Maximizing entropy at a fixed energy over exactly that many oscillators would reproduce the coefficient in the conjecture. In the long-run limit for a sphere it gives the ordinary blackbody relation between power and entropy flux. That calculation assumes the very mode count we need to justify.
+A ray count suggests $V(W)k^2\thinspace dk/\pi^2$ independent photon modes in a wave-number shell, including both polarizations. Maximizing entropy at a fixed energy over exactly that many oscillators would reproduce the coefficient in the conjecture. In the long-run limit for a sphere it gives the ordinary blackbody relation between power and entropy flux. That calculation assumes the very mode count we need to justify.
 
 Four prior results delimit the question.
 

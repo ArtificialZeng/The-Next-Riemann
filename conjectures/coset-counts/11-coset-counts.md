@@ -10,18 +10,18 @@ The same question makes sense with many coordinates. It has a formulation that n
 
 ## The coset counting conjecture
 
-Let $p$ tend to infinity through odd primes. Take any positive integer $s=p^{o(1)}$, distinct $a_1,\ldots,a_s$ in $\mathbb F_p$, and **any subgroup** $H$ of $G=(\mathbb F_p^\times)^s$. Write $m=[G:H]$. In the domain $U=\mathbb F_p\setminus\{a_1,\ldots,a_s\}$ put
+Let $p$ tend to infinity through odd primes. Take any positive integer $s=p^{o(1)}$, distinct $a_1,\ldots,a_s$ in $\mathbb F_p$, and **any subgroup** $H$ of $G=(\mathbb F_p^\times)^s$. Write $m=[G:H]$. In the domain $U=\mathbb F_p\setminus\lbrace a_1,\ldots,a_s\rbrace$ put
 
 $$
 v(x)=(x-a_1,\ldots,x-a_s),\qquad
-N_c=\#\{x\in U:v(x)\in c\},\qquad
+N_c=\lvert\lbrace x\in U:v(x)\in c\rbrace\rvert ,\qquad
 \mu=\frac{p-s}{m}
 $$
 
 for every coset $c\in G/H$. The conjecture is the single uniform bound
 
 $$
-\boxed{\displaystyle \max_{c\in G/H}\vert N_c-\mu\vert\ \le\ p^{o(1)}\sqrt{1+\mu}.}
+\boxed{\displaystyle \max _ {c\in G/H}\vert N_c-\mu\vert\ \le\ p^{o(1)}\sqrt{1+\mu}.}
 $$
 
 Precisely, for every $\epsilon>0$ there should exist $\delta>0$ and $p_0$ such that for every prime $p\ge p_0$ the right side can be taken as $p^\epsilon\sqrt{1+\mu}$ for all $1\le s\le p^\delta$ and all choices above. The quotient order is unrestricted. The additive one allows integer counts when the average is tiny.
@@ -30,7 +30,7 @@ Precisely, for every $\epsilon>0$ there should exist $\delta>0$ and $p_0$ such t
 
 ## Three consequences from the same formula
 
-1. **Sparse polynomials.** A trinomial over $\mathbb F_p$ with nonzero coefficients and exponents $0<u<v$ would have at most $\gcd(u,v,p-1)\,p^{o(1)}$ nonzero roots. Even when the exponents grow like $p$, the reduced number of roots would be subpolynomial.
+1. **Sparse polynomials.** A trinomial over $\mathbb F_p$ with nonzero coefficients and exponents $0<u<v$ would have at most $\gcd(u,v,p-1)\thinspace p^{o(1)}$ nonzero roots. Even when the exponents grow like $p$, the reduced number of roots would be subpolynomial.
 2. **Additive representations.** Any two multiplicative cosets of sizes $h,k$ with $hk\ge p^{1+\gamma}$ for fixed $\gamma>0$ would sum to every nonzero field element with $(1+o(1))hk/p$ representations. Below the threshold, $hk\le p$ would give at most $p^{o(1)}$ representations of any nonzero target.
 3. **Learning and linear observations.** Form a binary word from the quadratic characters of all $s$ coordinates. Every adaptive decision tree making at most $(1-\gamma)\log_2 p$ independent parity queries along each path would have every leaf probability within relative $p^{-\gamma/2+o(1)}$ of a uniform random word. In particular **every** set of that many shifts realizes every prescribed sign pattern, even avoiding all zero positions.
 

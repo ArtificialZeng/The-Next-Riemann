@@ -1,25 +1,25 @@
 # A single derivative controls all crossing light in a scalar-flat conformal diamond
 
-**Working theorem, pending independent review.** In the [local conformally flat spherical model](scalar-flat.md), assume zero scalar curvature, smooth positive conformal factor, regular center and $T_{uu},T_{vv}\ge0$. Normalize the increasing function $f$ by $f(0)=0$, $f(1/2)=1/2$, $f(1)=1$ as in [the stress calculation](no-tension.md). Write $h=f^{-1}$ and $m=h'(1/2)$. The letter $m$ in this note denotes a derivative, **not** a gravitational mass.
+**Working theorem, pending independent review.** In the [local conformally flat spherical model](scalar-flat.md), assume zero scalar curvature, smooth positive conformal factor, regular center and $T _ {uu},T _ {vv}\ge0$. Normalize the increasing function $f$ by $f(0)=0$, $f(1/2)=1/2$, $f(1)=1$ as in [the stress calculation](no-tension.md). Write $h=f^{-1}$ and $m=h'(1/2)$. The letter $m$ in this note denotes a derivative, **not** a gravitational mass.
 
 There are numerical constants $0<c<C<\infty$ such that
 
 $$
-\boxed{\quad c\,f'(1/2)\le\mathcal I\le C\,f'(1/2).\quad}
+\boxed{\quad c\thinspace f'(1/2)\le\mathcal I\le C\thinspace f'(1/2).\quad}
 $$
 
 In particular one derivative in this **specified gauge** detects all possible divergent families. Once the two end values of $f$ have been fixed the remaining fractional linear freedom is removed by the midpoint condition. Reflection exchanges the cones and preserves the derivative. The normalized waist area is fixed while the physical conformal factor at the central midpoint is $f'(1/2)=1/m$.
 
-**A geometric formulation using only three spheres.** Let $F=|\nabla r|^2=1-2M/r$ with $M$ the Misner–Sharp mass. Read $F_*$ at the waist and $F_-,F_+$ at the two cuts where the areal radius is **half** its waist value. Then
+**A geometric formulation using only three spheres.** Let $F=|\nabla r|^2=1-2M/r$ with $M$ the Misner–Sharp mass. Read $F _ {\ast}$ at the waist and $F _ -,F _ +$ at the two cuts where the areal radius is **half** its waist value. Then
 
 $$
-\boxed{\displaystyle f'(1/2)=\sqrt{\frac{F_-F_+}{F_*}},\qquad
-\mathcal I\asymp\sqrt{\frac{F_-F_+}{F_*}}.}
+\boxed{\displaystyle f'(1/2)=\sqrt{\frac{F _ -F _ +}{F _ {\ast}}},\qquad
+\mathcal I\asymp\sqrt{\frac{F _ -F _ +}{F _ {\ast}}}.}
 $$
 
-Indeed the cuts in inverse coordinates $(A,B)$ are $(0,1/2)$ and $(1/2,1)$. The secants of $h$ on both half intervals and on $[0,1]$ all have slope one. Thus $F_-=1/(h'(0)m)$, $F_+=1/(mh'(1))$, $F_*=1/(h'(0)h'(1))$. This is a comparison up to two universal multiplicative constants. It does not reconstruct the exact integral from three data. For [the hyperbolic tangent family](tension.md), the ratio under the square root gives $(k/2)\coth(k/2)$ after taking the root, as required.
+Indeed the cuts in inverse coordinates $(A,B)$ are $(0,1/2)$ and $(1/2,1)$. The secants of $h$ on both half intervals and on $[0,1]$ all have slope one. Thus $F _ -=1/(h'(0)m)$, $F _ +=1/(mh'(1))$, $F _ {\ast}=1/(h'(0)h'(1))$. This is a comparison up to two universal multiplicative constants. It does not reconstruct the exact integral from three data. For [the hyperbolic tangent family](tension.md), the ratio under the square root gives $(k/2)\coth(k/2)$ after taking the root, as required.
 
-Impose also $\sqrt{T_{uu}T_{vv}}\ge\kappa T_{uv}$ with $0<\kappa\le1$. The supremum over this local class satisfies
+Impose also $\sqrt{T _ {uu}T _ {vv}}\ge\kappa T _ {uv}$ with $0<\kappa\le1$. The supremum over this local class satisfies
 
 $$
 \boxed{\qquad c_1/\kappa\le\sup\mathcal I\le C_1/\kappa.\qquad}
@@ -32,10 +32,10 @@ The constants are absolute. This determines the order, without determining the o
 The radial equations give $F\le1$ since $F_B\le0$ and $F(A,A)=1$. Put $G=(h')^{-1/2}$. Then
 
 $$
-S(A,B)=(B-A)\sqrt{F(A,B)}=G(A)G(B)\int_A^B G(t)^{-2}\,dt .
+S(A,B)=(B-A)\sqrt{F(A,B)}=G(A)G(B)\int_A^B G(t)^{-2}\thinspace dt .
 $$
 
-For fixed $A$ this function has initial value zero, slope one and $S_{BB}=(G''(B)/G(B))S$. The coefficient of $(B-A)^3$ in $S$ at $B=A$ is $G''(A)/(6G(A))$. Hence $S\le B-A$ implies $G''\le0$. Two consequences are
+For fixed $A$ this function has initial value zero, slope one and $S _ {BB}=(G''(B)/G(B))S$. The coefficient of $(B-A)^3$ in $S$ at $B=A$ is $G''(A)/(6G(A))$. Hence $S\le B-A$ implies $G''\le0$. Two consequences are
 
 $$
 G(t)\le 2G(1/2),\qquad
@@ -49,7 +49,7 @@ The first follows by interpolation to the farther endpoint and positivity. The s
 Use the notation of [the explicit ray calculation](tension.md), with $z=X\cdot n$, $b=|X|^2-z^2$, $X=2x$ on the flat central section. For each sign take $a=1\pm z$, $q=(a^2+b)/(2a)$. The corresponding cost is
 
 $$
-w=\frac{a}{2q}\,P(q),\qquad P(q)=\frac{q^2}{f(q)^3}\int_0^q\frac{f(s)^2}{s^2}\,ds
+w=\frac{a}{2q}\thinspace P(q),\qquad P(q)=\frac{q^2}{f(q)^3}\int_0^q\frac{f(s)^2}{s^2}\thinspace ds
 $$
 
 with $1-f(1-s)$ replacing $f(s)$ for the opposite cone. This reflected function obeys all the same derivative and normalization bounds. Choose the sign with $a=1+|z|$. Then $a/(2q)\ge1/2$ and $q-1/2\ge |z|/2+b/4$. On $[1/2-m/16,1/2]$ the derivative estimate gives $f\ge1/4$. On $[1/2,q]$ we have $f\ge1/2$. Therefore
@@ -59,11 +59,11 @@ P(q)\ge\frac14\left(\frac{m}{256}+\frac{q-1/2}{4}\right),\qquad
 W\ge\frac{m+|z|+b}{2048}.
 $$
 
-The flat covector volume for these two variables is $(\pi^2/2)\,dz\,db$. Extending the integral to $z\in\mathbb R$, $b\ge0$ gives
+The flat covector volume for these two variables is $(\pi^2/2)\thinspace dz\thinspace db$. Extending the integral to $z\in\mathbb R$, $b\ge0$ gives
 
 $$
-\mathcal I\le\frac{\pi^2\,2048^3}{2}\int_{\mathbb R}\int_0^\infty\frac{db\,dz}{(m+|z|+b)^3}
-=\frac{\pi^2\,2048^3}{2m}.
+\mathcal I\le\frac{\pi^2\thinspace 2048^3}{2}\int _ {\mathbb R}\int_0^\infty\frac{db\thinspace dz}{(m+|z|+b)^3}
+=\frac{\pi^2\thinspace 2048^3}{2m}.
 $$
 
 Accounting for the two independent narrow directions of a low-cost ray is essential here.
@@ -73,15 +73,15 @@ Accounting for the two independent narrow directions of a low-cost ray is essent
 For $t=f(s)$ with $s\le1/4$, the chord bound on $[t,1/2]$ gives $G(t)\le2\sqrt m$. Consequently $f'(s)\le4m$ there. For $1/4<s<1/2$, the bound $G(t)\ge2t/\sqrt m$ and the same chord estimate give $f(s)\le m/(4(1/2-s))$. For either cone and $1/2\le q\le1/2+m/64$ it follows that
 
 $$
-\int_0^q(f(s)/s)^2\,ds
-\le4m^2+16\int_0^\infty\min(1,m^2/(16t^2))\,dt+4m/64
+\int_0^q(f(s)/s)^2\thinspace ds
+\le4m^2+16\int_0^\infty\min(1,m^2/(16t^2))\thinspace dt+4m/64
 \le25m .
 $$
 
 Thus $P(q)\le200m$. Set $\lambda=m/64\le1/16$. The rectangle $|z|\le\lambda/8$, $\lambda/2\le b\le\lambda$ lies inside the section. For both signs the formula for $q$ gives $1/2\le q\le1/2+\lambda$. Each factor $a/(2q)\le1$. The volume of this set is $\pi^2\lambda^2/16$, and $W\le400m$ on it. Hence
 
 $$
-\mathcal I\ge \frac{\pi^2}{16\cdot64^2\cdot400^3\,m}.
+\mathcal I\ge \frac{\pi^2}{16\cdot64^2\cdot400^3\thinspace m}.
 $$
 
 This completes the first assertion. No comparison of two divergent integrals or numerical extrapolation was used.
@@ -91,7 +91,7 @@ This completes the first assertion. No comparison of two divergent integrals or 
 Put $a=f(1/4)$, $b=1-f(3/4)$. The bounds in §3 imply $a,b\le m$. Also $a,b\le1/4$ by the comparison with the identity in [Step 2](no-tension.md). On $[0,a]\times[1-b,1]$ the nested interval estimate gives $F\ge\kappa\sqrt{A(1-B)}$. Evaluating the kernel on this one rectangle gives
 
 $$
-\log(9/8)=\int_0^a\int_{1-b}^1\frac{dB\,dA}{F(A,B)(B-A)^2}
+\log(9/8)=\int_0^a\int _ {1-b}^1\frac{dB\thinspace dA}{F(A,B)(B-A)^2}
 \le\frac{16\sqrt{ab}}{\kappa}\le\frac{16m}{\kappa}.
 $$
 
@@ -106,21 +106,21 @@ g(t)=\epsilon+t(1-t),\qquad
 Z=\int_0^1g(t)^{-2}dt,\qquad h(t)=Z^{-1}\int_0^t g(s)^{-2}ds .
 $$
 
-Here $G=\sqrt Z\,g$ and the normalization is automatic. This is a smooth positive profile extending past the endpoints for every fixed $\epsilon$. Since $g(t)\le\epsilon+t$ on $[0,\epsilon]$, $Z\ge1/(2\epsilon)$ and $m\le32\epsilon$. Sections 1–3 will give $\mathcal I\ge c/(32\epsilon)$ once we check the stress.
+Here $G=\sqrt Z\thinspace g$ and the normalization is automatic. This is a smooth positive profile extending past the endpoints for every fixed $\epsilon$. Since $g(t)\le\epsilon+t$ on $[0,\epsilon]$, $Z\ge1/(2\epsilon)$ and $m\le32\epsilon$. Sections 1–3 will give $\mathcal I\ge c/(32\epsilon)$ once we check the stress.
 
 For $A<B$ put $L=B-A$, $H=g(A)+g(B)+L^2$. The function $S$ obeys the same ODE from either end with $G''/G=-V$, $V=2/g$. It is positive by its integral formula. Integrating the derivative of $(t-A)S_t(A,t)-S(A,t)$ and its reflected partner gives
 
 $$
 -\partial_B\sqrt F=J_B/L^2,\quad
-J_B=\int_A^B(t-A)V(t)S(A,t)\,dt,\qquad
+J_B=\int_A^B(t-A)V(t)S(A,t)\thinspace dt,\qquad
 \partial_A\sqrt F=J_A/L^2,\quad
-J_A=\int_A^B(B-t)V(t)S(t,B)\,dt .
+J_A=\int_A^B(B-t)V(t)S(t,B)\thinspace dt .
 $$
 
 In particular both null diagonals are positive and $0<F<1$ off the diagonal. From [the stress equations](no-tension.md),
 
 $$
-\frac{\sqrt{T_{AA}T_{BB}}}{T_{AB}}
+\frac{\sqrt{T _ {AA}T _ {BB}}}{T _ {AB}}
 =\frac{2\sqrt F\sqrt{J_AJ_B}}{L(1-F)} .
 $$
 
@@ -134,14 +134,16 @@ Together these estimates give a pointwise stress ratio at least $\epsilon/486$. 
 
 ## 6. A limit with no adjustable parameter
 
-For the quadratic family above there is even a finite positive limit of $m\mathcal I$ as $\epsilon\downarrow0$. Write $\phi_\epsilon(y)=f(1/2+my)$ on its natural domain. Since
-$$
-\frac{h(t)-1/2}{m}=\int_{1/2}^t\frac{g(1/2)^2}{g(s)^2}\,ds,
-$$
-the profiles converge on compact sets to the inverse $\phi$ of $t\mapsto\int_{1/2}^t[16s^2(1-s)^2]^{-1}ds$. This map covers the real line. At $q=1/2+my$ the rescaled price $P(q)/m$ tends to
+For the quadratic family above there is even a finite positive limit of $m\mathcal I$ as $\epsilon\downarrow0$. Write $\phi _ \epsilon(y)=f(1/2+my)$ on its natural domain. Since
 
 $$
-p(y)=\frac{\int_{-\infty}^y\phi(t)^2\,dt}{\phi(y)^3}
+\frac{h(t)-1/2}{m}=\int _ {1/2}^t\frac{g(1/2)^2}{g(s)^2}\thinspace ds,
+$$
+
+the profiles converge on compact sets to the inverse $\phi$ of $t\mapsto\int _ {1/2}^t[16s^2(1-s)^2]^{-1}ds$. This map covers the real line. At $q=1/2+my$ the rescaled price $P(q)/m$ tends to
+
+$$
+p(y)=\frac{\int _ {-\infty}^y\phi(t)^2\thinspace dt}{\phi(y)^3}
 =\frac{1}{16\phi(y)^2(1-\phi(y))}.
 $$
 
@@ -150,24 +152,28 @@ Indeed §3 gives an $O(m^2)$ integral below $1/4$, and on $[1/4,1/2]$ the rescal
 Scale $z=mZ_0$, $b=mB_0$. The normalized integrand for $m\mathcal I$ is bounded by a multiple of $(1+|Z_0|+B_0)^{-3}$ on the half-plane by §2, extending it by zero outside the section. Both flat angular factors approach one. Use dominated convergence and then set $a=\phi((B_0+Z_0)/2)$ and $b'=\phi((B_0-Z_0)/2)$. Symmetry gives $a+b'\ge1$, so the limiting expression is
 
 $$
-\lim_{\epsilon\downarrow0}m\mathcal I
-=16\pi^2\int_{0<a,b'<1,\ a+b'\ge1}
-\frac{a^4(b')^4(1-a)(1-b')}{[a^2(1-a)+(b')^2(1-b')]^3}\,da\,db' .
+\lim _ {\epsilon\downarrow0}m\mathcal I
+=16\pi^2\int _ {0<a,b'<1,\ a+b'\ge1}
+\frac{a^4(b')^4(1-a)(1-b')}{[a^2(1-a)+(b')^2(1-b')]^3}\thinspace da\thinspace db' .
 $$
 
 The positive integral exists by the preceding domination argument. [Numerical checks](sharp_check.py) compare a direct finite-profile evaluation with this limiting integral. The limiting coefficient here belongs to one profile family. It need not be optimal over all allowed profiles.
 
 ## Reproduction in a different coordinate system
 
-Let $x=q_-$, $y=q_+$ be the two normalized flat intersection distances in §2. For both cones with the same symmetric profile, the crossing triangle is $0<x,y<1$, $x+y\ge1$. Inverting the two ray equations gives
+Let $x=q _ -$, $y=q _ +$ be the two normalized flat intersection distances in §2. For both cones with the same symmetric profile, the crossing triangle is $0<x,y<1$, $x+y\ge1$. Inverting the two ray equations gives
+
 $$
 z=\frac{y-x}{2-x-y},\qquad b=\frac{4(1-x)(1-y)(x+y-1)}{(2-x-y)^2}.
 $$
+
 The absolute Jacobian is $8(1-x)(1-y)/(2-x-y)^3$. The same denominator cancels against the inverse cube of the total cost. Hence
+
 $$
-\mathcal I=4\pi^2\int_{x+y\ge1}\frac{(1-x)(1-y)\,dx\,dy}
+\mathcal I=4\pi^2\int _ {x+y\ge1}\frac{(1-x)(1-y)\thinspace dx\thinspace dy}
 {[(1-y)P(x)/x+(1-x)P(y)/y]^3}
 $$
+
 over that triangle. [The script](sharp_check.py) sets $x=h(a),y=h(b')$, so the domain is unchanged by reflection symmetry. It uses a closed primitive for $h$ and integrates the price separately before quadrature. The two corners $(1,0),(0,1)$ require care. Direct triangular quadrature with 96 and 160 nodes differed by about $1.7\times10^{-5}$ for the limiting integral. Splitting the upper square from the two wings and resolving $1-b'$ on scale $a^2$ in the wing $a<1/2$ removes that discrepancy. The numerical estimate of the limit is about $19.72378$. See [the reproducible record](sharp_checks.txt). Agreement between quadratures gives no rigorous error bound.
 
 ## What remains

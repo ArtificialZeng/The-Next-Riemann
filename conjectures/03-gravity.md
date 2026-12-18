@@ -27,7 +27,7 @@ At a regular marginal sphere $\chi=1$. This is a local criterion. Locating an ev
 > In the class of smooth, two-sided dispersing radiation spacetimes specified below, there is an absolute constant $\delta>0$ such that
 >
 > $$
-> \sup_{\text{admissible spacetimes}}\ \sup_{\text{round symmetry spheres}}\chi
+> \sup _ {\text{admissible spacetimes}}\ \sup _ {\text{round symmetry spheres}}\chi
 > \ \le\ 1-\delta .
 > $$
 
@@ -39,12 +39,12 @@ The order of the quantifiers matters. Every individual experiment may miss trapp
 Work in four-dimensional classical general relativity with signature $(-,+,+,+)$, zero cosmological constant, $G=c=1$, no charge and no extra fields. The radiation is a collisionless gas of massless particles in geometric optics. Use the Einstein–massless Vlasov system
 
 $$
-G_{ab}=8\pi T_{ab},\qquad
-T_{ab}(x)=\int_{\mathcal N_x^+}p_a p_b f(x,p)\,d\mu_x(p),\qquad
-\mathcal L_{\rm geo}f=0 .
+G _ {ab}=8\pi T _ {ab},\qquad
+T _ {ab}(x)=\int _ {\mathcal N_x^+}p_a p_b f(x,p)\thinspace d\mu_x(p),\qquad
+\mathcal L _ {\rm geo}f=0 .
 $$
 
-Here $\mathcal N_x^+$ is the future null momentum cone with the zero vector removed, $d\mu_x$ the invariant mass-shell measure (in a local orthonormal frame $d^3p/p^0$), and $\mathcal L_{\rm geo}$ the geodesic spray. The function $f$ is nonnegative. There are no imposed mirrors, external forces, walls, point sources or distributional shells.
+Here $\mathcal N_x^+$ is the future null momentum cone with the zero vector removed, $d\mu_x$ the invariant mass-shell measure (in a local orthonormal frame $d^3p/p^0$), and $\mathcal L _ {\rm geo}$ the geodesic spray. The function $f$ is nonnegative. There are no imposed mirrors, external forces, walls, point sources or distributional shells.
 
 Take the maximal globally hyperbolic development of smooth, spherically symmetric, asymptotically flat initial data satisfying the constraints on $\mathbb R^3$, with a regular center, one end and finite ADM mass. The initial distribution is smooth and compactly supported in position and on the nonzero momentum shell. Restrict to developments satisfying all of the following.
 
@@ -61,7 +61,7 @@ The symmetry concerns the ensemble. Both ingoing and outgoing streams with nonze
 On the specified slices, $m_r=4\pi r^2\rho$ with $\rho$ the normal observer's energy density in geometric units. For the ball of areal radius $R$, let $V_R$ be its proper volume and $U_R$ the integral of that density over proper volume. If the conjecture holds,
 
 $$
-V_R=4\pi\int_0^R\frac{r^2\,dr}{\sqrt{1-\chi}}
+V_R=4\pi\int_0^R\frac{r^2\thinspace dr}{\sqrt{1-\chi}}
 \le\frac{4\pi R^3}{3\sqrt\delta},\qquad
 U_R\le\frac{m(t,R)}{\sqrt\delta}.
 $$
@@ -83,15 +83,15 @@ This would explain how a requirement on the *history* of a system can constrain 
 <details>
 <summary><strong>For the photon occupation entropy, no thermal equilibrium is needed</strong></summary>
 
-In a local orthonormal frame use $g_*=2$ independent polarizations, with occupations $n_j(p)\ge0$ normalized by $f=(2\pi)^{-3}\sum_j n_j$. With $\hbar=c=k_B=1$ this gives $\rho=\sum_j\int |p|n_j(p)\,d^3p/(2\pi)^3$. Use the same phase-space measure for the kinetic entropy density, with each occupation replaced by $h(n)=(1+n)\ln(1+n)-n\ln n$ and $h(0)=0$.
+In a local orthonormal frame use $g _ {\ast}=2$ independent polarizations, with occupations $n_j(p)\ge0$ normalized by $f=(2\pi)^{-3}\sum_j n_j$. With $\hbar=c=k_B=1$ this gives $\rho=\sum_j\int |p|n_j(p)\thinspace d^3p/(2\pi)^3$. Use the same phase-space measure for the kinetic entropy density, with each occupation replaced by $h(n)=(1+n)\ln(1+n)-n\ln n$ and $h(0)=0$.
 
 For every $y>0$, maximize $h(n)-yn$ over $n\ge0$. The maximizing occupation is $1/(e^y-1)$ and the maximum is $-\ln(1-e^{-y})$. Set $y=\beta |p|$, integrate, and expand the logarithm in positive powers of $e^{-y}$. For any $\beta>0$,
 
 $$
-s\le \beta\rho+\frac{g_*\pi^2}{90\beta^3}.
+s\le \beta\rho+\frac{g _ {\ast}\pi^2}{90\beta^3}.
 $$
 
-Minimizing over $\beta$ yields $K=(4/3)(g_*\pi^2/30)^{1/4}$. Vacuum follows by taking $\beta$ to infinity. This bound permits a highly anisotropic distribution. It applies to the specified kinetic entropy. It gives no general count of quantum gravitational states or retrievable messages.
+Minimizing over $\beta$ yields $K=(4/3)(g _ {\ast}\pi^2/30)^{1/4}$. Vacuum follows by taking $\beta$ to infinity. This bound permits a highly anisotropic distribution. It applies to the specified kinetic entropy. It gives no general count of quantum gravitational states or retrievable messages.
 
 </details>
 

@@ -11,14 +11,14 @@
 在 [`algebraic-regularity-1-2.md`](deliverables/algebraic-regularity-1-2.md) 把代数几何与模型论侧的无条件定理写成自包含英文专论之后，第 9–10 轮在**理论计算机科学与量子通信复杂度**侧斩获的三项硬核结果（`DELIV-09.md` 局部多项式子块抗噪近似刚性、`communication-tradeoff.md` 经典–纠缠量子通信容量精确权衡与等价判据、`DELIV-10.md` §§1–3 无界权重单项拉回 $\Omega(p^2)$ 汉明距离障碍）目前仍分散在三份中文稿中，且 `communication-tradeoff.md` 尚缺配套验证程序。
 
 1. **精确验证脚本 `verify_11.py`（及输出记录 `verify_11.txt`）：**
-   * 对小奇素数（如 $p=5,7,11,13$）与 $k=1,2$（含“两侧较短名单不在同一方”的不对称坐标情形，如 $|A_1|<|B_1|$ 而 $|A_2|>|B_2|$！），精确计算/核验 `communication-tradeoff.md` 中的：
-     1. 零通信与 $c=1,2$ 经典确定性矩形分割协议的最优或构造得分 vs 上界 $\min(1, 2^{c/2} T_p^k/\sqrt m)$；
-     2. 显式计算量子相关性矩阵的 **$\gamma_2$ 因子分解范数 / 迹范数对偶上界** $\|W\|_{\mathrm{op}}/\sqrt{uv}$ 及分块随机符号 + 共同相位构造的确定性见证下界，实证检验式 `(1)`–`(2)` 在有限素数上的严密成立！
+   * 对小奇素数（如 $p=5,7,11,13$ ）与 $k=1,2$ （含“两侧较短名单不在同一方”的不对称坐标情形，如 $|A_1|<|B_1|$ 而 $|A_2|>|B_2|$ ！），精确计算/核验 `communication-tradeoff.md` 中的：
+     1. 零通信与 $c=1,2$ 经典确定性矩形分割协议的最优或构造得分 vs 上界 $\min(1, 2^{c/2} T_p^k/\sqrt m)$ ；
+     2. 显式计算量子相关性矩阵的 **$\gamma_2$ 因子分解范数 / 迹范数对偶上界** $\Vert W\Vert _ {\mathrm{op}}/\sqrt{uv}$ 及分块随机符号 + 共同相位构造的确定性见证下界，实证检验式 `(1)`–`(2)` 在有限素数上的严密成立！
 2. **自包含英文配套专论 `outputs/s-tier-arena/deliverables/local-rigidity-and-communication.md`：**
    * 将以下三部分整合为一篇推理完全自包含、假设与无条件边界清晰标注的英文短篇专论（*Local Approximate Matrix Rigidity, Quantum-Classical Communication Tradeoffs, and Single-Pullback Obstructions under the Local Square-Root Law*）：
      1. 全阵 de Wolf 无条件 $p(p-2)/(4r)$ 刚性 vs `(L)` 导出的任意多项式局部子块抗 $\ell_2^2$ 误差近似刚性 `Eq. (4)` 与稳定秩尾界（含 $x^3+xy+y$ 与椭圆核 $y^2-x^3-ax-b$ 的差核拉回识别）；
-     2. 多坐标公开子集特征预测在经典通信 $B_c$ 与纠缠辅助量子通信 $Q_c$ 下的精确分段线性指数曲线 $-\frac{(\alpha-\beta)_+}{2}$ vs $-(\frac{\alpha}{2}-\beta)_+$ 及其与差核版 `(L)` 的双向等价；
-     3. 无界复权重 Cramer 最大子式裁剪引理与三元射影轨道核 $\eta((y-x)(y-1/(1-x)))$ 对一切单项任意映射差核拉回加有界秩扰动的 $\Omega_{r,C}(p^2)$ 汉明距离下界（以及 BSSZ §7.3 函数域曲线构造在 $\mathbb F_p$ 上的标量轨道与基数封口）。
+     2. 多坐标公开子集特征预测在经典通信 $B_c$ 与纠缠辅助量子通信 $Q_c$ 下的精确分段线性指数曲线 $-\frac{(\alpha-\beta) _ +}{2}$ vs $-(\frac{\alpha}{2}-\beta) _ +$ 及其与差核版 `(L)` 的双向等价；
+     3. 无界复权重 Cramer 最大子式裁剪引理与三元射影轨道核 $\eta((y-x)(y-1/(1-x)))$ 对一切单项任意映射差核拉回加有界秩扰动的 $\Omega _ {r,C}(p^2)$ 汉明距离下界（以及 BSSZ §7.3 函数域曲线构造在 $\mathbb F_p$ 上的标量轨道与基数封口）。
 
 ---
 

@@ -23,23 +23,23 @@ Why care? If the conjecture holds, we can erase a non-pivotal observation, recom
 <details>
 <summary><strong>Read the exact statement and see how to refute it</strong></summary>
 
-Let $X$ be finite and let $\mathcal H$ be a nonempty family of functions from $X$ to $\{0,1\}$. Let $d$ be its VC dimension. A sample $S$ is any subset of the graph of a member of $\mathcal H$, including the empty set.
+Let $X$ be finite and let $\mathcal H$ be a nonempty family of functions from $X$ to $\lbrace 0,1\rbrace$. Let $d$ be its VC dimension. A sample $S$ is any subset of the graph of a member of $\mathcal H$, including the empty set.
 
 Choose one deterministic rule $A$ for the whole family. It must extend each $S$ to a total binary function on $X$. Its predictions on unobserved points are unrestricted. There is no limit on computation.
 
 $$
-D(\mathcal H)=\min_A\max_S\left|\left\{z\in S:A(S\setminus\{z\})\ne A(S)\right\}\right|.
+D(\mathcal H)=\min_A\max_S\left|\left\lbrace z\in S:A(S\setminus\lbrace z\rbrace )\ne A(S)\right\rbrace \right|.
 $$
 
 A change anywhere in $X$ counts, even if the rule still predicts the deleted observation correctly. Each deletion starts again from the same original sample. The conjecture asks whether there is an absolute constant $C$ such that
 
 $$
-D(\mathcal H)\le C\,\operatorname{VC}(\mathcal H).
+D(\mathcal H)\le C\thinspace\mathrm{VC}(\mathcal H).
 $$
 
 The lower bound is elementary. On a shattered set of $d\ge 1$ points, the $2^d$ labelings form a cube. The endpoints of each edge become the same sample when their one differing observation is removed. Its completion cannot match both endpoints. Counting the $d2^{d-1}$ edges gives $D(\mathcal H)\ge\lceil d/2\rceil$.
 
-To refute the conjecture, construct families of positive VC dimension for which $D(\mathcal H)/\operatorname{VC}(\mathcal H)$ grows without bound. A single example with $D>d$ would rule out $C=1$ but leave larger constants in play.
+To refute the conjecture, construct families of positive VC dimension for which $D(\mathcal H)/\mathrm{VC}(\mathcal H)$ grows without bound. A single example with $D>d$ would rule out $C=1$ but leave larger constants in play.
 
 </details>
 

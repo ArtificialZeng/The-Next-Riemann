@@ -14,17 +14,20 @@ Use Planck units. Work in a smooth globally hyperbolic four-dimensional spacetim
 
 Choose any two events $P\ll Q$. In the compact diamond $D=J^+(P)\cap J^-(Q)$ require two smooth null cones, apart from their vertices, meeting transversely at a smooth spacelike sphere $B$ of area $A$. Require no cuts or conjugate points up to and including $B$ and nonnegative expansion on each cone **from its own tip toward $B$**. Take a smooth spacelike Cauchy section $\Sigma$ of the open diamond with closure a ball bounded by $B$. Cones with creases and experiments with horizons are outside this formulation.
 
-On either cone use affine parameter $s$ from its tip, tangent $k$, and $dA_s=j(s,\theta)^2d\Omega_{\rm tip}$. Write $s_*(\theta)$ for the parameter at $B$ and $j_*=j(s_*,\theta)$. Thus $j_*/j$ is the square root of the area magnification of the same pencil continued to the waist. It is independent of the choice of tip observer. A change of affine normalization rescales $s$ and $k$ inversely.
+On either cone use affine parameter $s$ from its tip, tangent $k$, and $dA_s=j(s,\theta)^2d\Omega _ {\rm tip}$. Write $s _ {\ast}(\theta)$ for the parameter at $B$ and $j _ {\ast}=j(s _ {\ast},\theta)$. Thus $j _ {\ast}/j$ is the square root of the area magnification of the same pencil continued to the waist. It is independent of the choice of tip observer. A change of affine normalization rescales $s$ and $k$ inversely.
 
 For $x\in\Sigma$ and a unit tangent direction $n$, launch a future null geodesic with momentum $p=N+n$, where $N$ is the future unit normal of the section. Parallel transport $p$ along the trajectory. Evaluate one term at the entry and the other at the exit, using the corresponding boundary generators:
+
 $$
-W(x,n)=\left.\frac{j_*}{j}s|p\cdot k|\right|_{\rm in}
-       +\left.\frac{j_*}{j}s|p\cdot k|\right|_{\rm out}.
+W(x,n)=\left.\frac{j _ {\ast}}{j}s|p\cdot k|\right| _ {\rm in}
+       +\left.\frac{j _ {\ast}}{j}s|p\cdot k|\right| _ {\rm out}.
 $$
+
 The measure-zero rays through a tip can be omitted. Define
+
 $$
-\boxed{\displaystyle\mathcal I(D)=\int_\Sigma\int_{S^2_x}
-  \frac{d\Omega_n\,dV_\Sigma}{W(x,n)^3}.}
+\boxed{\displaystyle\mathcal I(D)=\int _ \Sigma\int _ {S^2_x}
+  \frac{d\Omega_n\thinspace dV _ \Sigma}{W(x,n)^3}.}
 $$
 
 > **Conjecture 04.** There exists an absolute finite constant $C$ with $\mathcal I(D)\le C$ for every admissible spacetime and diamond.
@@ -35,42 +38,50 @@ The [compactness argument](boundary-map.md) gives finiteness for each fixed regu
 
 ### What does this measure?
 
-Extend the cost homogeneously to arbitrary positive local frequency $E$ by $w=E W$. The geodesic Liouville measure on a section is $dV_\Sigma\,d\Omega_n\,E^2dE$. The region $w\le1$ has measure $\mathcal I/3$. Since rays have the same endpoints and transported momentum on every section, Hamiltonian transport preserves this region and its volume. This proves independence from slicing and explains the exponent three. Equivalently, the measure follows by contracting the invariant mass-shell measure $d^3p/p^0$ with the section flux $|N\cdot p|$. For related changes of observer see [Chernov and Nemirovski](https://arxiv.org/abs/1709.01741).
+Extend the cost homogeneously to arbitrary positive local frequency $E$ by $w=E W$. The geodesic Liouville measure on a section is $dV _ \Sigma\thinspace d\Omega_n\thinspace E^2dE$. The region $w\le1$ has measure $\mathcal I/3$. Since rays have the same endpoints and transported momentum on every section, Hamiltonian transport preserves this region and its volume. This proves independence from slicing and explains the exponent three. Equivalently, the measure follows by contracting the invariant mass-shell measure $d^3p/p^0$ with the section flux $|N\cdot p|$. For related changes of observer see [Chernov and Nemirovski](https://arxiv.org/abs/1709.01741).
 
-A single boundary alone cannot give the proposed bound. At a regular point of that cone, use a local unit-frequency sphere and write $\alpha$ for the angle from its generator, reversing the generator if needed. The flux factor vanishes like $1-\cos\alpha$ and the one-sided cost does too. The integral therefore contains $\int_0^\epsilon\sin\alpha\,(1-\cos\alpha)^{-2}d\alpha=\infty$. The two ends have to work together.
+A single boundary alone cannot give the proposed bound. At a regular point of that cone, use a local unit-frequency sphere and write $\alpha$ for the angle from its generator, reversing the generator if needed. The flux factor vanishes like $1-\cos\alpha$ and the one-sided cost does too. The integral therefore contains $\int_0^\epsilon\sin\alpha\thinspace(1-\cos\alpha)^{-2}d\alpha=\infty$. The two ends have to work together.
 
 ## Why the inequality would matter
 
-For this argument take $g_*$ fixed polarizations and occupations $f_i\ge0$ transported without collision. Normalize $T_{ab}=\sum_i\int p_a p_b f_i\,d^3p/((2\pi)^3p^0)$. The total cost of the occupied rays is
+For this argument take $g _ {\ast}$ fixed polarizations and occupations $f_i\ge0$ transported without collision. Normalize $T _ {ab}=\sum_i\int p_a p_b f_i\thinspace d^3p/((2\pi)^3p^0)$. The total cost of the occupied rays is
+
 $$
-H=\sum_i\int_\Sigma w f_i\,dV_\Sigma\,d^3p/(2\pi)^3 .
+H=\sum_i\int _ \Sigma w f_i\thinspace dV _ \Sigma\thinspace d^3p/(2\pi)^3 .
 $$
-By flux conservation, the entry contribution on the past cone equals $\int (j_*/j)sT_{kk}j^2\,ds\,d\Omega_{\rm tip}$, and likewise for the exit. Null Raychaudhuri gives $-j''=(4\pi T_{kk}+|\sigma|^2/2)j$. Since $j(0)=0$ and $j'(s_*)\ge0$, each cone costs at most
+
+By flux conservation, the entry contribution on the past cone equals $\int (j _ {\ast}/j)sT _ {kk}j^2\thinspace ds\thinspace d\Omega _ {\rm tip}$, and likewise for the exit. Null Raychaudhuri gives $-j''=(4\pi T _ {kk}+|\sigma|^2/2)j$. Since $j(0)=0$ and $j'(s _ {\ast})\ge0$, each cone costs at most
+
 $$
-\frac{1}{4\pi}\int j_*\left(j_*-s_*j'(s_*)\right)d\Omega_{\rm tip}
+\frac{1}{4\pi}\int j _ {\ast}\left(j _ {\ast}-s _ {\ast}j'(s _ {\ast})\right)d\Omega _ {\rm tip}
 \le \frac{A}{4\pi}.
 $$
+
 Thus $H\le A/(2\pi)$ **without** the conjecture. There is a useful refinement replacing $A/(2\pi)$ by the sum of the two displayed deficits. Shear consumes some of the available focusing.
 
-Use the kinetic entropy $S=\sum_i\int_\Sigma h(f_i)dV_\Sigma\,d^3p/(2\pi)^3$, $h(z)=(1+z)\log(1+z)-z\log z$, $h(0)=0$. The single-mode inequality $h(z)-yz\le-\log(1-e^{-y})$ for $y>0$, with $y=\beta EW$, gives
+Use the kinetic entropy $S=\sum_i\int _ \Sigma h(f_i)dV _ \Sigma\thinspace d^3p/(2\pi)^3$, $h(z)=(1+z)\log(1+z)-z\log z$, $h(0)=0$. The single-mode inequality $h(z)-yz\le-\log(1-e^{-y})$ for $y>0$, with $y=\beta EW$, gives
+
 $$
-S\le\beta H+\frac{g_*\pi}{360\beta^3}\mathcal I(D).
+S\le\beta H+\frac{g _ {\ast}\pi}{360\beta^3}\mathcal I(D).
 $$
+
 Indeed $\int_0^\infty-t^2\log(1-e^{-t})dt=\pi^4/45$. Optimizing in $\beta>0$ gives
+
 $$
-S\le\frac43\left(\frac{g_*\pi\mathcal I(D)}{120}\right)^{1/4}H^{3/4}.
+S\le\frac43\left(\frac{g _ {\ast}\pi\mathcal I(D)}{120}\right)^{1/4}H^{3/4}.
 $$
-Consequently 04 would give $S=O(g_*^{1/4} A^{3/4})$ for fully dynamical, nonspherical, self-gravitating collisionless radiation in this class. It would also imply the more local bound $\operatorname{Vol}_{\rm rays}\{W<\lambda\}\le C\lambda^3$ on **any** section, with ray measure $dV_\Sigma d\Omega_n$. The entropy claim alone does not imply 04. Populating test rays would generally alter the geometry.
+
+Consequently 04 would give $S=O(g _ {\ast}^{1/4} A^{3/4})$ for fully dynamical, nonspherical, self-gravitating collisionless radiation in this class. It would also imply the more local bound $\mathrm{Vol} _ {\rm rays}\lbrace W<\lambda\rbrace \le C\lambda^3$ on **any** section, with ray measure $dV _ \Sigma d\Omega_n$. The entropy claim alone does not imply 04. Populating test rays would generally alter the geometry.
 
 This is a statement about kinetic entropy. It places no established bound on computation, entanglement, arbitrary quantum states, or the information in a black hole.
 
 ## Evidence and objections
 
-- In flat spacetime the integral is independent of radius. [Calculations and adversarial models](optical-notes.md) explain why the factor $j_*/j$ is present. No assumption that flat space maximizes the integral is made.
+- In flat spacetime the integral is independent of radius. [Calculations and adversarial models](optical-notes.md) explain why the factor $j _ {\ast}/j$ is present. No assumption that flat space maximizes the integral is made.
 - [A plane-wave calculation](wave.md) gives a proposed absolute bound for arbitrary smooth profiles satisfying the patch hypotheses, even with rotating polarization. These patches supply exact local tests. Global plane waves do not belong to the asymptotically flat class.
 - [A static spherical calculation](static.md) gives an absolute bound on centered diamonds even in the presence of circular photon orbits. A monotonic combination of the lapse and radial pressure limits outward narrowing of the optical radius. It does not require the light to disperse globally.
 - [An exact two-dimensional reduction](scattering.md) turns the time-dependent spherical test into an overlap integral. A sequence of small-cost rays alone would be insufficient. How many of them survive both boundaries is the issue.
-- [Counting first turns](turns.md) gives a second exact test for centered spherical diamonds with a uniform gap. Every sufficiently cheap ray must reverse radial direction. Count it once, at the first turn, with density $[\partial_r(N/r)]_+\,dt\,dr$. A moving section gives a new sufficient sign condition that recovers the static bound. Two time derivatives in that condition remain uncontrolled in general.
+- [Counting first turns](turns.md) gives a second exact test for centered spherical diamonds with a uniform gap. Every sufficiently cheap ray must reverse radial direction. Count it once, at the first turn, with density $[\partial_r(N/r)] _ +\thinspace dt\thinspace dr$. A moving section gives a new sufficient sign condition that recovers the static bound. Two time derivatives in that condition remain uncontrolled in general.
 - [A curvature integral](product.md) recovers the exact product of the two endpoint costs from boundary factors and the area between a ray and the waist. It permits multiple turns. A logarithmic bound on that integral after the boundary correction would suffice, with a strict exponent below $1/2$.
 - [Null momentum flux](flux.md) and [weighted currents](transport.md) give a [signed interior estimate](interior.md). Its exact remainder is the [angular spread around a prescribed profile](angular.md). A beam cannot keep the equality profile indefinitely in a strongly gravitating region. Replacement of one beam by another at successively smaller scales is still an open issue.
 - [The boundary-cone test](cone-test.md) controls centered dynamical spherical diamonds by affine stretch on just one cone. The direct argument reaches compactness uniformly below $5/7$. A [new transverse moment estimate](moments.md) raises this to $55/63$ without additional pressure restrictions. Using the stress determinant, [a weighted version with an exact certificate](coupled.md) covers compactness up to and including $8/9$. With specified pressure restrictions in the high-compactness region the transverse comparison also handles $9/10$, inclusively. A [stationary algebraic obstruction](barrier.md) explains why tuning this pointwise proof alone cannot cover arbitrary compactness. It supplies no spacetime counterexample. These are sufficient conditions from working proofs. An [alternative redshift test](dynamic.md) isolates the first outward segment of each ray.

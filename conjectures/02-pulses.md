@@ -24,16 +24,16 @@ For fixed shape under common dilation by $L$, this gives growth at least proport
 Use units $\hbar=c=\epsilon_0=1$. Normalize the Maxwell fields so that the vacuum-subtracted energy of a classical displacement is half the squared spatial $L^2$ norm of its electric and magnetic fields combined. The Fourier transform is unitary. For a real smooth compactly supported transverse field $f$ of unit norm, the electric quadrature $E(f)$ in vacuum is centered Gaussian with
 
 $$
-v=\tfrac12\int |k|\,|\widehat f(k)|^2\,d^3k\le\tfrac12\|\nabla f\|_2 .
+v=\tfrac12\int |k|\thinspace|\widehat f(k)|^2\thinspace d^3k\le\tfrac12\Vert \nabla f\Vert _ 2 .
 $$
 
 Indeed each transverse oscillator has vacuum momentum variance $|k|/2$, and the inequality is Cauchy–Schwarz. Here $E(f)$ denotes an observable, distinct from the scalar energy budget $E$.
 
-Choose $f$ proportional to $\nabla\times(u e_z)$ in a ball of radius $r$. We may take $\|\nabla f\|_2<5/r$. To see this on the unit ball first use $u=(1-|x|^2)_+^3$. By rotational symmetry the ratio of squared norms for the curl is
+Choose $f$ proportional to $\nabla\times(u e_z)$ in a ball of radius $r$. We may take $\Vert \nabla f\Vert _ 2<5/r$. To see this on the unit ball first use $u=(1-|x|^2) _ +^3$. By rotational symmetry the ratio of squared norms for the curl is
 
 $$
-\frac{\|\nabla f\|_2^2}{\|f\|_2^2}
-=\frac{\|\Delta u\|_2^2}{\|\nabla u\|_2^2}
+\frac{\Vert \nabla f\Vert _ 2^2}{\Vert f\Vert _ 2^2}
+=\frac{\Vert \Delta u\Vert _ 2^2}{\Vert \nabla u\Vert _ 2^2}
 =\frac{512/77}{1536/5005}=\frac{65}{3}<25.
 $$
 
