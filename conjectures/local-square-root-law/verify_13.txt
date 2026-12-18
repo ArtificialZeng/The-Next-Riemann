@@ -1,0 +1,70 @@
+p twist lo hi for ||M||^2/p in [lo,hi) with width 1/10000
+R_min uses only the listed twists at p, ||a||_2 ||b||_2 <= p per term
+5 one 6/5 12001/10000
+5 quad-diff 1721/2000 4303/5000
+5 quad-prod 1721/2000 4303/5000
+5 quad-form 2/5 4001/10000
+5 4-prod 987/1000 9871/10000
+5 R_min exact 1 residual_norm_at_most_half 1
+7 one 561/250 22441/10000
+7 quad-diff 9213/10000 4607/5000
+7 quad-prod 9213/10000 4607/5000
+7 quad-form 12713/10000 6357/5000
+7 3-prod 5163/5000 10327/10000
+7 R_min exact 1 residual_norm_at_most_half 1
+11 one 16363/10000 4091/2500
+11 quad-diff 3317/2500 13269/10000
+11 quad-prod 3409/2500 13637/10000
+11 quad-form 2959/2500 11837/10000
+11 R_min exact 2 residual_norm_at_most_half 1
+13 one 2066/625 33057/10000
+13 quad-diff 693/625 11089/10000
+13 quad-prod 1413/1250 2261/2000
+13 quad-form 14529/10000 1453/1000
+13 3-prod 5221/5000 10443/10000
+13 4-prod 11009/10000 1101/1000
+13 R_min exact 1 residual_norm_at_most_half 1
+17 one 17647/10000 1103/625
+17 quad-diff 15459/10000 773/500
+17 quad-prod 15161/10000 7581/5000
+17 quad-form 14531/10000 3633/2500
+17 4-prod 13763/10000 3441/2500
+17 R_min exact 2 residual_norm_at_most_half 1
+19 one 23061/10000 11531/5000
+19 quad-diff 6727/5000 2691/2000
+19 quad-prod 13809/10000 1381/1000
+19 quad-form 16001/10000 8001/5000
+19 3-prod 16009/10000 1601/1000
+19 R_min exact 2 residual_norm_at_most_half 1
+29 one 10613/5000 21227/10000
+29 quad-diff 16141/10000 8071/5000
+29 quad-prod 3243/2000 2027/1250
+29 quad-form 3783/2500 15133/10000
+29 4-prod 3297/2000 8243/5000
+29 R_min exact 2 residual_norm_at_most_half 1
+31 one 5139/2000 1606/625
+31 quad-diff 7703/5000 15407/10000
+31 quad-prod 61/40 15251/10000
+31 quad-form 2179/1250 17433/10000
+31 3-prod 15023/10000 939/625
+31 R_min exact 2 residual_norm_at_most_half 1
+43 one 32167/10000 4021/1250
+43 quad-diff 16661/10000 8331/5000
+43 quad-prod 15477/10000 7739/5000
+43 quad-form 3551/2000 4439/2500
+43 3-prod 16039/10000 401/250
+43 R_min exact 2 residual_norm_at_most_half 1
+61 one 34103/10000 4263/1250
+61 quad-diff 663/400 1036/625
+61 quad-prod 16677/10000 8339/5000
+61 quad-form 1971/1000 19711/10000
+61 3-prod 2213/1250 3541/2000
+61 4-prod 20163/10000 5041/2500
+61 R_min exact 3 residual_norm_at_most_half 2
+67 one 35397/10000 17699/5000
+67 quad-diff 889/500 17781/10000
+67 quad-prod 1747/1000 17471/10000
+67 quad-form 9717/5000 3887/2000
+67 3-prod 17849/10000 357/200
+67 R_min exact 3 residual_norm_at_most_half 2
+verified 56 intervals on 11 primes
