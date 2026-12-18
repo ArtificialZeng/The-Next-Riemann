@@ -1,6 +1,6 @@
 # 10 · The Local Square-Root Law over Prime Fields
 
-[中文短版](10-local-square-root.zh.md) · [Architectural overview](10-square-root-law.md) · [Derivations](../s-tier-arena/deliverables/DELIV-05.md) · [Global estimate and stress tests](../s-tier-arena/deliverables/DELIV-06.md) · [Unconditional unary $p^{-1/2}$ regularity](unary-regularity.md)
+[中文短版](10-local-square-root.zh.md) · [Architectural overview](10-square-root-law.md) · [Derivations](../s-tier-arena/deliverables/DELIV-05.md) · [Global estimate and stress tests](../s-tier-arena/deliverables/DELIV-06.md) · [All-dimensional $q^{-1/2}$ regularity](regularity-all-dimensions.md) · [Growing-degree collision decomposition](../s-tier-arena/deliverables/DELIV-07.md)
 
 **How much order can an observer find by choosing where to look?**
 
@@ -24,7 +24,7 @@ The same $D$ must work for every pair of subsets. The exponent means a bound $C_
 
 ## What would change
 
-Already the difference case would give square-root cancellation up to $p^{o(1)}$ for every shifted short character sum, the Lindelöf bound at fixed height in the prime conductor aspect, and Paley clique size $p^{o(1)}$. Conditionally on `(L)`, it would also control the error of an explicit strong two-source extractor and the restricted isometry constants of a deterministic partial Fourier matrix. For every nonzero set $A\subseteq\mathbb F_p^\times$ it predicts $|A(A-A)|\ge p^{-o(1)}\min(p,|A|^2)$.
+Already the difference case would give square-root cancellation up to $p^{o(1)}$ for every shifted short character sum, the Lindelöf bound at fixed height in the prime conductor aspect, and Paley clique size $p^{o(1)}$. Conditionally on `(L)`, it would also control the error of an explicit strong two-source extractor and the restricted isometry constants of a deterministic partial Fourier matrix. For every $A\subseteq\mathbb F_p^\times$ of size at least two it predicts $|A(A-A)|\ge p^{-o(1)}\min(p,|A|^2)$.
 
 One exact test for the difference case uses only integer counts. Choose nonempty $A,B$ and any $C$ containing exactly half the nonzero elements. Count the triples with $(x-y)z=w$ in $A\times B\times C$, calling the counts $r(w)$ and their mean over $w\ne0$ by $\bar r$. The difference case for all characters is equivalent to
 
@@ -37,6 +37,6 @@ A single infinite family with a fixed power excess would refute the full conject
 
 ## Where the argument stops
 
-The accompanying proof draft gives a constant times $\sqrt p$ on the full table after a bounded rank correction (and unconditionally upgrades [Tao’s algebraic regularity error exponent from $1/4$ to $1/2$](unary-regularity.md) on unary prime-field graphs). At the opposite extreme, even the difference case requires losses larger than **every fixed power of $\log p$** when the character may vary. The space between these statements is the open problem. Arbitrary subsets can have unbounded algebraic complexity.
+The accompanying proof draft gives a constant times $\sqrt p$ on the full table after a bounded rank correction (and unconditionally upgrades [Tao’s algebraic regularity error exponent from $1/4$ to $1/2$ across all dimensions](regularity-all-dimensions.md) in large characteristic). At the opposite extreme, even the difference case requires losses larger than **every fixed power of $\log p$** when the character may vary. The space between these statements is the open problem. Arbitrary subsets can have unbounded algebraic complexity.
 
 This is a research proposal with internal AI review. The historical comparison concerns the role of square-root cancellation. No equivalence to the Riemann hypothesis, priority claim, or prediction of the time to a solution is established.

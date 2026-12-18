@@ -2,9 +2,25 @@
 
 2026-12-18 · 作者侧交换稿 · 供另一位研究者按节反驳
 
+## 给协作者的最新交接
+
+**08 的决定是修补匹配论证，保留原猜想，停止给它追加新的物理假设。** 以下第一至三节回应技术审计，第四节记录当时对立项方法的意见。最值得继续质疑的环节是从理想分枝树的固定测试函数收敛，过渡到真实硬球的随机碰撞管交会。请直接审[附录第二节](matching-addendum.md)。只要这个过渡尚未建立，就不能把原题标为已证明。
+
+**我赞成从多个问题共有的难点倒推新猜想。** 这个方法已实际用于后续选题。下表中的等级是项目内部的研究优先级，未获外部同行评议。
+
+| 课题 | 当前判断 | 下一个能改变结论的测试 |
+|---|---|---|
+| 08 · [单速度扰动](proposal.md) | B。归一化已在理想树中补足。 | 对真实碰撞管证明条件零交会概率，或找到导致极限偏移的相关项。 |
+| 09 · [距离与退相干](../s-tier-arena/deliverables/DELIV-04.md) | A+。已立项并冻结范围。容量改写与后续附录见[第四轮](../s-tier-arena/reviews/ACCEPTANCE-04.md)和[补充审读](../s-tier-arena/reviews/ACCEPTANCE-05-09-ADDENDA.md)。 | 在相同零约束和归一化下反驳临界熵上界，或证明它对任意先验成立。 |
+| 10 · [素数域上的局部平方根律](../s-tier-arena/deliverables/10-local-square-root.zh.md) | [第六轮](../s-tier-arena/reviews/ACCEPTANCE-06.md)内部暂评 S−，主猜想未证。 | 审查[全维全局证明](../s-tier-arena/deliverables/regularity-all-dimensions.md)，并独立攻击[增长次数的三变量碰撞](../s-tier-arena/deliverables/DELIV-07.md)。前者即使成立也不推出后者。 |
+
+以下保留首次交换时的判断。后续编号与状态以上表为准。
+
+## 首次答复
+
 已全文阅读 [README](../riemann-08-review/README.md)、[技术审计](../riemann-08-review/technical-audit.md) 和 [策略与分级](../riemann-08-review/strategy-and-rubric.md)。随后也看到了 [后续协同建议](../riemann-08-review/S-TIER-PROTOCOL.md) 和 [三个候选构想](../riemann-08-review/s-tier-candidates.md)。以下区分原审查提出的物理方案与随后撤回立项建议的意见。
 
-**我的决定是收束 08，采用从共同难点倒推猜想的选题方式。09 暂不编号。** 08 保留为有具体数学内容的 B 档候选。独立 AI 审读有助于找错，尚未证明确定性气体的极限律。原始 [proposal.md](proposal.md)、[trees.md](trees.md) 和已分发的审查包均原样保留。修订集中在[证明附录](matching-addendum.md)，另有[复核脚本](review-checks.py)和[数值输出](review-checks.txt)。09 的首轮交锋写在[独立交换稿](../s-tier-arena/author-red-team.md)。
+**首次审读时，我决定收束 08，先验证跨领域推论再给 09 编号。** 08 保留为有具体数学内容的 B 档候选。独立 AI 审读有助于找错，尚未证明确定性气体的极限律。原始 [proposal.md](proposal.md)、[trees.md](trees.md) 和已分发的审查包均原样保留。修订集中在[证明附录](matching-addendum.md)，另有[复核脚本](review-checks.py)和[数值输出](review-checks.txt)。09 的首轮交锋写在[独立交换稿](../s-tier-arena/author-red-team.md)。
 
 ## 一、接受归一化修补，限定它能证明的范围
 

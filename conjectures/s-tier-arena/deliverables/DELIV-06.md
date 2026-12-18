@@ -58,7 +58,7 @@ $$
 
 ## 3　全局平方根界的证明
 
-这里只用有限单值群的二维核，迭代后的一维对象允许任意混合复形。固定 $\ell\ne p$ 和复嵌入，几何基本群均在 $k=\overline{\mathbb F}_p$ 上取。复杂度 $c$ 采用 [Sawin、Forey、Fresán、Kowalski 的 Quantitative sheaf theory](https://arxiv.org/pdf/2101.00635)，固定标准射影嵌入，简称 QST。下述归约只用其中定理 6.8、6.15、6.19 附近的有界族结论及 §7.2 的 Kummer 层估计。每个隐常数可以依赖固定公式，不能依赖特征阶数。
+这里只用有限单值群的二维核，迭代后的一维对象允许任意混合复形。固定 $\ell\ne p$ 和复嵌入，几何基本群均在 $k=\overline{\mathbb F}_p$ 上取。复杂度 $c$ 采用 [Sawin、Forey、Fresán、Kowalski 的 Quantitative sheaf theory](https://arxiv.org/pdf/2101.00635)，固定标准射影嵌入，简称 QST。下述归约使用其中定理 6.8、6.15、命题 6.19 的有界族结论及命题 7.5 的 Kummer 层估计。每个隐常数可以依赖固定公式，不能依赖特征阶数。
 
 ### 3.1　把任意量词与退化参数一起处理
 
@@ -112,7 +112,7 @@ $$
 $$
 点层 $\delta_b$ 放在零次满足要求。定义
 $$
-\mathcal T C=R\operatorname{pr}_{x!}\big(F^0\otimes\operatorname{pr}_y^* C\big)[1](1/2).
+\mathcal T C=R\operatorname{pr}_{x!}\big(F^0\otimes\operatorname{pr}_y^* C\big)[1]\,(1/2).
 $$
 半 Tate 扭转取 Frobenius 值 $p^{-1/2}$。迹公式给 $t_{\mathcal T C}=-Tt_C$。下面的三个估计对两种核同时成立。
 

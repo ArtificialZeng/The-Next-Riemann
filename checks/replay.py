@@ -15,6 +15,7 @@ ARENA_DELIV = "conjectures/s-tier-arena/deliverables"
 CASES = [
     ("10", LOCAL_LAW, "certify_06.py", "certify_06.txt"),
     ("10", LOCAL_LAW, "variance_05.py", "variance_05.txt"),
+    ("10", LOCAL_LAW, "verify_07.py", "verify_07.txt"),
     ("09", DECOHERENCE, "verify_04.py", "replay_04.txt", "--replay"),
     ("09", DECOHERENCE, "check_obstruction.py", "check_obstruction.txt"),
     ("09", DECOHERENCE, "verify_local_entropy.py", "local_entropy.txt"),

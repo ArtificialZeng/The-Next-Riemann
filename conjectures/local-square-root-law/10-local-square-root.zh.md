@@ -1,6 +1,6 @@
 # 10 · 素数域上的局部平方根律
 
-[English short edition](10-local-square-root.md) · [完整综述](README.md) · [推论与等价式](../s-tier-arena/deliverables/DELIV-05.md) · [全局估计和反例检验](../s-tier-arena/deliverables/DELIV-06.md) · [一元正则性指数无条件升至 1/2](unary-regularity.md)
+[English short edition](10-local-square-root.md) · [完整综述](README.md) · [推论与等价式](../s-tier-arena/deliverables/DELIV-05.md) · [全局估计和反例检验](../s-tier-arena/deliverables/DELIV-06.md) · [全维正则性指数无条件升至 1/2](regularity-all-dimensions.md) · [增长次数乘差碰撞分解](../s-tier-arena/deliverables/DELIV-07.md)
 
 **如果允许先看完整张表，再专挑最有规律的部分，能找到多少秩序？**
 
@@ -24,7 +24,7 @@ $$
 
 ## 如果成立
 
-仅差核特例就会给出任意平移短特征和的近平方根抵消、素数导子固定高度的 Lindelöf 量级和 Paley 图的亚幂团数。以本猜想为条件，还会控制一种显式强双源提取器的误差和确定性部分 Fourier 矩阵的限制等距常数。对任一非空集合 $A\subseteq\mathbb F_p^\times$，它预言 $|A(A-A)|\ge p^{-o(1)}\min(p,|A|^2)$。
+仅差核特例就会给出任意平移短特征和的近平方根抵消、素数导子固定高度的 Lindelöf 量级和 Paley 图的亚幂团数。以本猜想为条件，还会控制一种显式强双源提取器的误差和确定性部分 Fourier 矩阵的限制等距常数。对任一至少含两个元素的集合 $A\subseteq\mathbb F_p^\times$，它预言 $|A(A-A)|\ge p^{-o(1)}\min(p,|A|^2)$。
 
 差核特例有一个只用整数计数的等价检验。任取非空 $A,B$，再任取恰含一半非零元素的 $C$。数出 $A\times B\times C$ 中满足 $(x-y)z=w$ 的三元组数 $r(w)$，令 $\bar r$ 为其在非零 $w$ 上的平均。所有特征的差核特例等价于
 
@@ -37,6 +37,6 @@ $$
 
 ## 证明停在哪里
 
-配套证明稿给出整张表扣去有界秩后常数倍 $\sqrt p$ 的上界（并无条件在原可定义分块上把[一元对一元图的陶哲轩正则性误差指数从 1/4 提升到 1/2](unary-regularity.md)）。另一端，若允许选择特征，即使差核所需的局部损失也超过**任何固定次幂的对数**。两者之间仍是开放问题。任意子集可能具有无界的代数复杂度。
+配套证明稿给出整张表扣去有界秩后常数倍 $\sqrt p$ 的上界（并无条件在原可定义分块上把[任意维数图的陶哲轩正则性误差指数从 1/4 提升到 1/2](regularity-all-dimensions.md)）。另一端，若允许选择特征，即使差核所需的局部损失也超过**任何固定次幂的对数**。两者之间仍是开放问题。任意子集可能具有无界的代数复杂度。
 
 这是经过项目内部 AI 审读的研究提案。与黎曼猜想的类比限于平方根抵消的作用。没有建立二者等价性，也没有据此断定首创性或解决所需的年代。

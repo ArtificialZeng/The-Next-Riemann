@@ -24,7 +24,7 @@ The same $D$ must work for every pair of subsets. The exponent means a bound $C_
 
 ## What would change
 
-Already the difference case would give square-root cancellation up to $p^{o(1)}$ for every shifted short character sum, the Lindelöf bound at fixed height in the prime conductor aspect, and Paley clique size $p^{o(1)}$. It would also control the error of an explicit strong two-source extractor and the restricted isometry constants of a deterministic partial Fourier matrix. For every nonzero set $A\subseteq\mathbb F_p^\times$ it predicts $|A(A-A)|\ge p^{-o(1)}\min(p,|A|^2)$.
+Already the difference case would give square-root cancellation up to $p^{o(1)}$ for every shifted short character sum, the Lindelöf bound at fixed height in the prime conductor aspect, and Paley clique size $p^{o(1)}$. It would also control the error of an explicit strong two-source extractor and the restricted isometry constants of a deterministic partial Fourier matrix. For every $A\subseteq\mathbb F_p^\times$ of size at least two it predicts $|A(A-A)|\ge p^{-o(1)}\min(p,|A|^2)$.
 
 One exact test for the difference case uses only integer counts. Choose nonempty $A,B$ and any $C$ containing exactly half the nonzero elements. Count the triples with $(x-y)z=w$ in $A\times B\times C$, calling the counts $r(w)$ and their mean over $w\ne0$ by $\bar r$. The difference case for all characters is equivalent to
 
