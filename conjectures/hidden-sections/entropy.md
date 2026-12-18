@@ -1,53 +1,67 @@
 # Beyond radial symmetry via conditional transport
 
-A second positive case of [07](07-sections.md), independent of rotational symmetry of the prior. Write $\phi_n=N(0,I_n)$ and $h=D_{\rm KL}(\mu_n\Vert\phi_n)$ in natural units. **If $h=o(n)$, both directions of the proposed threshold hold for this particular sequence of priors.** Here only isotropy, absolute continuity and this entropy condition are used. The linear obstruction transfers as well as the sublinear equivalence.
+A second positive case of [07](07-sections.md), independent of rotational symmetry of the prior. Write $\phi_n=N(0,I_n)$ and $h=D _ {\rm KL}(\mu_n\Vert\phi_n)$ in natural units. **If $h=o(n)$, both directions of the proposed threshold hold for this particular sequence of priors.** Here only isotropy, absolute continuity and this entropy condition are used. The linear obstruction transfers as well as the sublinear equivalence.
 
 ## 1. Stability under replacing the input
 
 For either instrument $J$ at any fixed strength (including a strength that varies with $n$), let $\Pi_J(\mu)$ denote the mixed law of the $l$ posterior samples. Then
+
 $$
 W_2\big(\Pi_J(\mu_n),\Pi_J(\phi_n)\big)\le 2\sqrt{2lh}. \tag{1}
 $$
-Use [Talagrand's Gaussian transportation inequality](https://michel.talagrand.net/preprints/), $W_2^2(\nu,\phi_d)\le 2D_{\rm KL}(\nu\Vert\phi_d)$. For completeness, in one dimension let $T$ transport a standard Gaussian monotonically to a smooth positive target, initially with density ratio bounded above and below by positive constants and constant in each tail. Change variables and use Gaussian integration by parts to get
+
+Use [Talagrand's Gaussian transportation inequality](https://michel.talagrand.net/preprints/), $W_2^2(\nu,\phi_d)\le 2D _ {\rm KL}(\nu\Vert\phi_d)$. For completeness, in one dimension let $T$ transport a standard Gaussian monotonically to a smooth positive target, initially with density ratio bounded above and below by positive constants and constant in each tail. Change variables and use Gaussian integration by parts to get
+
 $$
-D_{\rm KL}=\tfrac12\mathbb E(T(G)-G)^2+\mathbb E[T'(G)-1-\log T'(G)].
+D _ {\rm KL}=\tfrac12\mathbb E(T(G)-G)^2+\mathbb E[T'(G)-1-\log T'(G)].
 $$
+
 The last expectation is nonnegative. For a general finite-entropy density ratio, first clip it above and below, then set it equal to one outside a large interval, smooth and renormalize. For fixed clip levels bounded convergence applies after taking a pointwise almost everywhere smoothing limit. Removing the clips uses integrability of the positive part of $f\log f$ and the bound $x\log x\ge-1/e$. Lower semicontinuity of the quadratic transport cost under weak convergence follows by tightness of couplings and truncating the cost. To tensorize, generate a target one coordinate at a time by the monotone coupling of each conditional distribution with a fresh standard Gaussian. Add the costs and apply the entropy chain rule. Scaling and embedding on an affine subspace multiply the bound by the largest eigenvalue of the reference Gaussian covariance on its support.
 
 Let $D$ be all the data, including the frame if present. The kernel for generating $D$ given $X$ is identical for the two priors. The entropy chain rule yields
+
 $$
-D_{\rm KL}(\mathcal L_\mu(D)\Vert\mathcal L_\phi(D))
-+\mathbb E_\mu D_{\rm KL}(\mu_{X\mid D}\Vert\phi_{X\mid D})=h.
+D _ {\rm KL}(\mathcal L _ \mu(D)\Vert\mathcal L _ \phi(D))
++\mathbb E _ \mu D _ {\rm KL}(\mu _ {X\mid D}\Vert\phi _ {X\mid D})=h.
 $$
+
 This holds even for exact readings by disintegrating the joint measures. The Gaussian posterior covariance has operator norm at most one, and both posterior laws live on the same affine plane when exact information is present.
 
 First replace the posterior at data drawn under $\mu$ by the Gaussian posterior **at those same data**. Use the Gaussian inequality on the $l$-fold conditional product. Its covariance is block diagonal and the relative entropy adds. Averaging the resulting coupling costs gives a bound of $2lh$. Equivalently, use successive conditional quantile couplings in a measurable orthonormal basis of the plane. This construction needs no regularity of an optimal transport map as a function of the data.
 
 Now change the data law. Couple the two latent points at cost at most $2h$ by the Gaussian inequality, and use the same noise and frame. Given the two readings, generate Gaussian posterior samples using the same independent Gaussian innovations. The means differ by the linear operator
+
 $$
 P+\frac{t}{1+t}(I-P)
 $$
+
 applied to the difference of latent points for the section, or $\gamma I/(1+\gamma)$ for denoising. Here $P=A^\top A$. Both have operator norm at most one, and the posterior covariance depends only on the instrument and its parameters. The resulting cost for this second step is at most $2lh$. The triangle inequality proves (1).
 
 ## 2. Calibration and the threshold
 
-For denoising at any $u\ge0$ the best linear estimate $\sqrt u\,Y_u/(1+u)$ has squared risk per coordinate $1/(1+u)$ by isotropy. By orthogonal projection its excess over optimal risk is exactly the expected squared difference between the two posterior means, divided by $n$, at data generated by $\mu_n$. Applying the same conditional Gaussian inequality, now with covariance $I/(1+u)$, gives
+For denoising at any $u\ge0$ the best linear estimate $\sqrt u\thinspace Y_u/(1+u)$ has squared risk per coordinate $1/(1+u)$ by isotropy. By orthogonal projection its excess over optimal risk is exactly the expected squared difference between the two posterior means, divided by $n$, at data generated by $\mu_n$. Applying the same conditional Gaussian inequality, now with covariance $I/(1+u)$, gives
+
 $$
 0\le\frac{1}{1+u}-m_n(u)\le\frac{2h}{n(1+u)}.
 $$
+
 In particular if $\epsilon=2h/n<1-r_n$ then
+
 $$
 \frac{r_n+t}{1-r_n}\le\gamma_n\le
 \frac{r_n+(1-\epsilon)t}{1-\epsilon-r_n}.
 $$
-Thus the calibrated strengths for the two priors differ by $o(1)$ when $h=o(n)$. Two Gaussian denoising clouds at these strengths can be coupled at cost $o(nl)$ by representing each point as $\sqrt{u/(1+u)}\,Z_0+Z_i/\sqrt{1+u}$ with the same independent standard vectors $Z_0,Z_1,\ldots,Z_l$ for both clouds. By (1) and the reverse triangle inequality the two normalized distances $W_2/\sqrt{nl}$ for the proposed comparison, one at prior $\mu_n$ and one at prior $\phi_n$, differ by $o(1)$ **uniformly in the cloud size**. Apply [the Gaussian result](boundary.md).
+
+Thus the calibrated strengths for the two priors differ by $o(1)$ when $h=o(n)$. Two Gaussian denoising clouds at these strengths can be coupled at cost $o(nl)$ by representing each point as $\sqrt{u/(1+u)}\thinspace Z_0+Z_i/\sqrt{1+u}$ with the same independent standard vectors $Z_0,Z_1,\ldots,Z_l$ for both clouds. By (1) and the reverse triangle inequality the two normalized distances $W_2/\sqrt{nl}$ for the proposed comparison, one at prior $\mu_n$ and one at prior $\phi_n$, differ by $o(1)$ **uniformly in the cloud size**. Apply [the Gaussian result](boundary.md).
 
 ## 3. An asymmetric example and a limitation
 
-Use a product of a uniform isotropic ball in dimension $n-b$ and $b=\lfloor\sqrt n\rfloor$ independent copies of $\operatorname{Exp}(1)-1$. Any deterministic rotation is allowed. This has dependent coordinates within the ball and lacks central symmetry. A uniform isotropic ball in dimension $d$ has radius $\sqrt{d+2}$ and entropy deficit
+Use a product of a uniform isotropic ball in dimension $n-b$ and $b=\lfloor\sqrt n\rfloor$ independent copies of $\mathrm{Exp}(1)-1$. Any deterministic rotation is allowed. This has dependent coordinates within the ball and lacks central symmetry. A uniform isotropic ball in dimension $d$ has radius $\sqrt{d+2}$ and entropy deficit
+
 $$
 \frac d2\log(2\pi e)-\log\left(\frac{\pi^{d/2}(d+2)^{d/2}}{\Gamma(1+d/2)}\right)=O(\log(d+1))
 $$
+
 by Stirling. Each extra coordinate has constant deficit. This proves sublinear deficit in the example. An asymmetric convex body example follows by replacing triples of the extra coordinates by independent uniform isotropic tetrahedra and choosing $b$ a multiple of three.
 
 The unit-variance uniform cube has deficit $n\log(2\pi e/12)/2$, strictly proportional to $n$. The argument gives no vanishing error for it. In particular, clean agreement in the radial and sublinear-entropy cases leaves the central test of 07 unresolved.

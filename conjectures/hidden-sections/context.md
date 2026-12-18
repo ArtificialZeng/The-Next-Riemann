@@ -12,11 +12,13 @@ Working search, 18 December 2026. The terms checked included random linear estim
 
 ## Why this equation?
 
-Here is a heuristic independent of any claim about a particular algorithm. Add exact directions one at a time. For a posterior with covariance $C$, a new scalar reading in direction $a$ reduces the trace by **at least** $a^\top C^2 a/(a^\top C a)$ using linear regression. It may do better by nonlinear regression. If the ratio concentrates near $\operatorname{tr} C^2/\operatorname{tr} C$, nonlinear gains per new reading vanish, and appropriate differentiations and averages commute, the mean residual variance $D(r,t)$ should obey
+Here is a heuristic independent of any claim about a particular algorithm. Add exact directions one at a time. For a posterior with covariance $C$, a new scalar reading in direction $a$ reduces the trace by **at least** $a^\top C^2 a/(a^\top C a)$ using linear regression. It may do better by nonlinear regression. If the ratio concentrates near $\mathrm{tr} C^2/\mathrm{tr} C$, nonlinear gains per new reading vanish, and appropriate differentiations and averages commute, the mean residual variance $D(r,t)$ should obey
+
 $$
 \partial_r D \simeq \frac{\partial_t D}{D}.
 $$
-Indeed increasing Gaussian precision by a small amount $h$ reduces conditional mean-squared error to first order by $h\operatorname{tr} C^2$. This follows formally by expanding the posterior mean of the centered variable against the additional reading $\sqrt h\,X+G$ to order $\sqrt h$, obtaining $\sqrt h\,CG$. Characteristics keep $D$ constant and go back to the axis $r=0$ at precision $t+r/D$. Thus $D=m(t+r/D)$. This derivation motivates only the scalar calibration. Vanishing errors, absence of singular behavior and transport of joint laws require additional arguments.
+
+Indeed increasing Gaussian precision by a small amount $h$ reduces conditional mean-squared error to first order by $h\mathrm{tr} C^2$. This follows formally by expanding the posterior mean of the centered variable against the additional reading $\sqrt h\thinspace X+G$ to order $\sqrt h$, obtaining $\sqrt h\thinspace CG$. Characteristics keep $D$ constant and go back to the axis $r=0$ at precision $t+r/D$. Thus $D=m(t+r/D)$. This derivation motivates only the scalar calibration. Vanishing errors, absence of singular behavior and transport of joint laws require additional arguments.
 
 ## A sharper path to a disproof
 

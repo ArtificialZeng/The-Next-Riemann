@@ -6,7 +6,7 @@
 
 ## 1. Why the subgroup can be arbitrary
 
-Write $n=p-1$, $G=(\mathbb F_p^\times)^s$, $U=\mathbb F_p\setminus\{a_i:1\le i\le s\}$, $N=p-s$, $v(x)=(x-a_i)_i$. For $H\le G$ of index $m$, the loads of $v(U)$ in $G/H$ are $N_c$, of mean $\mu=N/m$. For each fixed $\epsilon>0$ the proposed upper bound is $p^\epsilon\sqrt{1+\mu}$ on every absolute deviation, for all sufficiently large primes and all $s\le p^\delta$ with some $\delta=\delta(\epsilon)>0$.
+Write $n=p-1$, $G=(\mathbb F_p^\times)^s$, $U=\mathbb F_p\setminus\lbrace a_i:1\le i\le s\rbrace$, $N=p-s$, $v(x)=(x-a_i) _ i$. For $H\le G$ of index $m$, the loads of $v(U)$ in $G/H$ are $N_c$, of mean $\mu=N/m$. For each fixed $\epsilon>0$ the proposed upper bound is $p^\epsilon\sqrt{1+\mu}$ on every absolute deviation, for all sufficiently large primes and all $s\le p^\delta$ with some $\delta=\delta(\epsilon)>0$.
 
 In logarithm coordinates, $G$ is a product of cyclic groups of order $n$. Every subgroup is the common kernel of its annihilating characters, by finite abelian duality. Thus a coset is precisely a feasible system of linear congruences on the logarithms. Changing log bases does not change the set of possible partitions. Multiplying any of the coordinate functions by a nonzero constant just translates all the labels. In particular any pair of distinct shifts reduces by an affine change and a coordinate scaling to $(x,1-x)$ with $x\ne0,1$.
 
@@ -14,14 +14,14 @@ This formulation grew out of a failure of the single-character approach. Estimat
 
 ## 2. Unconditional bounds and a limit of using only absolute values
 
-Let $\mathcal X$ be the $m$ characters of $G$ trivial on $H$, and $S_\rho=\sum_{x\in U}\rho(v(x))$. Orthogonality gives
+Let $\mathcal X$ be the $m$ characters of $G$ trivial on $H$, and $S _ \rho=\sum _ {x\in U}\rho(v(x))$. Orthogonality gives
 
 $$
-mN_c-N=\sum_{\rho\in\mathcal X\setminus\{1\}}\overline{\rho(c)}S_\rho,\qquad
-\frac1m\sum_c\vert N_c-\mu\vert^2=\frac1{m^2}\sum_{\rho\ne1,\ \rho\in\mathcal X}\vert S_\rho\vert^2.
+mN_c-N=\sum _ {\rho\in\mathcal X\setminus\lbrace 1\rbrace }\overline{\rho(c)}S _ \rho,\qquad
+\frac1m\sum_c\vert N_c-\mu\vert^2=\frac1{m^2}\sum _ {\rho\ne1,\ \rho\in\mathcal X}\vert S _ \rho\vert^2.
 $$
 
-For each nontrivial $\rho$, write the coordinate characters as powers of a common generator. At least one finite zero has nonzero exponent modulo $n$ since the shifts are distinct. The resulting rank-one Kummer sheaf on the line minus the shifts and infinity is geometrically nontrivial and tame. The curve bound gives $\vert S_\rho\vert\le(s-1)\sqrt p$. Indeed compact cohomology in degrees zero and two vanishes, the tame Euler characteristic yields middle dimension $s-1$, and [Deligne's weight theorem, 3.3.1](https://www.numdam.org/item/PMIHES_1980__52__137_0/) bounds the trace. See also [Michel, §4](https://swc-math.github.io/aws/2016/2016MichelNotes.pdf#page=10). This handles characters trivial at some coordinates, because we still delete all the shifts.
+For each nontrivial $\rho$, write the coordinate characters as powers of a common generator. At least one finite zero has nonzero exponent modulo $n$ since the shifts are distinct. The resulting rank-one Kummer sheaf on the line minus the shifts and infinity is geometrically nontrivial and tame. The curve bound gives $\vert S _ \rho\vert\le(s-1)\sqrt p$. Indeed compact cohomology in degrees zero and two vanishes, the tame Euler characteristic yields middle dimension $s-1$, and [Deligne's weight theorem, 3.3.1](https://www.numdam.org/item/PMIHES_1980__52__137_0/) bounds the trace. See also [Michel, §4](https://swc-math.github.io/aws/2016/2016MichelNotes.pdf#page=10). This handles characters trivial at some coordinates, because we still delete all the shifts.
 
 Consequently the proposed scale holds in root mean square with factor $s-1$, and individually with factor at most $(s-1)\sqrt{mp/(p-s)}$. It follows in full strength for $s,m=p^{o(1)}$. More generally the fraction of cells with discrepancy above $p^\epsilon\sqrt{1+\mu}$ is at most $(s-1)^2p^{1-2\epsilon}/(m+N)$. This allows a small fraction of catastrophic cells precisely when the question is interesting.
 
@@ -32,19 +32,19 @@ Consequently the proposed scale holds in root mean square with factor $s-1$, and
 Use the coordinates $(x,1-x)$. For $H\le(\mathbb F_p^\times)^2$ put $h=\vert H\vert$, and let $r_1,r_2,r_3$ be its intersection sizes with the horizontal axis $v=1$, the vertical axis $u=1$ and the diagonal $u=v$. Then
 
 $$
-\boxed{\displaystyle\sum_{c}N_c^2=p+h-r_1-r_2-r_3.}
+\boxed{\displaystyle\sum _ {c}N_c^2=p+h-r_1-r_2-r_3.}
 $$
 
 The left side counts ordered pairs $x,y$ with $(x/y,(1-x)/(1-y))=(u,v)\in H$. The identity contributes $p-2$. Away from the three exceptional lines there is exactly one solution, $y=(1-v)/(u-v)$ and $x=uy$. Both are different from zero and one. The three lines meet pairwise only at the identity, so their union in $H$ has size $r_1+r_2+r_3-2$. This proves the formula. Equivalently the log image has no repeated nonzero ordered difference.
 
-Two consequences are useful checks. Every single cell satisfies $N_c(N_c-1)\le h-r_1-r_2-r_3+2$. For the product of two index-$d$ subgroups, $m=d^2$ and each $r_i=n/d$. Hence
+Two consequences are useful checks. Every single cell satisfies $N_c(N_c-1)\le h-r_1-r_2-r_3+2$. For the product of two index $d$ subgroups, $m=d^2$ and each $r_i=n/d$. Hence
 
 $$
 \frac1m\sum_c(N_c-\mu)^2
 =\frac{p-3(p-1)/d+(2p-3)/d^2}{d^2}.
 $$
 
-Already $d=3$ for primes $p\equiv1\bmod3$ gives $(2p+6)/81$, forcing a cell with deviation of order at least $\sqrt\mu$. For $d$ growing with $d^2=o(p)$ the variance is asymptotic to $\mu$. A smaller fixed exponent on $1+\mu$ is untenable. At the sparse end $H=\{1\}$ gives cells of mass one and mean tending to zero. Dropping the additive one would also fail.
+Already $d=3$ for primes $p\equiv1\bmod3$ gives $(2p+6)/81$, forcing a cell with deviation of order at least $\sqrt\mu$. For $d$ growing with $d^2=o(p)$ the variance is asymptotic to $\mu$. A smaller fixed exponent on $1+\mu$ is untenable. At the sparse end $H=\lbrace 1\rbrace$ gives cells of mass one and mean tending to zero. Dropping the additive one would also fail.
 
 ## 4. Distinct consequences of the proposed bound
 
@@ -63,7 +63,7 @@ For multiplicative cosets $A,B$ of sizes $h,k$, the representations $a+b=t\ne0$ 
 For $d\mid n$, the nonzero affine solutions of $aX^d+bY^d=t$ with $abt\ne0$ therefore number
 
 $$
-p-2+O\!\left(p^{o(1)}(d\sqrt p+d^2)\right).
+p-2+O\left(p^{o(1)}(d\sqrt p+d^2)\right).
 $$
 
 Indeed each pair has $d^2$ preimages. Thus an asymptotic would persist for $d\le p^{1/2-\gamma}$, including growing-genus curves. Compare the degree dependence of the classical point counts reviewed by [Mattarei, pp. 1–2](https://arxiv.org/pdf/math/0511339#page=1). This is the geometric form of the additive deduction, counted here only once.
@@ -78,7 +78,7 @@ An additional test uses **large** rank. For $p\equiv1\bmod4$, a clique of more t
 
 ## 5. What fails, and what would actually refute 11?
 
-**Square fields.** Over $\mathbb F_{r^2}$ with $r$ an odd prime, let $H=(\mathbb F_r^\times)^2$ and use $(x,1-x)$. Then $m=(r+1)^2$, $\mu<1$, yet the identity coset contains $r-2$ points. The formal extension to prime powers fails even with two shifts.
+**Square fields.** Over $\mathbb F _ {r^2}$ with $r$ an odd prime, let $H=(\mathbb F_r^\times)^2$ and use $(x,1-x)$. Then $m=(r+1)^2$, $\mu<1$, yet the identity coset contains $r-2$ points. The formal extension to prime powers fails even with two shifts.
 
 **Repeated shifts.** If both shifts are zero, the diagonal subgroup contains all $p-1$ images with index $p-1$. Distinctness removes this deterministic relation. In fact for distinct shifts every nonconstant character product has nontrivial inertia somewhere as shown in §2.
 
@@ -102,7 +102,7 @@ $$
 
 This checks 104,072 subgroups. Their quotients contain 897,813,274 cells in total. Empty cells are counted implicitly from the index, never by storing hundreds of millions of zeros. Every histogram is checked against §3. For $p\le19$ the script also constructs the subgroups explicitly and recomputes occupied cell counts by membership.
 
-**Prespecified higher-dimensional tests.** For $p=67,257,1009,4093,65537$ take the first six nonnegative integers or the first six powers of the least positive primitive root. All 2,825 binary row spaces on six coordinates are tested for each set of shifts via reduced echelon forms. The program also tests 1,522 order-$n$ quotient maps in dimension four with weights $(1,t,t^2+1,t^3-1)$ and shifts $0,1,2,3$ at four primes. These do not exhaust general high-dimensional subgroups.
+**Prespecified higher-dimensional tests.** For $p=67,257,1009,4093,65537$ take the first six nonnegative integers or the first six powers of the least positive primitive root. All 2,825 binary row spaces on six coordinates are tested for each set of shifts via reduced echelon forms. The program also tests 1,522 order $n$ quotient maps in dimension four with weights $(1,t,t^2+1,t^3-1)$ and shifts $0,1,2,3$ at four primes. These do not exhaust general high-dimensional subgroups.
 
 **Post-selection and a separate range.** The largest plane value in the first scan was $1244748961/14091300$ at $p=2521$, with $a=90,b=60,d=30$. The identity cell has 14 points against mean $2519/2700$. This prompted a separate scan of identity cells given by
 

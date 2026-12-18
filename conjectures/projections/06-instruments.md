@@ -9,15 +9,17 @@
 Choose a fixed finite number $m\ge2$ of known centered isotropic log-concave laws on $\mathbb R^n$. They may change with $n$ and must be specified before any measurement directions are drawn. The observer knows the list. An unknown label $i$ selects one law, which produces **one** draw $X$. Take $1\le k\le n$, $r=k/n$.
 
 * **Instrument P.** Report $AX$ exactly, with $A$ a known independent Haar frame of $k$ orthonormal rows.
-* **Instrument N.** Report $\sqrt r\,X+\sqrt{1-r}\,G$ in all $n$ coordinates, with an unobserved independent standard Gaussian $G$.
+* **Instrument N.** Report $\sqrt r\thinspace X+\sqrt{1-r}\thinspace G$ in all $n$ coordinates, with an unobserved independent standard Gaussian $G$.
 
 For any prior $b$ on the labels and any loss matrix $\ell$ with $m$ rows, finitely many columns and entries in $[0,1]$, let $R_P(A;b,\ell)$ and $R_N(b,\ell)$ be the smallest possible expected losses. The observer may use any measurable rule. For P the risk is conditional on the known frame.
 
 > **Projection–noise conjecture.** For every such sequence with $k/n\to0$,
+>
 > $$
-> \boxed{\ \sup_{b,\ell}\left|R_P(A;b,\ell)-R_N(b,\ell)\right|
+> \boxed{\ \sup _ {b,\ell}\left|R_P(A;b,\ell)-R_N(b,\ell)\right|
 > \ \xrightarrow{\ \mathbb P_A\ }\ 0.\ }
 > $$
+>
 > Even the two-label, equal-prior, correct-or-incorrect prediction for all sublinear $k$ is open in this draft.
 
 Thus knowing a vanishing fraction of the coordinates in a random basis with infinite precision could be decision-theoretically equivalent to seeing every coordinate through calibrated Gaussian noise. The formula is about choosing between candidate **laws**. Estimating the whole hidden draw, letting the number of alternatives grow, choosing the measured subspace, or learning the laws from training data would change the question.
@@ -27,10 +29,12 @@ The calibration has an elementary reason. Under the standard Gaussian reference,
 ## Why this could fail
 
 * A random projection can retain exact angular data that adding noise destroys. Discrete independent signs against a Gaussian are perfectly separated by one known scalar projection. Under N at $r=1/n$ their likelihood is asymptotically indistinguishable from Gaussian. Indeed for a scalar sign the squared likelihood integral relative to the standard Gaussian is
+
 $$
 \frac{\exp(r/(1+r))+\exp(-r/(1-r))}{2\sqrt{1-r^2}}
 =1+O(r^4)
 $$
+
 by a Gaussian integral. The product integral tends to one. This violation drops log-concavity.
 * The sublinear restriction is essential even for a uniform ball against a Gaussian. [The radial calculation](scope.md) gives distinct limiting accuracies at every fixed $0<r<1$.
 * Equality for each fixed pair of labels at a single equally weighted decision does not imply equality for multiple hypotheses or asymmetric losses. Proving the supremum requires control of the full posterior vector.

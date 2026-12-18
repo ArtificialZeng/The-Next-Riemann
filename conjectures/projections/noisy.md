@@ -5,52 +5,68 @@
 ## 1. Statement
 
 Take the two laws in 05, or any pair with the same moment assumptions, all moments finite and a common dimension-independent Poincaré bound for smooth functions. Take $0<c<\infty$ and $k\sim c n^{1-1/d}$. For the same known Haar frame $A$ observe
+
 $$
 Y=aAX+\epsilon G,\qquad a\in[0,1],\quad \epsilon=\sqrt{1-a^2},\qquad G\sim N(0,I_k)
 $$
+
 with $G$ independent and unobserved. There exists $\eta_d>0$ such that uniformly over $\epsilon\ge n^{-\eta_d}$ the conditional optimal equal-prior success is
+
 $$
-\Phi\left(\frac12 a^d\sqrt{c^d\rho/d!}\right)+o_{\mathbb P}(1). \tag{A}
+\Phi\left(\frac12 a^d\sqrt{c^d\rho/d!}\right)+o _ {\mathbb P}(1). \tag{A}
 $$
+
 The error is in probability over the frame. The proof uses [the compression estimates](compression.md), denoted C1–C8. The Poincaré hypothesis for the log-concave application uses [Bizeul, Klartag and Lehec, Theorem 1.1](https://arxiv.org/pdf/2610.05474#page=2). A fixed positive Gaussian component already present in **both** input laws gives a noiseless corollary in [the scope note](scope.md).
 
 Let $f,g$ be the positive densities of $Y$ under the respective inputs. Write $K_f,K_g$ for their formal cumulant series and $W_p^f,W_p^g$ for the associated Appell tensors. Let
+
 $$
-B=a^d A^{\otimes d}T_n,\qquad v_n=\|B\|^2/d!,\qquad S=\langle B,W_d^f(Y)\rangle/d! .
+B=a^d A^{\otimes d}T_n,\qquad v_n=\Vert B\Vert ^2/d!,\qquad S=\langle B,W_d^f(Y)\rangle/d! .
 $$
-By C2, $v_n=a^{2d}c^d\rho/d!+o_{\mathbb P}(1)$. By C3 all higher fixed-order cumulant differences have norm $O_{\mathbb P}(n^{-1/(2d)})$. Lower differences vanish. Every split of a projected cumulant of order at least three has operator norm $O_{\mathbb P}(n^{-\lambda})$ by C4 with $\lambda=1/(3d)$. All these estimates hold uniformly in $a$ since the non-Gaussian cumulants simply acquire factors $a^j$.
+
+By C2, $v_n=a^{2d}c^d\rho/d!+o _ {\mathbb P}(1)$. By C3 all higher fixed-order cumulant differences have norm $O _ {\mathbb P}(n^{-1/(2d)})$. Lower differences vanish. Every split of a projected cumulant of order at least three has operator norm $O _ {\mathbb P}(n^{-\lambda})$ by C4 with $\lambda=1/(3d)$. All these estimates hold uniformly in $a$ since the non-Gaussian cumulants simply acquire factors $a^j$.
 
 ## 2. A polynomial representation of the density gradient
 
-Here are explicit though very conservative orders for the proof. Put $L=3d$, $P_0=1$, $P_{i+1}=16d(P_i+1)$ for $0\le i<L$. Let $R_*=P_L$, $\eta_d=1/(12d R_*)$. Then $\epsilon^{-j}\le n^{\lambda/4}$ for $j\le R_*$. Use C5–C8 in the form
+Here are explicit though very conservative orders for the proof. Put $L=3d$, $P_0=1$, $P _ {i+1}=16d(P_i+1)$ for $0\le i<L$. Let $R _ {\ast}=P_L$, $\eta_d=1/(12d R _ {\ast})$. Then $\epsilon^{-j}\le n^{\lambda/4}$ for $j\le R _ {\ast}$. Use C5–C8 in the form
+
 $$
-D_p^f=W_p^f-\sum_{j=1}^{P_{i+1}}N^f_{p,j}D_j^f-E_p^f,
+D_p^f=W_p^f-\sum _ {j=1}^{P _ {i+1}}N^f _ {p,j}D_j^f-E_p^f,
 \qquad D_j^f=(-1)^j\nabla^j f/f,\quad p\le P_i. \tag{B}
 $$
-The error depends on the cutoff and is $o_{\mathbb P}(1)$ in full tensor $L^2(f)$ by C6. In fact its power of $n$ is at most
+
+The error depends on the cutoff and is $o _ {\mathbb P}(1)$ in full tensor $L^2(f)$ by C6. In fact its power of $n$ is at most
+
 $$
-P_i/2-(P_{i+1}+1-P_i)/(4d)+(P_{i+1}+1)\eta_d< -1 .
+P_i/2-(P _ {i+1}+1-P_i)/(4d)+(P _ {i+1}+1)\eta_d< -1 .
 $$
-Start with $D_1^f$ and substitute (B) at successive depths $i=0,\dots,L-1$. The number of terms is fixed independently of $n$. At depth $L$ the coefficient $C$ of any remaining $D_j^f$ is a map into $\mathbb R^k$ with norm $O_{\mathbb P}(n^{-L\lambda})$. Its Hilbert–Schmidt norm is at most $\sqrt k$ times this bound. By C7 the resulting $L^2(f)$ error is $O_{\mathbb P}(n^{1/2-L\lambda+\lambda/4})=o_{\mathbb P}(1)$. Thus
+
+Start with $D_1^f$ and substitute (B) at successive depths $i=0,\dots,L-1$. The number of terms is fixed independently of $n$. At depth $L$ the coefficient $C$ of any remaining $D_j^f$ is a map into $\mathbb R^k$ with norm $O _ {\mathbb P}(n^{-L\lambda})$. Its Hilbert–Schmidt norm is at most $\sqrt k$ times this bound. By C7 the resulting $L^2(f)$ error is $O _ {\mathbb P}(n^{1/2-L\lambda+\lambda/4})=o _ {\mathbb P}(1)$. Thus
+
 $$
-D_1^f=H_f(Y)+o_{L^2(f)}(1),\qquad
-H_f=\sum_{i=0}^{L-1}(-1)^i\sum_{p_1,\dots,p_i}
- N^f_{1,p_1}N^f_{p_1,p_2}\cdots N^f_{p_{i-1},p_i}W^f_{p_i}. \tag{C}
+D_1^f=H_f(Y)+o _ {L^2(f)}(1),\qquad
+H_f=\sum _ {i=0}^{L-1}(-1)^i\sum _ {p_1,\dots,p_i}
+ N^f _ {1,p_1}N^f _ {p_1,p_2}\cdots N^f _ {p _ {i-1},p_i}W^f _ {p_i}. \tag{C}
 $$
+
 Here $p_j\le P_j$ and the zero-length chain is $W_1^f=Y$. This and subsequent norm errors are in probability over the frame. The identical formula holds with $g$ in place of $f$.
 
 ## 3. How the shared terms cancel
 
 We prove
+
 $$
-\|H_g-H_f+\nabla S\|_{L^2(f)}=o_{\mathbb P}(1). \tag{D}
+\Vert H_g-H_f+\nabla S\Vert _ {L^2(f)}=o _ {\mathbb P}(1). \tag{D}
 $$
+
 Use $W^f$ as the common basis. Write $\Delta_j=\nabla^j(K_g-K_f)(0)$. In particular $\Delta_d=B$. The change of basis is generated by
+
 $$
 e^{z\cdot y-K_g(z)}=e^{z\cdot y-K_f(z)}
- \exp\left(-\sum_{j\ge d}\frac{\langle\Delta_j,z^{\otimes j}\rangle}{j!}\right).
+ \exp\left(-\sum _ {j\ge d}\frac{\langle\Delta_j,z^{\otimes j}\rangle}{j!}\right).
 $$
-Each $N_{p,q}$ is a finite sum over partitions whose every block meets both sets of slots, excluding the pure covariance pairings. This follows by differentiating the mixed exponential in C8. Expand the difference in (C) termwise, replacing each $g$ cumulant by the $f$ cumulant plus $\Delta_j$, and using the displayed change of basis at the terminal slots. The unmarked terms agree. Every remaining summand contains at least one marked tensor $\Delta_j$, either in a mixed partition or on terminal slots. All marked tensors have bounded Hilbert–Schmidt norm in probability. Each unmarked cumulant of order three or more has small split operator norm. A large Hilbert–Schmidt norm of an unmarked tensor must **not** be used as a bound.
+
+Each $N _ {p,q}$ is a finite sum over partitions whose every block meets both sets of slots, excluding the pure covariance pairings. This follows by differentiating the mixed exponential in C8. Expand the difference in (C) termwise, replacing each $g$ cumulant by the $f$ cumulant plus $\Delta_j$, and using the displayed change of basis at the terminal slots. The unmarked terms agree. Every remaining summand contains at least one marked tensor $\Delta_j$, either in a mixed partition or on terminal slots. All marked tensors have bounded Hilbert–Schmidt norm in probability. Each unmarked cumulant of order three or more has small split operator norm. A large Hilbert–Schmidt norm of an unmarked tensor must **not** be used as a bound.
 
 Here is a contraction argument with the indices made explicit. Ignore constants and permutations, which are finite at these orders. Draw the contracted tensors in layers from the single free output slot to the terminal input slots. Every mixed vertex has at least one edge from the preceding layer and one edge to the next. A covariance just passes an index through. A terminal marked vertex takes some terminal slots and has no outgoing edge. The remaining terminal slots are free coefficients for a single $W_j^f$, possibly $j=0$. There is a directed path from the output to every vertex. We need the Hilbert–Schmidt norm of the coefficient with the output and these last slots free.
 
@@ -58,57 +74,69 @@ Here is a contraction argument with the indices made explicit. Ignore constants 
 * Adjoin all its ancestors in reverse topological order. Each new mixed vertex touches the accumulated tensor on at least one outgoing edge and still has a free incoming edge toward the root, possibly the output itself. Contract along **all** edges to the accumulated tensor. The new norm is at most the old Hilbert–Schmidt norm times the operator norm across this nonempty split. Indeed this is matrix multiplication after grouping the contracted slots. Edges left to other branches remain free.
 * This has reached the root. Adjoin all remaining vertices in forward topological order. Each has an incoming edge in the accumulated tensor. Each new mixed vertex retains an outgoing edge, possibly a free terminal slot. The same split estimate applies. A terminal marked vertex contracted on all its indices costs at most its Hilbert–Schmidt norm.
 
-In particular any unmarked higher cumulant forces a factor $O_{\mathbb P}(n^{-\lambda})$. A marked vertex of order greater than $d$ forces a vanishing factor by C3 even if chosen first. Multiple mixed marked vertices also give a small split unless all but the starting one are terminal. In the remaining case of exactly one mixed vertex of order $d$ and no other higher mixed vertex, it is at the root and has $d-1$ outgoing edges. It cannot accommodate a terminal marked tensor of order at least $d$. Also every nonidentity layer requires at least one higher mixed vertex. A chain of length zero has only one terminal slot and its difference vanishes. Therefore the unique leading contribution is the length-one term
+In particular any unmarked higher cumulant forces a factor $O _ {\mathbb P}(n^{-\lambda})$. A marked vertex of order greater than $d$ forces a vanishing factor by C3 even if chosen first. Multiple mixed marked vertices also give a small split unless all but the starting one are terminal. In the remaining case of exactly one mixed vertex of order $d$ and no other higher mixed vertex, it is at the root and has $d-1$ outgoing edges. It cannot accommodate a terminal marked tensor of order at least $d$. Also every nonidentity layer requires at least one higher mixed vertex. A chain of length zero has only one terminal slot and its difference vanishes. Therefore the unique leading contribution is the length-one term
+
 $$
--\frac{1}{(d-1)!} B\, W_{d-1}^f=-\nabla S .
+-\frac{1}{(d-1)!} B\thinspace W _ {d-1}^f=-\nabla S .
 $$
-One slot of $B$ is free. The factor follows from $M_{1,d-1}=\kappa_d/(d-1)!$ and the Appell derivative rule. To convert coefficient bounds into (D), apply [the iterated Poincaré bound (B)](achievability.md) to each output component and sum. The Poincaré constant for $Y$ is bounded by the larger of the input constant and one by independence and $a^2+\epsilon^2=1$. Alternatively the same second-moment bound follows directly from C8. This proves (D).
+
+One slot of $B$ is free. The factor follows from $M _ {1,d-1}=\kappa_d/(d-1)!$ and the Appell derivative rule. To convert coefficient bounds into (D), apply [the iterated Poincaré bound (B)](achievability.md) to each output component and sum. The Poincaré constant for $Y$ is bounded by the larger of the input constant and one by independence and $a^2+\epsilon^2=1$. Alternatively the same second-moment bound follows directly from C8. This proves (D).
 
 Since $D_1^f=-\nabla\log f$, equations (C) and (D) give
+
 $$
-\int \min(f,g)\,\|\nabla L_n\|^2=o_{\mathbb P}(1),\qquad
+\int \min(f,g)\thinspace\Vert \nabla L_n\Vert ^2=o _ {\mathbb P}(1),\qquad
 L_n=\log(g/f)-S . \tag{E}
 $$
+
 Only the polynomial difference was evaluated in the other law. The approximation errors for each density remain in their own $L^2$ spaces. The overlap weight eliminates any need to divide by an unknown lower bound on either density.
 
 ## 4. The score limit
 
 We give details because a normal limit for the score alone would not prove optimality. Along any sequence of good frames and any $a$ with $v_n\to v$, the score laws under $f,g$ converge respectively to $N(0,v),N(v,v)$. Under $g$, replace $S$ by $S-v_n=\langle B,W_d^g\rangle/d!$. It suffices to treat $f$.
 
-The score has bounded second moment by C8. Its derivative tensors through order $d$ have bounded moments of each fixed order. For order $j$ the tensor is the contraction of $B$ with $W_{d-j}^f/(d-j)!$, giving the second moment bound. For higher moments apply Poincaré to the $m$th power of the norm of this tensor $U$. For dyadic integer $m\ge2$ this gives
+The score has bounded second moment by C8. Its derivative tensors through order $d$ have bounded moments of each fixed order. For order $j$ the tensor is the contraction of $B$ with $W _ {d-j}^f/(d-j)!$, giving the second moment bound. For higher moments apply Poincaré to the $m$-th power of the norm of this tensor $U$. For dyadic integer $m\ge2$ this gives
+
 $$
-\mathbb E\|U\|^{2m}\le(\mathbb E\|U\|^m)^2+
- Cm^2(\mathbb E\|U\|^{2m})^{1-1/m}
-       (\mathbb E\|\nabla U\|^{2m})^{1/m}.
+\mathbb E\Vert U\Vert ^{2m}\le(\mathbb E\Vert U\Vert ^m)^2+
+ Cm^2(\mathbb E\Vert U\Vert ^{2m})^{1-1/m}
+       (\mathbb E\Vert \nabla U\Vert ^{2m})^{1/m}.
 $$
+
 Induct on the desired moment and down from the deterministic highest derivative. Smooth approximations at zero or polynomial cutoffs give the same estimate.
 
-Apply C5 with $p=d$, $R=P_2$, and $h=e^{ixS}$ for fixed real $x$. The C6 exponent is negative with these parameters. By C7 and C8 the nonidentity terms after contraction against $B/d!$ are $O_{\mathbb P}(n^{-\lambda+\lambda/4})$ in total, using $\|B\|=O_{\mathbb P}(1)$. Smooth cutoffs justify $h$ by finite moments. Hence
+Apply C5 with $p=d$, $R=P_2$, and $h=e^{ixS}$ for fixed real $x$. The C6 exponent is negative with these parameters. By C7 and C8 the nonidentity terms after contraction against $B/d!$ are $O _ {\mathbb P}(n^{-\lambda+\lambda/4})$ in total, using $\Vert B\Vert =O _ {\mathbb P}(1)$. Smooth cutoffs justify $h$ by finite moments. Hence
+
 $$
 \mathbb E_f S e^{ixS}=\frac{1}{d!}\langle B,\mathbb E_f\nabla^d e^{ixS}\rangle+o(1)
 =ixv_n\mathbb E_f e^{ixS}+o(1).
 $$
-Only the single $d$th derivative of $S$ contributes in the limit. All terms with two or more derivative factors contract across a nontrivial split of $B$ and vanish by C4 and the moment bounds just proved. Uniform integrability of the score permits passage along every weakly convergent subsequence. The limiting characteristic function solves $\phi'(x)=-vx\phi(x)$ and $\phi(0)=1$. This proves the two score limits. The same estimates give bounded $\mathbb E\|\nabla S\|^2$ under each law.
+
+Only the single $d$-th derivative of $S$ contributes in the limit. All terms with two or more derivative factors contract across a nontrivial split of $B$ and vanish by C4 and the moment bounds just proved. Uniform integrability of the score permits passage along every weakly convergent subsequence. The limiting characteristic function solves $\phi'(x)=-vx\phi(x)$ and $\phi(0)=1$. This proves the two score limits. The same estimates give bounded $\mathbb E\Vert \nabla S\Vert ^2$ under each law.
 
 ## 5. Preventing separation on hidden sets
 
 Pass to deterministic sequences of frames on which all finitely many required estimates hold with vanishing errors. Such further subsequences exist in the usual subsequence criterion for convergence in probability. For example absorb each tight random multiplier by $n^\xi$ for a sufficiently small fixed $\xi>0$ where a strict negative power is available. All statements below work for every choice of $a$ on those frames.
 
 Let $Z_n=\sigma(L_n)$ for the logistic function $\sigma$. Its derivative satisfies $|\sigma'(x)|^2\le\min(1,e^x,e^{-x})$. Multiply $Z_n$ by a smooth cutoff $\chi(S/K)$ equal to one on $[-K,K]$ in score space and zero outside $[-2K,2K]$, with bounded derivative before rescaling. On its support
+
 $$
 (f+g)|\sigma'(L_n)|^2\le 2 e^{2K}\min(f,g).
 $$
+
 By (E) and the score gradient bound, Poincaré under each density gives
+
 $$
-\limsup_n\big(\operatorname{Var}_f Z_n+\operatorname{Var}_g Z_n\big)\le C/K^2 .
+\limsup_n\big(\mathrm{Var} _ f Z_n+\mathrm{Var} _ g Z_n\big)\le C/K^2 .
 $$
+
 Indeed the squared cutoff gradient costs $C/K^2$, and the discarded tails cost the same by the score second moment. The functions are bounded with finite gradient energy on the cutoff, so ordinary spatial cutoffs justify the use of Poincaré. Let $K\to\infty$.
 
 Consider a subsequence with total variation distance converging to a number **below one**, and $v_n\to v$. Take further subsequences on which the two expectations of $Z_n$ converge. The two limiting constants coincide, since distinct constants would give disjoint typical sets and TV tending to one. The common constant lies strictly between zero and one. A value zero would force $g/f\to0$ in $f$ probability by tightness of $S$, and hence $\int\min(f,g)\to0$. A value one has the symmetric contradiction under $g$. Thus $L_n\to l$ in probability under each law for some finite $l$.
 
-Use the exact change of measure $g=e^{S+L_n}f$ with a continuous cutoff on $|L_n-l|\le1$ equal to one near $l$, and a compactly supported continuous test of $S$. On this set the exponential is bounded. Passing to the two normal score limits shows $N(v,v)(ds)=e^{s+l}N(0,v)(ds)$ as measures. Hence $l=-v/2$, including $v=0$. Consequently TV tends to $2\Phi(\sqrt v/2)-1$ by integrating $(1-e^{S+L_n})_+$ under $f$. This also gives posterior approximation by $\sigma(S-v_n/2)$ under the equal mixture.
+Use the exact change of measure $g=e^{S+L_n}f$ with a continuous cutoff on $|L_n-l|\le1$ equal to one near $l$, and a compactly supported continuous test of $S$. On this set the exponential is bounded. Passing to the two normal score limits shows $N(v,v)(ds)=e^{s+l}N(0,v)(ds)$ as measures. Hence $l=-v/2$, including $v=0$. Consequently TV tends to $2\Phi(\sqrt v/2)-1$ by integrating $(1-e^{S+L_n}) _ +$ under $f$. This also gives posterior approximation by $\sigma(S-v_n/2)$ under the equal mixture.
 
-Finally, on any fixed frame the TV distance depends continuously on $a$ for $0\le a\le\sqrt{1-n^{-2\eta_d}}$. Condition on the input and use continuity in $L^1$ of a translated, nonsingular Gaussian and dominated convergence. It starts at zero. The predicted TV is at most $q_*=2\Phi(\sqrt{c^d\rho/d!}/2)-1<1$. If any sequence reached $(1+q_*)/2$, choose by continuity parameters attaining this value and extract a convergent parameter subsequence. The preceding below-one analysis would imply a limit at most $q_*$, a contradiction. This excludes hidden complete separation and proves (A) uniformly, as well as the posterior assertion.
+Finally, on any fixed frame the TV distance depends continuously on $a$ for $0\le a\le\sqrt{1-n^{-2\eta_d}}$. Condition on the input and use continuity in $L^1$ of a translated, nonsingular Gaussian and dominated convergence. It starts at zero. The predicted TV is at most $q _ {\ast}=2\Phi(\sqrt{c^d\rho/d!}/2)-1<1$. If any sequence reached $(1+q _ {\ast})/2$, choose by continuity parameters attaining this value and extract a convergent parameter subsequence. The preceding below-one analysis would imply a limit at most $q _ {\ast}$, a contradiction. This excludes hidden complete separation and proves (A) uniformly, as well as the posterior assertion.
 
 ## 6. Boundary of the result
 

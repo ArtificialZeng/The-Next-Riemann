@@ -21,19 +21,19 @@ The same expansion extends to $v=e^{-\beta H}A\Omega$ for any local contraction 
 Purify the finite register by adjoining an idle finite reference. The final joint pure vector has a finite Schmidt decomposition $\sum_j\sqrt{p_j}\psi_j\otimes e_j$ over positive weights. In a register basis extending these $e_j$, the corresponding column of the joint unitary has entries $A_j$ in $\mathcal A(O_r)$, with
 
 $$
-A_j\Omega=\sqrt{p_j}\psi_j,\qquad \sum_j A_j^*A_j\le I.
+A_j\Omega=\sqrt{p_j}\psi_j,\qquad \sum_j A_j^{\ast}A_j\le I.
 $$
 
 The inequality allows zero Schmidt terms to be dropped. The map $a\mapsto\sum_j a_j A_j$ from Euclidean coefficient space to the algebra is a contraction, by Cauchy–Schwarz applied to each input vector.
 
-Define $T a=e^{-\beta H}\sum_j a_j A_j\Omega$. Composing with the expansion above gives a sum of rank-one maps whose trace norms total at most $2(\nu+\epsilon)$. Let $\epsilon$ decrease to zero. Then $\|T\|_1\le 2\nu$, uniformly over register dimension and number of control steps. Bounding the columns one at a time would lose this uniformity.
+Define $T a=e^{-\beta H}\sum_j a_j A_j\Omega$. Composing with the expansion above gives a sum of rank-one maps whose trace norms total at most $2(\nu+\epsilon)$. Let $\epsilon$ decrease to zero. Then $\Vert T\Vert _ 1\le 2\nu$, uniformly over register dimension and number of control steps. Bounding the columns one at a time would lose this uniformity.
 
 ### 3. Convert to entropy
 
-Pair $T$ with the isometry sending coordinate vectors to the $\psi_j$. Write $E_j=\langle H\rangle_{\psi_j}$ in the quadratic-form sense, so that $\sum_j p_jE_j\le E$. Jensen’s inequality, first for the spectral measure of $H$ and then for the weights $p_j$, gives
+Pair $T$ with the isometry sending coordinate vectors to the $\psi_j$. Write $E_j=\langle H\rangle _ {\psi_j}$ in the quadratic-form sense, so that $\sum_j p_jE_j\le E$. Jensen’s inequality, first for the spectral measure of $H$ and then for the weights $p_j$, gives
 
 $$
-2\nu\ge\|T\|_1\ge
+2\nu\ge\Vert T\Vert _ 1\ge
 \sum_j\sqrt{p_j}\langle\psi_j,e^{-\beta H}\psi_j\rangle
 \ge\sum_j p_j e^{-\frac12\log p_j-\beta E_j}
 \ge e^{S/2-\beta E}.
@@ -55,7 +55,7 @@ This estimate uses only the final energy constraint. It therefore still applies 
 
 ### 4. What this decides
 
-A fixed nonempty allowed history contains a ball for a positive time and fits inside a finite double cone. Both radii grow linearly under common dilation. The lower construction and upper argument together give $N(LW,E)=\Theta_{W,E}(L^{3/4})$ at fixed $E>0$, conditional on the stated field model and the cited result.
+A fixed nonempty allowed history contains a ball for a positive time and fits inside a finite double cone. Both radii grow linearly under common dilation. The lower construction and upper argument together give $N(LW,E)=\Theta _ {W,E}(L^{3/4})$ at fixed $E>0$, conditional on the stated field model and the cited result.
 
 A containing cone can cover a vast amount of space and time in which the controller never acts. For a long thin history of duration $T$, the cube of its enclosing radius can grow as $(cT)^3$ while the proposed ray volume grows as $R^2cT$. That is why the upper bound cannot identify the sharp entropy or the benefit of moving a machine or delaying a pulse.
 

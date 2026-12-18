@@ -10,17 +10,17 @@ The conjecture says no. It also predicts what happens when a far more complicate
 
 ## The conjecture
 
-Fix a first-order formula $\Phi(x,y,z;\mathbf c)$ in the language of rings. For each prime $p$ and each tuple of field parameters for which this formula defines a total function $z=f(x,y)$ on $\mathbb F_p^2$, form $K_{xy}=\chi(f(x,y))$. Allow every multiplicative character, including the principal character, setting $\chi(0)=0$ in all cases.
+Fix a first-order formula $\Phi(x,y,z;\mathbf c)$ in the language of rings. For each prime $p$ and each tuple of field parameters for which this formula defines a total function $z=f(x,y)$ on $\mathbb F_p^2$, form $K _ {xy}=\chi(f(x,y))$. Allow every multiplicative character, including the principal character, setting $\chi(0)=0$ in all cases.
 
 There is an integer $r$ depending only on $\Phi$ such that, uniformly in the parameters and characters,
 
 $$
-\inf_{\operatorname{rank}_{\mathbb C}D\le r}
-\max_{\varnothing\ne A,B\subseteq\mathbb F_p}
-\frac{\|(K-D)_{A,B}\|_{2\to2}}{\sqrt{\max(|A|,|B|)}}\le p^{o(1)}.
+\inf _ {\mathrm{rank} _ {\mathbb C}D\le r}
+\max _ {\varnothing\ne A,B\subseteq\mathbb F_p}
+\frac{\Vert (K-D) _ {A,B}\Vert _ {2\to2}}{\sqrt{\max(|A|,|B|)}}\le p^{o(1)}.
 $$
 
-The same $D$ must work for every pair of subsets. The exponent means a bound $C_{\Phi,\epsilon}p^\epsilon$ for every $\epsilon>0$, with **one rank budget independent of $\epsilon$**. A product rule $f=xy$ explains the need for a rank allowance. For a nonprincipal difference character, simultaneous translation averaging removes that allowance with only a constant loss.
+The same $D$ must work for every pair of subsets. The exponent means a bound $C _ {\Phi,\epsilon}p^\epsilon$ for every $\epsilon>0$, with **one rank budget independent of $\epsilon$**. A product rule $f=xy$ explains the need for a rank allowance. For a nonprincipal difference character, simultaneous translation averaging removes that allowance with only a constant loss.
 
 ## What would change
 
@@ -29,7 +29,7 @@ Already the difference case would give square-root cancellation up to $p^{o(1)}$
 One exact test for the difference case uses only integer counts. Choose nonempty $A,B$ and any $C$ containing exactly half the nonzero elements. Count the triples with $(x-y)z=w$ in $A\times B\times C$, calling the counts $r(w)$ and their mean over $w\ne0$ by $\bar r$. The difference case for all characters is equivalent to
 
 $$
-\sum_{w\ne0}(r(w)-\bar r)^2
+\sum _ {w\ne0}(r(w)-\bar r)^2
 \le p^{o(1)}|A||B||C|\max(|A|,|B|).
 $$
 

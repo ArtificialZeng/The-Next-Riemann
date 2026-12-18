@@ -7,42 +7,52 @@
 ## 声明
 
 设 $V,W\subseteq\mathbb F_p$ 非空且 $E\subseteq V\times W$，三者均由有界复杂度的环公式给定，可含域参数。取上述引理给出的任意合格分块。在任一对块 $V_i,W_j$，记相对边密度为 $d$，则
+
 $$
-\|1_{E\cap(V_i\times W_j)}-d\,1_{V_i\times W_j}\|_{\rm op}
+\Vert 1 _ {E\cap(V_i\times W_j)}-d\thinspace 1 _ {V_i\times W_j}\Vert _ {\rm op}
 \ll \sqrt p
 $$
+
 且对任意 $A\subset V_i,B\subset W_j$ 有
+
 $$
-\big|\#(E\cap(A\times B))-d|A||B|\big|
+\big|\mathrm{card}\thinspace (E\cap(A\times B))-d|A||B|\big|
 \ll p^{-1/2}|V_i||W_j|.
 $$
+
 常数仅依赖原复杂度与分块保证。这里仅处理素数域和两侧各一个变量。没有解决任意维数情形。
 
 ## 1　离散谱隙
 
 固定有限多个公式并取其示性矩阵的有理线性组合 $H$，允许系数在固定有限集合取值。对每个实例二者必居其一，
+
 $$
-\|H\|_{\rm op}\le C\sqrt p
+\Vert H\Vert _ {\rm op}\le C\sqrt p
 \quad\text{或}\quad
-\|H\|_{\rm op}\ge c p
+\Vert H\Vert _ {\rm op}\ge c p
 $$
+
 其中 $C,c>0$ 与参数及 $p$ 无关。
 
 对每个关系使用取 0 或 1 的函数与主特征，重复全局证明 §3。此时推下的是有界次数有限 étale 盖的置换表示，几何及算术单值群的**阶数**都一致有界。共同主开集 $U$ 的补集次数有界。其上的几何简单、算术有定义的可分离成分按几何同构类合并，每类保留一个代表 $F_j$。若两个几何同构，则其算术迹只差一个有界阶单位根倍数。确实，在一处有理基点比较 Frobenius 矩阵，Schur 引理使其相差标量，而这两矩阵的阶均有界。于是
+
 $$
-H=D+R,\quad\operatorname{rank}D=O(1),\quad
-\|R\|_{\rm op}\ll\sqrt p,\quad
-D|_{U(\mathbb F_p)}=\sum_j a_j t_{F_j}.
+H=D+R,\quad\mathrm{rank}D=O(1),\quad
+\Vert R\Vert _ {\rm op}\ll\sqrt p,\quad
+D| _ {U(\mathbb F_p)}=\sum_j a_j t _ {F_j}.
 $$
+
 $a_j$ 来自固定有限集合，且同类相消后可在整个平面上采用同一个秩一延拓。延拓的改动仅在 $O(p)$ 个例外元上，各项有界，统一计入 $R$。
 
 几何正交性给
+
 $$
-\sum_{u\in U(\mathbb F_p)}
- t_{F_j}(u)\overline{t_{F_k}(u)}
-=p^2\,1_{j=k}+O(p^{3/2}).
+\sum _ {u\in U(\mathbb F_p)}
+ t _ {F_j}(u)\overline{t _ {F_k}(u)}
+=p^2\thinspace 1 _ {j=k}+O(p^{3/2}).
 $$
-具体地，对 $F_j\otimes F_k^\vee$ 用迹公式。几何上 $H_c^4$ 由余不变量给出，非同构时零，同构时为恒等自同态给出的一条 Tate 线。其余次数至多 3，权重界来自 [Weil II](https://www.numdam.org/item/PMIHES_1980__52__137_0/)，Betti 数的统一界来自 [QST 定理 6.8](https://arxiv.org/pdf/2101.00635)。故有一项 $a_j\ne0$ 时 $\|D\|_F\gg p$，有界秩给 $\|D\|_{\rm op}\gg p$，三角不等式给第二种结论。否则选 $D=0$，即得第一种。有限个小素数并入常数。
+
+具体地，对 $F_j\otimes F_k^\vee$ 用迹公式。几何上 $H_c^4$ 由余不变量给出，非同构时零，同构时为恒等自同态给出的一条 Tate 线。其余次数至多 3，权重界来自 [Weil II](https://www.numdam.org/item/PMIHES_1980__52__137_0/)，Betti 数的统一界来自 [QST 定理 6.8](https://arxiv.org/pdf/2101.00635)。故有一项 $a_j\ne0$ 时 $\Vert D\Vert _ F\gg p$，有界秩给 $\Vert D\Vert _ {\rm op}\gg p$，三角不等式给第二种结论。否则选 $D=0$，即得第一种。有限个小素数并入常数。
 
 若特征阶数可以增长，以上离散性就不再成立。第五轮 §1.1 的 $\Theta(p^{3/4})$ 例子说明这里确需限制。
 
@@ -51,10 +61,12 @@ $$
 若一侧大小有界，按每个对面顶点到该侧的邻接模式分组，至多有常数种。**对原分块无需重新分组。** 下段单独说明为何粗正则性也足以在此情形得到更精确结论。
 
 两侧块大小均为 $\asymp p$ 时，按 [Chatzidakis–van den Dries–Macintyre 的计数结论，可参照 Kowalski 的有限域公式计数](https://arxiv.org/pdf/math/0504316)，$d=d_0+O(p^{-1/2})$，其中 $d_0$ 属固定有限有理数集（边集维数不足 2 时取零）。将真实密度换成 $d_0$，对整块的算子代价为 $O(\sqrt p)$。所得矩阵 $H$ 在块外置零。由原正则性引理，
+
 $$
-\sup_{A,B}\left|\sum_{A\times B}H\right|=O(p^{7/4}).
+\sup _ {A,B}\left|\sum _ {A\times B}H\right|=O(p^{7/4}).
 $$
-这足以排除第二种结论。事实上若某奇异值 $\sigma\ge cp$，对应单位左右向量的单个坐标均至多 $\sqrt p\max|H_{xy}|/\sigma=O(p^{-1/2})$。将两向量的实部、虚部和正负部分作水平集分解，内积便为 $O(p^{-1}p^{7/4})=o(p)$，与 $\sigma\ge cp$ 矛盾。故得第一种结论，换回密度再用 Cauchy–Schwarz 即得矩形误差。
+
+这足以排除第二种结论。事实上若某奇异值 $\sigma\ge cp$，对应单位左右向量的单个坐标均至多 $\sqrt p\max|H _ {xy}|/\sigma=O(p^{-1/2})$。将两向量的实部、虚部和正负部分作水平集分解，内积便为 $O(p^{-1}p^{7/4})=o(p)$，与 $\sigma\ge cp$ 矛盾。故得第一种结论，换回密度再用 Cauchy–Schwarz 即得矩形误差。
 
 据同一计数结论，每个一元块大小或有界，或 $\asymp p$。设左侧有界，右侧 $\asymp p$。固定任一左顶点，其邻居和非邻居在右块内均由有界复杂度公式给出，故各自或有界或 $\asymp p$。若均为正比例，分别取单点行与这两个列集，原粗误差迫使 $d$ 同时趋于 1 和 0，不可能。故每一行至多常数个位置偏离某常值。所有行的常值相同，仍由原粗误差可知。因此整块对真实密度的绝对误差和为 $O(1)$。右侧有界同理。若两侧都有界，原粗误差对每个单点位置为 $o(1)$，最终矩阵必为常值。由此所有情形得证。
 

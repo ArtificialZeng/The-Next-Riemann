@@ -11,12 +11,12 @@ The five-level structure (`D -> C -> B -> A -> S`) is directionally reasonable, 
 2. **Confusing narrative cross-disciplinarity with structural duality:**
    * Wrapping an inequality in a civilization/physics story (`02`–`04`: planetary entropy export; `08`: reversible gas memory) creates *expository* appeal, not S-tier mathematical reach.
    * Every genuine S-tier problem (**Riemann Hypothesis, P vs NP, Hodge, BSD, Langlands, Geometrization**) equates **two pre-existing, alien mathematical categories** with zero arbitrary scaffolding:
-     * *RH:* Discrete arithmetic (prime error $O(x^{1/2+\epsilon})$) $\Longleftrightarrow$ Complex-analytic/spectral geometry ($\operatorname{Re}(\rho)=1/2$).
+     * *RH:* Discrete arithmetic (prime error $O(x^{1/2+\epsilon})$) $\Longleftrightarrow$ Complex-analytic/spectral geometry ($\mathrm{Re}(\rho)=1/2$).
      * *Hodge:* Soft topological/analytic cohomology $(p,p)\cap H^{2p}(X,\mathbb Q)$ $\Longleftrightarrow$ Rigid algebraic cycles cut out by polynomials.
      * *P vs NP / UGC:* Existential verification $\Longleftrightarrow$ Constructive polynomial time, bound together by **universal completeness (reductions)** so thousands of problems share one fate.
 
 3. **The "Self-Proof Selection Bias" (fatal to S-tier generation):**
-   * Across `01`–`08`, the workflow demands that a candidate come with a 1–2 page derivation of a closed-form limit plus partial proof drafts (`03`, `05`, `07`, `08`) and small-$N$ simulations within a single research cycle.
+   * Across `01`–`08`, the workflow demands that a candidate come with a 1–2 page derivation of a closed-form limit plus partial proof drafts (`03`, `05`, `07`, `08`) and small $N$ simulations within a single research cycle.
    * **Any conjecture whose mechanism and partial cases can be drafted in one afternoon using off-the-shelf tools (branching martingales, Gaussian interpolation, Raychaudhuri, Poincaré) is by construction a B/C-tier paper-scale conjecture.** S-tier questions emerge precisely where standard toolkits hit a named **structural barrier**.
 
 ---
@@ -57,7 +57,7 @@ Stop running **Forward Toy-Modeling** (*pick a physical/statistical setup $\to$ 
    * *Zone IV (Upgrading `07` into a True Master Principle):* Can `07` + Eldan stochastic localization + KLS be unified into a single **Universal Information-Geometry Equivalence** predicting *when* linear/algebraic constraints on high-dimensional measures become indistinguishable from entropic/heat-flow tiltings — with KLS-type or slicing-type bounds emerging as 5-line corollaries?
 
 2. **Phase 2 — Prove the Reduction Network *Before* Naming the Conjecture:**
-   Just as Riemann proved the Explicit Formula *first* (cornering prime error onto $\operatorname{Re}(\rho)=1/2$) and Raghavendra proved *first* that UGC implies optimal SDP approximability for all CSPs: **spend 70% of the mathematical effort proving unconditional reductions `Conjecture X ==> Consequence A, Consequence B, Consequence C`** across separate problems, rather than trying to prove `Conjecture X` itself on toy cases!
+   Just as Riemann proved the Explicit Formula *first* (cornering prime error onto $\mathrm{Re}(\rho)=1/2$) and Raghavendra proved *first* that UGC implies optimal SDP approximability for all CSPs: **spend 70% of the mathematical effort proving unconditional reductions `Conjecture X ==> Consequence A, Consequence B, Consequence C`** across separate problems, rather than trying to prove `Conjecture X` itself on toy cases!
 
 3. **Phase 3 — Strip Scaffolding Until It Breaks (Minimal Counterexample Annealing):**
    Delete every technical hypothesis one by one until a sharp counterexample appears (as done well between `06` and `07`), leaving only canonical mathematical objects.

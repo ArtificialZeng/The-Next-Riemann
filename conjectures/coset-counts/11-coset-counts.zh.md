@@ -11,7 +11,7 @@
 在奇素数域里取互异的 $a_1,\ldots,a_s$。令 $H$ 为乘法群 $G=(\mathbb F_p^\times)^s$ 的任意子群，指数为 $m$。对每个陪集 $c$ 记
 
 $$
-N_c=\#\{x\notin\{a_1,\ldots,a_s\}:(x-a_1,\ldots,x-a_s)\in c\},
+N_c=\lvert\lbrace x\notin\lbrace a_1,\ldots,a_s\rbrace :(x-a_1,\ldots,x-a_s)\in c\rbrace\rvert ,
 \qquad \mu=(p-s)/m .
 $$
 

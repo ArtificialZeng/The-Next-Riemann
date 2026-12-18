@@ -4,17 +4,19 @@ All numbers in the first table are limits at $k/n^{1-1/d}\to c$. Equal priors, o
 
 | First law and second law | $d$ | $\rho$ | $c=1$ | $c=2$ | Status in this draft |
 |---|---:|---:|---:|---:|---|
-| Standard Gaussian and $\operatorname{Exp}(1)-1$ | 3 | $4$ | 65.85% | 87.59% | Both bounds in the [block argument](truncation.md) |
+| Standard Gaussian and $\mathrm{Exp}(1)-1$ | 3 | $4$ | 65.85% | 87.59% | Both bounds in the [block argument](truncation.md) |
 | Standard Gaussian and uniform $[-\sqrt3,\sqrt3]$ | 4 | $36/25$ | 54.87% | 68.79% | Both bounds by [two](optimality.md) [arguments](truncation.md) |
 | The common-skewness pair below | 4 | $(75/64)^2$ | 54.76% | 68.38% | [Matching bounds in the new block proof draft](interpolation.md) |
 
 ## Two worlds that are each easy to distinguish from Gaussian noise
 
 Let $U$ be a centered unit-rate exponential, $G$ standard Gaussian and $V$ a centered Laplace variable with variance one. Take independent variables and set
+
 $$
-X=\sqrt{3/8}\,U+\sqrt{5/8}\,G,\qquad
-Y=\sqrt{3/8}\,U+\sqrt{5/8}\,V.
+X=\sqrt{3/8}\thinspace U+\sqrt{5/8}\thinspace G,\qquad
+Y=\sqrt{3/8}\thinspace U+\sqrt{5/8}\thinspace V.
 $$
+
 Both marginal laws are log-concave by preservation under convolution. Their means and variances are zero and one. Their common third cumulant is $2(3/8)^{3/2}$. The fourth cumulants are $6(3/8)^2$ and $6(3/8)^2+3(5/8)^2$, respectively. The difference is $75/64$. Writing these sums does not give the observer $U$.
 
 At $k\asymp n^{3/4}$ the [achievability theorem](achievability.md) at order three already separates **either** world from a Gaussian with probability tending to one. The proposed exact accuracy for separating them from each other at $c=1$ is only $0.54760157\ldots$. An observer who learns the shared component of the individual sample using the large cubic signal might be able to do better. Demonstrating a strictly better limiting test in this example would refute 05. Detecting the common skewness alone cannot select a law.
@@ -41,7 +43,9 @@ Run `python3 verify.py` from this directory with Python 3, NumPy and SymPy. Exac
 The common-skewness rule includes its nonzero reference fourth cumulant. An initial implementation omitted that centering term. The recorded run is corrected and a direct enumeration of subsets now cross-checks the power-sum algorithm. For each instrument there are 512 draws per law. Four instruments and one dimension per pair are insufficient for estimating the convergence rate or a limiting accuracy.
 
 A separate rational test uses $n=8,k=4$ and density $(1+\varepsilon H_4(x_1))(1+\varepsilon H_4(x_2))$ relative to the Gaussian. The program computes the averaged squared projected likelihood both by contraction of real Hermite tensors and by the two-by-two integral. Both give
+
 $$
 1+\frac{1704}{245}\varepsilon^2+\frac{1498720}{77077}\varepsilon^4 .
 $$
+
 The two calculations share beta moments of a principal block of a random orthogonal projection. To obtain them, condition on the projection length of the first coordinate. The remaining direction is uniform in its orthogonal complement, and the residual plane is Haar in dimension $n-2$. This gives the three independent scalar beta variables in the code. Agreement tests the finite transform and its normalization, leaving the asymptotic tail proof for mathematical review.

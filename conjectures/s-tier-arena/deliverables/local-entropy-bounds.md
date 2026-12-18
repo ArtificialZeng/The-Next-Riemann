@@ -8,24 +8,25 @@
 
 $$
 A_0=1,\quad A_j\ge0,\quad A_j=0\ (0<j<d),\quad
-\sum_j K_\ell^{(q)}(j) A_j\ge0\quad(0\le\ell\le n).
+\sum_j K _ \ell^{(q)}(j) A_j\ge0\quad(0\le\ell\le n).
 $$
 
-这里 $K_\ell^{(q)}(j)$ 是 $(1+(q-1)z)^{n-j}(1-z)^j$ 中 $z^\ell$ 的系数。目标为极大化 $\sum_j A_j$。**不要求 $A_j$ 来自码。**
+这里 $K _ \ell^{(q)}(j)$ 是 $(1+(q-1)z)^{n-j}(1-z)^j$ 中 $z^\ell$ 的系数。目标为极大化 $\sum_j A_j$。**不要求 $A_j$ 来自码。**
 
 **有限界。** 若 $0\le p\le1-1/q$，则
 
 $$
-B_{n,d,p}\le\log_2\max_{A\ {\rm feasible}}\sum_{j=0}^n A_j\theta_p^{2j}
+B _ {n,d,p}\le\log_2\max _ {A\ {\rm feasible}}\sum _ {j=0}^n A_j\theta_p^{2j}
 \le \log_2[1+(\mathcal L_q(n,d)-1)\theta_p^{2d}]. \tag{1}
 $$
 
-**证明。** 在每一块上限制到对角块的支撑。令 $L=D^{-1/4}R D^{-1/4}$，$W_{xy}=\operatorname{Tr}L_{xy}L_{yx}=\|L_{xy}\|_2^2$。矩阵 $W$ 各项非负且半正定。事实上若 $L_{xy}=V_x^*V_y$，则 $W$ 是 $V_xV_x^*$ 的 Hilbert–Schmidt Gram 矩阵。故置 $A_j=\sum_{d_H(x,y)=j}W_{xy}$，得到 $A_0=\sum_x\operatorname{Tr}R_{xx}=1$ 和零带。$K_\ell^{(q)}(d_H(x,y))$ 是所有重量为 $\ell$ 的字符外积之和，与 $W$ 取迹内积非负。于是 $A$ 可行。
+**证明。** 在每一块上限制到对角块的支撑。令 $L=D^{-1/4}R D^{-1/4}$，$W _ {xy}=\mathrm{Tr}L _ {xy}L _ {yx}=\Vert L _ {xy}\Vert _ 2^2$。矩阵 $W$ 各项非负且半正定。事实上若 $L _ {xy}=V_x^{\ast}V_y$，则 $W$ 是 $V_xV_x^{\ast}$ 的 Hilbert–Schmidt Gram 矩阵。故置 $A_j=\sum _ {d_H(x,y)=j}W _ {xy}$，得到 $A_0=\sum_x\mathrm{Tr}R _ {xx}=1$ 和零带。$K _ \ell^{(q)}(d_H(x,y))$ 是所有重量为 $\ell$ 的字符外积之和，与 $W$ 取迹内积非负。于是 $A$ 可行。
 
 最后
+
 $$
-S(D)-S(R_p)=D_{\rm rel}(R_p\Vert D)
-\le \log_2\operatorname{Tr}[(D^{-1/4}R_pD^{-1/4})^2]
+S(D)-S(R_p)=D _ {\rm rel}(R_p\Vert D)
+\le \log_2\mathrm{Tr}[(D^{-1/4}R_pD^{-1/4})^2]
 =\log_2\sum_j A_j\theta_p^{2j}.
 $$
 
@@ -34,11 +35,11 @@ $$
 **进一步可调的界。** 令 $0<r<1-1/q$，在同一分块证明中改取 $A=R_r,\tau=R_p$，使用把随机相位串映成对 $R$ 的酉共轭的同一信道，有
 
 $$
-B_{n,d,p}\le 2nD_{\rm bin}(p\Vert r)
-+\log_2\max_{A\ {\rm feasible}}\sum_j A_j\theta_r^{2j}. \tag{2}
+B _ {n,d,p}\le 2nD _ {\rm bin}(p\Vert r)
++\log_2\max _ {A\ {\rm feasible}}\sum_j A_j\theta_r^{2j}. \tag{2}
 $$
 
-此处 $D_{\rm bin}$ 是二元相对熵，因为两种噪声在非零字母上的条件分布相同。式 (2) 中的 $A_j$ 仍指线性规划变量。两界没有任何关于最小先验或辅助系统的项。
+此处 $D _ {\rm bin}$ 是二元相对熵，因为两种噪声在非零字母上的条件分布相同。式 (2) 中的 $A_j$ 仍指线性规划变量。两界没有任何关于最小先验或辅助系统的项。
 
 **对原 09 的定量影响。** 取 $\delta=1/2-1/\pi$，由 [Salmon，第 2–3 页，定理 1.1](https://arxiv.org/pdf/2610.21263#page=3) 报告的线性规划渐近值 $\log_2\mathcal L_2/n\to1/2$，式 (1) 在 $p=0$ 得
 
@@ -52,6 +53,7 @@ $$
 ## 2　四元和二元的无条件指数平滑区
 
 令
+
 $$
 a_q(x)=\frac{(q-2)x+2\sqrt{(q-1)x(1-x)}}{q-1},\qquad
 r_q(\delta)=\frac{(\sqrt{(q-1)(1-\delta)}-\sqrt{\delta})^2}{q}.
@@ -59,23 +61,26 @@ $$
 
 在 $[0,1-1/q]$ 上 $a_q$ 单调递增，$a_q(r_q(\delta))=1-q\delta/(q-1)$。**若 $p>r_q(\delta)$，则对任意记忆维数，$R_p$ 与 $D$ 的迹范数差统一为 $e^{-\Omega(n)}$。** 因[有限对偶](local-entropy-duality.md)，(L) 的态和相应经典带记忆分布也成立。下面补足 [二元证明](spectral-smoothing.md) 所需的修改。
 
-完全随机端点直接成立。取 $r_q(\delta)<p_0<p$，$1-q\delta/(q-1)<\lambda<a_q(p_0)$，选 $0<u<v<p_0$ 使 $a_q(u)>\lambda$。原始噪声每个重量 $j$ 串的质量 $P_j=(1-p_0)^{n-j}(p_0/(q-1))^j$，比率 $t=p_0/((q-1)(1-p_0))$。让 $b_n=P_n$，自右向左设 $b_{j+1}/b_j=f(j/n)$，其中 $f=1$ 在 $[0,u]$，$f=t$ 在 $[v,1]$，中间线性。只有重量低于 $\lceil vn\rceil$ 的指数小尾部被下调，归一化为 $w$。以 $\mathcal A$ 表示除以 $n(q-1)$ 的 Hamming 邻接算子，写 $x=j/n$。则
+完全随机端点直接成立。取 $r_q(\delta)<p_0<p$，$1-q\delta/(q-1)<\lambda<a_q(p_0)$，选 $0<u<v<p_0$ 使 $a_q(u)>\lambda$。原始噪声每个重量 $j$ 串的质量 $P_j=(1-p_0)^{n-j}(p_0/(q-1))^j$，比率 $t=p_0/((q-1)(1-p_0))$。让 $b_n=P_n$，自右向左设 $b _ {j+1}/b_j=f(j/n)$，其中 $f=1$ 在 $[0,u]$，$f=t$ 在 $[v,1]$，中间线性。只有重量低于 $\lceil vn\rceil$ 的指数小尾部被下调，归一化为 $w$。以 $\mathcal A$ 表示除以 $n(q-1)$ 的 Hamming 邻接算子，写 $x=j/n$。则
 
 $$
 \frac{\mathcal A w}{w}=(1-x)f(x)+\frac{x}{(q-1)f(x)}+\frac{(q-2)x}{q-1}+O(1/n).
 $$
 
 误差一致，两端按缺失项为零处理。第一段主项为一，中间段由算术几何平均至少 $a_q(x)$，最后一段为递增仿射函数。因此 $\mathcal A w\ge\lambda w$。由 Fourier 变换，核
+
 $$
-K_{xy}=(1-q d_H(x,y)/((q-1)n)-\lambda)|\widehat w(x+y)|^2
+K _ {xy}=(1-q d_H(x,y)/((q-1)n)-\lambda)|\widehat w(x+y)|^2
 $$
-半正定，因为它来自非负卷积 $(\mathcal A w-\lambda w)*w$。与 §1 的 $W$ 取迹内积，得到 $\sum_{x\ne y}W_{xy}|\widehat w(x+y)|^2\le(1-\lambda)/(\lambda-1+q\delta/(q-1))$。追加乘子 $\theta_p/\theta_{p_0}<1$，所有非对角贡献至少有 $d$ 次衰减。用 $\|D^{1/4}\|_4=1$ 和 Schatten Hölder 得到迹范数指数小。改回真实噪声只付出两种相位分布的 $\ell^1$ 差。证毕。
+
+半正定，因为它来自非负卷积 $(\mathcal A w-\lambda w)\ast w$。与 §1 的 $W$ 取迹内积，得到 $\sum _ {x\ne y}W _ {xy}|\widehat w(x+y)|^2\le(1-\lambda)/(\lambda-1+q\delta/(q-1))$。追加乘子 $\theta_p/\theta _ {p_0}<1$，所有非对角贡献至少有 $d$ 次衰减。用 $\Vert D^{1/4}\Vert _ 4=1$ 和 Schatten Hölder 得到迹范数指数小。改回真实噪声只付出两种相位分布的 $\ell^1$ 差。证毕。
 
 ## 3　拒绝过度推广的一个严格反例
 
-**要检验的额外假说。** 在四元系统中对三个非零字符给不同代价 $1,1,w$。把 (L) 改为所有非零且总代价 $<n\delta$ 的 Fourier 系数为零。让单位置卷积核在这三个字符上的乘子为 $e^{-s},e^{-s},e^{-ws}$。把 (M) 右边机械替成 $[2-V(\delta)-H(\mu_s)]_+$，其中 $V$ 是平均代价不超过 $\delta$ 时四元分布的最大熵。这个额外假说为假。以下反例只用经典信息，排除了可疑的非对易误差。
+**要检验的额外假说。** 在四元系统中对三个非零字符给不同代价 $1,1,w$。把 (L) 改为所有非零且总代价 $<n\delta$ 的 Fourier 系数为零。让单位置卷积核在这三个字符上的乘子为 $e^{-s},e^{-s},e^{-ws}$。把 (M) 右边机械替成 $[2-V(\delta)-H(\mu_s)] _ +$，其中 $V$ 是平均代价不超过 $\delta$ 时四元分布的最大熵。这个额外假说为假。以下反例只用经典信息，排除了可疑的非对易误差。
 
 取 $w=1/100,\ z=1/500,\ s=6/5$。令
+
 $$
 P=\frac{(1,z,z,z^w)}{1+2z+z^w},\quad
 \delta=P_1+P_2+wP_3,\quad
@@ -84,6 +89,7 @@ c=e^{-s},\quad f=e^{-ws},\quad
 $$
 
 字符按 $00,10,01,11$ 排序。$\mu_s$ 是正概率，直接变换得所需乘子。由对 $P$ 的相对熵非负和 $\log z<0$，$V(\delta)=H(P)$。令 $e=(1-c)/2$。[192 位区间核验](local_entropy.txt)给出
+
 $$
 H(P)+H(\mu_s)-2>0.0064,\qquad 1-h(\delta)-h(e)>0.0070 .
 $$

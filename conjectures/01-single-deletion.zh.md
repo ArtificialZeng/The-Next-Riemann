@@ -8,26 +8,28 @@
 
 ## 一条不等式
 
-令 $X$ 为任意有限集，$\varnothing\ne\mathcal H\subseteq\{0,1\}^X$ 为一族完整的二值函数。将函数与它的图等同。令
+令 $X$ 为任意有限集，$\varnothing\ne\mathcal H\subseteq\lbrace 0,1\rbrace ^X$ 为一族完整的二值函数。将函数与它的图等同。令
 
 $$
-d=\operatorname{VC}(\mathcal H)=\max\{|Y|:Y\subseteq X,\ \{h|_Y:h\in\mathcal H\}=\{0,1\}^Y\}.
+d=\mathrm{VC}(\mathcal H)=\max\lbrace |Y|:Y\subseteq X,\ \lbrace h| _ Y:h\in\mathcal H\rbrace =\lbrace 0,1\rbrace ^Y\rbrace .
 $$
 
 也就是说，找出最多几个问题，使得无论怎样分别回答，都有一种可能的世界与这些回答相符。这里的独立指所有组合都可实现，无须概率分布。
 
-令 $\mathcal S$ 包含每个 $h\in\mathcal H$ 的图的所有子集，包括空集。对给定的 $\mathcal H$，一次性指定一个确定性映射 $A:\mathcal S\to\{0,1\}^X$，满足 $S\subseteq A(S)$。在未观察的位置允许自由预测，可以输出 $\mathcal H$ 以外的函数。算法可知道 $\mathcal H$，不接触产生 $S$ 的隐藏真值，也不保留上一次调用的状态。计算量不受限。
+令 $\mathcal S$ 包含每个 $h\in\mathcal H$ 的图的所有子集，包括空集。对给定的 $\mathcal H$，一次性指定一个确定性映射 $A:\mathcal S\to\lbrace 0,1\rbrace ^X$，满足 $S\subseteq A(S)$。在未观察的位置允许自由预测，可以输出 $\mathcal H$ 以外的函数。算法可知道 $\mathcal H$，不接触产生 $S$ 的隐藏真值，也不保留上一次调用的状态。计算量不受限。
 
 $$
-D(\mathcal H)=\min_A\ \max_{S\in\mathcal S}
-\left|\left\{z\in S:A(S\setminus\{z\})\ne A(S)\right\}\right|.
+D(\mathcal H)=\min_A\ \max _ {S\in\mathcal S}
+\left|\left\lbrace z\in S:A(S\setminus\lbrace z\rbrace )\ne A(S)\right\rbrace \right|.
 $$
 
 每次从同一个 $S$ 删除一条事实，用同一个方法重新补全。比较两次输出的整个函数。一次删点即使改变了一千处，也只计一次。
 
 > **猜想**　存在绝对常数 $C<\infty$，使每个有限 $X$ 和每个非空二值函数族 $\mathcal H$ 都满足
 >
-> $$D(\mathcal H)\le C\operatorname{VC}(\mathcal H).$$
+> $$
+> D(\mathcal H)\le C\mathrm{VC}(\mathcal H).
+> $$
 
 量词依次为存在 $C$，任取 $X,\mathcal H$，存在 $A$，对所有可实现样本 $S$ 成立。常数和方法都不能在看到具体样本之后再选。唯一的开放断言是这个上界。
 
@@ -39,7 +41,7 @@ $$
 
 $$
 D(\mathcal H)\ \ge\
-\frac{\sum_{j=1}^d j\binom nj}{\sum_{j=0}^d\binom nj}.
+\frac{\sum _ {j=1}^d j\binom nj}{\sum _ {j=0}^d\binom nj}.
 $$
 
 固定 $d$ 令 $n$ 增大，右侧趋于 $d$。由于 $D$ 是整数，这一族在充分大的 $n$ 上恰有 $D=d$。普适常数至少为 1。此处没有猜测 1 对所有类都足够。
@@ -48,7 +50,7 @@ $$
 
 ## 同一个问题的纯组合形式
 
-把 $\mathcal S$ 的每个元素画成一个顶点，把 $S$ 和 $S\setminus\{z\}$ 连一条边，费用记在较大的样本 $S$ 上。两份样本只要在同一个位置写了相反的值，就称它们冲突。
+把 $\mathcal S$ 的每个元素画成一个顶点，把 $S$ 和 $S\setminus\lbrace z\rbrace$ 连一条边，费用记在较大的样本 $S$ 上。两份样本只要在同一个位置写了相反的值，就称它们冲突。
 
 **等价刻画。** $D(\mathcal H)$ 是最小整数 $k$，使我们能切去一些边，每个顶点至多负担 $k$ 条切边，并使余下图的每个无向连通分量都不含冲突。
 
@@ -69,14 +71,14 @@ $$
 证明时把 $\tilde z$ 视为已知常量。从每对选择中拿掉第 $i$ 对，得两个相邻选择共享的样本。若 $F(U)\ne F(U^{(i)})$，至少有一个端点的输出不同于这个共同样本的输出。对每个 $U$，至多有 $k$ 个这样的删点，重复项不会增加计数。对两个端点求平均即得
 
 $$
-\sum_{i=1}^m \Pr[F(U)\ne F(U^{(i)})]\le 2k.
+\sum _ {i=1}^m \Pr[F(U)\ne F(U^{(i)})]\le 2k.
 $$
 
 再用互信息链式法则及选择位的独立性，以 2 为底，
 
 $$
-I(U;F)=\sum_i I(U_i;F\mid U_{<i})
-\le\sum_i I(U_i;F\mid U_{-i})
+I(U;F)=\sum_i I(U_i;F\mid U _ {<i})
+\le\sum_i I(U_i;F\mid U _ {-i})
 =\sum_i\Pr[F(U)\ne F(U^{(i)})]\le 2k.
 $$
 

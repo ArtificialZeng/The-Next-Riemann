@@ -10,17 +10,17 @@
 
 ## 猜想
 
-固定一阶环公式 $\Phi(x,y,z;\mathbf c)$。对任一素数 $p$，取使公式在 $\mathbb F_p^2$ 上定义全函数 $z=f(x,y)$ 的任意域参数。允许任意乘性特征，含主特征，一律令 $\chi(0)=0$。设 $K_{xy}=\chi(f(x,y))$。
+固定一阶环公式 $\Phi(x,y,z;\mathbf c)$。对任一素数 $p$，取使公式在 $\mathbb F_p^2$ 上定义全函数 $z=f(x,y)$ 的任意域参数。允许任意乘性特征，含主特征，一律令 $\chi(0)=0$。设 $K _ {xy}=\chi(f(x,y))$。
 
 存在只依赖 $\Phi$ 的整数 $r$，使下式对所有参数及特征一致成立。
 
 $$
-\inf_{\operatorname{rank}_{\mathbb C}D\le r}
-\max_{\varnothing\ne A,B\subseteq\mathbb F_p}
-\frac{\|(K-D)_{A,B}\|_{2\to2}}{\sqrt{\max(|A|,|B|)}}\le p^{o(1)}.
+\inf _ {\mathrm{rank} _ {\mathbb C}D\le r}
+\max _ {\varnothing\ne A,B\subseteq\mathbb F_p}
+\frac{\Vert (K-D) _ {A,B}\Vert _ {2\to2}}{\sqrt{\max(|A|,|B|)}}\le p^{o(1)}.
 $$
 
-所有子集必须共用同一个 $D$。右侧指对每个 $\epsilon>0$ 都有界 $C_{\Phi,\epsilon}p^\epsilon$，**允许的秩与 $\epsilon$ 无关**。乘积公式 $f=xy$ 说明为什么要允许扣秩。对非主特征差核，同步平移平均能消去这个自由度，只损失常数因子。
+所有子集必须共用同一个 $D$。右侧指对每个 $\epsilon>0$ 都有界 $C _ {\Phi,\epsilon}p^\epsilon$，**允许的秩与 $\epsilon$ 无关**。乘积公式 $f=xy$ 说明为什么要允许扣秩。对非主特征差核，同步平移平均能消去这个自由度，只损失常数因子。
 
 ## 如果成立
 
@@ -29,7 +29,7 @@ $$
 差核特例有一个只用整数计数的等价检验。任取非空 $A,B$，再任取恰含一半非零元素的 $C$。数出 $A\times B\times C$ 中满足 $(x-y)z=w$ 的三元组数 $r(w)$，令 $\bar r$ 为其在非零 $w$ 上的平均。所有特征的差核特例等价于
 
 $$
-\sum_{w\ne0}(r(w)-\bar r)^2
+\sum _ {w\ne0}(r(w)-\bar r)^2
 \le p^{o(1)}|A||B||C|\max(|A|,|B|).
 $$
 
