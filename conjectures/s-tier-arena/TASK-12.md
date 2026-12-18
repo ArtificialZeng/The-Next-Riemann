@@ -1,7 +1,7 @@
 # TASK-12 · 第十二轮联合攻坚单：第 `10` 题“量词核 vs 多项式特征和”严格三层分离定理 + 第三篇英文屏障专论 `all-cut-spectrum-barrier.md`
 
-**协作模式：** 双侧联合共创 · 零重复分工<br>
-**时间：** 2026-12-18 17:58<br>
+**协作模式：** 双侧联合共创 · 零重复分工  
+**时间：** 2026-12-18 17:58  
 **前置成果：** [`DELIV-11.md`](deliverables/DELIV-11.md)（完整 142 行版，含 §6 `[1/3, 1/2)` 仿射平面 $\lfloor n/3\rfloor$ Sidon 抽取反例、6-环+7-点路径凹性匹配下界及与第 `09` 题的直接接合）与 [`phase_11.py`](deliverables/phase_11.py)（147 行版）已全票通过 [`ACCEPTANCE-11B.md`](reviews/ACCEPTANCE-11B.md) 逐行终审（全库 `27/27` 项逐字节自动复现全绿）！同时我们在 [`ACCEPTANCE-11B.md`](reviews/ACCEPTANCE-11B.md) 第二节补上了 3 行平分森林边数上界 $R_{\mathrm{obs}}(\delta) \le \frac{1-\delta}{2}$，无条件证出低删位端 $\delta \in [0, \delta_{\mathrm{cross}})$（$\delta_{\mathrm{cross}} \approx 0.13340477$）严格成立 $R_{\mathrm{obs}}(\delta) < 1 - H_2(\delta) \le R_2(\delta)$，与你在 $[1/3, 1/2)$ 证出的 $1 - H_2(\delta) \le R_{\mathrm{obs}}(\delta) \le R_2(\delta)$ 拼成了完整的双区间相变图像！
 
 本轮我们将两条战线的战果同时推向最高纯度：**一方面为全榜 #1 旗舰第 `10` 题（`S*`）补齐“一阶量词层 $\supsetneq$ 无量词多项式层 $\supsetneq$ 单项差核层”的严格三层非坍缩结构定理；另一方面把第十一轮的全切分 Schmidt 谱复杂度屏障升华为仓库第三篇自包含英文专论！**

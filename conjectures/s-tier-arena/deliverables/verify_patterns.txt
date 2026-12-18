@@ -1,0 +1,12 @@
+p 5 edge decompositions 192
+p 7 edge decompositions 192
+p 11 edge decompositions 192
+p 13 edge decompositions 192
+star p 101 n 16 degree 8 last ratio > 1839 /1000
+star p 257 n 42 degree 12 last ratio > 1933 /1000
+star p 1009 n 168 degree 16 last ratio > 1986 /1000
+star p 4093 n 682 degree 20 last ratio > 1997 /1000
+p 5 k 2 subsets with 0 15 direct 15 max D/n^k 12
+p 7 k 2 subsets with 0 63 direct 63 max D/n^k 30
+p 11 k 3 subsets with 0 1023 direct 55 max D/n^k 6363/64
+p 13 k 3 subsets with 0 4095 direct 78 max D/n^k 74367/500
