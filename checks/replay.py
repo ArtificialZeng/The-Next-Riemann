@@ -10,8 +10,11 @@ PROJECTIONS = "conjectures/projections"
 SECTIONS = "conjectures/hidden-sections"
 SPHERES = "conjectures/hard-spheres"
 DECOHERENCE = "conjectures/distance-and-decoherence"
+LOCAL_LAW = "conjectures/local-square-root-law"
 ARENA_DELIV = "conjectures/s-tier-arena/deliverables"
 CASES = [
+    ("10", LOCAL_LAW, "certify_06.py", "certify_06.txt"),
+    ("10", LOCAL_LAW, "variance_05.py", "variance_05.txt"),
     ("09", DECOHERENCE, "verify_04.py", "replay_04.txt", "--replay"),
     ("09", DECOHERENCE, "check_obstruction.py", "check_obstruction.txt"),
     ("09", DECOHERENCE, "verify_local_entropy.py", "local_entropy.txt"),
@@ -37,7 +40,7 @@ CASES = [
 def main():
     selected = set(sys.argv[1:])
     if selected - {x for ids, *_ in CASES for x in ids.split("/")}:
-        raise SystemExit("Usage: python checks/replay.py [01 ... 09]")
+        raise SystemExit("Usage: python checks/replay.py [01 ... 10]")
     failures = 0
     total = 0
     for ids, folder, script, log, *args in CASES:

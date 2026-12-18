@@ -222,7 +222,7 @@ $$
 
 在本目录运行 `python3 -B verify_covering.py`。对 $1\le k\le n\le13$ 的全部 91 个参数，用所有 $k+1$ 点支撑候选解矩方程。较少点的顶点可用零权补齐。剔除负权并去重，在共 2,409 个顶点上用有理数检验覆盖界、共同极值与有限上界。对 $n\le120$ 的 6,216 组非平凡下界，另用整数顺序主子式检验 (1)。有限验证没有检验极限，也没有代替独立数学审查。
 
-**文献定位。** 覆盖问题参见 [Bazzi 第 10 节第 19 页](https://arxiv.org/pdf/1707.00552#page=19)。端点问题参见 [Peled、Yadin、Yehudayoff](https://arxiv.org/abs/0801.0059)。离散凸序极值已有一般理论，见 [离散随机变量矩界文献](https://arxiv.org/abs/1209.2074)。本文不将共同极值、正交多项式求积或 Ehrenfest 过程本身列作新发现。待检索和审读的重点是有限一层差、两种逐点阈值与窗口的组合。
+**文献定位。** 覆盖问题参见 [Bazzi 第 10 节第 19 页](https://arxiv.org/pdf/1707.00552#page=19)。端点问题参见 [Peled、Yadin、Yehudayoff](https://arxiv.org/abs/0801.0059)。离散凸序极值已有一般理论，见 [Courtois、Denuit、Van Bellegem](https://doi.org/10.1016/j.aml.2006.02.006) 及 [Sawaya、Klaere 的生成函数应用](https://arxiv.org/abs/1209.2074)。本文不将共同极值、正交多项式求积或 Ehrenfest 过程本身列作新发现。待检索和审读的重点是有限一层差、两种逐点阈值与窗口的组合。
 
 ## 4　最小点概率在临界窗口的极限
 

@@ -1,6 +1,6 @@
 # 局部完全均匀的二元分布能留下多大的空球？
 
-2026-12-18 · 供独立复核的证明稿 · [审读提要](review-request-covering.md) · [最大单点质量](endpoint-and-entropy.md) · [精确复检](verify_covering.py) · [运行记录](covering.txt)
+2026-12-18 · 供独立复核的证明稿 · [审读提要](../s-tier-arena/deliverables/review-request-covering.md) · [最大单点质量](endpoint-and-entropy.md) · [精确复检](verify_covering.py) · [运行记录](covering.txt)
 
 设 $\mathcal P_{n,k}$ 为立方体 $\{0,1\}^n$ 上任意不超过 $k$ 位均匀独立的概率分布，允许任意实权重，$1\le k\le n$。定义
 
@@ -315,7 +315,7 @@ $\sum_{i=s-l}^{s-1}v_i^2\le l^2\sum_{j=s-l+1}^s(v_j-v_{j-1})^2$，第一项至�
 
 ## 5　09 中可精确求解的信道比较问题
 
-取 [09 原文](DELIV-04.md) 的 $d=k+1$，$G\succeq0$ 对角线全一，且 $0<d_H(x,y)\le k$ 时 $G_{xy}=0$。记 $D$ 为完全去相干信道，$\Phi_{G,p}$ 的 Schur 乘子矩阵是 $G^{(p)}_{xy}=(1-2p)^{d_H(x,y)}G_{xy}$，距离零时取因子 1。用 $\preceq_{\rm CP}$ 表示右侧映射减左侧映射完全正。则在每个有限长度有
+取 [09 原文](../s-tier-arena/deliverables/DELIV-04.md) 的 $d=k+1$，$G\succeq0$ 对角线全一，且 $0<d_H(x,y)\le k$ 时 $G_{xy}=0$。记 $D$ 为完全去相干信道，$\Phi_{G,p}$ 的 Schur 乘子矩阵是 $G^{(p)}_{xy}=(1-2p)^{d_H(x,y)}G_{xy}$，距离零时取因子 1。用 $\preceq_{\rm CP}$ 表示右侧映射减左侧映射完全正。则在每个有限长度有
 $$
 \boxed{L_{n,k}(p)D\preceq_{\rm CP}\Phi_{G,p}\preceq_{\rm CP} U_{n,k}(p)D}
 $$
@@ -333,7 +333,7 @@ $$
 
 **可观测的区别。** $L$ 是每个信道都可以保证抽出的完全去相干成分的最大比例。若 $\Phi-LD$ 完全正且 $L<1$，则 $(\Phi-LD)/(1-L)$ 是一个信道。$U$ 是完全去相干信道支配所有允许信道所需的最小倍数。所以定理 3 也给出前一种比例的临界极限，定理 2 给出后一种倍数的临界极限。
 
-甚至在 $p\in(b,c)$，每个信道都含有权重 $1-e^{-\Omega(n)}$ 的完全去相干成分，支配倍数的最坏值仍指数大。反过来，对 $0<\delta<1/2$，令 $r=1/2-\sqrt{\delta(1-\delta)}<b$。取 $p\in(r,b)$，由[无条件谱界](spectral-smoothing.md)和[信道恒等式](DELIV-04.md)，所有这些信道到 $D$ 的钻石范数距离一致指数小，但最坏的可抽出比例 $L$ 已指数小。后一事实不能由距离趋零排除。
+甚至在 $p\in(b,c)$，每个信道都含有权重 $1-e^{-\Omega(n)}$ 的完全去相干成分，支配倍数的最坏值仍指数大。反过来，对 $0<\delta<1/2$，令 $r=1/2-\sqrt{\delta(1-\delta)}<b$。取 $p\in(r,b)$，由[无条件谱界](spectral-smoothing.md)和[信道恒等式](../s-tier-arena/deliverables/DELIV-04.md)，所有这些信道到 $D$ 的钻石范数距离一致指数小，但最坏的可抽出比例 $L$ 已指数小。后一事实不能由距离趋零排除。
 
 因此即便以上结果全部通过审查，也不能把 09 的熵阈值换成任一完全正序阈值。三个问题对稀有方向的敏感度不同。
 

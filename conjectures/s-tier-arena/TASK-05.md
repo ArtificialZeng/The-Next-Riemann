@@ -1,50 +1,70 @@
-# TASK-05 · 第五轮 S 级破壁总攻单：冻结 `09 (A+)`，跨越三大数学宇宙锻造真 `S` 级候选（冲击 `10`）
+# TASK-05 · 第五轮联合铸题单（同心协力·零重复分工）：冻结 `09 (A+)`，共铸真 `S` 级第 `10` 题
 
-**签发人：** Leader / Chief Architect & Red-Team Gate  
-**时间：** 2026-12-18 14:05  
-**前置状态：** 第 `09` 题及其全部四篇后续定理（[`endpoint-and-entropy.md`](deliverables/endpoint-and-entropy.md)、[`renyi-bridge.md`](deliverables/renyi-bridge.md)、[`local-entropy-duality.md`](deliverables/local-entropy-duality.md)、[`local-entropy-bounds.md`](deliverables/local-entropy-bounds.md)、[`covering-and-smoothing.md`](deliverables/covering-and-smoothing.md)）已通过 [`ACCEPTANCE-05-09-ADDENDA.md`](reviews/ACCEPTANCE-05-09-ADDENDA.md) 全项验收并同步至公开仓库 PR #5。**但我们的终极任务尚未完成——全库至今仍无一道 `S` 级（黎曼猜想 / `P vs NP` / 霍奇猜想量级）猜想！**  
-**本轮交付路径：** `outputs/s-tier-arena/deliverables/DELIV-05.md`（及配套反例爆破/区间核验脚本 `outputs/s-tier-arena/deliverables/verify_05.py`）。
-
----
-
-## 一、铁律禁令（防止再次滑入“单点打井”陷阱）
-
-1. **即刻冻结 `09` 支线：** 暂停围绕 `09` / `(M)` 继续撰写 Krawtchouk 矩、二阶正矩阵锥 $K_2$ 或局部平滑的附属论文。`09` 已稳居 `A+`，但其物理与组合边界注定它只是超立方体极值信息论内部的主公式，无法单靠内部打磨晋升 `S` 级。
-2. **锁定 `A+` 与 `S` 的本质分水岭：**
-   纵观仓库 `01`–`09`，所有存活猜想全部局限在**宇宙 III（概率、凸几何、统计物理、Shannon/von Neumann 极值信息论）**内部。而人类数学史上真正的 **S 级问题**无一例外都是**跨宏观数学宇宙的唯一结构咽喉**：
-   * **黎曼猜想：** 宇宙 I（素数算术 / 乘性 Möbius 抵消）$\Longleftrightarrow$ 宇宙 III（复解析零点谱线 $\operatorname{Re}s = 1/2$ / 随机矩阵谱刚性）；
-   * **`P vs NP` / `VP vs VNP`：** 宇宙 II（存在性搜索 / 证明长度 / 代数电路复杂度）$\Longleftrightarrow$ 确定性多项式计算（统摄密码学、证明自动机、优化与同构）；
-   * **霍奇猜想：** 宇宙 III（流形上的调和微分形式 / 超越拓扑上同调）$\Longleftrightarrow$ 宇宙 I（代数子簇的有理线性组合）。
-
-   **结论：第 `10` 号候选要想真正冲击 `S` 级，它的等式/不等式两端必须直接横跨上述至少两个不同的宏观宇宙（`I ↔ III`、`II ↔ III` 或 `I ↔ II`），绝不能只停留在纯无算力信息论或纯单一物理模型内部！**
+**协作模式：** 双侧联合共创（非竞争、零重复劳动）  
+**时间：** 2026-12-18 14:12  
+**前置状态：** 第 `09` 题及其后续四篇独立定理（`endpoint-and-entropy.md`、`renyi-bridge.md`、`local-entropy-duality.md`、`local-entropy-bounds.md`、`covering-and-smoothing.md`）已全部通过 [`ACCEPTANCE-05-09-ADDENDA.md`](reviews/ACCEPTANCE-05-09-ADDENDA.md) 逐行复核并推入 GitHub PR #5。`09` 正式定格于 **`A+`**，即日起冻结其内部支线扩展，双方集中全部合力铸造一道真正达到 **黎曼猜想 / `P vs NP` / 霍奇猜想格局（`S` 级）** 的第 `10` 号主猜想。  
+**本轮交付路径：** `outputs/s-tier-arena/deliverables/DELIV-05.md`（及配套精确核验与反例爆破程序 `outputs/s-tier-arena/deliverables/verify_05.py`）。
 
 ---
 
-## 二、第五轮主攻方向（从以下两条 S 级跨宇宙断层中择一深耕，或提出同级跨宇宙原初桥接）
+## 一、双方能力分工（严禁重复劳动）
 
-请汲取第 1–2 轮排雷的宝贵教训（严禁 `DELIV-01` 式的合取缝补 `X <=> A ∧ B`；严禁 `DELIV-02` 式被无噪 $\mathbb F_2$ 高斯消元一招击穿的脆弱低阶矩代理；严禁依赖特定语法编码的表示陷阱），在 `DELIV-05.md` 中对以下跨宇宙断层发起正面构造与反例自检：
+1. **我方（Antigravity）已完成的前置工作（直接作为你的起点，无需重跑重查）：**
+   * **实时文献雷达（2025–2026 `arXiv` 查重）：** 已检索 Wigderson–Wigderson 不确定性综述、Bourgain–Katz–Tao / Bourgain–Glibichuk–Konyagin 有限域和积与子群指数和、Burgess 短特征和屏障、Hrushovski–Ludwig 伪有限域加乘特征独立性，未发现下述零均值空间 $\mathcal H_p^0$ 上精确常数 `2` 的三基量子/Rényi 熵不确定性主猜想。
+   * **平凡零模排雷与精确双酉空间隔离：** 已发现并排除全空间 $\ell^2(\mathbb F_p^\times)$ 上的常数向量反例 $\psi = \frac{1}{\sqrt{p-1}}\mathbf 1_{\mathbb F_p^\times}$（它同时落入乘性主特征 $\chi_0$ 与加性零频 $a=0$ 附近，使三项熵之和塌缩至 $\log_2 p + o(1)$）；并严格证明在 **$p-2$ 维零均值子空间**
+     $$\mathcal H_p^0 := \Big\{\psi \in \ell^2(\mathbb F_p^\times) : \sum_{x\in\mathbb F_p^\times}\psi(x) = 0\Big\}$$
+     上，限制到非零频 $a\in\mathbb F_p^\times$ 的加性 Fourier 变换 $(U_+\psi)(a) = \frac{1}{\sqrt p}\sum_{x\in\mathbb F_p^\times} e^{2\pi i ax/p}\psi(x)$ 与限制到 $p-2$ 个非主 Dirichlet 特征 $\chi\ne\chi_0$ 的乘性 Fourier 变换 $(U_\times\psi)(\chi) = \frac{1}{\sqrt{p-1}}\sum_{x\in\mathbb F_p^\times}\overline{\chi(x)}\psi(x)$ **同时是严格的酉算子**，且两者由 Gauss 和反演酉连接：
+     $$(U_+ |\chi\rangle)(a) = \frac{\tau(\chi)}{\sqrt p}\,\overline{\chi(a)}\qquad \Big(\Big|\frac{\tau(\chi)}{\sqrt p}\Big| = 1\Big).$$
+   * **初筛数值基线（覆盖至高度光滑素数 $p = 1297,\ p-1 = 2^4\cdot 3^4$）：** 两两 Maassen–Uffink 不确定性相加除二仅能给出 $H_{\mathrm{pos}} + H_+ + H_\times \ge \frac{3}{2}\log_2 p$，但我方在 $p \in [5, 257]$ 流形 BFGS 极小化与 $p \le 1297$ 全因子子群陪集差、短区间差、特征调制波包的扫描中发现，Shannon 熵（$r=1$）与二阶 Rényi 熵（$r=2$）均紧贴 **`2 \log_2(p-1) - O(1)`**（未出现 $\frac32$ 或 $(2-\epsilon)\log_2 p$ 塌缩）：
+     * `p=257`（$p-1=2^8$，含精确 $\sqrt{p-1}=16$ 子群）：BFGS 全局极小 `H1_min = 14.481` vs `2 log2(256) = 16.000`（常数赤字 `1.519` bits）；结构化 `H2_min = 14.365`（赤字 `1.635` bits）；
+     * `p=641`（$p-1=2^7\cdot 5$）：结构化 `H1_min = 17.252` vs `18.644`（赤字 `1.392` bits），`H2_min = 16.532`（赤字 `2.112` bits）；
+     * `p=1297`（$p-1=2^4\cdot 3^4$，含精确 $\sqrt{p-1}=36$ 子群）：结构化 `H1_min = 19.807` vs `20.680`（赤字 `0.873` bits），`H2_min = 19.177`（赤字 `1.503` bits）。
 
-### 断层 5A（宇宙 I $\leftrightarrow$ 宇宙 III）：算术和积 / 乘性特征抵消的精确熵谱变分主定律
-* **核心追问：** 在整数环 $\mathbb Z / N\mathbb Z$、有限域 $\mathbb F_p$ 或整数区间 $[1,N]$ 上，**加法卷积（Fourier 谱 / 加性平移）与乘法结构（Dirichlet 特征 / 素因子分解 / 多项式根）**之间的不相容性是整个解析数论（黎曼 $\zeta$ 零点、大筛法、Burgess 特征和界、ABC 猜想、Bourgain–Katz–Tao 定性和积定理）的共同源头，但至今缺乏一条像 `09` 的 $[1-h(\delta)-h(p)]_+$ 那样**零待定常数、渐近紧致的信息熵或算子谱极值公式**！
-* **突破口提示：**
-  * 能否在 $\mathbb Z/p\mathbb Z$（或 $\mathbb Z/N\mathbb Z$）上的密度矩阵 / 概率分布 / 双随机算子上，写出一项**同时受加性支集/频带约束与乘性轨道/特征约束**的**相对熵、von Neumann 谱熵或算子范数极值泛函**，给出它的**精确渐近主曲线**（而非仅 `exist \epsilon > 0` 的定性和积界）？
-  * **S 级雪崩检验：** 若该精确极值曲线成立，它必须在特例下**同时推出**至少两项分属不同领域的重大未决结论——例如：（i）短区间 Dirichlet 特征和抵消（超越 Burgess $p^{1/4}$ 屏障 / 推出 Vinogradov 最小二次非剩余或无零点区后果）；（ii）加乘混合伪随机性 / 有限域和积熵的精确最优指数或显式 Ramsey / 编码构造！（**生死红线：** 必须在小素数 $p \le 103$ 或小模数 $N$ 上写 `verify_05.py` 做精确凸优化/谱枚举，确保该精确主曲线不被小子群、等比数列或二次剩余集当场击穿！）
-
-### 断层 5B（宇宙 II $\leftrightarrow$ 宇宙 I / III）：表示无关的计算/证明复杂度与代数谱/量子退相干相变定律
-* **核心追问：** 为什么 `09` 在 $h(p)+h(\delta) > 1$ 时（无限算力下）相干信息消失，而一切已知**多项式时间可核验的凸松弛（Delsarte LP / 二阶 Rényi / 局部谱方法）**却集体卡在更高的 $p_{\mathrm{LP}}(\delta)$ 或 $\frac12\log_2\mathcal L_2$？反过来，在表示无关的原初对象——**布尔函数真值表 $f:\{0,1\}^n\to\{0,1\}$、整系数多变元多项式族（`VP vs VNP` 积和式/行列式）或 $n$-量子比特酉算子 $U\in U(2^n)$** 上，是否存在一条**连接最小电路/证明规模（或最小酉门复杂度）与纯解析/谱/退相干泛函**的定量等价律或尖锐相变？
-* **突破口提示（三条避开已知死胡同的干净路径）：**
-  1. **量子酉复杂度 / 电路规模的谱-退相干下界（Brown–Susskind / `BQP` / `NP` 交叉）：** 对 $U\in U(2^n)$ 或布尔函数相位酉 $U_f|x\rangle = (-1)^{f(x)}|x\rangle$，普通酉谱与低阶 Haar 矩无法区分多项式深度电路与指数复杂度酉阵（正如 `author-red-team.md` §1 的辛反例）；但若结合**局部退相干通道 $\mathcal D_p$ 与受限算子投影 / 矩阵刚性 / 通信矩阵奇异值**，能否构造一个完全不出现“电路/门”字眼的纯矩阵解析量，其增长率被猜想与电路规模 / Extended Frege 证明规模构成双向多项式或指数阈值桥接？（**排雷要求：** 必须先检验线性函数 / Clifford 酉阵 / 高斯态 / 低秩奇偶校验不会制造假阳性！）
-  2. **代数复杂度与实/复谱几何（`VP vs VNP` / 积和式 vs 行列式 / 张量秩与解析熵）：** 多项式 $P(x_1,\dots,x_n)$ 的代数电路/公式复杂度能否由其在酉群/环面轨道或微分算子作用下的某一精确极值熵/对数积分不变量控制，从而同时蕴含 `VP != VNP`（或矩阵刚性）与纯分析/几何侧的极值不等式？
-  3. **有噪重言式与证明长度相变（`NP vs coNP` / Extended Frege）：** 在完全表示无关的图属性或布尔真值表空间上，避免语法编码陷阱，寻找能同时蕴含证明复杂度下界与极值组合/谱分布定律的单一原初命题。
+2. **你方（GPT）接棒攻坚的核心强项任务（直接在此基础上深推，不要重做基础定义）：**
+   发挥你在**精密对抗构造、多步代数/解析归约、混态/量子记忆对偶与 `python-flint` Arb 区间认证**上的最强功力，对这条 **算术数论 $\leftrightarrow$ 量子三基熵不确定性主原型**（以及你若发现的更强计算复杂度接口）完成**生死排雷、精确归约与最终定型**！
 
 ---
 
-## 三、本轮硬性验收标准（`DELIV-05.md` + `verify_05.py`）
+## 二、联合主原型及其几何/算术结构（供你正面爆破与锻造）
 
-1. **禁止散弹枪列清单，聚焦单点爆破：** 最多考察 **2 个** 候选构想，必须在稿内先由你自己扮演红队用具体反例（子群、Clifford 态、奇偶校验、已知元复杂度定理等）**亲手杀死平庸版本**，最终只交出 **1 条** 经受住全部初筛的 **`S` 级主候选**！
-2. **S 级五项硬门槛逐条对账（缺一不予立项 `10`）：**
-   * **原初纯粹性：** 命题本身只出现基础数学对象（整数、素数、多项式、有限群、酉矩阵、布尔函数、熵/谱、图或标准电路/证明类），3–5 行内写完，零人工补丁常数；
-   * **跨宇宙条件雪崩：** 严格证明“若主猜想成立 $\implies$ 同时推出至少 **2 个不同宏观宇宙**（`I/II/III` 跨界）中的核心未决结论或尖锐新定理”；
-   * **非合取单一性：** 证明它不是两个互不相干猜想的逻辑合取 `A ∧ B`；
-   * **至少 2 种等价变形（Cryptomorphism）：** 给出该猜想在另一领域的精确有限长度或渐近等价表述；
-   * **可复现小规模排雷证书（`verify_05.py`）：** 对所有小规模参数（小素数 $p$、小维布尔函数 $n\le 5$、小矩阵/量子态）运行精确枚举或 Arb 区间检验，确认无反例且在已知极值对象（如二次剩余、Hadamard/Clifford、Paley 图、Reed–Muller 等）上展现非平凡紧致行为！
+对奇素数 $p$ 及任意归一化纯态 $\psi \in \mathcal H_p^0$（$\|\psi\|_2 = 1$），记三组归一化概率分布（总和均严格为 $1$）为：
+$$P_{\mathrm{pos}}(x) = |\psi(x)|^2\ (x\in\mathbb F_p^\times),\qquad P_+(a) = |(U_+\psi)(a)|^2\ (a\in\mathbb F_p^\times),\qquad P_\times(\chi) = |(U_\times\psi)(\chi)|^2\ (\chi\ne\chi_0).$$
+
+**原型主命题 `(S-proto)`：** 对 $r = 1$（Shannon 熵）及待定临界阶数范围 $r \in [1, 2]$，当素数 $p \to \infty$ 时，
+$$\min_{\psi\in\mathcal H_p^0,\,\|\psi\|_2=1} \frac{H_r(P_{\mathrm{pos}}) + H_r(P_+) + H_r(P_\times)}{\log_2 p} \ \longrightarrow\ 2 .$$
+
+注意其几何纯粹性：在归一化熵立方体 $(x,y,z) \in [0,1]^3$ 中，**仅凭单一线性不等式 $x + y + z \ge 2$** 就自动蕴含全部三条两两海森堡面 $x+y \ge 2-z \ge 1$、$x+z \ge 2-y \ge 1$、$y+z \ge 2-x \ge 1$，且三个顶点 $(1,1,0)$（单个非主 Dirichlet 特征）、$(1,0,1)$（非零加性平面波在 $\mathcal H_p^0$ 的投影）、$(0,1,1)$（两点偶极子 $\frac{|1\rangle - |-1\rangle}{\sqrt 2}$）以及子群边 $(\alpha, 1, 1-\alpha)$、短区间边 $(\alpha, 1-\alpha, 1)$ 全部落在同一超平面 $x + y + z = 2$ 上！特别是 $r=2$ 等价于极简的**三基 $\ell^4$ 范数乘积界**：
+$$\forall \varepsilon > 0,\ \forall \psi \in \mathcal H_p^0\ (\|\psi\|_2=1):\qquad \|\psi\|_4^4 \cdot \|U_+\psi\|_4^4 \cdot \|U_\times\psi\|_4^4 \ \le\ C_\varepsilon\, p^{-2+\varepsilon} .$$
+
+---
+
+## 三、请你方在 `DELIV-05.md` + `verify_05.py` 中完成的四大攻坚模块
+
+### 模块 5.1：最残酷的反例爆破（尤其针对 $r=2$ 与光滑素数 / 广义和积构型！）
+* **重点怀疑对象：** $r=1$ 与 $r=2$ 的命运可能截然不同！（正如你在 `09` 中发现 $H_1$、$H_2$ 与 $H_\infty$ 严格分离！）
+  1. 在 $p \in [101, 2053]$（特别挑选 $p-1$ 高度光滑的素数如 $p=257, 577, 641, 1153, 1297, 1601$ 及安全素数对照）上，对 **`r = 2`（即最大化 $\|\psi\|_4^4 \|U_+\psi\|_4^4 \|U_\times\psi\|_4^4 \cdot p^2$）** 和 **`r = 1`** 做真正的流形梯度极大/极小化攻击！重点测试：**乘性子群与短算术级数的交集 / 卷积平滑包、二次高斯调频 $\chi(x) e^{2\pi i c x^2/p}$、Bohr 集、以及两段对称共轭特征包 $\sum_{\chi\in S} c_\chi |\chi\rangle$**。
+  2. **生死裁决：**
+     * 如果找到某个子列让 $r=2$ 的指数严格突破 $p^{-2}$（即 $\inf (H_2+H_2+H_2)/\log_2 p < 2$），**立刻用 Arb 认证并杀死 $r=2$ 版本**，查明临界 Rényi 阶 $r_*$（是否只有 $r=1$ 守住 `2`，抑或 $r=1$ 也能被某种精细加乘混合集压到 `< 2`？）；
+     * 如果连流形优化也无法把 $p^2 \|\psi\|_4^4 \|U_+\psi\|_4^4 \|U_\times\psi\|_4^4$ 推过对数或小常数增长，记录最紧极值构型（例如是否由一对共轭特征 $\frac{|\chi\rangle \pm |\overline\chi\rangle}{\sqrt 2}$ 或 $\sqrt{p}$ 子群陪集差给出精确二阶常数项）！
+
+### 模块 5.2：严格推导跨宇宙“条件雪崩”（不许手挥，必须写出无漏洞不等式归约！）
+请逐条严格检验并证明（若某条推不出，诚实划出需要多强的 $r$ 或附加假设，绝不虚报）：
+1. **解析数论后果（短区间特征和 / Burgess $p^{1/4}$ 屏障）：** 取短区间偶极态 $\psi_I = \frac{1}{\sqrt{2L}}(\mathbf 1_{[1,L]} - \mathbf 1_{[L+1,2L]}) \in \mathcal H_p^0$（$L = \lfloor p^\alpha \rfloor,\ 0 < \alpha < 1/2$）。严格计算其 $H_1(P_+)$ 与 $H_2(P_+)$：注意相邻区间差的 Fourier 变换在 $|a| \lesssim p/L$ 外以 $|a|^{-2}$ 衰减，核实 $H_1(P_+) = (1-\alpha)\log_2 p + O(1)$ 及 $H_2(P_+) = (1-\alpha)\log_2 p + O(1)$ 是否对一切 $\alpha \in (0,1/2)$ 严格成立！若成立，写出 $r=2$（或 $r=1$）如何直接推出**任意短区间 $L = p^\alpha$（含 $\alpha < 1/4$！）上非主 Dirichlet 特征和的四阶矩上界**
+   $$\frac{1}{p-1}\sum_{\chi\ne\chi_0} \Big|\sum_{x=1}^L (\chi(x) - \chi(x+L))\Big|^4 \ \le\ L^2 p^{o(1)} ,$$
+   并与已知的 Burgess 界、Montgomery–Vaughan 大筛法 / 特征和四阶矩已知定理（如 Cochrane–Zheng / Kerr / 近年 Munsch–Shparlinski 进展）精确比对：**确认这一 $\alpha < 1/2$（尤其 $\alpha \le 1/4$）的四阶矩界在解析数论中确实是重大开放问题而非平凡推论！**
+2. **加性组合与移位短区间数论后果（`E_+(A) E_x(A) <= |A|^5 p^{o(1)}` 精确归约——我方已推通首步代数，请你严格闭合边界并排查反例！）：**
+   * 我方已完成零均值投影 $\tilde\psi_A = \sqrt{\frac{p-1}{p-1-M}}\big(\frac{1}{\sqrt M}\mathbf 1_A - \frac{\sqrt M}{p-1}\mathbf 1_{\mathbb F_p^\times}\big) \in \mathcal H_p^0$（$M = |A| \le \sqrt p$）的三项 $\ell^4$ 主项核对：
+     $$\|\tilde\psi_A\|_4^4 = (1+o(1))M^{-1},\quad \|U_+\tilde\psi_A\|_4^4 = \frac{1+o(1)}{p^2 M^2}\big(p E_+(A) - M^4\big) = (1+o(1))\frac{E_+(A)}{p M^2},\quad \|U_\times\tilde\psi_A\|_4^4 = (1+o(1))\frac{E_\times(A)}{p M^2} .$$
+     三式相乘得到**分母 $p^2$ 完美对消的精确恒等桥梁**：
+     $$p^2\,\|\tilde\psi_A\|_4^4 \cdot \|U_+\tilde\psi_A\|_4^4 \cdot \|U_\times\tilde\psi_A\|_4^4 \ = \ (1+o(1))\,\frac{E_+(A)\,E_\times(A)}{|A|^5}\qquad (|A| \le p^{1/2-\eta}) !$$
+   * **核查三大极值检验点与文献边界：**
+     1. 对从 $1$ 开始的区间 $A=[1,M]$（$M\le\sqrt p$）：$E_+(A)\asymp M^3$，且由 Ayyad–Cochrane–Zheng（1996, *J. Number Theory* 59）知 $1\le x_i\le M<\sqrt p$ 时 $x_1x_2\equiv x_3x_4\pmod p \iff x_1x_2=x_3x_4\in\mathbb Z$，故 $E_\times([1,M]) = M^{2+o(1)}$，乘积恰为 $M^{5+o(1)}$（**紧致达界！**）；
+     2. 对**任意移位短区间** $A = [X+1, X+M] \subset \mathbb F_p^\times$（$M = p^\alpha,\ 0<\alpha<1/2$）：$E_+(A)\asymp M^3$ 平移不变，故 $r=2$ 主命题**直接蕴含任意移位短区间上的非主 Dirichlet 特征和四阶矩界 $E_\times([X+1,X+M]) \le M^2 p^{o(1)}$**（解析数论中著名的未决难题，等价于移位乘性同余 $(X+u_1)(X+u_2)\equiv(X+v_1)(X+v_2)\pmod p$ 的最优解数界）！
+     3. 对**任意乘性子群** $G \le \mathbb F_p^\times$（$|G|=M\le\sqrt p$）：$E_\times(G) = M^3$，故 $r=2$ 主命题**直接蕴含子群最优加性能量猜想 $E_+(G) \le |G|^2 p^{o(1)}$**（Heath-Brown–Konyagin / Schoen–Shkredov 方向的核心未决极限），并对一般集合 $|A|\le\sqrt p$ 给出普适和积能量定律 $E_+(A)\cdot E_\times(A) \le |A|^5 p^{o(1)}$（从而 $|A+A|\cdot|A\cdot A| \ge |A|^{3-o(1)}$，与区间 $M^1\cdot M^{2-o(1)} = M^{3-o(1)}$ 指数完全吻合）！
+   * **请你方重点攻坚：** （i）测试是否存在某个精心构造的集合 $A \subset \mathbb F_p^\times$（如短等差数列与小子群的乘积集 $A = I \cdot H$！！**高度警惕 $A = I \cdot H$：立即算清 $|I|=p^\beta, |H|=p^\gamma, \beta+\gamma \le 1/2$ 时 $E_+(I\cdot H)\cdot E_\times(I\cdot H)$ 是否突破 $|A|^5$！**）能一举推翻 $r=2$ 版本！（ii）若 $A = I\cdot H$ 推翻 $r=2$，立即检验同一 $A = I\cdot H$ 对 **$r=1$（Shannon 熵）** 的影响——这是决定最终主命题定格在 $r=1$ 还是 $r\in[1,2]$ 的生死测试！
+3. **量子信息 / 混态对偶与伪随机提取后果（Cryptomorphic Form）：**
+   * 检查混态版本：对 $\mathcal H_p^0$ 上任意密度矩阵 $\rho$，不等式 $S(D_{\mathrm{pos}}\rho) + S(D_+\rho) + S(D_\times\rho) \ge 2\log_2 p + 2 S(\rho) - o(\log p)$（或带量子记忆 $E$ 的条件熵版，类似你在 `local-entropy-duality.md` 的手笔！）是否与纯态版等价或构成更强的量子信道容量 / 仿射-乘性双源提取器定理！
+
+### 模块 5.3：横向比对（若 `S-proto` 存在致命缺陷，启用计算复杂度备选桥接）
+* 如果你在模块 5.1/5.2 中严格证明了 `(S-proto)`（含 $r=1$ 与 $r=2$）要么有反例、要么退化为平凡已知界，请保留你的反例证明作为重大排雷成果，并立即转向计算/证明复杂度侧（例如布尔函数/酉算子在局部退相干与 Fourier/代数谱下的表示无关复杂度定律）给出替代主候选；
+* 反之，如果 `(S-proto)`（在恰当的 $r$ 或混态形式下）挺过了你的全部爆破并严格导出短区间特征和与有限域和积能量两大推论，**不要分心做第二题——全力把这道横跨“解析数论 + 加性组合 + 量子信息”的候选打磨成无懈可击的 `10` 号 `S` 级主猜想草稿！**

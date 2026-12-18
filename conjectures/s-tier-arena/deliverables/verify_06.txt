@@ -1,0 +1,36 @@
+python 3.13.5 flint 0.9.0 arb_bits 160 numpy 2.4.2 sympy 1.13.3 seed 20261218
+d 2 norms [-1] log minor [-0.88137358701954302523260932497979230902816032826 +/- 7.06e-48]
+box sizes [((3, 3), 27), ((5, 5), 122), ((7, 7), 338), ((9, 9), 710)]
+d 3 norms [1, -1] log minor [-0.52545468212257238833882604544832450954105504601 +/- 6.70e-48]
+box sizes [((2, 2), 30), ((3, 3), 236), ((4, 3), 414), ((5, 3), 640)]
+d 4 norms [-1, -1, -1] log minor [2.441795006619915765722142114284313009926824619 +/- 1.15e-46]
+box sizes [((2, 2), 128), ((3, 2), 432), ((4, 2), 1024), ((2, 3), 648)]
+d 2 valid 25 of 32 brute 8 peak {'d': 2, 'p': 100049, 'w': 5, 'b': 5, 'G': 5, 'P': 25, 'ring_M': 122, 'roots': '10948 89101', 'valid': 2, 'root': 10948, 'M': 122, 'add': 1951, 'mul': 2524, 'nonzero_image': 89532, 'sum_r': 1800964, 'sum_r2': 180028448, 'Upsilon': '923000927263/1385248700368', 'approx': 0.6663070154967834, 'brute': 0}
+d 3 valid 29 of 32 brute 8 peak {'d': 3, 'p': 100003, 'w': 2, 'b': 2, 'G': 4, 'P': 8, 'ring_M': 30, 'roots': '11093 37952 50957', 'valid': 3, 'root': 11093, 'M': 30, 'add': 243, 'mul': 259, 'nonzero_image': 3916, 'sum_r': 26100, 'sum_r2': 650908, 'Upsilon': '2683787159/3375067500', 'approx': 0.7951802916534262, 'brute': 1}
+d 4 valid 23 of 32 brute 7 peak {'d': 4, 'p': 100049, 'w': 2, 'b': 2, 'G': 8, 'P': 16, 'ring_M': 128, 'roots': '8308 19751 80298 91741', 'valid': 4, 'root': 8308, 'M': 128, 'add': 5636, 'mul': 3607, 'nonzero_image': 100024, 'sum_r': 2080768, 'sum_r2': 68098512, 'Upsilon': '9701267417/104907931648', 'approx': 0.09247410814990506, 'brute': 1}
+finished 43 instances 15
+finished 73 instances 30
+finished 101 instances 45
+finished 137 instances 60
+finished 193 instances 75
+finished 241 instances 90
+finished 337 instances 105
+finished 433 instances 120
+finished 577 instances 135
+finished 769 instances 150
+finished 1009 instances 165
+cubic principal global peak 1.2435177200219285 local lower peak/p/m (np.float64(2.6733781037441067), 1009, 64)
+cubic quadratic global peak 2.1853516841521103 local lower peak/p/m (np.float64(4.0971049368507915), 1009, 32)
+cubic primitive global peak 2.5370163852439855 local lower peak/p/m (np.float64(3.652686735462248), 1009, 31)
+quartic principal global peak 1.7048644598299647 local lower peak/p/m (np.float64(3.089336190909778), 1009, 31)
+quartic quadratic global peak 2.3828515646198873 local lower peak/p/m (np.float64(4.274672456125014), 1009, 32)
+quartic primitive global peak 2.404565696362685 local lower peak/p/m (np.float64(3.6718302141685655), 577, 16)
+biquad principal global peak 0.9246809212443591 local lower peak/p/m (np.float64(2.1656589607394414), 1009, 32)
+biquad quadratic global peak 0.9246809212443591 local lower peak/p/m (np.float64(2.1656589607394414), 1009, 32)
+biquad primitive global peak 1.38301199294649 local lower peak/p/m (np.float64(2.7391519495581322), 1009, 16)
+rational principal global peak 0.30420229426427703 local lower peak/p/m (np.float64(1.1414691424660774), 1009, 2)
+rational quadratic global peak 1.9924782614655308 local lower peak/p/m (np.float64(3.816670375595004), 1009, 31)
+rational primitive global peak 1.9883125351795357 local lower peak/p/m (np.float64(3.102621327211074), 1009, 31)
+elliptic principal global peak 0.37354368381881425 local lower peak/p/m (np.float64(1.4128119632032505), 1009, 2)
+elliptic quadratic global peak 2.3440528757225767 local lower peak/p/m (np.float64(5.180774977439204), 1009, 31)
+elliptic primitive global peak 2.3336012499348135 local lower peak/p/m (np.float64(4.432199061737802), 1009, 32)
