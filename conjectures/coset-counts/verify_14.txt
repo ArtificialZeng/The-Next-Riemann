@@ -1,0 +1,33 @@
+plane 5 g 2 groups 15 cells 75 maxQ a b d count 25/28 4 3 1 2
+plane 7 g 3 groups 30 cells 242 maxQ a b d count 361/204 6 4 2 2
+plane 11 g 2 groups 40 cells 616 maxQ a b d count 441/190 10 8 1 3
+plane 13 g 2 groups 90 cells 1650 maxQ a b d count 7225/2832 12 8 4 2
+plane 17 g 3 groups 83 cells 2219 maxQ a b d count 12769/5056 16 12 4 2
+plane 19 g 2 groups 115 cells 3509 maxQ a b d count 39601/13500 18 12 6 2
+plane 29 g 2 groups 150 cells 7950 maxQ a b d count 1445/308 28 25 1 4
+plane 31 g 3 groups 240 cells 13552 maxQ a b d count 8281/1770 30 27 1 4
+plane 41 g 6 groups 296 cells 23912 maxQ a b d count 6561/1180 20 17 1 6
+plane 61 g 2 groups 720 cells 92400 maxQ a b d count 231361/43020 60 54 3 3
+plane 97 g 5 groups 1062 cells 240306 maxQ a b d count 1117249/110304 96 54 3 4
+plane 101 g 2 groups 675 cells 163575 maxQ a b d count 811801/87250 50 45 5 4
+plane 193 g 5 groups 2202 cells 1141426 maxQ a b d count 4464769/220800 96 56 4 6
+plane 241 g 7 groups 3984 cells 2733808 maxQ a b d count 6974881/345120 240 178 2 6
+plane 421 g 2 groups 7200 cells 9794400 maxQ a b d count 8649481/352380 420 303 1 8
+plane 1009 g 11 groups 19090 cells 75033266 maxQ a b d count 22591009/911808 48 36 12 10
+plane 2521 g 17 groups 68080 cells 808560368 maxQ a b d count 1244748961/14091300 90 60 30 14
+parity 67 shifts 0 1 2 3 4 5 spaces 2825 maxQ rank masks count 867/184 3 41,26,12 14
+parity 67 shifts 1 2 4 8 16 32 spaces 2825 maxQ rank masks count 1875/184 3 41,34,60 17
+parity 257 shifts 0 1 2 3 4 5 spaces 2825 maxQ rank masks count 13225/2072 3 49,18,28 17
+parity 257 shifts 1 3 9 27 81 243 spaces 2825 maxQ rank masks count 32761/4272 4 49,50,20,24 27
+parity 1009 shifts 0 1 2 3 4 5 spaces 2825 maxQ rank masks count 182329/16304 4 49,2,36,24 36
+parity 1009 shifts 1 11 121 322 515 620 spaces 2825 maxQ rank masks count 85849/16304 4 17,20,8,32 81
+parity 4093 shifts 0 1 2 3 4 5 spaces 2825 maxQ rank masks count 286225/65648 4 41,34,12,48 222
+parity 4093 shifts 1 2 4 8 16 32 spaces 2825 maxQ rank masks count 165649/32760 3 57,10,20 460
+parity 65537 shifts 0 1 2 3 4 5 spaces 2825 maxQ rank masks count 6528025/1048752 4 33,2,44,16 3936
+parity 65537 shifts 1 3 9 27 81 243 spaces 2825 maxQ rank masks count 4084441/524312 3 37,54,8 8444
+mixed 67 g 2 maps 66 maxQ t count 7921/946 46 5
+mixed 193 g 5 maps 192 maxQ t count 148225/8128 92 7
+mixed 257 g 3 maps 256 maxQ t count 2368521/130304 194 7
+mixed 1009 g 11 maps 1008 maxQ t count 7230721/225456 489 9
+discovery cell 2521 30 26 27 97 98 605 676 747 1775 1846 1917 2424 2425 2495 2496
+holdout zero cells 1763 maxQ p d count 969580916929/8063514576 37441 156 14
