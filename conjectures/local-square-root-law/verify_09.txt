@@ -1,0 +1,14 @@
+7 3 all 1225 Fourier:1.391621 Paley:1.201010 cubic:1.000000 mixed:1.000000
+7 3 interval 1 Fourier:1.391621 Paley:2.000000 cubic:1.486428 mixed:2.250000
+7 4 all 1225 Fourier:2.285714 Paley:1.896674 cubic:1.317836 mixed:1.115224
+7 4 interval 1 Fourier:2.285714 Paley:2.058875 cubic:1.511715 mixed:2.333333
+11 4 all 108900 Fourier:1.539552 Paley:1.403230 cubic:1.000000 mixed:1.000000
+11 4 interval 1 Fourier:1.539552 Paley:2.058875 cubic:2.333333 mixed:1.661956
+13 3 all 81796 Fourier:1.107055 Paley:1.000000 cubic:1.000000 mixed:1.000000
+13 3 interval 1 Fourier:1.107055 Paley:1.500000 cubic:1.071797 mixed:2.250000
+101 10 sample 4096 Fourier:2.569642 Paley:2.253933 cubic:2.151915 mixed:2.134755
+101 10 interval 1 Fourier:1.266983 Paley:3.005583 cubic:3.373566 mixed:4.018243
+251 15 sample 4096 Fourier:3.814874 Paley:3.194438 cubic:3.213707 mixed:3.090380
+251 15 interval 1 Fourier:1.220671 Paley:4.892000 cubic:5.369021 mixed:5.421413
+1009 31 sample 4096 Fourier:7.489760 Paley:7.209003 cubic:6.413351 mixed:6.666664
+1009 31 interval 1 Fourier:1.250494 Paley:2.507252 cubic:9.026306 mixed:9.040638

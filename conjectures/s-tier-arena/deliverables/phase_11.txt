@@ -1,0 +1,12 @@
+n 1 supports 1 minimum deletions [(1, 1)] independent cycle checks 1
+n 2 supports 11 minimum deletions [(0, 1), (1, 8), (2, 2)] independent cycle checks 11
+n 3 supports 247 minimum deletions [(0, 97), (1, 126), (2, 20), (3, 4)] independent cycle checks 238
+n 4 supports 65519 minimum deletions [(0, 57631), (1, 7400), (2, 448), (3, 32), (4, 8)] independent cycle checks 14876
+6-cycle support (0, 1, 5, 6, 10, 8) trace moments (6, 18, 66) (6, 18, 54)
+simplex [7,3] minimum deletions 2, unordered cuts after 0/1 deletions 288
+all signs 256 times 63 nontrivial cuts 16128 exact dense spectra
+cycle length 4 blocked patterns 10 of 16
+cycle length 6 blocked patterns 50 of 64
+cycle length 8 blocked patterns 226 of 256
+cycle length 10 blocked patterns 962 of 1024
+union bound < 3/100 for m,r,t = 12 4096 1664

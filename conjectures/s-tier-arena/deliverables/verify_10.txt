@@ -1,0 +1,15 @@
+p 7 mixed: zeros,three,packing,first (9, 1, 1, [(0, 4, 3, 5)]) orbits,max_pair,max_six (1, 2, 0)
+p 13 mixed: zeros,three,packing,first (15, 1, 1, [(0, 9, 4, 10)]) orbits,max_pair,max_six (3, 5, 3)
+p 31 mixed: zeros,three,packing,first (35, 5, 4, [(0, 25, 6, 26)]) orbits,max_pair,max_six (9, 9, 17)
+p 61 mixed: zeros,three,packing,first (75, 13, 9, [(0, 47, 14, 48)]) orbits,max_pair,max_six (19, 15, 29)
+p 127 mixed: zeros,three,packing,first (121, 16, 15, [(0, 107, 20, 108)]) orbits,max_pair,max_six (41, 21, 41)
+p 251 mixed: zeros,three,packing,first (245, 40, 27, [(9, 186, 56, 203)]) orbits,max_pair,max_six (83, 29, 49)
+p 509 mixed: zeros,three,packing,first (473, 75, 60, [(14, 456, 39, 61)]) orbits,max_pair,max_six (169, 43, 85)
+p 1009 mixed: zeros,three,packing,first (994, 170, 120, [(0, 634, 375, 635)]) orbits,max_pair,max_six (335, 63, 125)
+all-scalars image 3 count per nonzero output 2
+all-scalars image 5 count per nonzero output 12
+all-scalars image 7 count per nonzero output 30
+all-scalars image 11 count per nonzero output 90
+all-scalars image 19 count per nonzero output 306
+all-scalars image 31 count per nonzero output 870
+all-scalars image 61 count per nonzero output 3540

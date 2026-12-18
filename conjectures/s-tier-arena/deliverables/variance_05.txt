@@ -1,0 +1,10 @@
+p 3 D_p 1/2 A B C ((0,), (1,), (2,)) counts including zero [0, 1, 0]
+  raw triples 98 affine A representatives 1 C correlations 1 scored pairs of correlation vectors 3
+p 5 D_p 1/2 A B C ((0,), (1,), (3, 4)) counts including zero [0, 1, 1, 0, 0]
+  raw triples 5766 affine A representatives 2 C correlations 2 scored pairs of correlation vectors 40
+p 7 D_p 9/16 A B C ((0, 1), (0, 6), (3, 5, 6)) counts including zero [3, 0, 0, 3, 0, 3, 3]
+  raw triples 322580 affine A representatives 4 C correlations 3 scored pairs of correlation vectors 483
+p 11 D_p 1 A B C ((0, 1), (4, 5), (2, 6, 7, 8, 10)) counts including zero [0, 4, 0, 4, 4, 4, 0, 0, 0, 4, 0]
+  raw triples 1055932668 affine A representatives 14 C correlations 13 scored pairs of correlation vectors 115973
+p 13 D_p 1 A B C ((0, 1), (4, 10), (2, 5, 6, 7, 8, 11)) counts including zero [0, 0, 4, 0, 0, 4, 4, 4, 4, 0, 0, 4, 0]
+  raw triples 61993452444 affine A representatives 36 C correlations 35 scored pairs of correlation vectors 3149965

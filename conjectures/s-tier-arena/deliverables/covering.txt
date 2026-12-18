@@ -1,0 +1,9 @@
+3.13.5 exact integer and rational arithmetic, deterministic
+All basic measures from all padded node sets for 1<=k<=n<=13
+parameter pairs 91 distinct vertices summed over pairs 2409
+common extremizers at 4 z, R and M, upper envelope: pass
+symmetric band check on basic measures: pass
+strict gaps (n,k,R,floor xi) [(9, 5, 1, 2), (10, 6, 1, 2)]
+nontrivial interpolation error identities at z=2/5 through n=11 2542
+nontrivial shifted PSD tests via integer leading minors through n=120 6216 pass
+nonvacuous symmetric band tests for nk>=73, k<n/4 through n=120 1630 pass

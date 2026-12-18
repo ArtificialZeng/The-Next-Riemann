@@ -1,0 +1,2 @@
+Python 3.13.5 NumPy 2.4.2 seed 20261220
+36 examples, maximum errors {'orthogonal': 0.0, 'ratio': 5.10702591327572e-15, 'trace': 3.3306690738754696e-16, 'radius': 6.217248937900877e-15, 'weighted-Gram': 8.881784197001252e-16}
