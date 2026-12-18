@@ -8,19 +8,17 @@
 
 ## 任务 10A（建立第 `10` 题内部的严格结构层级：哪些一阶环公式核绝不能化归为阿贝尔差核拉回？）
 
-在 `DELIV-09.md` §2 中，你揭示了 $\eta(x^3+xy+y) = \eta(-(x+1))\eta(-x^3/(x+1) - y)$ 其实是差核 Paley 阵的 3 对 1 行拉回；我方进一步注意到，连第六轮 §5 的非奇异椭圆曲线核 $\eta(y^2 - x^3 - ax - b) = \eta(\psi(y) - \phi(x))$（$\psi(y)=y^2,\ \phi(x)=x^3+ax+b$）也是差核的 $(2\text{ 对 }1)\times(3\text{ 对 }1)$ 行列双侧拉回（故同样满足 $\Lambda(K) \le \sqrt{6}\thinspace T_p$ 且 $R_K(r) \le 6 R_P(r)$，继承 Dvir–Liu 准多项式非刚性）！
+在 `DELIV-09.md` §2 中，你揭示了 $\eta(x^3+xy+y) = \eta(-(x+1))\eta(-x^3/(x+1) - y)$ 其实是差核 Paley 阵的 3 对 1 行拉回；我方进一步注意到，连第六轮 §5 的非奇异椭圆曲线核 $\eta(y^2 - x^3 - ax - b) = \eta(\psi(y) - \phi(x))$（ $\psi(y)=y^2,\ \phi(x)=x^3+ax+b$）也是差核的 $(2\text{ 对 }1)\times(3\text{ 对 }1)$ 行列双侧拉回（故同样满足 $\Lambda(K) \le \sqrt{6}\thinspace T_p$ 且 $R_K(r) \le 6 R_P(r)$，继承 Dvir–Liu 准多项式非刚性）！
 
 这就提出了一个对第 `10` 题至关重要的**架构非退化问题**：如果大部分常见代数核都暗中化归为差核 $\chi(u-v)$ 的有界重数拉回，外界可能会问“全量词环公式版 `(L)` 是否只是差核特例 $T_p\le p^{o(1)}$ 的简单包装？”
 
 **请你方在 `DELIV-10.md` 第一部分给出严格代数几何/单值群证明，彻底打消这一疑虑：**
 1. **定义差核拉回闭包（Abelian Difference-Pullback Closure）：** 考虑一切形如
 
-   ```math
-   M _ {xy} = \sum _ {j=1}^J \alpha_j(x)\beta_j(y)\thinspace\chi_j\big(\phi_j(x) - \psi_j(y)\big) + D _ {xy}
-   ```
+   $$M _ {xy} = \sum _ {j=1}^J \alpha_j(x)\beta_j(y)\thinspace\chi_j\big(\phi_j(x) - \psi_j(y)\big) + D _ {xy}$$
 
    的矩阵族（其中 $J, \mathrm{rank} _ {\mathbb C} D \le C$ 一致有界，或更一般地：单项 $\alpha(x)\beta(y)\chi(\phi(x)-\psi(y)) + D$，其中 $\phi,\psi:\mathbb F_p\to\mathbb F_p$ 为纤维大小 $\le C$ 的任意映射，甚至无需假设 $\phi,\psi$ 为有理函数！注意任意单项有界纤维拉回同样满足 $\Lambda \le C' T_p + O(1)$ 且继承 Dvir–Liu QNR！）。
-2. **严格不可能性定理：** 证明像 **`verify_09.py` 中的混合三次核 $K _ {xy} = \eta(x^2 + xy + y^3 + 1)$**（或第六轮 §4 的**隐式唯一三次根核** $K _ {xy}=\eta(w)$，$w^3+xw+y=0$，或更显式的双二次/高亏格不可分离核，任选最干净的一类或给出一般几何判据！）：
+2. **严格不可能性定理：** 证明像 **`verify_09.py` 中的混合三次核 $K _ {xy} = \eta(x^2 + xy + y^3 + 1)$**（或第六轮 §4 的**隐式唯一三次根核** $K _ {xy}=\eta(w)$， $w^3+xw+y=0$，或更显式的双二次/高亏格不可分离核，任选最干净的一类或给出一般几何判据！）：
    * **绝不可能**在大素数 $p$ 上表示为**单一项**有界纤维阿贝尔差核拉回 $\alpha(x)\beta(y)\chi(\phi(x)-\psi(y))$ 加有界秩矩阵 $D$（提示：若能仅靠代数函数层面排除有理函数拉回 $f(x,y) = u(x)v(y)(\phi(x)-\psi(y))H(x,y)^2$ 固然漂亮，但若能直接对**任意集合映射** $\phi,\psi:\mathbb F_p\to\mathbb F_p$ 排除——例如比较两者零轨迹 $\lbrace K _ {xy}=0\rbrace$！！**快看零轨迹 `{K_{xy} = 0}`！！**
      * 在 $\alpha(x)\beta(y)\chi(\phi(x)-\psi(y))$ 中（去除了 $\alpha=0$ 或 $\beta=0$ 的有界行/列后），零元位置 $\lbrace  (x,y) : \chi(\phi(x)-\psi(y)) = 0 \rbrace$ 恰为 **$\phi(x) = \psi(y)$——即由光纤对 $\phi^{-1}(z)\times\psi^{-1}(z)$ 组成的若干不交小矩形并，只有 $O(p)$ 个零元且其零元示性矩阵 $1 _ {\phi(x)=\psi(y)}$ 在每个纤维块上秩为 $1$（总支撑大小 $\le C^2 p$，且任意三条边 $(x_1,y_1),(x_1,y_2),(x_2,y_1)$ 在零集里必迫使第四角 $(x_2,y_2)$ 也在零集里——即零集是部分等价关系 / 矩形块并！）**！
      * 更犀利的是：即使允许加一个有界秩矩阵 $D$，在 $p\times p$ 全阵层面，单一项或**有界多项和** $\sum _ {j=1}^J \alpha_j(x)\beta_j(y)\chi_j(\phi_j(x)-\psi_j(y)) + D$ 的**非可分离几何单值 / 四点交叉相关 / 或有理函数层面的 Blaschke–Bol 三网曲率**能否直接证伪？！注意若 $\phi,\psi$ 为任意集合映射而非代数映射，单靠零集只能管单一项且 $D$ 在 $O(p)$ 位置可能被当作稀疏误差，而在**谱/四阶矩或代数拉回**层面哪个判据最彻底？请你严密裁决并证出最强版本！）。

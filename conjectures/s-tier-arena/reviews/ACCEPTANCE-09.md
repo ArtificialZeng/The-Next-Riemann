@@ -33,9 +33,7 @@
 3. **真正属于 `(L)` 的新推论——任意局部多项式子块的抗噪近似刚性与稳定秩尾（§3 式 `(4)`）：**
    * 我方用 **Eckart–Young–Mirsky 定理**逐行核验了式 `(4)`：在任意 $a\times b\ (a\le b)$ 子块上均匀抽 $l$ 行并删去坏列后，余块 $Q _ {I,J}$ 与秩 $\le r+k$ 矩阵之差的 Frobenius 平方范数直接满足 $\Vert Q _ {I,J}-M _ {I,J}\Vert _ F^2 \ge \sum _ {j>r+k}\sigma_j(Q _ {I,J})^2 \ge \Vert Q _ {I,J}\Vert _ F^2 - (r+k)T^2 b$（无交叉项系数损失！），取期望严格给出
 
-     ```math
-     s \ \ge \ \frac{ab}{B^2 l}\left(\delta - \epsilon - \frac{(r+k)T^2}{l}\right) .
-     ```
+     $$s \ \ge \ \frac{ab}{B^2 l}\left(\delta - \epsilon - \frac{(r+k)T^2}{l}\right) .$$
 
    * 当 $a,b\ge p^\gamma$ 且 $a b \ll r p$（例如 $a=b=p^{0.4},\ r=p^{0.3}$，此时 $ab=p^{0.8}\ll rp=p^{1.3}$）时，全局界 $\Vert P\Vert _ {\mathrm{op}}=\sqrt p$ 完全失效（给出负数下界），而 `(L)` 依然在**每一个**局部块上强制要求 $s \ge \frac{ab}{r}p^{-o(1)}$ 个坏点（即便其余位置允许 $\epsilon ab$ 平方误差）！本机隔离目录运行 `python3 -B verify_09.py` 与 `verify_09.txt` **逐字节完全吻合**（已纳入全库第 24 项自动重放检查）。
 

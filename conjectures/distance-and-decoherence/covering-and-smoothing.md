@@ -2,7 +2,7 @@
 
 2026-12-18 · 供独立复核的证明稿 · [审读提要](../s-tier-arena/deliverables/review-request-covering.md) · [最大单点质量](endpoint-and-entropy.md) · [精确复检](verify_covering.py) · [运行记录](covering.txt)
 
-设 $\mathcal P _ {n,k}$ 为立方体 $\lbrace 0,1\rbrace ^n$ 上任意不超过 $k$ 位均匀独立的概率分布，允许任意实权重，$1\le k\le n$。定义
+设 $\mathcal P _ {n,k}$ 为立方体 $\lbrace 0,1\rbrace ^n$ 上任意不超过 $k$ 位均匀独立的概率分布，允许任意实权重， $1\le k\le n$。定义
 
 $$
 R(n,k)=\max _ {\mu\in\mathcal P _ {n,k}}\max_y\min _ {x\in\mathrm{supp}\mu} d_H(x,y).
@@ -26,7 +26,7 @@ $$
 
 ## 1　覆盖界的证明
 
-把中心平移到零并对坐标置换平均。令 $X$ 为重量，$T_n\sim\mathrm{Bin}(n,1/2)$。通过匹配阶乘矩和容斥，所需条件等价于
+把中心平移到零并对坐标置换平均。令 $X$ 为重量， $T_n\sim\mathrm{Bin}(n,1/2)$。通过匹配阶乘矩和容斥，所需条件等价于
 
 $$
 \mathbb E q(X)=\mathbb E q(T_n)\qquad(\deg q\le k).
@@ -40,7 +40,7 @@ $$
 r\le\min _ {g\ne0}\frac{\mathbb E T g(T)^2}{\mathbb E g(T)^2}=\xi.
 $$
 
-确切地，用归一化的 Krawtchouk 多项式为基，压缩乘法矩阵 $J_s(N)$ 的对角元为 $N/2$，相邻 $(j-1,j)$ 项为 $-\sqrt{j(N+1-j)}/2$，$1\le j<s$。由生成函数求导得到递推 $(N-2x)K_i=(i+1)K _ {i+1}+(N+1-i)K _ {i-1}$，且 $\mathbb E K_i(T)^2=\binom Ni$。行列式递推说明最小特征值即 $\xi$。
+确切地，用归一化的 Krawtchouk 多项式为基，压缩乘法矩阵 $J_s(N)$ 的对角元为 $N/2$，相邻 $(j-1,j)$ 项为 $-\sqrt{j(N+1-j)}/2$， $1\le j<s$。由生成函数求导得到递推 $(N-2x)K_i=(i+1)K _ {i+1}+(N+1-i)K _ {i-1}$，且 $\mathbb E K_i(T)^2=\binom Ni$。行列式递推说明最小特征值即 $\xi$。
 
 **网格上的充分条件。** 先取 $0\le r\le n-k$。有限维凸分离说明，可实现性等价于每个次数至多 $k$、在 $\lbrace r,\ldots,n\rbrace$ 上非负的多项式在 $T_n$ 下期望非负。将所有网格值之和归一为 1，所得多面体紧，因为网格点至少 $k+1$ 个。每个顶点必须有至少 $k$ 个网格零点，否则有保持活跃约束的非零双向微扰。因此恰有 $k$ 个不同单根。
 
@@ -50,7 +50,7 @@ $$
 (x-r)g(x)g(x-1),\qquad (n-x)(x-r)g(x)g(x-1)
 $$
 
-分别对应奇、偶数阶，$\deg g=s-1$。这里 $g$ 取每对根中较小的那个作根。故若
+分别对应奇、偶数阶， $\deg g=s-1$。这里 $g$ 取每对根中较小的那个作根。故若
 
 $$
 \mathbb E[(T-r)g(T)g(T-1)]\ge0\qquad (\deg g\le s-1) \tag{1}
@@ -58,7 +58,7 @@ $$
 
 对所有实多项式成立，便足够。
 
-**移位内积。** 记 $D_i^N=\binom Ni-\binom N{i-1}$，$F_x(u)=(1+u)^{N-x}(1-u)^{x+1}$，$L_i(x)=[u^i]F_x(u)$。令 $\mathrm{Sym}$ 表示交换 $u,v$ 后与原式取平均。二项式求和给出
+**移位内积。** 记 $D_i^N=\binom Ni-\binom N{i-1}$， $F_x(u)=(1+u)^{N-x}(1-u)^{x+1}$， $L_i(x)=[u^i]F_x(u)$。令 $\mathrm{Sym}$ 表示交换 $u,v$ 后与原式取平均。二项式求和给出
 
 ```math
 \begin{aligned}
@@ -93,7 +93,7 @@ $$
 \xi_s(N)\le (N-2s+2)/2+\xi_s(2s-2)<(N-2s+2)/2+1 .
 $$
 
-最后一步因为在参数 $2s-2$ 下，$K_s(0)>0>K_s(1)$。而 $n-k=N-2s+1$，在本情形所需网格条件成立。若 $s=1$，直接用 $\xi=N/2$。若 $r\le0$ 无须检查。
+最后一步因为在参数 $2s-2$ 下， $K_s(0)>0>K_s(1)$。而 $n-k=N-2s+1$，在本情形所需网格条件成立。若 $s=1$，直接用 $\xi=N/2$。若 $r\le0$ 无须检查。
 
 剩余情形 $-1\le N-2s<\sqrt N$ 中，若 $N\ge2$，
 
@@ -101,15 +101,15 @@ $$
 K_s(2)/\binom Ns=\big((N-2s)^2-N\big)/(N(N-1))<0.
 $$
 
-故 $\xi<2$，下界由 $R\ge0$ 自动成立。$N=1$ 时 $s=1$ 也直接成立。至此全范围得证。
+故 $\xi<2$，下界由 $R\ge0$ 自动成立。 $N=1$ 时 $s=1$ 也直接成立。至此全范围得证。
 
-**首项常数。** 最大绝对行和给出 $\xi\ge N/2-\sqrt{(s-1)(N+2-s)}$。在末尾 $\lfloor\sqrt{s}\rfloor$ 个坐标上取常数、其余为零的试探向量给出相同首项。因此 $s\to\infty$ 时 $\xi=N/2-(1+o(1))\sqrt{s(N-s)}$，包括 $k\to\infty,\ k=o(n)$。另由行和界和取整，$R\ge n/2-\sqrt{kn}-O(1)$ 对全范围成立。
+**首项常数。** 最大绝对行和给出 $\xi\ge N/2-\sqrt{(s-1)(N+2-s)}$。在末尾 $\lfloor\sqrt{s}\rfloor$ 个坐标上取常数、其余为零的试探向量给出相同首项。因此 $s\to\infty$ 时 $\xi=N/2-(1+o(1))\sqrt{s(N-s)}$，包括 $k\to\infty,\ k=o(n)$。另由行和界和取整， $R\ge n/2-\sqrt{kn}-O(1)$ 对全范围成立。
 
-这也能把 [Bazzi 定理 1.5](https://arxiv.org/pdf/1707.00552#page=3) 的下界写成没有加性损失的形式。由于 $s-1\le k/2$，当 $s\ge2$ 时 $N+2-s\le n$，故 $R\ge n/2-\sqrt{nk/2}-5/2$。因此 $nk\ge 73$ 即有 $R\ge n/2-\sqrt{nk}$，无需限制 $k$ 的增长速度。$s=1$ 可直接套用 $\xi=N/2$。
+这也能把 [Bazzi 定理 1.5](https://arxiv.org/pdf/1707.00552#page=3) 的下界写成没有加性损失的形式。由于 $s-1\le k/2$，当 $s\ge2$ 时 $N+2-s\le n$，故 $R\ge n/2-\sqrt{nk/2}-5/2$。因此 $nk\ge 73$ 即有 $R\ge n/2-\sqrt{nk}$，无需限制 $k$ 的增长速度。 $s=1$ 可直接套用 $\xi=N/2$。
 
 **双侧区间与 Bazzi 定理 1.6。** 该定理要求更强的结论。若 $nk\ge73$，则存在匹配前 $k$ 阶矩、完全支撑在 $|X-n/2|\le\sqrt{nk}$ 的分布。因此任何在此整数区间上非正的次数至多 $k$ 的多项式，在全二项分布下期望非正。
 
-证明如下。若 $k\ge n/4$，整个网格都在区间内。否则令 $\ell$ 是不小于 $k$ 的最小奇数，$s=(\ell+1)/2$，$N=n$，$r=\max(0,\lfloor\xi_s(n)\rfloor-1)$。因为 $s-1\le k/2$，同一行和估计给 $r\ge n/2-\sqrt{nk/2}-2\ge n/2-\sqrt{nk}$。若 $r=0$ 已完成。因 $nk\ge73$ 且 $k<n/4$，可知 $n\ge18$，$n-2s\ge n-k-2>\sqrt n$。再由 $s\ge2$ 时上面的比较 $\xi_s(n)<(n-2s+2)/2+1$ 得 $r<(n-\ell+1)/2$，所以 $n-2r\ge\ell$。$s=1$ 时由 $r=\lfloor n/2\rfloor-1$ 直接得到同样的网格点数。
+证明如下。若 $k\ge n/4$，整个网格都在区间内。否则令 $\ell$ 是不小于 $k$ 的最小奇数， $s=(\ell+1)/2$， $N=n$， $r=\max(0,\lfloor\xi_s(n)\rfloor-1)$。因为 $s-1\le k/2$，同一行和估计给 $r\ge n/2-\sqrt{nk/2}-2\ge n/2-\sqrt{nk}$。若 $r=0$ 已完成。因 $nk\ge73$ 且 $k<n/4$，可知 $n\ge18$， $n-2s\ge n-k-2>\sqrt n$。再由 $s\ge2$ 时上面的比较 $\xi_s(n)<(n-2s+2)/2+1$ 得 $r<(n-\ell+1)/2$，所以 $n-2r\ge\ell$。 $s=1$ 时由 $r=\lfloor n/2\rfloor-1$ 直接得到同样的网格点数。
 
 在网格 $\lbrace r,\dots,n-r\rbrace$ 对次数 $\ell$ 重做顶点论证。由于 $\ell$ 为奇数，顶点多项式在网格两侧恰有一侧为负。若是左侧，仍然是 $(x-r)g(x)g(x-1)$ 的正倍数，式 (1) 已证其期望非负。若在右侧为负，则换元 $x\mapsto n-x$，二项分布和网格都保持不变。这给出前 $\ell$ 阶矩的实现，也给出所需的前 $k$ 阶。由此去掉该定理对 $k$ 增长速度的限制。这个论证没有构造满足额外代数性质的支撑集。
 
@@ -119,7 +119,7 @@ $$
 q(x)=(x-2)(x-4)(x-5)(x-7)(x-8)
 $$
 
-在 $2,\ldots,9$ 非负，$\mathbb E q(T_9)=-7/2$。故 $R\le1$，均匀奇校验分布达到 1。取 $n=10,k=6$，用 $(10-x)q(x)$ 即得同样现象。上界在 $k=1$ 时总是取到，取重量集中在均值两侧最近整数的交换分布即可。
+在 $2,\ldots,9$ 非负， $\mathbb E q(T_9)=-7/2$。故 $R\le1$，均匀奇校验分布达到 1。取 $n=10,k=6$，用 $(10-x)q(x)$ 即得同样现象。上界在 $k=1$ 时总是取到，取重量集中在均值两侧最近整数的交换分布即可。
 
 ## 2　加独立噪声的最大、最小相对点概率
 
@@ -130,7 +130,7 @@ L _ {n,k}(p)=\min _ {\mu,y}2^n\Pr(Y\oplus Z_p=y),\qquad
 U _ {n,k}(p)=\max _ {\mu,y}2^n\Pr(Y\oplus Z_p=y).
 $$
 
-这里 $\mu\in\mathcal P _ {n,k}$。用 $h$ 表示二进制熵，$M=M(n,k)=\max _ {\mu,y}\Pr(Y=y)$，取 $z=p/(1-p)$，$t=-\log z$（无下标对数为自然对数），$B_n(t)=((1+e^{-t})/2)^n$。所求恰为 $\mathbb E e^{-tX}/B_n(t)$ 的两个极值。令
+这里 $\mu\in\mathcal P _ {n,k}$。用 $h$ 表示二进制熵， $M=M(n,k)=\max _ {\mu,y}\Pr(Y=y)$，取 $z=p/(1-p)$， $t=-\log z$（无下标对数为自然对数）， $B_n(t)=((1+e^{-t})/2)^n$。所求恰为 $\mathbb E e^{-tX}/B_n(t)$ 的两个极值。令
 
 $$
 b=b _ \delta,\qquad c=1-2^{h(\delta/2)-1}.
@@ -157,7 +157,7 @@ $$
 0\le1+A-U _ {n,k}(p)\le e^{-\Omega(n)}. \tag{2}
 $$
 
-从而 $p<c$ 时 $U$ 指数增大，$p>c$ 时 $U-1$ 指数小。定义 $p_n=1-1/(2M^{1/n})$。对固定 $a\in\mathbb R$，
+从而 $p<c$ 时 $U$ 指数增大， $p>c$ 时 $U-1$ 指数小。定义 $p_n=1-1/(2M^{1/n})$。对固定 $a\in\mathbb R$，
 
 $$
 U _ {n,k}\big(p_n+(1-p_n)a/n\big)\longrightarrow 1+e^{-a}.
@@ -173,7 +173,7 @@ $$
 
 ### 2.1　同一对分布同时给出所有翻转率的极值
 
-当 $k=n$ 只有二项式分布，下述极值结论直接成立。设 $k<n$。对于 $f_t(x)=e^{-tx}$，最小化期望的对偶是最大化 $\mathbb E P(T_n)$，限制 $\deg P\le k$ 且 $P(j)\le f_t(j)$，$0\le j\le n$。最大化则反向。由于每个网格点都有正权，最优解可取顶点，至少有 $k+1$ 个不同接触点。由插值余项与 $f_t^{(k+1)}$ 严格定号，不会有更多接触点。
+当 $k=n$ 只有二项式分布，下述极值结论直接成立。设 $k<n$。对于 $f_t(x)=e^{-tx}$，最小化期望的对偶是最大化 $\mathbb E P(T_n)$，限制 $\deg P\le k$ 且 $P(j)\le f_t(j)$， $0\le j\le n$。最大化则反向。由于每个网格点都有正权，最优解可取顶点，至少有 $k+1$ 个不同接触点。由插值余项与 $f_t^{(k+1)}$ 严格定号，不会有更多接触点。
 
 在这些接触点对任意另一 $t'>0$ 重新插值，余项在网格上的符号不变。原来极值分布由互补松弛支撑在这些点上，继续达到相应界。矩条件唯一确定这些权重，允许其中部分为零。这是有限矩空间中离散凸序极值的直接证明。令 $t\to\infty$，最小化分布的最小支撑点必为 $R$，否则更大最小支撑点的分布最终给出严格更小的目标。最大化分布的零点质量必为 $M$。
 
@@ -187,20 +187,20 @@ $$
 
 ### 2.2　上侧误差的精确式
 
-共同最大化分布的接触点含 0。令其余 $k$ 个为 $a_1,\ldots,a_k$。令 $P(x)=\prod _ {i=1}^k(1-x/a_i)$。用 $I_t$ 表示在这些点及零点对 $f_t$ 的插值。令 $t\to\infty$ 可得 $P\ge0$ 于网格，$\mathbb E P(T_n)=M$。对整数 $j\ge1$，
+共同最大化分布的接触点含 0。令其余 $k$ 个为 $a_1,\ldots,a_k$。令 $P(x)=\prod _ {i=1}^k(1-x/a_i)$。用 $I_t$ 表示在这些点及零点对 $f_t$ 的插值。令 $t\to\infty$ 可得 $P\ge0$ 于网格， $\mathbb E P(T_n)=M$。对整数 $j\ge1$，
 
 $$
 I_t(j)-e^{-tj}
 =P(j)\Pr\left(E_j+\sum _ {i=1}^k E _ {a_i}\le t\right), \tag{3}
 $$
 
-其中每个 $E_a$ 为速率 $a$ 的独立指数变量。若 $j$ 是接触点两边同为零。其余情形，对 $t$ 作 Laplace 变换，$e^{-tx}$ 变为 $1/(v+x)$。将插值多项式乘以 $v+x$ 再减 1，用其所有根和 $x=-v$ 处的值确定系数，得到
+其中每个 $E_a$ 为速率 $a$ 的独立指数变量。若 $j$ 是接触点两边同为零。其余情形，对 $t$ 作 Laplace 变换， $e^{-tx}$ 变为 $1/(v+x)$。将插值多项式乘以 $v+x$ 再减 1，用其所有根和 $x=-v$ 处的值确定系数，得到
 
 $$
 P(j)\frac1v\frac{j}{v+j}\prod_i\frac{a_i}{v+a_i},
 $$
 
-正是右边变换。$j=0$ 时误差恒为 0。取期望即知
+正是右边变换。 $j=0$ 时误差恒为 0。取期望即知
 
 $$
 0\le B_n(t)(U-1)\le M-2^{-n}\le M.
@@ -261,7 +261,7 @@ $$
 
 最后一项 $B_n(t+\epsilon)/B_n(t)$ 一致指数小。取零点质量为 $M$ 的分布，再加回零点并除以 $B_n(t)$，得到 (2)。
 
-由[端点估计第 1 节](endpoint-and-entropy.md)，$M=2^{-(h(\delta/2)+o(1))n}$。在 $k=\delta n+O(1)$ 时，同一估计、奇偶夹逼和 Stirling 公式给出 $M=\Theta(\sqrt n\thinspace 2^{-nh(\delta/2)})$。令 $u=\delta/2$，严格 Jensen 不等式给
+由[端点估计第 1 节](endpoint-and-entropy.md)， $M=2^{-(h(\delta/2)+o(1))n}$。在 $k=\delta n+O(1)$ 时，同一估计、奇偶夹逼和 Stirling 公式给出 $M=\Theta(\sqrt n\thinspace 2^{-nh(\delta/2)})$。令 $u=\delta/2$，严格 Jensen 不等式给
 
 $$
 h(u)<2\log_2(\sqrt u+\sqrt{1-u})=\log_2(2(1-b)),
@@ -271,7 +271,7 @@ $$
 
 ### 2.5　保留量子记忆也不改变逐点极值
 
-令 $D_x\succeq0$ 为未归一的记忆态，$\sum_x D_x=D$，$\mathrm{Tr}D=1$，要求任意 $|S|\le k$ 和模式 $a$ 下有 $\sum _ {x:x_S=a}D_x=2^{-|S|}D$。加噪后 $D' _ y=\sum_x\Pr(Z_p=x\oplus y)D_x$。则
+令 $D_x\succeq0$ 为未归一的记忆态， $\sum_x D_x=D$， $\mathrm{Tr}D=1$，要求任意 $|S|\le k$ 和模式 $a$ 下有 $\sum _ {x:x_S=a}D_x=2^{-|S|}D$。加噪后 $D' _ y=\sum_x\Pr(Z_p=x\oplus y)D_x$。则
 
 $$
 L _ {n,k}(p)D\preceq 2^n D' _ y\preceq U _ {n,k}(p)D .
@@ -287,7 +287,7 @@ $$
 
 ## 4　最小点概率在临界窗口的极限
 
-**定理 3（供单独复核）。** 令 $k/n\to\delta\in(0,1)$，$\alpha_n=k/(2n)$，$b_n=1/2-\sqrt{\alpha_n(1-\alpha_n)}$，$\sigma_n^2=b_n(1-b_n)$。若
+**定理 3（供单独复核）。** 令 $k/n\to\delta\in(0,1)$， $\alpha_n=k/(2n)$， $b_n=1/2-\sqrt{\alpha_n(1-\alpha_n)}$， $\sigma_n^2=b_n(1-b_n)$。若
 
 $$
 p=b_n+x\sigma_n/\sqrt n+o(n^{-1/2}),\quad x\in\mathbb R,
@@ -303,7 +303,7 @@ $$
 
 ### 4.1　只用桥过程给出下界
 
-沿本节序列令 $t=t_n=\log((1-p)/p)$，$u_0=t/2$。仍在 $W(t)=0$ 条件下。证明
+沿本节序列令 $t=t_n=\log((1-p)/p)$， $u_0=t/2$。仍在 $W(t)=0$ 条件下。证明
 
 $$
 \sup _ {0\le u\le t}W(u)=W(u_0)+o _ {\Pr}(\sqrt n). \tag{5}
@@ -317,7 +317,7 @@ $$
 
 且 $C>0$ 一致。取 $h_n=n^{-1/5}$。在中段 $|u-u_0|\le h_n$ 外，均值至少低 $C n^{3/5}$。在左段起点、右段起点检查重量，再计算两段内向上穿越 $\lfloor n a_t(u_0)-C n^{3/5}/2\rfloor$ 的期望次数。由第 2.3 节的速率界和二项式集中，超过该阈值的概率至多 $O(n e^{-c_0 n^{1/5}})$。而中点低于该阈值的概率亦趋于零。
 
-中段内，从状态 $j$ 的向上、向下速率分别为 $(n-j)A(u)$ 和 $jB(u)$，其中 $A=\tfrac12\tanh((t-u)/2)$，$B=\tfrac12\coth((t-u)/2)$，均一致有界。令 $H(u)=W(u)-n a_t(u)$，$v=u_0-h_n$。减去均值方程，得到
+中段内，从状态 $j$ 的向上、向下速率分别为 $(n-j)A(u)$ 和 $jB(u)$，其中 $A=\tfrac12\tanh((t-u)/2)$， $B=\tfrac12\coth((t-u)/2)$，均一致有界。令 $H(u)=W(u)-n a_t(u)$， $v=u_0-h_n$。减去均值方程，得到
 
 $$
 H(u)-H(v)=M(u)-\int_v^u (A+B)H(w)\thinspace dw,\quad M(v)=0 .
@@ -325,7 +325,7 @@ $$
 
 此处 $M$ 为补偿跳跃鞅，期望二次变差为 $O(nh_n)$，由二阶最大不等式 $\sup|M|=O _ {\Pr}(\sqrt{nh_n})$。又 $H(v)=O _ {\Pr}(\sqrt n)$。由积分不等式 $\sup|H|=O _ {\Pr}(\sqrt n)$，进而 $\sup|H(u)-H(v)|=o _ {\Pr}(\sqrt n)$。期望在中点最大，结合外段估计得 (5)。
 
-令 $a(p)=1/2-\sqrt{p(1-p)}$，$\tau_n^2=\alpha_n(1-\alpha_n)$。有 $a(b_n)=\alpha_n$，$a'(b_n)=-\tau_n/\sigma_n$。所以 $m-n a(p)=x\tau_n\sqrt n+o(\sqrt n)$。中点二项分布的中心极限定理、(4) 和 (5) 给出
+令 $a(p)=1/2-\sqrt{p(1-p)}$， $\tau_n^2=\alpha_n(1-\alpha_n)$。有 $a(b_n)=\alpha_n$， $a'(b_n)=-\tau_n/\sigma_n$。所以 $m-n a(p)=x\tau_n\sqrt n+o(\sqrt n)$。中点二项分布的中心极限定理、(4) 和 (5) 给出
 
 $$
 \liminf_n L _ {n,k}(p)\ge\Phi(x). \tag{6}
@@ -333,13 +333,13 @@ $$
 
 ### 4.2　离散最小化分布的单侧性
 
-令 $X$ 取第 2.1 节的共同最小化分布。记 $\lambda_n=\log(b_n/(1-b_n))$、$V_n=(X-nb_n)/(\sigma_n\sqrt n)$。定义有限正测度
+令 $X$ 取第 2.1 节的共同最小化分布。记 $\lambda_n=\log(b_n/(1-b_n))$、 $V_n=(X-nb_n)/(\sigma_n\sqrt n)$。定义有限正测度
 
 $$
 \nu_n(C)=\frac{\mathbb E[e^{\lambda_n X}\mathbf1 _ {V_n\in C}]}{\mathbb E e^{\lambda_n T_n}} .
 $$
 
-总质量至多 1。由定理 1 的行和估计和 $k/n$ 远离两端，$X\ge R(n,k)\ge n b_n-O(1)$，故任意弱极限均支撑于 $[0,\infty)$。
+总质量至多 1。由定理 1 的行和估计和 $k/n$ 远离两端， $X\ge R(n,k)\ge n b_n-O(1)$，故任意弱极限均支撑于 $[0,\infty)$。
 
 对实数 $y$，取 $\mathrm{logit}(p_n(y))=\lambda_n+y/(\sigma_n\sqrt n)$。有
 
@@ -359,7 +359,7 @@ $$
 
 ### 4.3　整函数唯一性给出匹配上界
 
-取 $G(z)=\int_0^\infty e^{zv-v^2/2}\thinspace dv/\sqrt{2\pi}$，则 $G(y)=e^{y^2/2}\Phi(y)$。令 $D=F-G$。由 (7)，对 $y\ge0$ 有 $0\le D(y)\le G(-y)\le1/2$，且 $D(y)\to0$。由两测度都支撑于正半轴，$\Re z\le0$ 时 $|D(z)|\le 2$。在右半平面，有更强于径向增长界的估计
+取 $G(z)=\int_0^\infty e^{zv-v^2/2}\thinspace dv/\sqrt{2\pi}$，则 $G(y)=e^{y^2/2}\Phi(y)$。令 $D=F-G$。由 (7)，对 $y\ge0$ 有 $0\le D(y)\le G(-y)\le1/2$，且 $D(y)\to0$。由两测度都支撑于正半轴， $\Re z\le0$ 时 $|D(z)|\le 2$。在右半平面，有更强于径向增长界的估计
 
 $$
 |D(z)|\le 2\exp((\Re z)^2/2).
@@ -393,14 +393,14 @@ v^\top [J_s(N)-(N/2-2a_s)I]v
 \sum _ {i=0}^{s-1}(2a_s-a_i-a _ {i+1})v_i^2 .
 $$
 
-因 $s/N\to\delta/2\in(0,1/2)$，$a_j-a _ {j-1}$ 在此范围内有一致正下界，末端 $l=\lfloor n^{1/3}\rfloor$ 项的相邻差还有一致上界，且末端 $a_j\asymp _ \delta n$。若末端 $l$ 项的质量少于一半，第二项至少为常数乘以 $l$。否则从 $v_s=0$ 回推，用 Cauchy–Schwarz 得
-$\sum _ {i=s-l}^{s-1}v_i^2\le l^2\sum _ {j=s-l+1}^s(v_j-v _ {j-1})^2$，第一项至少为常数乘以 $n/l^2$。反向在末端 $l$ 项放归一化的 $\sin(\pi j/(l+1))$，$1\le j\le l$，其他位置为零。相邻差平方之和为 $O(l^{-2})$，第二项为 $O(l)$。用 $N/2-2a_s=nb_n+O(1)$ 和定理 1 得证。
+因 $s/N\to\delta/2\in(0,1/2)$， $a_j-a _ {j-1}$ 在此范围内有一致正下界，末端 $l=\lfloor n^{1/3}\rfloor$ 项的相邻差还有一致上界，且末端 $a_j\asymp _ \delta n$。若末端 $l$ 项的质量少于一半，第二项至少为常数乘以 $l$。否则从 $v_s=0$ 回推，用 Cauchy–Schwarz 得
+$\sum _ {i=s-l}^{s-1}v_i^2\le l^2\sum _ {j=s-l+1}^s(v_j-v _ {j-1})^2$，第一项至少为常数乘以 $n/l^2$。反向在末端 $l$ 项放归一化的 $\sin(\pi j/(l+1))$， $1\le j\le l$，其他位置为零。相邻差平方之和为 $O(l^{-2})$，第二项为 $O(l)$。用 $N/2-2a_s=nb_n+O(1)$ 和定理 1 得证。
 
-所以按标准差计，首个允许支撑点相对渐近分界的偏移是 $\Theta _ \delta(n^{-1/6})$。上述最大实例中，$nb_n=346.01054\ldots$，最小支撑点为 362，相差约 0.943 个标准差。这只解释了积分区间端点为何移动缓慢，未证明函数值误差具有相同阶数。
+所以按标准差计，首个允许支撑点相对渐近分界的偏移是 $\Theta _ \delta(n^{-1/6})$。上述最大实例中， $nb_n=346.01054\ldots$，最小支撑点为 362，相差约 0.943 个标准差。这只解释了积分区间端点为何移动缓慢，未证明函数值误差具有相同阶数。
 
 ## 5　09 中可精确求解的信道比较问题
 
-取 [09 原文](../s-tier-arena/deliverables/DELIV-04.md) 的 $d=k+1$，$G\succeq0$ 对角线全一，且 $0<d_H(x,y)\le k$ 时 $G _ {xy}=0$。记 $D$ 为完全去相干信道，$\Phi _ {G,p}$ 的 Schur 乘子矩阵是 $G^{(p)} _ {xy}=(1-2p)^{d_H(x,y)}G _ {xy}$，距离零时取因子 1。用 $\preceq _ {\rm CP}$ 表示右侧映射减左侧映射完全正。则在每个有限长度有
+取 [09 原文](../s-tier-arena/deliverables/DELIV-04.md) 的 $d=k+1$， $G\succeq0$ 对角线全一，且 $0<d_H(x,y)\le k$ 时 $G _ {xy}=0$。记 $D$ 为完全去相干信道， $\Phi _ {G,p}$ 的 Schur 乘子矩阵是 $G^{(p)} _ {xy}=(1-2p)^{d_H(x,y)}G _ {xy}$，距离零时取因子 1。用 $\preceq _ {\rm CP}$ 表示右侧映射减左侧映射完全正。则在每个有限长度有
 
 $$
 \boxed{L _ {n,k}(p)D\preceq _ {\rm CP}\Phi _ {G,p}\preceq _ {\rm CP} U _ {n,k}(p)D}
@@ -422,7 +422,7 @@ $$
 
 即所求的相对点概率。反向，任给 $P\in\mathcal P _ {n,k}$，取 $G _ {xy}=\mathbb E_P(-1)^{a\cdot(x+y)}$ 和均匀单位向量，就得到 $P_v=P$。把目标点平移到零，两个常数都能分别取到。证毕。
 
-**可观测的区别。** $L$ 是每个信道都可以保证抽出的完全去相干成分的最大比例。若 $\Phi-LD$ 完全正且 $L<1$，则 $(\Phi-LD)/(1-L)$ 是一个信道。$U$ 是完全去相干信道支配所有允许信道所需的最小倍数。所以定理 3 也给出前一种比例的临界极限，定理 2 给出后一种倍数的临界极限。
+**可观测的区别。** $L$ 是每个信道都可以保证抽出的完全去相干成分的最大比例。若 $\Phi-LD$ 完全正且 $L<1$，则 $(\Phi-LD)/(1-L)$ 是一个信道。 $U$ 是完全去相干信道支配所有允许信道所需的最小倍数。所以定理 3 也给出前一种比例的临界极限，定理 2 给出后一种倍数的临界极限。
 
 甚至在 $p\in(b,c)$，每个信道都含有权重 $1-e^{-\Omega(n)}$ 的完全去相干成分，支配倍数的最坏值仍指数大。反过来，对 $0<\delta<1/2$，令 $r=1/2-\sqrt{\delta(1-\delta)}<b$。取 $p\in(r,b)$，由[无条件谱界](spectral-smoothing.md)和[信道恒等式](../s-tier-arena/deliverables/DELIV-04.md)，所有这些信道到 $D$ 的钻石范数距离一致指数小，但最坏的可抽出比例 $L$ 已指数小。后一事实不能由距离趋零排除。
 
@@ -440,7 +440,7 @@ $$
 
 **上界。** 充分大时 $p<R/n<1/2$。第 2.1 节取 $q=R/n$ 即得右边无误差项的上界。
 
-**下界。** 取 $m=\lfloor(k+1)/2\rfloor$，$\zeta=\xi_m(n)$。奇数阶有 $|\zeta-R|\le2$。偶数阶对比 $J_m(n)$ 与 $J_m(n-1)$，对角差 $1/2$、相邻项绝对差有界，故也有 $|\zeta-R|=O(1)$。式 (4) 中只保留 $\zeta$ 对应项，得
+**下界。** 取 $m=\lfloor(k+1)/2\rfloor$， $\zeta=\xi_m(n)$。奇数阶有 $|\zeta-R|\le2$。偶数阶对比 $J_m(n)$ 与 $J_m(n-1)$，对角差 $1/2$、相邻项绝对差有界，故也有 $|\zeta-R|=O(1)$。式 (4) 中只保留 $\zeta$ 对应项，得
 
 $$
 B_n(t)L _ {n,k}(p)\ge w e^{-t\zeta},\qquad
@@ -465,7 +465,7 @@ K_j(\zeta)^2/\binom nj
 \le (n+1)e^{nD _ {\rm bin}(u\Vert1/2)} .
 $$
 
-最后因子为参数 $j/n$ 的二项分布在众数处的质量倒数。$j=0$ 时同样成立。因此
+最后因子为参数 $j/n$ 的二项分布在众数处的质量倒数。 $j=0$ 时同样成立。因此
 
 $$
 L _ {n,k}(p)\ge \frac{1}{m(n+1)}e^{-nD _ {\rm bin}(\zeta/n\Vert p)}.

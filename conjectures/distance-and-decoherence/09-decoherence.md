@@ -62,17 +62,13 @@ where $\circ$ is the entrywise product. Two identities hold unconditionally at *
 
 1. **Maximum unassisted quantum capacity.**
 
-   ```math
-   \boxed{\quad \max _ {G \in \mathscr G _ {n,d}} Q(\Phi _ {G,p}) = n F_n(\delta,p) . \quad} \tag{A}
-   ```
+   $$\boxed{\quad \max _ {G \in \mathscr G _ {n,d}} Q(\Phi _ {G,p}) = n F_n(\delta,p) . \quad} \tag{A}$$
 
    *Proof sketch.* Choose unit vectors with $\langle v_y | v_x \rangle = G _ {xy}$ and form the isometric dilation $|x\rangle \mapsto |x\rangle_B \otimes |v_x\rangle _ {E_1} \otimes |\psi_x(p)\rangle _ {E_2}$. Because the complementary channel $\Phi _ {G,p}^c$ depends only on the output diagonal $D(X)$, $\Phi _ {G,p}$ is degradable, so its regularized quantum capacity $Q(\Phi _ {G,p})$ equals the single-letter maximum coherent information $S(B) - S(E)$ by Devetak–Shor. Pinching any input state $\sigma \mapsto D(\sigma)$ leaves the environment state unchanged while non-decreasing output entropy, reducing the maximization to diagonal inputs $P$ and yielding $R = \sqrt{P}\thinspace G\sqrt{P} \in \mathscr R _ {n,d}$. Conversely, every $R \in \mathscr R _ {n,d}$ factors as $\sqrt{P}\thinspace G\sqrt{P}$ with $P = D(R)$ and $G \in \mathscr G _ {n,d}$ (completing zero-weight indices by mutually orthogonal unit vectors).
 
 2. **Ancilla-assisted diamond-norm distinguishability from complete dephasing.**
 
-   ```math
-   \boxed{\quad \max _ {G \in \mathscr G _ {n,d}} \Vert \Phi _ {G,p} - D\Vert _ \diamond = \max _ {R \in \mathscr R _ {n,d}} \Vert \mathcal D_p R - D(R)\Vert _ 1 . \quad} \tag{B}
-   ```
+   $$\boxed{\quad \max _ {G \in \mathscr G _ {n,d}} \Vert \Phi _ {G,p} - D\Vert _ \diamond = \max _ {R \in \mathscr R _ {n,d}} \Vert \mathcal D_p R - D(R)\Vert _ 1 . \quad} \tag{B}$$
 
    *Proof sketch.* By convexity, the diamond norm is achieved on a pure bipartite input $\sum_x \sqrt{P_x}\thinspace|x\rangle_A |e_x\rangle_R$ with unit vectors $|e_x\rangle_R$. Because $\lbrace |x\rangle_A |e_x\rangle_R\rbrace _ {x \in \Omega_n}$ is automatically orthonormal regardless of overlaps among $|e_x\rangle_R$, the output difference is the isometric image of $\mathcal D_p R - D(R)$ with $R = \sqrt{P}\thinspace G\sqrt{P}$. No ancilla is required to achieve the supremum.
 
@@ -89,17 +85,12 @@ Below the threshold ($h(p) + h(\delta) < 1$), both sides of `(B)` converge **unc
 1. **Binary error-correcting codes (Gilbert–Varshamov exponent, 1952).** Taking $p = 0$ and $R = \frac{1}{|C|} \mathbf 1_C \mathbf 1_C^{\ast}$ for any binary code $C \subseteq \lbrace 0,1\rbrace ^n$ of minimum distance at least $\lceil \delta n \rceil$ yields $\frac{1}{n}\log_2 |C| \le F_n(\delta,0)$. Together with greedy ball-covering, `(C)` implies $\lim _ {n\to\infty} \frac{1}{n}\log_2 A_2(n,\lceil \delta n\rceil) = 1 - h(\delta)$ for all (not necessarily linear) binary codes.
 2. **Minimum entropy and noisy smoothing of $k$-wise independent distributions.** For any probability law $\mu$ on $\lbrace 0,1\rbrace ^n$ whose marginals on fewer than $d = \lceil \delta n \rceil$ coordinates are uniform, normalized Hadamard conjugation $R = H^{\otimes n}\mathrm{diag}(\mu) H^{\otimes n}$ satisfies $R _ {xy} = 2^{-n}\mathbb E _ {Z\sim\mu}[(-1)^{(x\oplus y)\cdot Z}]$, placing $R \in \mathscr R _ {n,d}$ with $D(R) = 2^{-n} I_n$ and mapping $\mathcal D_p$ to independent $\mathrm{Ber}(p)$ bit flips $E_p$. Thus `(C)` implies
 
-   ```math
-   H(Z \oplus E_p) \ge n\min\lbrace 1,\thinspace h(\delta) + h(p)\rbrace  - o(n), \qquad
-      h(p) + h(\delta) > 1 \implies d _ {\mathrm{TV}}(Z \oplus E_p,\thinspace U_n) \to 0 ,
-   ```
+   $$H(Z \oplus E_p) \ge n\min\lbrace 1,\thinspace h(\delta) + h(p)\rbrace  - o(n), \qquad h(p) + h(\delta) > 1 \implies d _ {\mathrm{TV}}(Z \oplus E_p,\thinspace U_n) \to 0 ,$$
 
    uniformly over all weighted $(d-1)$-wise independent laws $Z$. At $p = 0$ this gives the sharp minimum Shannon entropy $n h(\delta) - o(n)$ (matched up to $o(n)$ by Carathéodory mixtures of at most $\sum _ {j=0}^{d-1}\binom{n}{j} + 1$ atoms, which also force $d _ {\mathrm{TV}}(Z \oplus E_p, U_n) \to 1$ unconditionally whenever $h(p) + h(\delta) < 1$).
 3. **Orthogonal rank of Hamming graphs and zero-error quantum communication.** Let $G _ {n,d}$ connect $x \ne y \in \lbrace 0,1\rbrace ^n$ whenever $d_H(x,y) < d$, and let $\xi(G _ {n,d})$ be the minimum dimension of a complex vector assignment with orthogonal adjacent vectors. Assigning normalized vectors with uniform prior gives $n - \log_2 \xi(G _ {n,d}) \le n F_n(\delta,0)$, while Fourier characters over the sparse $(d-1)$-wise independent law above match the upper bound. Hence `(C)` implies
 
-   ```math
-   \lim _ {n\to\infty} \frac{1}{n}\log_2 \xi(G _ {n,d}) = h(\delta) ,
-   ```
+   $$\lim _ {n\to\infty} \frac{1}{n}\log_2 \xi(G _ {n,d}) = h(\delta) ,$$
 
    determining the exact asymptotic qubit cost $\lceil \log_2 \xi(G _ {n,d}) \rceil$ of one-way zero-error quantum disambiguation without shared entanglement.
 4. **Whole-string quantum readout under arbitrary priors.** Combining $F_n(\delta,p _ {\ast}) \to 0$ with the [local ball compression lemma](entropy-to-error.md) ($P_e^{\ast}(X \mid V') \le \frac{4\ln 2}{sd} H(X \mid V)$, extended also to mixed-state records $\omega_x$ with pairwise orthogonal supports at $0 < d_H(x,y) < d$) implies that for every fixed $p > p _ {\ast}(\delta)$, the pretty-good measurement (PGM) recovers the entire string $X$ with vanishing error probability uniformly across all priors and short-range-orthogonal quantum side records.

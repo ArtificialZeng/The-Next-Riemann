@@ -6,7 +6,7 @@
 
 ## 1　一个更强的有限不等式
 
-取 $b\ge1$，$P$ 是 $\lbrace 0,1\rbrace ^b$ 上的任意分布，仅保留正权支撑。对各点任取复单位向量 $v_i$，写 $g _ {ij}=\langle v_i,v_j\rangle,\ d _ {ij}=d_H(i,j)$。令
+取 $b\ge1$， $P$ 是 $\lbrace 0,1\rbrace ^b$ 上的任意分布，仅保留正权支撑。对各点任取复单位向量 $v_i$，写 $g _ {ij}=\langle v_i,v_j\rangle,\ d _ {ij}=d_H(i,j)$。令
 
 $$
 R _ {ij}=\sqrt{P_iP_j}\thinspace g _ {ij},\qquad R_p=\mathcal D_p R,\qquad
@@ -20,7 +20,7 @@ L(\delta)=\min_{\substack{Q_X=Q_Y=P\\\sum_{ij}Q_{ij}d_{ij}\le b\delta}}
 \left[D(Q\Vert P\otimes P)+\sum_{ij} Q_{ij}\log\frac{1}{|g_{ij}|^2}\right].
 ```
 
-若 $g _ {ij}=0$，必须有 $Q _ {ij}=0$，在这种位置的代价按零处理。距离约束保持不变。因为还对非零小内积收费，$J_b^\perp(P,\delta)\le L(\delta)$。
+若 $g _ {ij}=0$，必须有 $Q _ {ij}=0$，在这种位置的代价按零处理。距离约束保持不变。因为还对非零小内积收费， $J_b^\perp(P,\delta)\le L(\delta)$。
 
 **定理。** 无需距离零带，对于每个 $0\le p\le1/2$，
 
@@ -28,13 +28,13 @@ $$
 \boxed{L(\delta)\le S(R_p)+b[1-h(\delta)-h(p)] _ +.} \tag{T}
 $$
 
-等号的一个例子是 $P$ 为均匀、所有向量相同且 $h(\delta)+h(p)\le1$。此时独立逐位翻转给出最优耦合，$L=b(1-h(\delta))$，$S(R_p)=bh(p)$。若向量两两正交且 $h(\delta)+h(p)\ge1$ 也取等号。
+等号的一个例子是 $P$ 为均匀、所有向量相同且 $h(\delta)+h(p)\le1$。此时独立逐位翻转给出最优耦合， $L=b(1-h(\delta))$， $S(R_p)=bh(p)$。若向量两两正交且 $h(\delta)+h(p)\ge1$ 也取等号。
 
 由[第三轮增量引理](../s-tier-arena/deliverables/DELIV-03.md)知 $S(R_p)$ 单调不减，任意 $p<q$ 下熵增至多 $b[h(q)-h(p)]$。因此右端在 $h(p)+h(\delta)=1$ 时达到最小值。以下只证此临界情形，故 $0<p<1/2$。
 
 ## 2　耦合对偶与非对易估计
 
-取 $u_i>0$，$U=\mathrm{diag}u$，$0<z\le1$，记
+取 $u_i>0$， $U=\mathrm{diag}u$， $0<z\le1$，记
 
 $$
 Z(z)=\sum _ {ij}P_iP_j u_i u_j |g _ {ij}|^2 z^{d _ {ij}} .
@@ -46,7 +46,7 @@ $$
 L(\delta)=\sup _ {u,z}\Big\lbrace 2\sum_iP_i\log u_i+b\delta\log z-\log Z(z)\Big\rbrace . \tag{1}
 $$
 
-一边由相对于 $P_iP_j u_i u_j|g _ {ij}|^2 z^{d _ {ij}}/Z(z)$ 的相对熵非负立即得到。另一边，在允许边上取一个很小的对称正非对角质量，由对角补齐边缘，成本严格小于 $b\delta$。故有相对内点。最优解在所有允许边上严格正，否则与该内点混合时零元产生的 $\epsilon\log\epsilon$ 严格改善目标。于是线性约束的拉格朗日乘子条件给出 $Q _ {ij}\propto P_iP_j a_i b_j |g _ {ij}|^2 z^{d _ {ij}}$，$z=2^{-\lambda}$，$\lambda\ge0$。严格凸性与对称性给出 $Q=Q^\top$，取 $u_i=\sqrt{a_i b_i}$ 即可，最后用成本约束的互补松弛。这也处理只有对角边的情形。
+一边由相对于 $P_iP_j u_i u_j|g _ {ij}|^2 z^{d _ {ij}}/Z(z)$ 的相对熵非负立即得到。另一边，在允许边上取一个很小的对称正非对角质量，由对角补齐边缘，成本严格小于 $b\delta$。故有相对内点。最优解在所有允许边上严格正，否则与该内点混合时零元产生的 $\epsilon\log\epsilon$ 严格改善目标。于是线性约束的拉格朗日乘子条件给出 $Q _ {ij}\propto P_iP_j a_i b_j |g _ {ij}|^2 z^{d _ {ij}}$， $z=2^{-\lambda}$， $\lambda\ge0$。严格凸性与对称性给出 $Q=Q^\top$，取 $u_i=\sqrt{a_i b_i}$ 即可，最后用成本约束的互补松弛。这也处理只有对角边的情形。
 
 **矩阵估计。** 对任意 $0<q<1/2$ 令 $t=1-2q$。则
 
@@ -90,7 +90,7 @@ t_0=\frac{\sqrt{1-p}-\sqrt p}{\sqrt{1-p}+\sqrt p},\qquad
 q_0=\frac{1-t_0}{2}.
 $$
 
-有 $0<t_0<a<1$，$a=2t_0/(1+t_0^2)$，$p=q_0^2/(q_0^2+(1-q_0)^2)$。于是
+有 $0<t_0<a<1$， $a=2t_0/(1+t_0^2)$， $p=q_0^2/(q_0^2+(1-q_0)^2)$。于是
 
 $$
 2D _ {\rm bin}(p\Vert q_0)=1-h(p)-\log(1+t_0^2).

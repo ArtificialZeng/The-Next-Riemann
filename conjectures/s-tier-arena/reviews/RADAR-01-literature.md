@@ -7,7 +7,7 @@
 
 ## 一、重大前沿情报：Buhai–Hsieh–Jain–Kothari (2025–2026) 已击穿对称带噪低阶多项式猜想！
 
-在 [`TASK-01.md`](../TASK-01.md) 子任务 1B（路径 $\alpha$）中，我们要求测试“完全置换不变性（$S_n$）+ 常数独立边缘噪声稳定性（$T _ \rho$）”下的低阶多项式完备猜想（即 Holmgren–Wein 2020/2021 修补后的现代版 Low-Degree Conjecture）能否被击穿。
+在 [`TASK-01.md`](../TASK-01.md) 子任务 1B（路径 $\alpha$）中，我们要求测试“完全置换不变性（ $S_n$）+ 常数独立边缘噪声稳定性（ $T _ \rho$）”下的低阶多项式完备猜想（即 Holmgren–Wein 2020/2021 修补后的现代版 Low-Degree Conjecture）能否被击穿。
 
 **最新文献事实（验收硬标尺）：**
 * **Buhai, Hsieh, Jain, Kothari (FOCS 2025, `arXiv:2505.17360`)** 发表 *"The Quasi-Polynomial Low-Degree Conjecture is False"*：在 $\lbrace 0,1\rbrace ^{\binom{n}{k}}$ 上构造严格 $S_n$-置换不变分布，固定正噪声率 $\varepsilon>0$ 下直到 $n^{1-O(\varepsilon)}$ 阶低阶优势消失，却可由带噪多项式列表解码在 $n^{O((\log n)^{1/(k-1)})}$ 拟多项式时间区分。

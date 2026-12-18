@@ -12,9 +12,7 @@
 
 1. **核心数学判定：** 对任意固定的一阶环公式 $\Phi(x,y,z;\mathbf c)$，是否存在仅依赖 $\Phi$ 的整数 $r = r(\Phi)$ 与常数 $C = C(\Phi)$，使得对一切素数 $p$、定义全函数的参数 $\mathbf c$ 及乘性特征 $\chi$（含 $\chi_0$），**在全局矩阵上已经无条件成立**
 
-   ```math
-   \inf _ {\mathrm{rank} _ {\mathbb C} D \le r} \Vert K - D\Vert _ {2\to 2} \ \le \ C\thinspace\sqrt{p} \quad (\text{或 }\sqrt{p}\thinspace p^{o(1)}) \ ? \tag{G$ _ p$}
-   ```
+   $$\inf _ {\mathrm{rank} _ {\mathbb C} D \le r} \Vert K - D\Vert _ {2\to 2} \ \le \ C\thinspace\sqrt{p} \quad (\text{或 }\sqrt{p}\thinspace p^{o(1)}) \ ? \tag{G$ _ p$}$$
 
    * **路线提示与潜在陷阱排查：**
      * 由有限域模型论的 Chatzidakis–van den Dries–Macintyre（1992）定理，一阶环公式可分层化约为有界复杂度代数簇投射 / 有限 Galois 覆盖（Frobenius 迹函数），而一维代数曲线支集（除去至多 $O(1)$ 条水平/竖直线进入 $D$）每行每列至多有界个非零元，由 Schur 检验算子范数仅 $O(1)$；二维部分若满足 Katz–Laumon / Fouvry–Kowalski–Michel 的几何单值化分解，则乘积退化分支进入有界秩 $D$，其余满足全局 $O(\sqrt p)$ 谱界！
@@ -29,12 +27,10 @@
 
 ## 模块 6.2（生死检验二：实测 2026 年 5 月 BSSZ 全实域“单位盒 × 加性盒”模分裂素数集！）
 
-我方已从 `arXiv:2605.28781` 提取出其素数域和积反例的精确代数配方：$K$ 为在 $p$ 完全分裂的 $d$ 次全实域，$A _ {\mathcal O_K} = G\cdot P \subset \mathcal O_K$（$G$ 为对数嵌入有界的基本单位格盒，$P$ 为平移短加性格盒），满足单射投影条件后映入 $\mathcal O_K/\mathfrak p \cong \mathbb F_p$。
-* 请在 `verify_06.py` 中对 $d = 2, 3, 4$ 的具体全实数域（例如 $K=\mathbb Q(\sqrt 2)$、$\mathbb Q(\cos(2\pi/7))$、$\mathbb Q(\sqrt 2,\sqrt 3)$ 或 $\mathbb Q(\sqrt 2,\sqrt 5)$，秩 $1,2,3$ 单位群！）构造显式的单位盒 × 加性盒 $A = G P \bmod \mathfrak p$（取使 $p$ 完全分裂的素数直到 $p \sim 10^4$–$10^5$，此时式 `(341)` 的 $\mathcal E((X-Y)Z)$ 可用 $\mathbb F_p^\times$ 上的快速 FFT 在毫秒级精确算出，无需 $O(|A|^3)$ 暴力枚举！），直接观测当 $|A+A|, |AA|$ 显著小于 $|A|^2$ 时，三变量归一化碰撞偏差
+我方已从 `arXiv:2605.28781` 提取出其素数域和积反例的精确代数配方： $K$ 为在 $p$ 完全分裂的 $d$ 次全实域， $A _ {\mathcal O_K} = G\cdot P \subset \mathcal O_K$（ $G$ 为对数嵌入有界的基本单位格盒， $P$ 为平移短加性格盒），满足单射投影条件后映入 $\mathcal O_K/\mathfrak p \cong \mathbb F_p$。
+* 请在 `verify_06.py` 中对 $d = 2, 3, 4$ 的具体全实数域（例如 $K=\mathbb Q(\sqrt 2)$、 $\mathbb Q(\cos(2\pi/7))$、 $\mathbb Q(\sqrt 2,\sqrt 3)$ 或 $\mathbb Q(\sqrt 2,\sqrt 5)$，秩 $1,2,3$ 单位群！）构造显式的单位盒 × 加性盒 $A = G P \bmod \mathfrak p$（取使 $p$ 完全分裂的素数直到 $p \sim 10^4$– $10^5$，此时式 `(341)` 的 $\mathcal E((X-Y)Z)$ 可用 $\mathbb F_p^\times$ 上的快速 FFT 在毫秒级精确算出，无需 $O(|A|^3)$ 暴力枚举！），直接观测当 $|A+A|, |AA|$ 显著小于 $|A|^2$ 时，三变量归一化碰撞偏差
 
-  ```math
-  \Upsilon(A) := \frac{\sum _ {w\ne 0}(r(w)-\bar r)^2}{|A|^4/(1)\text{ [即 }(p-1)\mathcal E((X-Y)Z)\text{ 相对上界之比]}}\ = \ \frac{\mathcal E((X-Y)Z)}{\mathrm{cp}(Z)\max(\mathrm{cp}(X),\mathrm{cp}(Y))} \ = \ |A|^2\thinspace\mathcal E((X-Y)Z)
-  ```
+  $$\Upsilon(A) := \frac{\sum _ {w\ne 0}(r(w)-\bar r)^2}{|A|^4/(1)\text{ [即 }(p-1)\mathcal E((X-Y)Z)\text{ 相对上界之比]}}\ = \ \frac{\mathcal E((X-Y)Z)}{\mathrm{cp}(Z)\max(\mathrm{cp}(X),\mathrm{cp}(Y))} \ = \ |A|^2\thinspace\mathcal E((X-Y)Z)$$
 
   随 $p$ 增长究竟保持在 $O((\log p)^C) = p^{o(1)}$，还是出现幂次增长 $p^\delta$！
 
@@ -45,9 +41,7 @@
 1. **证明 `(L)` 中的 $p^{o(1)}$ 不可强化为 $O(1)$（与随机矩阵 $\Theta(\sqrt{\log p})$ 上下呼应）：**
    * 对 $f(x,y) = x-y$ 与二次特征 $\eta$，利用 Weil 特征和的 Graham–Spencer（1971）锦标赛构造（任取 $|A| = m = \lfloor\frac13\log_2 p\rfloor$，满足 $\forall x\in A,\ \eta(x-y)=1$ 的列集 $B$ 大小为 $p 2^{-m} + O(m\sqrt p) \asymp p^{2/3} \gg m$，在此全一子块上 $\Vert K _ {A,B}\Vert _ {\mathrm{op}} = \sqrt{m|B|} = \sqrt m\sqrt{\max(|A|,|B|)}$）结合你的 §1.2 消除引理 `(1)`，严格证明对任意固定秩 $r$：
 
-     ```math
-     \inf _ {\mathrm{rank} _ {\mathbb C}D\le r}\Lambda(K - D) \ \ge \ c_r\sqrt{\log p} - O_r(1) \ \longrightarrow \ \infty \qquad (p\to\infty) !
-     ```
+     $$\inf _ {\mathrm{rank} _ {\mathbb C}D\le r}\Lambda(K - D) \ \ge \ c_r\sqrt{\log p} - O_r(1) \ \longrightarrow \ \infty \qquad (p\to\infty) !$$
 
    * 这将把差核的局部范数上下界精确夹在 **$\Omega(\sqrt{\log p}) \le \Lambda(K) \le p^{o(1)}$**（甚至指出强形式启发式为 $(\log p)^{O(1)}$，但主猜想保留最稳健、足以导出全部数论/TCS/组合推论的 $p^{o(1)}$）！
 2. **正式定级与入库建议：**

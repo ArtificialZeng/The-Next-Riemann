@@ -39,25 +39,16 @@ A term of degree budget $d$ is $a(x)b(y)H(x,y)$, where $a,b$ are **arbitrary com
 
 * **Unrestricted coefficients.** For fixed $R$ and even for $d=o(\sqrt p)$, uniformly in all data,
 
-  ```math
-  \sup _ {U\ne0}\frac{|\langle K,U\rangle_F|}{\Vert K\Vert _ F\Vert U\Vert _ F}=o(1).
-    \tag{1}
-  ```
+  $$\sup _ {U\ne0}\frac{|\langle K,U\rangle_F|}{\Vert K\Vert _ F\Vert U\Vert _ F}=o(1). \tag{1}$$
 
   Consequently the optimal squared residual divided by $E$ tends to one. We also give a quantitative obstruction on a positive fraction of entries, insensitive to huge errors elsewhere.
 * **Growing length.** For fixed $d$, uniformly in $H$,
 
-  ```math
-  \Vert K\circ\overline H\Vert _ {2\to2}\le C_d\sqrt p .
-    \tag{2}
-  ```
+  $$\Vert K\circ\overline H\Vert _ {2\to2}\le C_d\sqrt p . \tag{2}$$
 
   Here $\circ$ denotes entrywise multiplication. If $\sum _ {\ell=1}^R\Vert a _ \ell\Vert _ 2\Vert b _ \ell\Vert _ 2\le B^2Rp$ and $\Vert K-U\Vert _ F\le\alpha\sqrt E$ with $\alpha<1$, then
 
-  ```math
-  R\ge \frac{(1-\alpha)(p-1)^2}{2C_d B^2p^{3/2}} .
-    \tag{3}
-  ```
+  $$R\ge \frac{(1-\alpha)(p-1)^2}{2C_d B^2p^{3/2}} . \tag{3}$$
 
   This follows by testing against $K$ and using (2) termwise. A squared residual at most $(1-\delta)E$ permits $\alpha=\sqrt{1-\delta}$.
 * **Arbitrary recodings.** Even one term $a(x)b(y)\chi(\phi(x)-\psi(y))$ with arbitrary maps $\phi,\psi$ to the field and an arbitrary fixed-rank additive correction misses $K$ by a positive amount on a positive fraction of entries.

@@ -10,14 +10,14 @@
 ## 一、第一测试靶：对称带噪统计推断的“并行深度坍缩猜想”（请你先全力尝试击穿它！）
 
 仔细审视人类迄今在“区分 $S_n$-顶点置换对称、固定正重采样噪声率 $\varepsilon\in(0,1)$ 的分布 $P_n$ 与纯均匀随机噪声 $Q_n=G(n,1/2)$（或超图 $\mathrm{Unif}(\lbrace 0,1\rbrace ^{\binom{n}{k}})$）”中发现的**全部**多项式时间算法：
-* 低阶多项式与子图计数（$\mathsf{TC}^0\subseteq\mathsf{NC}^1$）；
-* 谱方法、近似消息传递 AMP / 置信传播（$O(\log n)$ 轮迭代 $\implies\mathsf{NC}^2$）；
+* 低阶多项式与子图计数（ $\mathsf{TC}^0\subseteq\mathsf{NC}^1$）；
+* 谱方法、近似消息传递 AMP / 置信传播（ $O(\log n)$ 轮迭代 $\implies\mathsf{NC}^2$）；
 * 3-XOR 高斯消元、以及你刚在 `DELIV-02` 命题二证明的根分裂单轮/对数轮颜色细化（随机图上 AKM 仅需 $O(1)$ 轮度直方图细分 $\in\mathsf{TC}^0$！）+ $\mathbb F_2$ 矩阵求秩（Mulmuley/Berkowitz 并行求秩 $\in\mathsf{NC}^2$）！
 
 **惊人共性：** 它不需要列举“实谱 + $\mathbb F_2$ 秩 + $\mathbb Z/4\mathbb Z$ 秩……”任何算子拼盘，它们**全部坍缩到了多对数并行深度 $\mathsf{RNC}$（甚至 $\mathsf{NC}^2$）**！
 
 ### 候选测试命题 $\Pi$（对称纯噪声判别的并行坍缩律）
-> 设 $(P_n)$ 为 $\binom{n}{k}$ 位上的 $S_n$-顶点置换不变分布列（要求 $P_n$ 由统一的多项式规模对数深度并行采样器 $\mathsf{RNC}^1$ 生成——涵盖植入团、SBM、随机 CSP、张量 PCA、LPN、Buhai 2025 及你 `DELIV-02` 的 $R_n$），经固定常数重采样噪声 $T _ {1-\varepsilon}$（$\varepsilon\in(0,1)$）作用得观测分布 $\widetilde P_n$。则：
+> 设 $(P_n)$ 为 $\binom{n}{k}$ 位上的 $S_n$-顶点置换不变分布列（要求 $P_n$ 由统一的多项式规模对数深度并行采样器 $\mathsf{RNC}^1$ 生成——涵盖植入团、SBM、随机 CSP、张量 PCA、LPN、Buhai 2025 及你 `DELIV-02` 的 $R_n$），经固定常数重采样噪声 $T _ {1-\varepsilon}$（ $\varepsilon\in(0,1)$）作用得观测分布 $\widetilde P_n$。则：
 >
 > $$
 > \widetilde P_n \text{ 与 } \mathrm{Unif} \text{ 可在随机多项式时间 } \mathsf{BPP} \text{ 内强区分（或常优势区分）} \ \Longleftrightarrow\ \text{可在多对数并行深度 } \mathsf{RNC} \text{ 内区分！}
@@ -28,7 +28,7 @@
 ### 子任务 3A（占 40% 篇幅）：请你全力尝试用显式构造**杀死**命题 $\Pi$！
 我方已预先排除两种天真攻击：
 1. 若在边上用 $O(\log n)$ 重复码硬编码串行 `P`-完全电路的导线，局部度/四元环在 $\mathsf{TC}^0$（深度 $1$）就会直接暴露，根本轮不到跑串行电路；
-2. 若令 $K_n = \mathrm{Seq}(1^n)$ 为需深度 $n$ 顺序计算的确定性密钥，并用伪随机函数设 $X _ {ij}=\mathrm{PRF} _ {K_n}(x_i,x_j)$：（a）$\mathsf{RNC}^1$ 采样器自己算不出 $K_n$；（b）即便把采样器放宽到 $\mathsf{BPP}$ 采样器，当 $2^m \ll n$ 时 $\mathsf{NC}^2$ 谱范数无需知道 $K_n$ 直接检出低秩块，当 $2^m \gg n$ 时连知道 $K_n$ 的 $\mathsf{BPP}$ 判别器也因无标号图同构/随机 CSP 障碍恢复不出 $\lbrace x_i\rbrace$！
+2. 若令 $K_n = \mathrm{Seq}(1^n)$ 为需深度 $n$ 顺序计算的确定性密钥，并用伪随机函数设 $X _ {ij}=\mathrm{PRF} _ {K_n}(x_i,x_j)$：（a） $\mathsf{RNC}^1$ 采样器自己算不出 $K_n$；（b）即便把采样器放宽到 $\mathsf{BPP}$ 采样器，当 $2^m \ll n$ 时 $\mathsf{NC}^2$ 谱范数无需知道 $K_n$ 直接检出低秩块，当 $2^m \gg n$ 时连知道 $K_n$ 的 $\mathsf{BPP}$ 判别器也因无标号图同构/随机 CSP 障碍恢复不出 $\lbrace x_i\rbrace$！
 
 **你的爆破挑战：**
 * 能否利用**可逆串行电路的随机轨迹采样**（使 $\mathsf{NC}^1$ 采样器能倒推采样深度 $n^\delta$ 的串行门链！）配合 **Reed–Muller / Shamir 代数秘密共享**（隐藏每一步的局部边际，迫使判别器必须第 $1$ 层列表解码出密钥 $\to$ 解锁第 $2$ 层矩阵秩 $\to \cdots \to$ 串行迭代 $n^\delta$ 层才能与 $\mathrm{Unif}$ 区分），从而在假定存在顺序时间锁 / $\mathsf{BPP}\ne\mathsf{RNC}$ 下**严格击穿命题 $\Pi$**？

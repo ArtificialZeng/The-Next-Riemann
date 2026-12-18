@@ -46,10 +46,7 @@ At $t=0$ the equation $\gamma_n m_n(\gamma_n)=k/n$ is the heart of the predictio
 
 1. **Typical sections from a heat flow.** For two points it predicts
 
-   ```math
-   \frac{1}{n}\mathbb E\mathrm{tr}\mathrm{Cov}(X\mid A,AX,Y_t)
-      =m_n(\gamma_n)+o(1).
-   ```
+   $$\frac{1}{n}\mathbb E\mathrm{tr}\mathrm{Cov}(X\mid A,AX,Y_t) =m_n(\gamma_n)+o(1).$$
 
    Indeed each side is half the expected normalized squared distance of the corresponding two samples. Cauchy–Schwarz transfers the squared distance because every point has second moment $n$. With $t=0$ this would recover the mean squared radius about the centroid of a random section by Gaussian smoothing of the original law alone.
 2. **Every macroscopic direction at once.** The difference of the two *expected posterior covariance matrices* should have trace norm $o(n)$. Apply the two-point argument to a symmetric contraction $B_n$ in the quadratic form of the difference vector. The error is bounded independently of $B_n$, so we may take the sign matrix of the deterministic covariance difference. This would control all deterministic blocks, including blocks chosen using the prior. A single trace identity does not imply this conclusion.

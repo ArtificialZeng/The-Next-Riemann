@@ -4,7 +4,7 @@
 
 ## 1　把二点线性规划用于块矩阵
 
-字母群为 $\mathbb F_2$ 或 $\mathbb F_2^2$，其大小为 $q$。令 $R$ 为正半定、迹一、近距零带的任意大小块矩阵。写 $D=DR$ 代表其对角块矩阵，本节不再用 $D$ 表示映射。$R_p=T_pR$，$\theta_p=1-qp/(q-1)$。令 $\mathcal L_q(n,d)$ 是通常的 Delsarte 线性规划值，变量 $A_j$ 满足
+字母群为 $\mathbb F_2$ 或 $\mathbb F_2^2$，其大小为 $q$。令 $R$ 为正半定、迹一、近距零带的任意大小块矩阵。写 $D=DR$ 代表其对角块矩阵，本节不再用 $D$ 表示映射。 $R_p=T_pR$， $\theta_p=1-qp/(q-1)$。令 $\mathcal L_q(n,d)$ 是通常的 Delsarte 线性规划值，变量 $A_j$ 满足
 
 $$
 A_0=1,\quad A_j\ge0,\quad A_j=0\ (0<j<d),\quad
@@ -20,7 +20,7 @@ B _ {n,d,p}\le\log_2\max _ {A\ {\rm feasible}}\sum _ {j=0}^n A_j\theta_p^{2j}
 \le \log_2[1+(\mathcal L_q(n,d)-1)\theta_p^{2d}]. \tag{1}
 $$
 
-**证明。** 在每一块上限制到对角块的支撑。令 $L=D^{-1/4}R D^{-1/4}$，$W _ {xy}=\mathrm{Tr}L _ {xy}L _ {yx}=\Vert L _ {xy}\Vert _ 2^2$。矩阵 $W$ 各项非负且半正定。事实上若 $L _ {xy}=V_x^{\ast}V_y$，则 $W$ 是 $V_xV_x^{\ast}$ 的 Hilbert–Schmidt Gram 矩阵。故置 $A_j=\sum _ {d_H(x,y)=j}W _ {xy}$，得到 $A_0=\sum_x\mathrm{Tr}R _ {xx}=1$ 和零带。$K _ \ell^{(q)}(d_H(x,y))$ 是所有重量为 $\ell$ 的字符外积之和，与 $W$ 取迹内积非负。于是 $A$ 可行。
+**证明。** 在每一块上限制到对角块的支撑。令 $L=D^{-1/4}R D^{-1/4}$， $W _ {xy}=\mathrm{Tr}L _ {xy}L _ {yx}=\Vert L _ {xy}\Vert _ 2^2$。矩阵 $W$ 各项非负且半正定。事实上若 $L _ {xy}=V_x^{\ast}V_y$，则 $W$ 是 $V_xV_x^{\ast}$ 的 Hilbert–Schmidt Gram 矩阵。故置 $A_j=\sum _ {d_H(x,y)=j}W _ {xy}$，得到 $A_0=\sum_x\mathrm{Tr}R _ {xx}=1$ 和零带。 $K _ \ell^{(q)}(d_H(x,y))$ 是所有重量为 $\ell$ 的字符外积之和，与 $W$ 取迹内积非负。于是 $A$ 可行。
 
 最后
 
@@ -59,9 +59,9 @@ a_q(x)=\frac{(q-2)x+2\sqrt{(q-1)x(1-x)}}{q-1},\qquad
 r_q(\delta)=\frac{(\sqrt{(q-1)(1-\delta)}-\sqrt{\delta})^2}{q}.
 $$
 
-在 $[0,1-1/q]$ 上 $a_q$ 单调递增，$a_q(r_q(\delta))=1-q\delta/(q-1)$。**若 $p>r_q(\delta)$，则对任意记忆维数，$R_p$ 与 $D$ 的迹范数差统一为 $e^{-\Omega(n)}$。** 因[有限对偶](local-entropy-duality.md)，(L) 的态和相应经典带记忆分布也成立。下面补足 [二元证明](spectral-smoothing.md) 所需的修改。
+在 $[0,1-1/q]$ 上 $a_q$ 单调递增， $a_q(r_q(\delta))=1-q\delta/(q-1)$。**若 $p>r_q(\delta)$，则对任意记忆维数， $R_p$ 与 $D$ 的迹范数差统一为 $e^{-\Omega(n)}$。** 因[有限对偶](local-entropy-duality.md)，(L) 的态和相应经典带记忆分布也成立。下面补足 [二元证明](spectral-smoothing.md) 所需的修改。
 
-完全随机端点直接成立。取 $r_q(\delta)<p_0<p$，$1-q\delta/(q-1)<\lambda<a_q(p_0)$，选 $0<u<v<p_0$ 使 $a_q(u)>\lambda$。原始噪声每个重量 $j$ 串的质量 $P_j=(1-p_0)^{n-j}(p_0/(q-1))^j$，比率 $t=p_0/((q-1)(1-p_0))$。让 $b_n=P_n$，自右向左设 $b _ {j+1}/b_j=f(j/n)$，其中 $f=1$ 在 $[0,u]$，$f=t$ 在 $[v,1]$，中间线性。只有重量低于 $\lceil vn\rceil$ 的指数小尾部被下调，归一化为 $w$。以 $\mathcal A$ 表示除以 $n(q-1)$ 的 Hamming 邻接算子，写 $x=j/n$。则
+完全随机端点直接成立。取 $r_q(\delta)<p_0<p$， $1-q\delta/(q-1)<\lambda<a_q(p_0)$，选 $0<u<v<p_0$ 使 $a_q(u)>\lambda$。原始噪声每个重量 $j$ 串的质量 $P_j=(1-p_0)^{n-j}(p_0/(q-1))^j$，比率 $t=p_0/((q-1)(1-p_0))$。让 $b_n=P_n$，自右向左设 $b _ {j+1}/b_j=f(j/n)$，其中 $f=1$ 在 $[0,u]$， $f=t$ 在 $[v,1]$，中间线性。只有重量低于 $\lceil vn\rceil$ 的指数小尾部被下调，归一化为 $w$。以 $\mathcal A$ 表示除以 $n(q-1)$ 的 Hamming 邻接算子，写 $x=j/n$。则
 
 $$
 \frac{\mathcal A w}{w}=(1-x)f(x)+\frac{x}{(q-1)f(x)}+\frac{(q-2)x}{q-1}+O(1/n).
@@ -88,13 +88,13 @@ c=e^{-s},\quad f=e^{-ws},\quad
 \mu_s=\frac14(1+2c+f,1-f,1-f,1-2c+f).
 $$
 
-字符按 $00,10,01,11$ 排序。$\mu_s$ 是正概率，直接变换得所需乘子。由对 $P$ 的相对熵非负和 $\log z<0$，$V(\delta)=H(P)$。令 $e=(1-c)/2$。[192 位区间核验](local_entropy.txt)给出
+字符按 $00,10,01,11$ 排序。 $\mu_s$ 是正概率，直接变换得所需乘子。由对 $P$ 的相对熵非负和 $\log z<0$， $V(\delta)=H(P)$。令 $e=(1-c)/2$。[192 位区间核验](local_entropy.txt)给出
 
 $$
 H(P)+H(\mu_s)-2>0.0064,\qquad 1-h(\delta)-h(e)>0.0070 .
 $$
 
-于是额外假说预言每位置剩余信息趋零。但取二元线性码 $C\subseteq\mathbb F_2^n$，距离至少 $\lceil n\delta\rceil$ 且 $\dim C\ge n(1-h(\delta))-o(n)$。这由随机校验矩阵与低重量串并合界得到。让四元串每个位置的第一位来自均匀 $C^\perp$ 串，第二位来自独立均匀的二元串。其 Fourier 支撑只有 $(x,0)$、$x\in C$，所有非零频率的代价至少 $n\delta$。卷积后第一位恰受翻转率 $e$ 的独立噪声，第二位仍均匀且独立。总熵至多 $n+n h(\delta)+n h(e)+o(n)$，所以实际保留每位置至少 $0.0070-o(1)$ 比特。
+于是额外假说预言每位置剩余信息趋零。但取二元线性码 $C\subseteq\mathbb F_2^n$，距离至少 $\lceil n\delta\rceil$ 且 $\dim C\ge n(1-h(\delta))-o(n)$。这由随机校验矩阵与低重量串并合界得到。让四元串每个位置的第一位来自均匀 $C^\perp$ 串，第二位来自独立均匀的二元串。其 Fourier 支撑只有 $(x,0)$、 $x\in C$，所有非零频率的代价至少 $n\delta$。卷积后第一位恰受翻转率 $e$ 的独立噪声，第二位仍均匀且独立。总熵至多 $n+n h(\delta)+n h(e)+o(n)$，所以实际保留每位置至少 $0.0070-o(1)$ 比特。
 
 由[对应的 Bell 编码](local-entropy-duality.md)也可将它翻译成带量子记忆的 Pauli 方向反例，依对偶配对重标 Pauli 轴即可。各向同性的 (M) 和原 09 不受此例影响。这个例子解释了只计算整个球体积为何有风险，信息可以只落在一个代价与噪声搭配特殊的子群中。
 

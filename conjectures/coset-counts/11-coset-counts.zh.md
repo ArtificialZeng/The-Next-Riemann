@@ -21,7 +21,7 @@ $$
 \max_c\vert N_c-\mu\vert\le p^{o(1)}\sqrt{1+\mu}.
 $$
 
-更精确地说，给定任意 $\epsilon>0$，存在 $\delta>0$ 和 $p_0$，当 $p\ge p_0$、$1\le s\le p^\delta$ 时，上式右侧可取 $p^\epsilon\sqrt{1+\mu}$。子群、陪集和位移都可以随素数改变。
+更精确地说，给定任意 $\epsilon>0$，存在 $\delta>0$ 和 $p_0$，当 $p\ge p_0$、 $1\le s\le p^\delta$ 时，上式右侧可取 $p^\epsilon\sqrt{1+\mu}$。子群、陪集和位移都可以随素数改变。
 
 ## 为什么值得追问
 

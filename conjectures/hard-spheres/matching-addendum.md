@@ -1,10 +1,10 @@
 # 修订附录 · 从速度分布匹配两棵树
 
-2026-12-18。补充 [trees.md](trees.md) §§1–4 的证明草稿。[原猜想](proposal.md)原样保留。本文只处理理想分枝过程及其线性传播。下文一切条件起始速度均按 $M$ 几乎处处解释。假设原稿 §§2–4 的谱和鞅结论，记 $S_t=e^{tL}$，$c=\Vert h\Vert _ 2^2$，$\int h\thinspace dM=1$。取绝对值改善 Rayleigh 商的论证直接用 $G+K-\nu$，其中 $G$ 核非负、$K$ 核几乎处处严格正，取绝对值保持乘法算子的二次型域。碰撞耗散中的平方无需逐点比较。
+2026-12-18。补充 [trees.md](trees.md) §§1–4 的证明草稿。[原猜想](proposal.md)原样保留。本文只处理理想分枝过程及其线性传播。下文一切条件起始速度均按 $M$ 几乎处处解释。假设原稿 §§2–4 的谱和鞅结论，记 $S_t=e^{tL}$， $c=\Vert h\Vert _ 2^2$， $\int h\thinspace dM=1$。取绝对值改善 Rayleigh 商的论证直接用 $G+K-\nu$，其中 $G$ 核非负、 $K$ 核几乎处处严格正，取绝对值保持乘法算子的二次型域。碰撞耗散中的平方无需逐点比较。
 
 ## 1. 从一阶矩到随机经验测度
 
-在 F 树给根一个正负号。同一次替换中 $v',w'$ 两个子代继承符号，$w$ 子代反号。记 $Z_t(f)$ 为叶子上 $f$ 的和，$D_t(f)$ 为带符号的和。单根初速依 $M$ 分布。对每个固定的 $|f|\le C h$，以下是理想树的结论，收敛取 $L^1$。
+在 F 树给根一个正负号。同一次替换中 $v',w'$ 两个子代继承符号， $w$ 子代反号。记 $Z_t(f)$ 为叶子上 $f$ 的和， $D_t(f)$ 为带符号的和。单根初速依 $M$ 分布。对每个固定的 $|f|\le C h$，以下是理想树的结论，收敛取 $L^1$。
 
 $$
 e^{-\lambda t} Z_t(f)\ \longrightarrow\
@@ -63,18 +63,18 @@ $$
 
 ## 3. 空间模式有间隙，但数值大小需要另证
 
-在理想线性传播中把 $h$ 归一成单位向量 $e$。令 $A _ \xi=L-\lambda-i\xi V$，$V(v)=\hat k\cdot v$，$\xi=2\pi|k|\ge2\pi$。则存在与 $k$ 无关的 $C,\eta>0$ 使 $\Vert \exp(t A _ \xi)\Vert \le C e^{-\eta t}$。
+在理想线性传播中把 $h$ 归一成单位向量 $e$。令 $A _ \xi=L-\lambda-i\xi V$， $V(v)=\hat k\cdot v$， $\xi=2\pi|k|\ge2\pi$。则存在与 $k$ 无关的 $C,\eta>0$ 使 $\Vert \exp(t A _ \xi)\Vert \le C e^{-\eta t}$。
 
-**证明。** 取复 Hilbert 空间，内积第二项线性。乘法部分 $-\nu-\lambda-i\xi V$ 的域为 $D(\nu)$，加上有界 $G+K$ 后生成半群，耗散给出压缩性。若时间一的范数无统一严格收缩，取单位初态的解 $f$ 形成序列，末态范数趋一。对各自方向写 $f=a e+g$，$g\perp e$，$b=\langle Ve,f\rangle$。耗散和谱隙给出 $\int_0^1\Vert g\Vert ^2\to0$，而 $\int_0^1 |a|^2\to1$。由径向性 $\langle Ve,e\rangle=0$，故 $b\to0$ 于 $L^2[0,1]$。多项式界保证 $Ve\in D(L)$，$V^2e\in L^2$，各方向范数一致有界。弱方程为
+**证明。** 取复 Hilbert 空间，内积第二项线性。乘法部分 $-\nu-\lambda-i\xi V$ 的域为 $D(\nu)$，加上有界 $G+K$ 后生成半群，耗散给出压缩性。若时间一的范数无统一严格收缩，取单位初态的解 $f$ 形成序列，末态范数趋一。对各自方向写 $f=a e+g$， $g\perp e$， $b=\langle Ve,f\rangle$。耗散和谱隙给出 $\int_0^1\Vert g\Vert ^2\to0$，而 $\int_0^1 |a|^2\to1$。由径向性 $\langle Ve,e\rangle=0$，故 $b\to0$ 于 $L^2[0,1]$。多项式界保证 $Ve\in D(L)$， $V^2e\in L^2$，各方向范数一致有界。弱方程为
 
 $$
 a'=-i\xi b,\qquad b'=\langle(L-\lambda)Ve,g\rangle-i\xi\big(\sigma^2 a+\langle V^2e,g\rangle\big),
 \quad\sigma^2=\Vert Ve\Vert ^2>0 .
 $$
 
-将第二式乘以 $\chi\bar a/\xi$ 积分，$\chi$ 为任意固定光滑非负非零紧支撑函数，支撑包含于 $(0,1)$。左侧分部积分后由 $\Vert \chi'\Vert _ \infty\Vert b\Vert _ {L^1}/\xi+\Vert \chi\Vert _ \infty\Vert b\Vert _ {L^2}^2$ 控制，右侧除 $-i\sigma^2\int\chi |a|^2$ 外各项趋零。该积分却趋于 $\int\chi>0$，矛盾。密度逼近允许一般初态。迭代时间一的严格收缩即得结论。
+将第二式乘以 $\chi\bar a/\xi$ 积分， $\chi$ 为任意固定光滑非负非零紧支撑函数，支撑包含于 $(0,1)$。左侧分部积分后由 $\Vert \chi'\Vert _ \infty\Vert b\Vert _ {L^1}/\xi+\Vert \chi\Vert _ \infty\Vert b\Vert _ {L^2}^2$ 控制，右侧除 $-i\sigma^2\int\chi |a|^2$ 外各项趋零。该积分却趋于 $\int\chi>0$，矛盾。密度逼近允许一般初态。迭代时间一的严格收缩即得结论。
 
-这补上了只用实部二次型无法推出的一致间隙。它未给出 $1.8$、$0.12$ 或有限气体的非线性误差常数。
+这补上了只用实部二次型无法推出的一致间隙。它未给出 $1.8$、 $0.12$ 或有限气体的非线性误差常数。
 
 ## 4. 允许分格与粒子数同时增长的匹配检验
 
@@ -89,7 +89,7 @@ $$
 
 这里还可取 $\Vert e^{-\lambda t}U_t\Vert _ {2\to2}\le1$。每个空间频率上输运项的实二次型为零，解的平方范数导数至多为 $2\lambda$ 倍平方范数。先对生成元域中的有限 Fourier 和积分，再用稠密性延拓。这说明下文式 (B) 证明中的常数一来自耗散性，并不需要输运半群自伴。
 
-取任意 $J$ 个等 $\mu$ 质量的格子，$f_j=\sqrt J\thinspace 1 _ {C_j}$，$b_j=\int _ {C_j}h\thinspace d\mu$。一侧前向叶数记 $F_j(t)$，后向叶数记 $B_j(t)$。令 $H_j=\sqrt J b_j$。两种情形分别取 $(Y_j,W)=(F_j,A_m)$ 或 $(B_j,W_B)$。有以下**一致误差界**，常数不依赖分格，
+取任意 $J$ 个等 $\mu$ 质量的格子， $f_j=\sqrt J\thinspace 1 _ {C_j}$， $b_j=\int _ {C_j}h\thinspace d\mu$。一侧前向叶数记 $F_j(t)$，后向叶数记 $B_j(t)$。令 $H_j=\sqrt J b_j$。两种情形分别取 $(Y_j,W)=(F_j,A_m)$ 或 $(B_j,W_B)$。有以下**一致误差界**，常数不依赖分格，
 
 $$
 \mathbb E\Big\Vert \big(\sqrt J e^{-\lambda t} Y_j(t)\big) _ j-W H/c\Big\Vert _ {\ell^2}
@@ -112,7 +112,7 @@ $$
 
 对符号差改用归一化的压缩半群，无投影项。投影项中用终值替换时刻 $u$ 的鞅，平方跳跃补偿积分从 $u$ 起算给出均方误差 $O(e^{-\lambda u})$，且 $\Vert H\Vert _ 2\le\sqrt c$。各根分别估计后求和差，得 (B)。
 
-现在取 $t_1=t_2=(\log N+s)/(2\lambda)$，$\theta=\eta/\lambda$，$r=t_i/(1+2\theta)$。取嵌套、等质量、生成相空间 Borel 族的分格，满足
+现在取 $t_1=t_2=(\log N+s)/(2\lambda)$， $\theta=\eta/\lambda$， $r=t_i/(1+2\theta)$。取嵌套、等质量、生成相空间 Borel 族的分格，满足
 
 $$
 J=J_N\longrightarrow\infty,\qquad J=o\big(N^{\theta/(1+2\theta)}\big).

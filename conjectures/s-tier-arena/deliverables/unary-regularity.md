@@ -60,7 +60,7 @@ $$
 
 若一侧大小有界，按每个对面顶点到该侧的邻接模式分组，至多有常数种。**对原分块无需重新分组。** 下段单独说明为何粗正则性也足以在此情形得到更精确结论。
 
-两侧块大小均为 $\asymp p$ 时，按 [Chatzidakis–van den Dries–Macintyre 的计数结论，可参照 Kowalski 的有限域公式计数](https://arxiv.org/pdf/math/0504316)，$d=d_0+O(p^{-1/2})$，其中 $d_0$ 属固定有限有理数集（边集维数不足 2 时取零）。将真实密度换成 $d_0$，对整块的算子代价为 $O(\sqrt p)$。所得矩阵 $H$ 在块外置零。由原正则性引理，
+两侧块大小均为 $\asymp p$ 时，按 [Chatzidakis–van den Dries–Macintyre 的计数结论，可参照 Kowalski 的有限域公式计数](https://arxiv.org/pdf/math/0504316)， $d=d_0+O(p^{-1/2})$，其中 $d_0$ 属固定有限有理数集（边集维数不足 2 时取零）。将真实密度换成 $d_0$，对整块的算子代价为 $O(\sqrt p)$。所得矩阵 $H$ 在块外置零。由原正则性引理，
 
 $$
 \sup _ {A,B}\left|\sum _ {A\times B}H\right|=O(p^{7/4}).
