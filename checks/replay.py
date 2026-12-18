@@ -8,11 +8,17 @@ ROOT = Path(__file__).resolve().parents[1]
 LIGHT = "conjectures/geometry-of-light"
 PROJECTIONS = "conjectures/projections"
 SECTIONS = "conjectures/hidden-sections"
+SPHERES = "conjectures/hard-spheres"
+DECOHERENCE = "conjectures/distance-and-decoherence"
+ARENA_DELIV = "conjectures/s-tier-arena/deliverables"
 CASES = [
-    ("01", "checks", "test.py", "results.txt", "small", "special", "extra"),
-    ("02", "checks/light", "geometry.py", "geometry.txt"),
-    ("02", "checks/light", "packet.py", "packet.txt"),
-    ("03", "checks/gravity", "shells.py", "shells.txt"),
+    ("09", DECOHERENCE, "verify_04.py", "replay_04.txt", "--replay"),
+    ("09", DECOHERENCE, "check_obstruction.py", "check_obstruction.txt"),
+    ("09", DECOHERENCE, "verify_local_entropy.py", "local_entropy.txt"),
+    ("06/07", SECTIONS, "check.py", "checks.txt"),
+    ("07", SECTIONS, "cube.py", "cube.txt"),
+    ("08", SPHERES, "verify.py", "verify.txt"),
+    ("08", SPHERES, "review-checks.py", "review-checks.txt"),
     ("03/04", LIGHT, "check.py", "checks.txt"),
     ("04", LIGHT, "stress_check.py", "stress_checks.txt"),
     ("04", LIGHT, "sharp_check.py", "sharp_checks.txt"),
@@ -21,15 +27,17 @@ CASES = [
     ("04", LIGHT, "propagation_check.py", "propagation_checks.txt"),
     ("05", PROJECTIONS, "verify.py", "checks.txt"),
     ("05/06", PROJECTIONS, "review.py", "review.txt"),
-    ("06/07", SECTIONS, "check.py", "checks.txt"),
-    ("07", SECTIONS, "cube.py", "cube.txt"),
+    ("01", "checks", "test.py", "results.txt", "small", "special", "extra"),
+    ("03", "checks/gravity", "shells.py", "shells.txt"),
+    ("02", "checks/light", "geometry.py", "geometry.txt"),
+    ("02", "checks/light", "packet.py", "packet.txt"),
 ]
 
 
 def main():
     selected = set(sys.argv[1:])
     if selected - {x for ids, *_ in CASES for x in ids.split("/")}:
-        raise SystemExit("Usage: python checks/replay.py [01 ... 07]")
+        raise SystemExit("Usage: python checks/replay.py [01 ... 09]")
     failures = 0
     total = 0
     for ids, folder, script, log, *args in CASES:

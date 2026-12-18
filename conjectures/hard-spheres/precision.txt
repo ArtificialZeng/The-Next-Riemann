@@ -1,0 +1,20 @@
+N 256 m 1 trials 64 median first differing collision pair in either copy, capped at 1.1 0.99045
+mean double minus fine for T80 T50 T20 width -2.4878e-10 -7.289924e-09 -8.150998e-09 -7.902218e-09
+mean_abs double minus fine for T80 T50 T20 width 2.497453e-10 7.310858e-09 8.380511e-09 8.132027e-09
+max_abs double minus fine for T80 T50 T20 width 1.591539e-08 4.653619e-07 5.22049e-07 5.061336e-07
+N 1024 m 1 trials 32 median first differing collision pair in either copy, capped at 1.1 0.64206
+mean double minus fine for T80 T50 T20 width 4.399984e-05 -7.848963e-05 3.418384e-05 -9.815993e-06
+mean_abs double minus fine for T80 T50 T20 width 4.4015e-05 7.950118e-05 0.0005137345 0.0005575714
+max_abs double minus fine for T80 T50 T20 width 0.001405611 0.001925088 0.006515643 0.007921254
+N 4096 m 1 trials 12 median first differing collision pair in either copy, capped at 1.1 0.409885
+mean double minus fine for T80 T50 T20 width -0.0004360275 -0.001302944 -0.001205666 -0.0007696385
+mean_abs double minus fine for T80 T50 T20 width 0.0009995071 0.001772584 0.0043176 0.003614095
+max_abs double minus fine for T80 T50 T20 width 0.005423598 0.007508044 0.009955815 0.00769915
+N 16384 m 1 trials 4 median first differing collision pair in either copy, capped at 1.1 0.274121
+mean double minus fine for T80 T50 T20 width -0.0008367148 -0.002344268 -0.002509169 -0.001672454
+mean_abs double minus fine for T80 T50 T20 width 0.005001819 0.005639274 0.004977102 0.002859063
+max_abs double minus fine for T80 T50 T20 width 0.009395308 0.01348723 0.0120692 0.003771656
+N 4096 m 64 trials 12 median first differing collision pair in either copy, capped at 1.1 0.396171
+mean double minus fine for T80 T50 T20 width -4.902097e-14 -1.107802e-11 1.906895e-10 1.907385e-10
+mean_abs double minus fine for T80 T50 T20 width 1.756928e-13 3.858713e-11 6.485512e-10 6.486437e-10
+max_abs double minus fine for T80 T50 T20 width 1.148498e-12 2.928224e-10 2.743827e-09 2.7439e-09
