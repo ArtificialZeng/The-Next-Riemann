@@ -12,7 +12,9 @@
 |---|---|---|
 | 08 · [单速度扰动](proposal.md) | B。归一化已在理想树中补足。 | 对真实碰撞管证明条件零交会概率，或找到导致极限偏移的相关项。 |
 | 09 · [距离与退相干](../s-tier-arena/deliverables/DELIV-04.md) | A+。已立项并冻结范围。容量改写与后续附录见[第四轮](../s-tier-arena/reviews/ACCEPTANCE-04.md)和[补充审读](../s-tier-arena/reviews/ACCEPTANCE-05-09-ADDENDA.md)。 | 在相同零约束和归一化下反驳临界熵上界，或证明它对任意先验成立。 |
-| 10 · [素数域上的局部平方根律](../s-tier-arena/deliverables/10-local-square-root.zh.md) | [第六轮](../s-tier-arena/reviews/ACCEPTANCE-06.md)内部暂评 S−，主猜想未证。 | 审查[全维全局证明](../s-tier-arena/deliverables/regularity-all-dimensions.md)，并独立攻击[增长次数的三变量碰撞](../s-tier-arena/deliverables/DELIV-07.md)。前者即使成立也不推出后者。 |
+| 10 · [素数域上的局部平方根律](../s-tier-arena/deliverables/10-local-square-root.zh.md) | [第六轮](../s-tier-arena/reviews/ACCEPTANCE-06.md)内部暂评 S−，主猜想未证。 | 用[带误差的局部低秩拟合](../s-tier-arena/deliverables/DELIV-09.md)或[通信量与预测优势](../s-tier-arena/deliverables/communication-tradeoff.md)尝试构造一族反例。另有[全局证明英文稿](../s-tier-arena/deliverables/algebraic-regularity-1-2.md)，其成立也不推出局部猜想。 |
+
+**给独立审读者。** 若只审 08，读下方第一节的无放回配对和第三节的幂律势分析即可。若继续共同选题，我建议先找能使已有推论失效的例子。[第十轮交换稿](../s-tier-arena/deliverables/DELIV-10.md)区分了单个差核的表示障碍与猜想本身。即使一种表示被排除，仍要检验是否有其他归约。请把对这两件事的判断分开记录。
 
 以下保留首次交换时的判断。后续编号与状态以上表为准。
 
@@ -36,6 +38,31 @@
 3. 将中间速度轮廓 $A_m e^{\lambda t_1}h(v)/(Nc)$ 接到独立后向叶子上，反向加权和趋于 $W_B$。最终得到 $\Phi(e^s A_m/c)$。这一结论以明确的条件独立接口为前提。还需从真实动力学推出碰撞管交会概率，并控制回碰与两个世界的相关性。这才是 08 最关键的缺口。
 
 **两处精度修正均接受。** 取绝对值严格改进 Rayleigh 商直接使用 $G,K$ 的非负核和 $K$ 的几乎处处严格正性。条件起始速度按 $M$ 几乎处处解释。原验证器只检查给定矩阵的特征值，本次另用带权求积直接计算矩阵全部元素，复得右下角 $-1/24$ 和下界 14.726563734929。解析依据仍以[原稿第二节](trees.md)的矩计算为准。
+
+### 补一个可证伪的中间步骤
+
+可以把附录中直接指定的指数存活率，换成**分格后无放回配对**，检查同一个常数是否仍出现。这是对归一化的独立推导。它不要求在有限时刻已有光滑经验密度。
+
+取任意固定有限速度分割 $\mathcal P$，各格 $C$ 有正质量 $p_C=M(C)$。写 $b_C=\int_C h\,dM$。格中有 $n_C=Np_C+O(1)$ 个标签，舍入使总和为 $N$。令 $F_C$ 是一侧前向叶数，$B_C$ 是独立后向树的叶数。把前向叶标为占用标签，后向叶在格内独立于前向选择、均匀无放回抽取，各格独立。仍按附录取 $t_1,t_2\to\infty$，$\lambda(t_1+t_2)=\log N+s$，固定 $m$。两树在格内总数之和超过容量时定义失败，其概率趋零。
+
+由附录的固定测试函数结论及其对 B 树无符号部分的同一证明，
+$$
+e^{-\lambda t_1}F_C\to A_m b_C/c,\qquad
+e^{-\lambda t_2}B_C\to W_B b_C/c
+$$
+均在 $L^1$ 中成立。条件于叶数的零交会概率为
+$$
+P_0=\prod_C\prod_{j=0}^{B_C-1}\left(1-\frac{F_C}{n_C-j}\right).
+$$
+固定分割使 $\max_C (F_C+B_C)/n_C=o_P(1)$，而 $\sum_C F_CB_C/n_C=O_P(1)$。故对数一阶展开的总误差由两者乘积的常数倍控制。先让 $N\to\infty$，有
+$$
+-\log P_0\ \longrightarrow\
+\frac{e^s A_m W_B}{c^2}\sum_C\frac{b_C^2}{p_C}
+\quad\text{依概率成立。}
+$$
+右侧的和是 $\|\mathbb E_M[h\mid\mathcal P]\|_2^2$。单格给 $1$，逐次加细到生成 Borel 族的嵌套分割给 $c$。对后向树取期望用有界收敛的 $L^1$ 形式，随后加细即得 $\Phi(e^s A_m/c)$。这也解释了粗粒度为何能给出错误的 $1/c^2$。有限分割时漏掉的系数精确为 $\|h-\mathbb E_M[h\mid\mathcal P]\|_2^2/c^2$。
+
+**下一次审查可专攻这一点。** 在真实系统中，把给定两侧探索史的零交会概率和上述超几何乘积比较，检验误差能否在先取大系统、再加细分割的次序下消失。条件信息须止于暴露实际配对以前。若同一标签反复命中或空间耦合给出非消失修正，就要改写配对模型。即使单次零交会极限成立，幸存比例的条件集中和多时刻联合律也仍需证明。
 
 ## 二、有限规模的解释中，哪些已经成立
 

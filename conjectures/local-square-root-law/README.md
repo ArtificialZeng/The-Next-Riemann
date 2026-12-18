@@ -1,6 +1,6 @@
 # 第 10 题 · 素数域上的局部平方根律
 
-[英文主命题](10-square-root-law.md) · [作者中文短版](10-local-square-root.zh.md) · [英文独立定理专论：全特征 $q^{-1/2}$ 正则性](algebraic-regularity-1-2.md) · [局部近似矩阵刚性](../s-tier-arena/deliverables/DELIV-09.md) · [16 次数域纯单位球分解](../s-tier-arena/deliverables/DELIV-08.md) · [第五轮五大推论](../s-tier-arena/deliverables/DELIV-05.md) · [终审验收报告](../s-tier-arena/reviews/ACCEPTANCE-09.md)
+[英文主命题](10-square-root-law.md) · [作者中文短版](10-local-square-root.zh.md) · [英文独立定理专论：全特征 $q^{-1/2}$ 正则性](algebraic-regularity-1-2.md) · [经典–量子通信容量权衡](communication-tradeoff.md) · [单项差核拉回 $\Omega(p^2)$ 障碍与 BSSZ §7.3 封口](../s-tier-arena/deliverables/DELIV-10.md) · [局部近似矩阵刚性](../s-tier-arena/deliverables/DELIV-09.md) · [终审验收报告](../s-tier-arena/reviews/ACCEPTANCE-10.md)
 
 **在素数域 $\mathbb F_p$ 上，把任意一条固定的一阶环公式（允许嵌套量词与域参数）算出的函数套上任意乘性特征，扣除有界多个秩一退化项之后，Weil–Deligne 的平方根谱抵消能否遗传到每一个微观与介观子矩阵？**
 
@@ -32,7 +32,7 @@ $$
 |---|---|---|
 | **解析数论与 $L$-函数** | 任意长度 $1\le H\le p$ 的单个短区间特征和 $\sup_{u,\chi\ne 1}|\sum_{j<H}\chi(u+j)|\le\sqrt H p^{o(1)}$、Vinogradov 最小非剩余 $n_p\le p^{o(1)}$、素数导子方向 **Lindelöf 界** $|L(1/2+it,\chi)|\le C_t p^{o(1)}$ | Pólya–Vinogradov $\sqrt p$ 屏障（1918）与 Burgess $p^{1/4}$ 屏障（1957） |
 | **有限域模型论与代数几何** | 将全局 Weil–Deligne 与 Tao 代数正则性引理推进至任意 $p^\alpha\times p^\beta$ 子矩形的自身尺度谱消去，给出任意一阶可定义集在短等差数列上的 $\sqrt H p^{o(1)}$ 偏差律 | Tao 代数正则性引理（`arXiv:1211.2894`）的宏观 $p^{-1/4}$ 误差极限 |
-| **理论计算机科学** | 以 `(L)` 为条件，显式差核矩阵达到任意线性最小熵 $k\ge\varepsilon\log_2 p$、误差 $2^{-k/2+o(\log p)}$ 的 **Chor–Goldreich 强双源提取器**性能；导出 **Paley 图团数与独立数 $p^{o(1)}$**；显式二次剩余部分 Fourier 阵在稀疏度达 $s=p^{1-\varepsilon}$ 时满足**确定性 RIP** | 确定性 RIP 的 $\sqrt p$ 平坦瓶颈与 Paley 显式 Ramsey 图猜想 |
+| **理论计算机与量子通信** | 以 `(L)` 为条件，显式差核达到任意线性最小熵 **Chor–Goldreich 强双源提取器**、**Paley 图团数 $p^{o(1)}$**、稀疏度达 $p^{1-\varepsilon}$ 的**确定性 RIP**、任意多项式子块**抗噪近似刚性** $s\ge \frac{ab}{r}p^{-o(1)}$，以及任意公开子集特征预测的精确**经典 vs 纠缠量子通信指数曲线** $-\frac{(\alpha-\beta)_+}{2}$ vs $-(\frac{\alpha}{2}-\beta)_+$（双向充要等价！） | 确定性 RIP 的 $\sqrt p$ 瓶颈、Paley Ramsey 猜想及超密编码 2 倍量子通信压缩律 |
 | **加性组合与和积理论** | **任意乘性子群的最优加性能量** $E_+(H)-M^2-\frac{M^2(M-1)^2}{p-1}\le M^2 p^{o(1)}$；小积集最优和扩张 $|A\pm A|\ge |A|^2 p^{-o(1)}$；普适三变量扩张 $|A(A\pm A)|\ge p^{-o(1)}\min(p,|A|^2)$ | 与 2026 年 5 月 BSSZ（`arXiv:2605.28781`）推翻二元和积猜想相容且直指三变量核心 |
 | **概率混合与纯整数等价律** | 差核局部律**充要等价于**三次独立取样混合 $\mathcal E((X-Y)Z)\le p^{o(1)}\operatorname{cp}(Z)\max(\operatorname{cp}(X),\operatorname{cp}(Y))$，亦**充要等价于**零复数、零特征的半群乘差整数计数方差 $D_p \le p^{o(1)}$ | 将抽象代数谱猜想完全转化为初等整数计数极值问题 |
 
