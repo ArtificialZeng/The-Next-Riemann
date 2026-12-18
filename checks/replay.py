@@ -26,6 +26,7 @@ CASES = [
     ("09", DECOHERENCE, "verify_04.py", "replay_04.txt", "--replay"),
     ("09", DECOHERENCE, "check_obstruction.py", "check_obstruction.txt"),
     ("09", DECOHERENCE, "verify_local_entropy.py", "local_entropy.txt"),
+    ("11", "conjectures/coset-counts", "verify_14.py", "verify_14.txt"),
     ("06/07", SECTIONS, "check.py", "checks.txt"),
     ("07", SECTIONS, "cube.py", "cube.txt"),
     ("08", SPHERES, "verify.py", "verify.txt"),
@@ -50,7 +51,7 @@ CASES = [
 def main():
     selected = set(sys.argv[1:])
     if selected - {x for ids, *_ in CASES for x in ids.split("/")}:
-        raise SystemExit("Usage: python checks/replay.py [01 ... 10 | arena]")
+        raise SystemExit("Usage: python checks/replay.py [01 ... 11 | arena]")
     failures = 0
     total = 0
     for ids, folder, script, log, *args in CASES:
