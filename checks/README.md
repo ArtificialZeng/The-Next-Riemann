@@ -21,5 +21,6 @@ To select a specific entry, pass its ID, such as `python checks/replay.py 10`, `
 | **8 · 03** (`B`) | [Ideal two-shell encounters](gravity/shells.txt) and [null-rectangle constants](../conjectures/geometry-of-light/checks.txt) | Smooth time-symmetric scattering solutions |
 | **9 · 02** (`B`) | [Spacetime geometry and wave-packet tests](light/README.md) | Optimization over all admissible operating protocols |
 | **06 · withdrawn** | [Moments and observable background correction](../conjectures/hidden-sections/checks.txt), [earlier calibration tests](../conjectures/projections/review.txt) | Full asymptotic proof audit of the background separation |
+| **Arena · barrier** | [Exhaustive $n\le 4$ bipartite-forest deletion thresholds, `[7,3]` simplex dense Hadamard all-cut isospectrality ($256\times 63 = 16{,}128$ spectra), and exact binomial union bounds for 5-wise independent quadratic codes](../conjectures/s-tier-arena/deliverables/phase_11.txt) | Asymptotic rate equality $R_{\mathrm{obs}}(\delta) \stackrel{?}{=} R_2(\delta)$ on nonlinear codes across intermediate $\delta$ |
 
 One record may combine exact interval certificates (`python-flint` Arb/Acb ball arithmetic) with floating-point regression diagnostics; each script labels certified interval assertions explicitly. A matching transcript establishes reproducibility of that computation only.

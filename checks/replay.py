@@ -39,13 +39,14 @@ CASES = [
     ("03", "checks/gravity", "shells.py", "shells.txt"),
     ("02", "checks/light", "geometry.py", "geometry.txt"),
     ("02", "checks/light", "packet.py", "packet.txt"),
+    ("arena", ARENA_DELIV, "phase_11.py", "phase_11.txt"),
 ]
 
 
 def main():
     selected = set(sys.argv[1:])
     if selected - {x for ids, *_ in CASES for x in ids.split("/")}:
-        raise SystemExit("Usage: python checks/replay.py [01 ... 10]")
+        raise SystemExit("Usage: python checks/replay.py [01 ... 10 | arena]")
     failures = 0
     total = 0
     for ids, folder, script, log, *args in CASES:
