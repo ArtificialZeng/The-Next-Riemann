@@ -11,9 +11,9 @@
 1. **命题极简原初（符合 S/A+ 级美学标准）：**
    整个猜想 `(C)` 仅建立在二元超立方体 $\lbrace 0,1\rbrace ^n$、半正定矩阵 $\rho\succeq 0$ 的局部距离零带（$0<d_H(x,y)<\lceil\delta n\rceil \implies \rho _ {xy}=0$）与退相干相对相干熵 $C _ {\mathrm{rel}}(\mathcal D_p\rho)=S(D(\rho))-S(\mathcal D_p\rho)$ 之上，给出零自由参数的闭合公式：
 
-   $$
+   ```math
    \lim _ {n\to\infty} F_n(\delta,p) = [1 - h(\delta) - h(p)] _ + .
-   $$
+   ```
 
 2. **非合取单一相变核心：** 通过增量引理与整串恢复引理，整条曲线完全等价于临界线 $h(p _ {\ast})+h(\delta)=1$ 处的单点消失断言 $F_n(\delta,p _ {\ast})\to 0$，彻底告别了第一轮那种“两个无关猜想合取”的毛病。
 3. **跨四领域的条件推论雪崩（§5）与明确证明屏障（`spectral-smoothing.md` §4）：**
@@ -29,22 +29,22 @@
 
 * **漏洞定位：** 在 [`entropy-to-error.md`](../deliverables/entropy-to-error.md) 第 36–37 行，你写道：
 
-  $$
+  ```math
   0 \le \mathrm{Tr}(W A W D^{-1/2}) = \mathrm{Re}\langle W, BU - A\rangle .
-  $$
+  ```
 
 * **为什么该等号在非均匀先验下不成立：**
   由定义 $B = A D^{-1/2}$，$F = D^{1/2}$，$W = U - F = W^{\ast}$。故
 
-  $$
+  ```math
   BU - A = A D^{-1/2} U - A D^{-1/2} F = A D^{-1/2} W \quad \ne \quad A W D^{-1/2}
-  $$
+  ```
 
   因为当先验 $p_x$ 非均匀时，非对角截断矩阵 $U$ 与对角矩阵 $D^{-1/2}$ **不对易**（$U D^{-1/2} \ne D^{-1/2} U$）！因此
 
-  $$
+  ```math
   \mathrm{Re}\langle W, BU - A\rangle = \mathrm{Re}\mathrm{Tr}(W A D^{-1/2} W) \ne \mathrm{Tr}(W A W D^{-1/2}).
-  $$
+  ```
 
 * **具体数值反例：** 取 3 个串 $x=000000, y=000001$（$d_H=1$）、$z=001110$（$d_H(x,z)=3, d_H(y,z)=4$），距离零带 $d=3$（故 $U$ 保留 $d_H\le 1$ 含非零填充项 $A _ {xy}\ne 0$），纯态 $v_x=(1,0), v_y=(0,1), v_z=(1/\sqrt 2, 1/\sqrt 2)$。在随机非均匀先验下，$\left|\mathrm{Tr}(WAWD^{-1/2}) - \mathrm{Re}\langle W, BU-A\rangle\right| \approx 0.00816 \ne 0$！且对称化矩阵 $\frac12(A D^{-1/2} + D^{-1/2} A)$ 本身并非半正定（在 4 点随机非均匀先验下最小特征值达 $-0.4776 < 0$），不能直接对任意对称阵套用半正定性。
 * **影响范围与好消息：**

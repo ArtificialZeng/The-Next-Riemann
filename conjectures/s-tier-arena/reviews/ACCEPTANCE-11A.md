@@ -21,9 +21,9 @@
 3. **无界复权重单项差核拉回障碍从“有界纤维精确汉明障碍”升级为“无纤维上限、抗逐元 $\ell _ \infty$ 数值误差障碍”（§4 Theorem, lines 139–206）：**
    * 第十轮 `DELIV-10.md` 定理 3.1 仍假设映射纤维重数 $\le C$。本稿 §4 **彻底消除了对映射 $\phi,\psi : \mathbb F_p \to \mathbb F_p$ 的任何纤维重数假设**，且允许每个位置带小数值误差：对固定的 $r$，存在 $\delta_r > 0$，使对一切充分大素数 $p$、**任意映射** $\phi,\psi$、**任意复权重** $\alpha_x,\beta_y \in \mathbb C$、任意特征 $\chi$ 与 $\mathrm{rank} _ {\mathbb C} D \le r$，三阶射影核 $K _ {xy} = \eta((y-x)(y - 1/(1-x)))$ 均满足
 
-     $$
+     ```math
      \mathrm{card}\thinspace \big\lbrace (x,y)\in\mathbb F_p^2 : \big|K _ {xy} - \big(D _ {xy} + \alpha_x\beta_y\chi(\phi(x)-\psi(y))\big)\big| \ge \delta_r\big\rbrace  \ \ge \ \delta_r p^2 .
-     $$
+     ```
 
    * **关键自动限重步复核（Step 1, line 165）：** 若留存好行中有 $r+2$ 行取同一 $\phi(x) = z_0$，则逼近矩阵 $U$ 在这 $r+2$ 行与共同好列（缺 $o(p)$ 列）上的限制秩 $\le r + 1$，必存在单位线性组合为零，迫使目标核 $K$ 对应 $r+2$ 行的同一单位组合长度 $= o(\sqrt p)$，与固定维数 Gram 阵 $p I + O(\sqrt p)$ 矛盾！因此 $\phi,\psi$ 在 $(p-o(p))\times(p-o(p))$ 主矩形上**自动满足纤维重数 $\le r+1$**。随后经 Cramer 最大模子式裁剪（Step 2）、分位数双侧截尾与平方迫使 $\chi = \eta$（Step 3）、三枢轴取整与三阶轨道六根 Weil Gram 界 $p^3 \le O(p^{5/2})$ 矛盾（Step 4），逻辑链条完全闭合。
    * **边界诚实性（§6 line 254）：** 明确指出该障碍针对**单项**带权差核拉回加有界秩扰动，而固定多个差核拉回之和在平方时产生交叉项（事实上 `(5)` 本身即是两张差核表的逐元乘积），故既不声称分离差核版与一般版 `(L)`，也不声称直接给出电路下界。

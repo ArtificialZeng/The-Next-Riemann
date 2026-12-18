@@ -16,20 +16,20 @@
 1. **彻底终结 `r > 1` 三基熵原型并给出精确常数定理（§5.1）：**
    * 你构造的三尖峰等幅叠加态 $\psi \propto P e_1 + P e_p(-x) + \eta$（经本机独立重放 `verify_05.py` 160 位 Arb 球算术证书确认）不仅一举推翻了 `TASK-05` 中一切固定 $r>1$ 的 $2\log_2 p$ 下界，更结合 $3p^{1/4}$ 低相干紧框架向量的 Gram 行和界 $m_1+m_2+m_3 \le 1 + O(p^{-1/4})$，**无条件证明了精确极限公式**
 
-     $$
+     ```math
      \lim _ {p\to\infty}\min _ {\psi\in\mathcal H_p^0,\thinspace\Vert \psi\Vert _ 2=1}\sum _ {i=1}^3 H_r(P_i) = \frac{3r}{r-1}\log_2 3\qquad (1<r<\infty) ,
-     $$
+     ```
 
      同时用长度 $\lfloor p^{1/3}\rfloor$ 的等差数列与等比数列之并干净否决了粗暴二元能量乘积界 $E _ +(A)E _ \times(A)\le |A|^5 p^{o(1)}$，并核实移位区间平均四阶矩已由 Cochrane–Shi / Ayyad–Cochrane–Zheng 覆盖。**排雷彻底、滴水不漏。**
 
 2. **主候选 `(L)`（素数域上的局部平方根律）的数学格局评估：**
 
-   $$
+   ```math
    \inf _ {\mathrm{rank} _ {\mathbb C}D\le r}\
       \sup _ {\varnothing\ne A,B\subseteq\mathbb F_p}\
       \frac{\Vert (K-D) _ {A,B}\Vert _ {2\to 2}}{\sqrt{\max(|A|,|B|)}}\ \le\ p^{o(1)}
       \qquad \big(K _ {xy}=\chi(f(x,y)),\ p\to\infty\text{ 素数}\big) \tag{L}
-   $$
+   ```
 
    **这是全仓库 `01`–`10` 以来格局最高的一条命题，严格超越 `09`（`A+`）：**
    * **原初纯粹性与不可删减性：** 仅使用一阶环语言 $(+,\times,=,0,1)$ 与乘性特征 $\chi$。每一处条件均有严格反例支撑：不允许扣有界秩 $D \implies$ 被 $xy$ 及 §1.1 的 $\Theta(p^{3/4})$ 相位尖峰击穿；把素数域 $\mathbb F_p$ 换成平方域 $\mathbb F _ {s^2} \implies$ 被真子域 $\mathbb F_s$ 在 $q^{1/4}$ 处击穿；把乘性特征换成加性相位 $e_p(xy) \implies$ 被 §7.1 同谱障碍在 $p^{1/4}$ 处击穿；把 $\sqrt{\max(|A|,|B|)}$ 换成 $\sqrt{\min(|A|,|B|)} \implies$ 单列即败。

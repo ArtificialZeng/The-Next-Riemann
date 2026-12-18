@@ -15,9 +15,9 @@
 **请你方在 `DELIV-10.md` 第一部分给出严格代数几何/单值群证明，彻底打消这一疑虑：**
 1. **定义差核拉回闭包（Abelian Difference-Pullback Closure）：** 考虑一切形如
 
-   $$
+   ```math
    M _ {xy} = \sum _ {j=1}^J \alpha_j(x)\beta_j(y)\thinspace\chi_j\big(\phi_j(x) - \psi_j(y)\big) + D _ {xy}
-   $$
+   ```
 
    的矩阵族（其中 $J, \mathrm{rank} _ {\mathbb C} D \le C$ 一致有界，或更一般地：单项 $\alpha(x)\beta(y)\chi(\phi(x)-\psi(y)) + D$，其中 $\phi,\psi:\mathbb F_p\to\mathbb F_p$ 为纤维大小 $\le C$ 的任意映射，甚至无需假设 $\phi,\psi$ 为有理函数！注意任意单项有界纤维拉回同样满足 $\Lambda \le C' T_p + O(1)$ 且继承 Dvir–Liu QNR！）。
 2. **严格不可能性定理：** 证明像 **`verify_09.py` 中的混合三次核 $K _ {xy} = \eta(x^2 + xy + y^3 + 1)$**（或第六轮 §4 的**隐式唯一三次根核** $K _ {xy}=\eta(w)$，$w^3+xw+y=0$，或更显式的双二次/高亏格不可分离核，任选最干净的一类或给出一般几何判据！）：

@@ -14,15 +14,15 @@
    * 对奇素数 $p$ 上的非主差核 $M _ {xy} = \chi(x-y)$（$\chi(0)=0$，$x\ne y$ 时 $|M _ {xy}|=1$），记 $T = \Lambda(M)$。设 $M = L + S$（$L, S \in \mathbb C^{p\times p}$，$\mathrm{rank} _ {\mathbb C} L \le r$，**对稀疏阵 $S$ 的非零元模长不做任何限制**）。
    * 对任意 $1 \le r \le \frac{p-2}{3 T^2}$，取 $m = \lceil 2 r T^2\rceil + 1 \in [3, p]$。在**每一个** $m\times m$ 子块 $A\times B$ 上：至多 $m$ 个对角元为零，故 $\Vert M _ {A,B}\Vert _ F^2 \ge m(m-1)$；另一方面 $\mathrm{rank}(M _ {A,B}) \le r + \Vert S _ {A,B}\Vert _ 0$，故
 
-     $$
+     ```math
      m(m-1) \ \le \ \Vert M _ {A,B}\Vert _ F^2 \ \le \ \big(r + \Vert S _ {A,B}\Vert _ 0\big)\Vert M _ {A,B}\Vert _ {2\to 2}^2 \ \le \ \big(r + \Vert S _ {A,B}\Vert _ 0\big) T^2 m \ \implies \ \Vert S _ {A,B}\Vert _ 0 \ge r !
-     $$
+     ```
 
    * 对全部 $\binom{p}{m}^2$ 个 $m\times m$ 子块均匀取期望，$\mathbb E[\Vert S _ {A,B}\Vert _ 0] = \Vert S\Vert _ 0 \frac{m^2}{p^2} \ge r$，立得**无条件刚性不等式**：
 
-     $$
+     ```math
      \mathcal R^{\mathbb C} _ M(r) \ \ge \ \frac{r\thinspace p^2}{\big(\lceil 2r T^2\rceil + 1\big)^2} \ > \ \frac{p^2}{16 r\thinspace T^4} \qquad \Big(1 \le r \le \frac{p-2}{3 T^2}\Big) !
-     $$
+     ```
 
 2. **与 Dvir–Liu（2020）的惊人相变对话（既严丝合缝相容，又给出全新证伪与非交换刚性候选！）：**
    * 在 `arXiv:1902.07334` 定理 1.3 与推论 1.7 中，Dvir–Liu（及 Babai–Kivva）证明循环矩阵与 **Paley–Hadamard 矩阵**在 $\mathbb C$ 上是“准多项式非刚性（QNR）”的：可将秩降到 $r _ {\mathrm{DL}} = \frac{p}{\exp(\varepsilon^{c_1}(\log p)^{c_2})} = p^{1-o(1)}$，每行每列改 $p^\varepsilon$ 个元（总修改数 $p^{1+\varepsilon}$）。

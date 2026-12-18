@@ -14,17 +14,17 @@
    * 对唯一有理三次根核 $K(x,y)$ 与任意总次数 $\le d$ 的多项式乘性特征乘积 $H(x,y)$，考察逐元乘积矩阵 $M = K \circ \overline{H}$。
    * 由 [`algebraic-regularity-1-2.md`](deliverables/algebraic-regularity-1-2.md) 定理 2（或全局基准定理 `(G)`）：存在秩 $\le r(d)$、元素模 $\le C(d)$ 的矩阵 $D$ 使 $\Vert M - D\Vert _ {2\to 2} \le C_d \sqrt p$。**关键一步：** 能否进一步消去低秩项 $D$，直接证出**无低秩修正**的全局平方根算子范数界
 
-     $$
+     ```math
      \Vert K \circ \overline{H}\Vert _ {2\to 2} \ \le \ C_d \sqrt{p} \quad ?
-     $$
+     ```
 
      *两条可选证明路径（任取最干净的一条，或若对某些特殊 $H$ 确有秩 $\le r(d)$ 尖峰则精确刻画之！）：*
      * **路径 1（秩一可分离试验向量排除法）：** 已知 $\Vert M - D\Vert _ {2\to 2} \le C_d\sqrt p$ 且 $\mathrm{rank} D \le r_d$。若 $\Vert M\Vert _ {2\to 2} \gg \sqrt p$，则 $D$ 的奇异向量给出单位向量 $u,v$；或者注意在 `algebraic-regularity-1-2.md` 定理 2 的证明中，低秩项 $D$ 仅来源于核层在 $\mathbb A^2 _ {x,y}$ 上的**几何可分离秩一不可约直和项 $F_1(x)\boxtimes F_2(y)$**（以及至多 $O_d(1)$ 条退化水平/竖直线）。检验三次非交换覆盖 $y = -w^3 - xw$ 推前层扭转 $\overline{H}$ 后是否绝不可能包含几何秩一直和项 $F_1(x)\boxtimes F_2(y)$（单行纤维在 $t=0$ 三个无分歧点处仅一点出现 $\eta(w)$ 的奇数阶消失，而任何 $F_1(x)F_2(y)$ 在固定好行上从 $y$ 拉回在三点惯性相同！），从而 $D$ 仅可能支撑在 $O_d(1)$ 条坏线上，而每条线上 $|M _ {xy}|\le 1$ 贡献算子范数仅 $\le \sqrt p$，故 $\Vert M\Vert _ {2\to 2} \le C_d\sqrt p$！
      * **路径 2（直接推论）：** 一旦 $\Vert K \circ \overline{H_l}\Vert _ {2\to 2} \le C_d \sqrt p$ 成立，对任意 $U(x,y) = \sum _ {l=1}^R a_l(x)b_l(y) H_l(x,y)$ 均有
 
-       $$
+       ```math
        |\langle K, U\rangle_F| \ \le \ \sum _ {l=1}^R \Vert K \circ \overline{H_l}\Vert _ {2\to 2}\thinspace\Vert a_l\Vert _ 2\thinspace\Vert b_l\Vert _ 2 \ \le \ C_d \sqrt{p}\sum _ {l=1}^R \Vert a_l\Vert _ 2\thinspace\Vert b_l\Vert _ 2 .
-       $$
+       ```
 
        因此只要权重总核预算受控（例如每项 $\Vert a_l\Vert _ 2\Vert b_l\Vert _ 2 \le B^2 p$，特别地涵盖一切一致有界权重 $|a_l(x)|,|b_l(y)|\le B$ 或常数系数 $|c_l|\le B$），任何使 $\Vert K - U\Vert _ F^2 \le (1-\delta)\Vert K\Vert _ F^2$ 的逼近都**必须使用至少 $R \ge c _ {d,B,\delta}\sqrt p$ 项**（彻底排除有界权重下的 $o(\sqrt p)$ 项逼近！）；同时把“允许 $\Vert a_l\Vert _ 2\Vert b_l\Vert _ 2 \gg p$ 无界病态互消时 $R = p^\kappa\ (0<\kappa<1/2)$ 能否逼近 $K$”作为精确凝练的开放问题列出！
 2. **合成自包含英文专论 `outputs/s-tier-arena/deliverables/quantifier-hierarchy-and-cubic-kernel.md`：**

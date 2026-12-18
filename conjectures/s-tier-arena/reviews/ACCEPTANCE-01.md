@@ -28,9 +28,9 @@
    * 注意对 §4–§5 取 $r=0$（无随机位电路，承诺端 $p(C,H)=1$ vs $p(C,H)=0$）即可看出：**单靠性质 $E$ 本身（完全不需要 $\mathsf{prBPP}=\mathsf{prP}$）就已经等价于确定性轨道承诺求解器 $S_0(C,H)\in\mathsf P$，并直接蕴含“存在捕获全部有限结构上 $\mathsf P$ 的有效逻辑”（即否定 Gurevich 1988 猜想）！**
    * 精确蕴含链为：
 
-     $$
+     ```math
      \text{图规范化}\in\mathsf P \ \Longrightarrow\ E \ (\text{逻辑捕获同构不变 }\mathsf{prP}) \ \Longrightarrow\ \text{逻辑捕获 }\mathsf P \ (\neg\text{Gurevich 猜想}).
-     $$
+     ```
 
    * 学界主流共识认为 $\mathsf{prBPP}=\mathsf{prP}$ **为真**，而有限模型论主流（Gurevich 1988, Blass–Gurevich–Shelah 1999, Dawar, Grohe）猜想“不存在捕获 $\mathsf P$ 的逻辑”，即认为 **$E$ 为假**！把一个大概率真命题与一个主流猜想为假的命题绑成正猜想，要么因 Gurevich 机制直接为假，要么在“图规范化 $\in\mathsf P$ 且 $\mathsf{prBPP}=\mathsf{prP}$”时沦为两个旧猜想的平凡推论。
 3. **缺乏定量生成力：** S 级猜想（如 RH 对素数误差指数 $1/2$、UGC 对一切 CSP 的精确 SDP 近似比）必须给出跨模型的**精确临界阈值或定量对偶**，而非纯粹的复杂度类闭合断言。

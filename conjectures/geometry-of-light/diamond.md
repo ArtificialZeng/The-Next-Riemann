@@ -36,33 +36,33 @@ See [Moschidis, equations (2.36)–(2.39) and the trace identity, p. 24](https:/
 
    Expanding the first field equation gives $r _ {uv}=-w\chi/(4r)+4\pi rT _ {uv}$. Hence
 
-   $$
+   ```math
    4\pi a\int_D T _ {uv}\le d+\mathcal A/(4a),\qquad
       \int_D |(\log w) _ {uv}|\le 4d/a+3\mathcal A/(2a^2)<1/5 .
-   $$
+   ```
 
    Integrals without a measure use $du\thinspace dv$. Integrating from the normalized sides yields $k^{-1}\le w\le k$ with $k=5/4$, since $\log(5/4)\ge 1/5$.
 
 2. **Control the outer quarter.** Put $Q=[0,U/2]\times[V/2,V]$. The function $X=-r_u/w$ is positive and increasing weakly in $u$. Integrating $wX$ from $U/2$ to $U$ gives $X(U/2,v)\le 2kd/U$. Likewise $Y=r_v/w$ decreases weakly in $v$ and $Y(u,V/2)\le 2kd/V$. Integrating the focusing equations on $Q$ gives
 
-   $$
+   ```math
    \int_Q T _ {uu}\le\frac{k^2dV}{4\pi a U},\qquad
       \int_Q T _ {vv}\le\frac{k^2dU}{4\pi a V},\qquad
       \int_Q T _ {uv}\le\frac{k^2d}{4\pi a}.
-   $$
+   ```
 
    The last step uses the Gram inequality and integral Cauchy–Schwarz. The product cancels the aspect ratio. Now integrate the equation for $r^2$ on $Q$:
 
-   $$
+   ```math
    \frac{UV}{4k}\le\int_Qw\le 2(b^2-a^2)+16\pi b^2\int_Q T _ {uv}
       \le 4bd+4k^2 b^2d/a.
-   $$
+   ```
 
    Consequently, with $x=b/a\le1025/1024$,
 
-   $$
+   ```math
    kUV\le16k^2(x+k^2 x^2)ad<65ad .
-   $$
+   ```
 
 3. **Remove the condition.** If $\mathcal A\ge a^2/10$, grow a subrectangle continuously from one corner in the original coordinates until its integral equals $a^2/10$. The same $a,d$ apply. Steps 1 and 2 would imply $a^2/10\le kUV<65ad\le65a^2/1024$, a contradiction. Thus the estimates apply on the whole rectangle. Along a spacelike radial graph the coordinates are monotone in opposite senses. Cauchy–Schwarz gives $L=\int\sqrt{w|du|\thinspace|dv|}\le\sqrt{kUV}$. This proves the estimate.
 

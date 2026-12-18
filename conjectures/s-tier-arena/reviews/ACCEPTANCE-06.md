@@ -17,9 +17,9 @@
 1. **无条件超多对数下界（§2.2 式 `(11)`）——彻底推翻多对数强化启发式，证明 $p^{o(1)}$ 包络不可压为 $(\log p)^C$：**
    * 取 $y = c\log p$ 以下全部素数乘积 $P < p^{1/2}$、$j = \lfloor n/(4\sqrt y)\rfloor \asymp \frac{\sqrt{\log p}}{\log\log p}$ 与 $H = \lfloor y^j\rfloor = p^{o(1)}$，对全体特征平均 $S_H(\chi)|R(\chi)|^2$ 时，因 $a b \le H P < p$ 将模 $p$ 同余精确锁死为真整数整除等式 $ab=d\mid P$，不依赖任何外部大特征和文献即初等证出 $\max _ {\chi\ne 1}|S_H(\chi)|/\sqrt H \ge 2^j - o(1)$；结合循环阵上下三角截断与消除引理 `(10)`，**无条件证明对一切固定秩 $r$：**
 
-     $$
+     ```math
      \max _ {\chi\ne 1}\inf _ {\mathrm{rank} _ {\mathbb C}D\le r}\Lambda(K _ \chi - D) \ \ge \ \exp\left(c_1\frac{\sqrt{\log p}}{\log\log p}\right) .
-     $$
+     ```
 
      这一结果直接否决了“对所有特征一致成立固定次幂多对数 $(\log p)^C$ 上界”的强启发式（更正初审措辞：`(11)` 仅给出下界以排除一致 $(\log p)^C$ 损失，并不主张提供匹配上界或与 GRH 下 Montgomery–Vaughan 特征和上界精确同阶，亦不主张刷新 Hough `arXiv:1109.1786`、Munsch `arXiv:1805.07163`、Dong–Zhao–Zhou `arXiv:2612.07525` 等大特征和纪录），证明主命题 `(L)` 采用 $p^{o(1)}$ 包络的必要性。
 2. **任意一阶环量词公式的无条件全局平方根定理 `(G)`（§3 与 §4）——100% 严密通过：**

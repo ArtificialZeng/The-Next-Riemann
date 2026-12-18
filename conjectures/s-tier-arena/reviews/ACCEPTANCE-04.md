@@ -20,9 +20,9 @@
    * **(B) 钻石范数区分度恒等式：** 对每个有限 $n$ 严格成立 $\max_G \Vert \Phi _ {G,p} - D\Vert _ \diamond = \max _ {R\in\mathscr R}\Vert \mathcal D_p R - DR\Vert _ 1$（无需辅助系统即达极值）。在 $h(p)+h(\delta)<1$ 一侧极限趋于 $2$ 已无条件证明；在 $p > \frac12 - \sqrt{\delta(1-\delta)}$ 区域指数趋零已由 [`spectral-smoothing.md`](../deliverables/spectral-smoothing.md) 无条件证明；在整个 $h(p)+h(\delta)>1$ 上侧极限趋于 $0$ 则与主猜想 `(C)` 严格等价（**表述规范：** 公开文档不得将上侧完整相变误写为已证定理）。
 3. **补充定理 `(T)` 无条件封死有限块贪心放大判据 `(5)`：** `finite-obstruction.md` 证明了无需距离零带，对任意块长 $b\ge 1$、任意先验 $P$ 与任意非交换复纯态向量 $v_i$，加强耦合泛函 $L(\delta)$ 恒满足
 
-   $$
+   ```math
    J_b^\perp(P,\delta) \le L(\delta) \le S(R_p) + b[1 - h(\delta) - h(p)] _ + . \tag{T}
-   $$
+   ```
 
    因此 `DELIV-03` §6 的有限块判据 `(5)` 在数学上永远不可能严格为正；此前 24 份 180 位 `python-flint` Arb 负值区间证书转为对实现与定理 `(T)` 的精确回归检验，后续停止一切同类有限块搜索。
 

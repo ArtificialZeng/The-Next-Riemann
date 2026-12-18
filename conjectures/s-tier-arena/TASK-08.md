@@ -11,9 +11,9 @@
 我方已下载核对 Pillay 与 Stonestrom 2026 年 2 月修订版 `arXiv:2412.11206`（*An arithmetic algebraic regularity lemma*）：
 * 该文定理 1.1 与推论 1.2 证明：对有限域 $\mathbf F = \mathbb F_q$ 上复杂度 $\le M$ 的任意可定义群 $(G,\cdot)$ 与可定义子集 $D\subseteq G$，存在指标和复杂度 $\le C_M$ 的正规可定义子群 $H\le G$（当 $\mathrm{char}\mathbb F_q \ge C_M$ 且 $G$ 来自特征零连通单连通代数群，如 $(\mathbb F_q,+)$ 或 **Heisenberg 群 $H_3(\mathbb F_q)$** 时，命题 5.5–5.7 给出无需取真子群，直接 $H=G$！），使得对 $H$ 的任意陪集 $V, W$，二分 Cayley 图 $(V, W, xy^{-1}\in D)$ 满足 $C_4$-拟随机性 $O_M(q^{-1/2})$——由 Gowers 等价引理（该文 Fact 2.3），这仅给出**弱 $O_M(q^{-1/8})$ 切范数正则性**与非平凡不可约表示上的非交换 Fourier 界
 
-  $$
+  ```math
   \max _ {\pi\in\widehat H\setminus\lbrace \pi _ {\mathrm{triv}}\rbrace }\big\Vert \widehat{1} _ {H\cap Dg}(\pi)\big\Vert _ {\mathrm{op}} \ \le \ C_M q^{-1/8} .
-  $$
+  ```
 
 **请你方在 `DELIV-08.md` 第一部分严格核查并写出以下三项推论/边界诊断：**
 1. **将 Pillay–Stonestrom（2026）在大特征下从 $q^{-1/8}$ 一步升级至最优平方根界 $q^{-1/2}$：**
@@ -34,9 +34,9 @@
 1. **纯单位球 $A = G = B^\times(Y)$（即取 $P=\lbrace 1\rbrace , h=1$）与三项单位方程 $z_1 + z_2 + z_3 = 1$：**
    * 当 $A = G = B^\times(Y)$ 时，$\mathcal O_K$ 中的乘差碰撞方程 $(u_1 - u_2)u_3 = (u_1' - u_2')u_3' \ne 0$（$u_i,u_i'\in G$）两边同除以 $u_2' u_3'$ 恰为四项和为零（即**三项单位方程**）：
 
-     $$
+     ```math
      \frac{u_1 u_3}{u_2' u_3'} - \frac{u_2 u_3}{u_2' u_3'} - \frac{u_1'}{u_2'} + 1 = 0 \quad \Longleftrightarrow \quad z_1 + z_2 + z_3 = 1 \quad \big(z_i \in \pm B^\times(4Y)\big) !
-     $$
+     ```
 
    * 退化零子集和恰对应：（i）$u_1=u_2$（零值已剔除）；（ii）$u_1 u_3 = u_1' u_3' \land u_2 u_3 = u_2' u_3'$（恰为同组项 $U \le g^4$！）；（iii）$u_1 u_3 = -u_2' u_3' \land u_2 u_3 = -u_1' u_3'$（至多也是 $U \le g^4$！）。
    * 其余一切非对角碰撞 $S - 2U$ 完全受控于 $z_1 + z_2 + z_3 = 1$ 在有界高度单位球 $B^\times(4Y)$ 中的**非退化解**！而在 BSSZ 定理 5.2 中，作者之所以必须取**充分大的项数 $k \gg Y/\log Y$** 才能用 Cauchy–Schwarz 证出 $C^d$ 个非退化单位解（推翻大 $k$ 版 Stewart–Niklasch 猜想），正是因为对 $k=3$（四项和 $m=2$），外包加性盒 $|B^+(2 e^{2Y})| \approx e^{2Yd} \gg Y^{4d} \approx |G|^4$，Cauchy–Schwarz 完全失效，而经典三项版 **Stewart–Niklasch 猜想（`Niklasch 1997 Conjecture 4.2`）** 甚至预言全单位群 $\mathcal O_K^\times$ 中 $z_1+z_2+z_3=1$ 的非退化解总数仅为亚指数 $\exp(d^{2/3+o(1)}) \ll |G|^{o(1)}$！

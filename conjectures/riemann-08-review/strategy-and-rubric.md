@@ -11,7 +11,7 @@ The five-level structure (`D -> C -> B -> A -> S`) is directionally reasonable, 
 2. **Confusing narrative cross-disciplinarity with structural duality:**
    * Wrapping an inequality in a civilization/physics story (`02`–`04`: planetary entropy export; `08`: reversible gas memory) creates *expository* appeal, not S-tier mathematical reach.
    * Every genuine S-tier problem (**Riemann Hypothesis, P vs NP, Hodge, BSD, Langlands, Geometrization**) equates **two pre-existing, alien mathematical categories** with zero arbitrary scaffolding:
-     * *RH:* Discrete arithmetic (prime error $O(x^{1/2+\epsilon})$) $\Longleftrightarrow$ Complex-analytic/spectral geometry ($\mathrm{Re}(\rho)=1/2$).
+     * *RH:* Discrete arithmetic (prime error $O(x^{1/2+\epsilon}){}$) $\Longleftrightarrow$ Complex-analytic/spectral geometry ($\mathrm{Re}(\rho)=1/2$).
      * *Hodge:* Soft topological/analytic cohomology $(p,p)\cap H^{2p}(X,\mathbb Q)$ $\Longleftrightarrow$ Rigid algebraic cycles cut out by polynomials.
      * *P vs NP / UGC:* Existential verification $\Longleftrightarrow$ Constructive polynomial time, bound together by **universal completeness (reductions)** so thousands of problems share one fate.
 

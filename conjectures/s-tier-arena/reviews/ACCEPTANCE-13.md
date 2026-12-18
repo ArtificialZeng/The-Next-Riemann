@@ -16,9 +16,9 @@
 1. **§3.2 精确极限环面群 + Plücker 外积紧致性：彻底消去最小二乘问题的阶乘损失（`Eq. (1)` & `Eq. (5)`, lines 113–139）：**
    * 在 §3.1 最大合并子式给出 $\epsilon_R = \frac{1}{100(R+1)((R+1)!)^2}$ 的逐点正密度误差障碍之外，§3.2 正面攻克了最小二乘投影算子 $P_y = \mathrm{proj} _ {\mathrm{col} A(y)}$ 在行列权重任意病态退化时的不连续跳变难题，无条件证出对任意固定 $R$、任意慢增次数 $d = o(\sqrt p)$ 与**完全无界的任意复函数权重** $a _ \ell(x), b _ \ell(y)$：
 
-     $$
+     ```math
      \sup _ {U\ne 0}\frac{|\langle K, U\rangle_F|}{\Vert K\Vert _ F\thinspace\Vert U\Vert _ F} \ = \ o(1) . \tag{1}
-     $$
+     ```
 
    * **关键紧致性步骤复核：**
      1. 对固定 $m > R$，取 Cantor 对角子列使每个整数指数向量 $v \in \mathbb Z^{mR}$ 的“$z^v$ 具有零根重数标记”布尔真值最终稳定；因自由阿贝尔群 $\mathbb Z^{mR}$ 的子群 $L_0$ **有限生成**，故充分大指标后**全部** $z_y = (h _ {i\ell}(y)) \in \mathbb T^{mR}$ **精确落入零化子紧李群 $G = L_0^\perp$**（Smith 标准形分解为有限个平移环面连通分支 $G_c$，含单点退化分支），且每个 $v\notin L_0$ 最终恒具非零惯性，由曲线 Weil 界（$O _ {m,R,v}(d+1)=o(\sqrt p)$ 个穿孔）给出经验测度弱收敛于 $G$ 上 Haar 测度及跨行相关性渐近正交 `Eq. (6)`；
@@ -37,17 +37,17 @@
 1. **任意无界规模残差约束网络的单边插入归纳恒等式 `Eq. (2)`–`(5)`（`local-pattern-counting.md` §§1–2）：**
    * 对简单图 $G$ 的任一条边 $e = ij$，固定 $G-\lbrace i,j\rbrace$ 的满足赋值 $w$ 后，$i$ 与 $j$ 的可行候选形成笛卡尔矩形 $A(w)\times B(w)$，且 $\sum_w |A(w)| = Z(G-j)$、$\sum_w |B(w)| = Z(G-i)$、$\sum_w |A(w)||B(w)| = Z(G-e)$！利用 $\sqrt{ab\max(a,b)}\le a\sqrt b + b\sqrt a$ 与 Cauchy–Schwarz 直接导出纯配分函数差分不等式
 
-     $$
+     ```math
      |Z(G) - q^{-1} Z(G-e)| \ \le \ T\sqrt{Z(G-e)}\big(\sqrt{Z(G-i)} + \sqrt{Z(G-j)}\big) , \tag{5}
-     $$
+     ```
 
      在 $4\max_i B_i \le 1/2$ 下沿边数归纳剥离（误差几何级数求和 $\le 2 B_i \le 1/4$，乘积 $\ge 3/4 > 1/2$ 闭合式 `(4)`！）证出：**与图总顶点数完全无关**，只要每点列表 $n_i \ge p^\alpha$ 且局部最大度 $d_i \le (1-\epsilon)\log_q n_i$（恰好 1 比特列表熵对 1 比特约束容量！），差核版 `(L)` 即导出任意混合 Möbius 差核/丢番图（如 $xy+1$）特征约束网络可解、单边条件满足率趋于 $q^{-1}$、并在任意大小 $\ge p^\alpha$ 子集内以随机模型渐近计数实现一切 $\le (1-\epsilon)\log_q n$ 顶点的标号诱导子图与广义丢番图簇（将 Kim–Yip–Yoo `arXiv:2405.09319` / `arXiv:2503.19603` 推进至任意对抗列表与混合边规则！）；而星图 $d = \lceil(1+\epsilon)\log_q n\rceil$ 矩对数凸性反例证明该阈值不可逾越！
 2. **第 7 条等价刻画——单子集、单长度闭游走纯整数判据 `Eq. (7)`（§3）：**
    * 仅取**单个子集 $S \subseteq \mathbb F_p$**（$|S|=n\ge 2$）与固定长度 $k = \lceil\ln p\rceil$，统计相邻点互异的 $2k$ 步闭游走总数 $N = (n-1)^{2k}+n-1$ 及满足 $\prod _ {i=1}^k(x_i-y_i) = \prod _ {i=1}^k(x _ {i+1}-y_i)$ 的游走数 $C$。由乘性特征正交性，$(p-1)C - N = \sum _ {\rho\ne 1}\mathrm{tr}((P _ {\rho,S}P _ {\rho,S}^{\ast})^k) \ge 0$，无需任何对数损失即满足常数夹逼
 
-     $$
+     ```math
      \frac{T _ {\ast}}{\sqrt 2} \ \le \ \max _ {|S|\ge 2}\left(\frac{(p-1)C - N}{|S|^k}\right)^{\frac{1}{2k}} \ \le \ e\thinspace T _ {\ast} ,
-     $$
+     ```
 
      把全体非主特征的差核局部平方根律浓缩为**零复数、零特征、零辅助集、单子集单方程**的纯整数极值统计量！
 3. **`verify_13.py` 与 `verify_patterns.py` 双双逐字节复现通过并同步入 PR #8（`31/31` 全绿）：**

@@ -27,9 +27,9 @@ K_{xy} = \begin{cases} \eta(w) & \text{若 } 4x^3 + 27y^2 \ne 0 \text{ 且 } \ex
 3. **请你严格完成以下两项证明与精确复算（`DELIV-12.md` + `verify_12.py` / `verify_12.txt`）：**
    * **定理 A（存在量词核对任意 $J$ 项无界系数多项式特征和 + 有界秩的 $\ell _ \infty$-鲁棒 $\Omega(p^2)$ 障碍）：** 证明对任意固定的整数 $d \ge 1, J \ge 1, r \ge 0$，存在 $\delta _ {d,J,r} > 0$ 与 $p_0(d,J,r)$，使得对一切 $p > p_0$、任意次数 $\le d$ 的多项式 $P_1,\dots,P_J \in \mathbb F_p[x,y]$、任意乘性特征 $\chi_1,\dots,\chi_J$、**任意无界复系数** $c_1,\dots,c_J \in \mathbb C$（注意严谨处理同几何同构类中多项在零点曲线 $O_d(p)$ 外共线相消的情形！）及任意 $\mathrm{rank} _ {\mathbb C} D \le r$，
 
-     $$
+     ```math
      \mathrm{card}\thinspace \left\lbrace (x,y)\in\mathbb F_p^2 : \left|K _ {xy} - \Big(D _ {xy} + \sum _ {j=1}^J c_j \chi_j(P_j(x,y))\Big)\right| \ge \delta _ {d,J,r}\right\rbrace  \ \ge \ \delta _ {d,J,r}\thinspace p^2 .
-     $$
+     ```
 
      同时检验 $K _ {xy}$ 的行/列非对角 Gram 内积（对应亏格 1 曲线 $w^3+xw = (w')^3+x'w'$ 等），确认是否也能同时排除单项任意映射差核拉回 $D _ {xy} + \alpha_x\beta_y\chi(\phi(x)-\psi(y))$！
    * **精确脚本 `verify_12.py`（输出 `verify_12.txt`）：** 在小奇素数序列上精确核验 $\Vert K\Vert _ F^2 = (p-1)^2/2$、沿 $y=-w^3-xw$ 的判别式平方分解恒等式、行/列非对角 Gram 最大值与谱范数比值，以及 $K$ 在低次多项式二次特征张成子空间上的精确最小二乘投影残差比 $\Vert K - \Pi _ {\le d} K\Vert _ F^2 / \Vert K\Vert _ F^2 \to 1$。

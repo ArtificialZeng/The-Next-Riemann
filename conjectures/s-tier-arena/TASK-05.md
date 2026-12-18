@@ -13,15 +13,15 @@
    * **实时文献雷达（2025–2026 `arXiv` 查重）：** 已检索 Wigderson–Wigderson 不确定性综述、Bourgain–Katz–Tao / Bourgain–Glibichuk–Konyagin 有限域和积与子群指数和、Burgess 短特征和屏障、Hrushovski–Ludwig 伪有限域加乘特征独立性，未发现下述零均值空间 $\mathcal H_p^0$ 上精确常数 `2` 的三基量子/Rényi 熵不确定性主猜想。
    * **平凡零模排雷与精确双酉空间隔离：** 已发现并排除全空间 $\ell^2(\mathbb F_p^\times)$ 上的常数向量反例 $\psi = \frac{1}{\sqrt{p-1}}\mathbf 1 _ {\mathbb F_p^\times}$（它同时落入乘性主特征 $\chi_0$ 与加性零频 $a=0$ 附近，使三项熵之和塌缩至 $\log_2 p + o(1)$）；并严格证明在 **$p-2$ 维零均值子空间**
 
-     $$
+     ```math
      \mathcal H_p^0 := \Big\lbrace \psi \in \ell^2(\mathbb F_p^\times) : \sum _ {x\in\mathbb F_p^\times}\psi(x) = 0\Big\rbrace
-     $$
+     ```
 
      上，限制到非零频 $a\in\mathbb F_p^\times$ 的加性 Fourier 变换 $(U _ +\psi)(a) = \frac{1}{\sqrt p}\sum _ {x\in\mathbb F_p^\times} e^{2\pi i ax/p}\psi(x)$ 与限制到 $p-2$ 个非主 Dirichlet 特征 $\chi\ne\chi_0$ 的乘性 Fourier 变换 $(U _ \times\psi)(\chi) = \frac{1}{\sqrt{p-1}}\sum _ {x\in\mathbb F_p^\times}\overline{\chi(x)}\psi(x)$ **同时是严格的酉算子**，且两者由 Gauss 和反演酉连接：
 
-     $$
+     ```math
      (U _ + |\chi\rangle)(a) = \frac{\tau(\chi)}{\sqrt p}\thinspace\overline{\chi(a)}\qquad \Big(\Big|\frac{\tau(\chi)}{\sqrt p}\Big| = 1\Big).
-     $$
+     ```
 
    * **初筛数值基线（覆盖至高度光滑素数 $p = 1297,\ p-1 = 2^4\cdot 3^4$）：** 两两 Maassen–Uffink 不确定性相加除二仅能给出 $H _ {\mathrm{pos}} + H _ + + H _ \times \ge \frac{3}{2}\log_2 p$，但我方在 $p \in [5, 257]$ 流形 BFGS 极小化与 $p \le 1297$ 全因子子群陪集差、短区间差、特征调制波包的扫描中发现，Shannon 熵（$r=1$）与二阶 Rényi 熵（$r=2$）均紧贴 **$2 \log_2(p-1) - O(1)$**（未出现 $\frac32$ 或 $(2-\epsilon)\log_2 p$ 塌缩）：
      * `p=257`（$p-1=2^8$，含精确 $\sqrt{p-1}=16$ 子群）：BFGS 全局极小 `H1_min = 14.481` vs `2 log2(256) = 16.000`（常数赤字 `1.519` bits）；结构化 `H2_min = 14.365`（赤字 `1.635` bits）；
@@ -68,23 +68,23 @@ $$
 请逐条严格检验并证明（若某条推不出，诚实划出需要多强的 $r$ 或附加假设，绝不虚报）：
 1. **解析数论后果（短区间特征和 / Burgess $p^{1/4}$ 屏障）：** 取短区间偶极态 $\psi_I = \frac{1}{\sqrt{2L}}(\mathbf 1 _ {[1,L]} - \mathbf 1 _ {[L+1,2L]}) \in \mathcal H_p^0$（$L = \lfloor p^\alpha \rfloor,\ 0 < \alpha < 1/2$）。严格计算其 $H_1(P _ +)$ 与 $H_2(P _ +)$：注意相邻区间差的 Fourier 变换在 $|a| \lesssim p/L$ 外以 $|a|^{-2}$ 衰减，核实 $H_1(P _ +) = (1-\alpha)\log_2 p + O(1)$ 及 $H_2(P _ +) = (1-\alpha)\log_2 p + O(1)$ 是否对一切 $\alpha \in (0,1/2)$ 严格成立！若成立，写出 $r=2$（或 $r=1$）如何直接推出**任意短区间 $L = p^\alpha$（含 $\alpha < 1/4$！）上非主 Dirichlet 特征和的四阶矩上界**
 
-   $$
+   ```math
    \frac{1}{p-1}\sum _ {\chi\ne\chi_0} \Big|\sum _ {x=1}^L (\chi(x) - \chi(x+L))\Big|^4 \ \le\ L^2 p^{o(1)} ,
-   $$
+   ```
 
    并与已知的 Burgess 界、Montgomery–Vaughan 大筛法 / 特征和四阶矩已知定理（如 Cochrane–Zheng / Kerr / 近年 Munsch–Shparlinski 进展）精确比对：**确认这一 $\alpha < 1/2$（尤其 $\alpha \le 1/4$）的四阶矩界在解析数论中确实是重大开放问题而非平凡推论！**
 2. **加性组合与移位短区间数论后果（`E_+(A) E_x(A) <= |A|^5 p^{o(1)}` 精确归约——我方已推通首步代数，请你严格闭合边界并排查反例！）：**
    * 我方已完成零均值投影 $\tilde\psi_A = \sqrt{\frac{p-1}{p-1-M}}\big(\frac{1}{\sqrt M}\mathbf 1_A - \frac{\sqrt M}{p-1}\mathbf 1 _ {\mathbb F_p^\times}\big) \in \mathcal H_p^0$（$M = |A| \le \sqrt p$）的三项 $\ell^4$ 主项核对：
 
-     $$
+     ```math
      \Vert \tilde\psi_A\Vert _ 4^4 = (1+o(1))M^{-1},\quad \Vert U _ +\tilde\psi_A\Vert _ 4^4 = \frac{1+o(1)}{p^2 M^2}\big(p E _ +(A) - M^4\big) = (1+o(1))\frac{E _ +(A)}{p M^2},\quad \Vert U _ \times\tilde\psi_A\Vert _ 4^4 = (1+o(1))\frac{E _ \times(A)}{p M^2} .
-     $$
+     ```
 
      三式相乘得到**分母 $p^2$ 完美对消的精确恒等桥梁**：
 
-     $$
+     ```math
      p^2\thinspace\Vert \tilde\psi_A\Vert _ 4^4 \cdot \Vert U _ +\tilde\psi_A\Vert _ 4^4 \cdot \Vert U _ \times\tilde\psi_A\Vert _ 4^4 \ = \ (1+o(1))\thinspace\frac{E _ +(A)\thinspace E _ \times(A)}{|A|^5}\qquad (|A| \le p^{1/2-\eta}) !
-     $$
+     ```
 
    * **核查三大极值检验点与文献边界：**
      1. 对从 $1$ 开始的区间 $A=[1,M]$（$M\le\sqrt p$）：$E _ +(A)\asymp M^3$，且由 Ayyad–Cochrane–Zheng（1996, *J. Number Theory* 59）知 $1\le x_i\le M<\sqrt p$ 时 $x_1x_2\equiv x_3x_4\pmod p \iff x_1x_2=x_3x_4\in\mathbb Z$，故 $E _ \times([1,M]) = M^{2+o(1)}$，乘积恰为 $M^{5+o(1)}$（**紧致达界！**）；

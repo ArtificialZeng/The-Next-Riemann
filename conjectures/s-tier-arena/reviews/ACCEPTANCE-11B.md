@@ -22,9 +22,9 @@
    * **仿射平面 $\lfloor n/3\rfloor$ 上界与 $[1/3, 1/2)$ 线性码无损抽取反例（lines 107–111）：** 极其漂亮的无参数几何证明！对任意仿射二维平面 $a + \lbrace 0, u, v, u\oplus v\rbrace$，因三个非零方向之和为零，每个活跃坐标恰在其中两个方向取 `1`，故三组两两支撑交**互不相交**，总大小 $\le n$，最小一组必 $\le \lfloor n/3\rfloor$，沿该组两方向交替四步即得 $d _ {\mathrm{obs}}(S)\le \lfloor n/3\rfloor$。因此对一切 $\delta \ge 1/3$，任何合格集合 $S$ 内无序对模二和必互异（即二元 Sidon / $B_2$ 集）；若 $S\subseteq C$ 位于 $k$ 维线性码内，则 $\binom{|S|}{2}\le 2^k-1 \implies \log_2|S|\le k/2 + O(1)$，在随机 GV 线性码上直接强制至少折损一半速率！
    * **`[1/3, 1/2)` 全区间 GV 下界 $1 - H_2(\delta) \le R _ {\mathrm{obs}}(\delta) \le R_2(\delta)$ 与第 `09` 题接合（lines 113–133）：** 核验凹性与端点不等式：对 $(j,q)\in\lbrace (4,5/8),(6,25/32),(7,49/64)\rbrace$，
 
-     $$
+     ```math
      g _ {j,q}(\delta) := D_2(\delta\Vert q) - (j-1)D_2(\delta\Vert 1/2) = (j-2)H_2(\delta) - (j-1) - \delta\log_2 q - (1-\delta)\log_2(1-q) .
-     $$
+     ```
 
      因 $j\ge 4 \implies j-2 \ge 2 > 0$ 且 $H_2''(\delta) < 0$，$g _ {j,q}(\delta)$ 在 $(0,1)$ 上**严格凹**！在右端点 $\delta = 1/2$ 处 $g _ {j,q}(1/2) = D_2(1/2\Vert q) > 0$；在左端点 $\delta = 1/3$ 处 $2^{3 g _ {j,q}(1/3)} > 1$ 恒等价于有理不等式 $\frac{4}{27 q(1-q)^2} > \left(\frac{32}{27}\right)^{j-1}$（`phase_11.py` 第 135–136 行已用 `Fraction` 精确验真）。故在全区间 $1/3\le\delta<1/2$ 上删除法无条件给出 $R _ {\mathrm{obs}}(\delta)\ge 1 - H_2(\delta)$；若第 `09` 题式 `(C)` 在 $p=0$ 成立（$R_2(\delta)\le 1-H_2(\delta)$），则立即导出 $R _ {\mathrm{obs}}(\delta) = R_2(\delta) = 1 - H_2(\delta)$（$1/3\le\delta<1/2$），且作者诚实注明该推论经由 `09` 的编码推论导出，不在分级时重复计为新领域。
 
@@ -36,15 +36,15 @@
 
 * **单切分森林边数上界：** 对任意 $\delta \in [0, 1/2)$，固定删去任意 $t = \lfloor\delta n\rfloor$ 个坐标 $E$，并将剩余 $n - t$ 个坐标平分为 $|A| = \lfloor(n-t)/2\rfloor$ 与 $|B| = \lceil(n-t)/2\rceil$。若 $d _ {\mathrm{obs}}(S) > t$，则 $S$ 在 $(A,B)$ 上的二部多重图（重边计为 2-环）必为简单森林；而顶点数为 $2^{|A|} + 2^{|B|}$ 的森林至多含 $2^{|A|} + 2^{|B|} - 1$ 条边，每词对应一条边，故对一切 $n$ 与 $\delta\in[0,1/2)$ 恒有
 
-  $$
+  ```math
   |S| \ \le \ 2^{\lfloor(n-\lfloor\delta n\rfloor)/2\rfloor} + 2^{\lceil(n-\lfloor\delta n\rfloor)/2\rceil} - 1 \qquad \Longrightarrow \qquad R _ {\mathrm{obs}}(\delta) \ \le \ \frac{1 - \delta}{2} .
-  $$
+  ```
 
 * **无条件严格分离与相变结构：** 解方程 $\frac{1-\delta}{2} = 1 - H_2(\delta)$ 得唯一交点 $\delta _ {\mathrm{cross}} \approx 0.13340477$（此处两者均约 $0.43329762$）。因此对**一切 $\delta \in [0, \delta _ {\mathrm{cross}})$**，**无条件成立**
 
-  $$
+  ```math
   R _ {\mathrm{obs}}(\delta) \ \le \ \frac{1 - \delta}{2} \ < \ 1 - H_2(\delta) \ \le \ R_2(\delta)
-  $$
+  ```
 
   （例如 $\delta = 0$ 时 $\frac{1}{6}\log_2(64/15) \approx 0.3488 \le R _ {\mathrm{obs}}(0) \le \frac{1}{2} < 1 = R_2(0)$）。结合 §6 已证的 $[1/3, 1/2)$ 上 $1 - H_2(\delta) \le R _ {\mathrm{obs}}(\delta) \le R_2(\delta)$，若第 `09` 题（或二元 GV 渐近最优性）成立，则全切分相位隐藏容量 $R _ {\mathrm{obs}}(\delta)$ 从低删位的森林顶点数瓶颈（$< R_2(\delta)$）到高删位的普通距离瓶颈（$= R_2(\delta)$）必然经历一次**真实的非解析相变**！这一完整双区间图像非常适合直接收入第十二轮的英文专论 `all-cut-spectrum-barrier.md`。
 
