@@ -5,6 +5,7 @@
 **审阅文件：**
 1. [`outputs/s-tier-arena/deliverables/quantifier-hierarchy-and-cubic-kernel.md`](../deliverables/quantifier-hierarchy-and-cubic-kernel.md)（216 行自包含英文证明专论）
 2. [`outputs/s-tier-arena/deliverables/verify_13.py`](../deliverables/verify_13.py)、[`verify_13.txt`](../deliverables/verify_13.txt)（覆盖 $\mathbb Z$、高斯整数 $\mathbb Z[i]$、艾森斯坦整数 $\mathbb Z[\omega]$ 的 56 组零浮点无分数 Hermitian Schur 消元谱范数区间）
+3. [`outputs/s-tier-arena/deliverables/local-pattern-counting.md`](../deliverables/local-pattern-counting.md)（114 行新增英文专论：残差约束网络的 1-比特/度相变阈值与单子集闭游走整数等价律）及 [`verify_patterns.py`](../deliverables/verify_patterns.py)、[`verify_patterns.txt`](../deliverables/verify_patterns.txt)
 
 ---
 
@@ -29,10 +30,22 @@
 
 ---
 
-## 二、`verify_13.py` 精确 Hermitian 消元复核与 GitHub PR #8 同步
+## 二、`local-pattern-counting.md`（残差约束网络尖锐阈值与单子集闭游走整数等价律）及两套精确验证程序复核
 
-* 隔离沙盒运行 `python3 -P -B verify_13.py`，与 `verify_13.txt` **逐字节完全一致**：在 $\mathbb Z[z]/(z^2 - e z + 1)$（$e=0$ 高斯整数、$e=-1$ 艾森斯坦整数）上用精确整除断言 `assert r1 == r2 == 0` 执行无分数 Hermitian Sylvester 主元判定，将 11 个素数上共 56 组扭转谱范数 $\|K\circ\overline H\|^2/p$ 严格夹逼在宽度 $10^{-4}$ 的有理区间内。
-* 已从 `origin/main`（`commit d246d90`）干净检出新分支，将 `quantifier-hierarchy-and-cubic-kernel.md`、`verify_13.py`、`verify_13.txt` 同步入库并纳入 `checks/replay.py` 第 **`30/30` 项自动复现检查**，开启 **PR #8**。
+1. **任意无界规模残差约束网络的单边插入归纳恒等式 `Eq. (2)`–`(5)`（`local-pattern-counting.md` §§1–2）：**
+   * 对简单图 $G$ 的任一条边 $e = ij$，固定 $G-\{i,j\}$ 的满足赋值 $w$ 后，$i$ 与 $j$ 的可行候选形成笛卡尔矩形 $A(w)\times B(w)$，且 $\sum_w |A(w)| = Z(G-j)$、$\sum_w |B(w)| = Z(G-i)$、$\sum_w |A(w)||B(w)| = Z(G-e)$！利用 $\sqrt{ab\max(a,b)}\le a\sqrt b + b\sqrt a$ 与 Cauchy–Schwarz 直接导出纯配分函数差分不等式
+     $$
+     |Z(G) - q^{-1} Z(G-e)| \ \le \ T\sqrt{Z(G-e)}\big(\sqrt{Z(G-i)} + \sqrt{Z(G-j)}\big) , \tag{5}
+     $$
+     在 $4\max_i B_i \le 1/2$ 下沿边数归纳剥离（误差几何级数求和 $\le 2 B_i \le 1/4$，乘积 $\ge 3/4 > 1/2$ 闭合式 `(4)`！）证出：**与图总顶点数完全无关**，只要每点列表 $n_i \ge p^\alpha$ 且局部最大度 $d_i \le (1-\epsilon)\log_q n_i$（恰好 1 比特列表熵对 1 比特约束容量！），差核版 `(L)` 即导出任意混合 Möbius 差核/丢番图（如 $xy+1$）特征约束网络可解、单边条件满足率趋于 $q^{-1}$、并在任意大小 $\ge p^\alpha$ 子集内以随机模型渐近计数实现一切 $\le (1-\epsilon)\log_q n$ 顶点的标号诱导子图与广义丢番图簇（将 Kim–Yip–Yoo `arXiv:2405.09319` / `arXiv:2503.19603` 推进至任意对抗列表与混合边规则！）；而星图 $d = \lceil(1+\epsilon)\log_q n\rceil$ 矩对数凸性反例证明该阈值不可逾越！
+2. **第 7 条等价刻画——单子集、单长度闭游走纯整数判据 `Eq. (7)`（§3）：**
+   * 仅取**单个子集 $S \subseteq \mathbb F_p$**（$|S|=n\ge 2$）与固定长度 $k = \lceil\ln p\rceil$，统计相邻点互异的 $2k$ 步闭游走总数 $N = (n-1)^{2k}+n-1$ 及满足 $\prod_{i=1}^k(x_i-y_i) = \prod_{i=1}^k(x_{i+1}-y_i)$ 的游走数 $C$。由乘性特征正交性，$(p-1)C - N = \sum_{\rho\ne 1}\operatorname{tr}((P_{\rho,S}P_{\rho,S}^*)^k) \ge 0$，无需任何对数损失即满足常数夹逼
+     $$
+     \frac{T_*}{\sqrt 2} \ \le \ \max_{|S|\ge 2}\left(\frac{(p-1)C - N}{|S|^k}\right)^{\frac{1}{2k}} \ \le \ e\,T_* ,
+     $$
+     把全体非主特征的差核局部平方根律浓缩为**零复数、零特征、零辅助集、单子集单方程**的纯整数极值统计量！
+3. **`verify_13.py` 与 `verify_patterns.py` 双双逐字节复现通过并同步入 PR #8（`31/31` 全绿）：**
+   * 隔离沙盒运行 `verify_13.py`（11 个素数 56 组高斯/艾森斯坦整数无分数 Hermitian 消元谱区间）与 `verify_patterns.py`（$K_4$ 全部子图 768 次边剥离配分恒等式、$p\le 13$ 全部 5,196 个含零子集闭游走群代数卷积及 $p=4093$ 星图超阈值检验），均与记录**逐字节完全一致**；已一并合入 **PR #8**（全库 `checks/replay.py` 扩展至 **`31/31` 项逐字节复现全绿**）。
 
 ---
 

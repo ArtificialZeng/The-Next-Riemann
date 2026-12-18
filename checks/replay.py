@@ -22,6 +22,7 @@ CASES = [
     ("10", LOCAL_LAW, "verify_11.py", "verify_11.txt"),
     ("10", ARENA_DELIV, "verify_12.py", "verify_12.txt"),
     ("10", LOCAL_LAW, "verify_13.py", "verify_13.txt"),
+    ("10", LOCAL_LAW, "verify_patterns.py", "verify_patterns.txt"),
     ("09", DECOHERENCE, "verify_04.py", "replay_04.txt", "--replay"),
     ("09", DECOHERENCE, "check_obstruction.py", "check_obstruction.txt"),
     ("09", DECOHERENCE, "verify_local_entropy.py", "local_entropy.txt"),

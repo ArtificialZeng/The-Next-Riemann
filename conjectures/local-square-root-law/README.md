@@ -1,6 +1,6 @@
 # 第 10 题 · 素数域上的局部平方根律
 
-[英文主命题](10-square-root-law.md) · [作者中文短版](10-local-square-root.zh.md) · [英文专论 I：全特征 $q^{-1/2}$ 正则性](algebraic-regularity-1-2.md) · [英文专论 II：局部近似刚性、量子通信权衡与拉回障碍](local-rigidity-and-communication.md) · [英文专论 III：存在量词严格扩充与唯一三次根核](quantifier-hierarchy-and-cubic-kernel.md) · [56 组扭转谱范数区间](verify_13.txt) · [终审验收报告](../s-tier-arena/reviews/ACCEPTANCE-13.md)
+[英文主命题](10-square-root-law.md) · [作者中文短版](10-local-square-root.zh.md) · [英文专论 I：全特征 $q^{-1/2}$ 正则性](algebraic-regularity-1-2.md) · [英文专论 II：局部近似刚性、量子通信权衡与拉回障碍](local-rigidity-and-communication.md) · [英文专论 III：存在量词严格扩充与唯一三次根核](quantifier-hierarchy-and-cubic-kernel.md) · [英文专论 IV：残差约束网络阈值与单子集闭游走等价律](local-pattern-counting.md) · [终审验收报告](../s-tier-arena/reviews/ACCEPTANCE-13.md)
 
 **在素数域 $\mathbb F_p$ 上，把任意一条固定的一阶环公式（允许嵌套量词与域参数）算出的函数套上任意乘性特征，扣除有界多个秩一退化项之后，Weil–Deligne 的平方根谱抵消能否遗传到每一个微观与介观子矩阵？**
 
