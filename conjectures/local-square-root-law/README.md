@@ -1,6 +1,6 @@
 # 第 10 题 · 素数域上的局部平方根律
 
-[英文主命题](10-square-root-law.md) · [作者中文短版](10-local-square-root.zh.md) · [全特征 $q^{-1/2}$ 正则性与 16 次数域纯单位球分解](../s-tier-arena/deliverables/DELIV-08.md) · [全维不对称移位证明](regularity-all-dimensions.md) · [第六轮全局定理 `(G)`](../s-tier-arena/deliverables/DELIV-06.md) · [第五轮五大推论](../s-tier-arena/deliverables/DELIV-05.md) · [终审验收报告](../s-tier-arena/reviews/ACCEPTANCE-08.md)
+[英文主命题](10-square-root-law.md) · [作者中文短版](10-local-square-root.zh.md) · [英文独立定理专论：全特征 $q^{-1/2}$ 正则性](algebraic-regularity-1-2.md) · [局部近似矩阵刚性](../s-tier-arena/deliverables/DELIV-09.md) · [16 次数域纯单位球分解](../s-tier-arena/deliverables/DELIV-08.md) · [第五轮五大推论](../s-tier-arena/deliverables/DELIV-05.md) · [终审验收报告](../s-tier-arena/reviews/ACCEPTANCE-09.md)
 
 **在素数域 $\mathbb F_p$ 上，把任意一条固定的一阶环公式（允许嵌套量词与域参数）算出的函数套上任意乘性特征，扣除有界多个秩一退化项之后，Weil–Deligne 的平方根谱抵消能否遗传到每一个微观与介观子矩阵？**
 
@@ -14,7 +14,7 @@ $$
 \Lambda(M) := \max_{\varnothing\ne A,B\subseteq\mathbb F_p}\frac{\|M_{A,B}\|_{2\to 2}}{\sqrt{\max(|A|,|B|)}} .
 $$
 
-* **已证全局基准定理 `(G)` 与全特征 $q^{-1/2}$ 代数及非交换算术正则性总定理（[`regularity-all-dimensions.md`](regularity-all-dimensions.md)、[`DELIV-08.md` §§1–3](../s-tier-arena/deliverables/DELIV-08.md)）：** 在任意特征有限域 $\mathbb F_q$ 与任意维数 $V\subseteq\mathbb F_q^m, W\subseteq\mathbb F_q^n$ 上**无条件证出**切范数–算子范数尖锐二分（要么 $\|1_E-\rho J\|_{\mathrm{op}}\le C_M\sqrt{vw/q}$，要么归一化切范数 $\ge c_M$）：不仅在任意特征、任意维数下解决了**陶哲轩 `arXiv:1211.2894` 例 7 后的 $q^{-1/2}$ 正则性公开问题**，还将 **Pillay–Stonestrom（2026 年 2 月，`arXiv:2412.11206`）** 可定义群非交换算术正则性的 Fourier 界从 $O_M(q^{-1/8})$ 升级至最优 $O_M(q^{-1/2})$（四圈拟随机性从 $q^{-1/2}$ 升至 $q^{-1}$），并给出混合加乘特征扭转的全局有界秩平方根界（`Tao Remark 8`）与二维 $B\otimes J_p$ 抗任意固定秩的局部反例。
+* **已证全局基准定理 `(G)` 与全特征 $q^{-1/2}$ 代数及非交换算术正则性英文独立专论（[`algebraic-regularity-1-2.md`](algebraic-regularity-1-2.md)）：** 在任意特征有限域 $\mathbb F_q$ 与任意维数 $V\subseteq\mathbb F_q^m, W\subseteq\mathbb F_q^n$ 上**无条件证出**切范数–算子范数尖锐二分（要么 $\|1_E-\rho J\|_{\mathrm{op}}\le C_M\sqrt{vw/q}$，要么归一化切范数 $\ge c_M$）：不仅在任意特征、任意维数下解决了**陶哲轩 `arXiv:1211.2894` 例 7 后的 $q^{-1/2}$ 正则性公开问题**，还将 **Pillay–Stonestrom（2026 年 2 月，`arXiv:2412.11206`）** 可定义群非交换算术正则性的 Fourier 界从 $O_M(q^{-1/8})$ 升级至最优 $O_M(q^{-1/2})$（四圈拟随机性从 $q^{-1/2}$ 升至 $q^{-1}$），并给出混合加乘特征扭转的全局有界秩平方根界（`Tao Remark 8`）与二维 $B\otimes J_p$ 抗任意固定秩的局部反例。
 * **主猜想 `(L)`（局部平方根律）：** 存在仅依赖 $\Phi$ 的有限整数 $r = r(\Phi)$，使对任意 $\varepsilon > 0$ 存在 $C_{\Phi,\varepsilon}$，对一切素数 $p$、全函数参数 $\mathbf c$ 与乘性特征 $\chi\bmod p$，都有
   $$
   \boxed{\quad \inf_{\operatorname{rank}_{\mathbb C} D \le r}\ \Lambda(K - D) \ \le \ C_{\Phi,\varepsilon}\, p^\varepsilon . \quad} \tag{L}
