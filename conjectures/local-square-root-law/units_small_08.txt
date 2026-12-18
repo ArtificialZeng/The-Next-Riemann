@@ -1,0 +1,12 @@
+python 3.13.5 flint 0.9.0 numpy 2.4.2 sympy 1.13.3
+lift 4 2 2 classes 8 max class 1 witness None
+{'d': 4, 'k': 2, 'w': 2, 'g': 4, 'labels': 8, 'classes': 8, 'z_count': 0, 'largest_fibre': 0, 'deg': 64, 'non': 0, 'S': 64, 'non_ratio': '0', 'ratio': '1/4', 'approx': 0.25}
+lift 4 3 2 classes 20 max class 2 witness ((0, -1, -1), (0, 1, -1), (2, -1, 0))
+{'d': 4, 'k': 3, 'w': 2, 'g': 8, 'labels': 26, 'classes': 20, 'z_count': 12, 'largest_fibre': 4, 'deg': 784, 'non': 40, 'S': 824, 'non_ratio': '5/512', 'ratio': '103/512', 'approx': 0.201171875}
+lift 4 3 3 classes 102 max class 4 witness ((0, -1, -1), (0, 1, -1), (2, -1, 0))
+{'d': 4, 'k': 3, 'w': 3, 'g': 27, 'labels': 124, 'classes': 102, 'z_count': 52, 'largest_fibre': 1000, 'deg': 84266, 'non': 22448, 'S': 106714, 'non_ratio': '22448/531441', 'ratio': '106714/531441', 'approx': 0.20080121782098106}
+lift 8 4 2 classes 74 max class 2 witness ((0, -1, -1, 0), (0, 1, -1, 0), (2, -1, 0, 0))
+{'d': 8, 'k': 4, 'w': 2, 'g': 16, 'labels': 80, 'classes': 74, 'z_count': 12, 'largest_fibre': 24, 'deg': 8704, 'non': 240, 'S': 8944, 'non_ratio': '15/4096', 'ratio': '559/4096', 'approx': 0.136474609375}
+exhaustive degenerate and nondegenerate test 3 3
+exhaustive degenerate and nondegenerate test 5 15
+exhaustive degenerate and nondegenerate test 7 63

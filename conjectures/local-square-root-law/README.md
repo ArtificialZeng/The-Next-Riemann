@@ -1,6 +1,6 @@
 # 第 10 题 · 素数域上的局部平方根律
 
-[英文主命题](10-square-root-law.md) · [作者中文短版](10-local-square-root.zh.md) · [全维代数正则性 $q^{-1/2}$ 无条件定理](regularity-all-dimensions.md) · [增长次数碰撞分解与八次数域实测](../s-tier-arena/deliverables/DELIV-07.md) · [第六轮全局定理 `(G)`](../s-tier-arena/deliverables/DELIV-06.md) · [第五轮五大推论](../s-tier-arena/deliverables/DELIV-05.md) · [终审验收报告](../s-tier-arena/reviews/ACCEPTANCE-07.md)
+[英文主命题](10-square-root-law.md) · [作者中文短版](10-local-square-root.zh.md) · [全特征 $q^{-1/2}$ 正则性与 16 次数域纯单位球分解](../s-tier-arena/deliverables/DELIV-08.md) · [全维不对称移位证明](regularity-all-dimensions.md) · [第六轮全局定理 `(G)`](../s-tier-arena/deliverables/DELIV-06.md) · [第五轮五大推论](../s-tier-arena/deliverables/DELIV-05.md) · [终审验收报告](../s-tier-arena/reviews/ACCEPTANCE-08.md)
 
 **在素数域 $\mathbb F_p$ 上，把任意一条固定的一阶环公式（允许嵌套量词与域参数）算出的函数套上任意乘性特征，扣除有界多个秩一退化项之后，Weil–Deligne 的平方根谱抵消能否遗传到每一个微观与介观子矩阵？**
 
@@ -14,7 +14,7 @@ $$
 \Lambda(M) := \max_{\varnothing\ne A,B\subseteq\mathbb F_p}\frac{\|M_{A,B}\|_{2\to 2}}{\sqrt{\max(|A|,|B|)}} .
 $$
 
-* **已证全局基准定理 `(G)`（[`DELIV-06.md` §3](../s-tier-arena/deliverables/DELIV-06.md)）及全维代数正则性无条件定理（[`regularity-all-dimensions.md`](regularity-all-dimensions.md)）：** 存在仅依赖 $\Phi$ 的有限整数 $r$ 与常数 $C$，使得在全矩阵尺度 $A=B=\mathbb F_p$ 上**无条件成立** $\inf_{\operatorname{rank}_{\mathbb C}D\le r}\|K - D\|_{2\to 2} \le C\sqrt{p}$（对一切有效域参数与任意阶特征一致成立）；进一步引入不对称维数移位 $2b-1$ 与 $2a-1$，已**无条件回答陶哲轩代数正则性引理（`arXiv:1211.2894` 引理 5 / 例 7 后公开问题），在大特征任意维数 $V\subseteq\mathbb F_q^m, W\subseteq\mathbb F_q^n$ 的原可定义分块上把误差指数从 $1/4$ 提升到 $1/2$**。
+* **已证全局基准定理 `(G)` 与全特征 $q^{-1/2}$ 代数及非交换算术正则性总定理（[`regularity-all-dimensions.md`](regularity-all-dimensions.md)、[`DELIV-08.md` §§1–3](../s-tier-arena/deliverables/DELIV-08.md)）：** 在任意特征有限域 $\mathbb F_q$ 与任意维数 $V\subseteq\mathbb F_q^m, W\subseteq\mathbb F_q^n$ 上**无条件证出**切范数–算子范数尖锐二分（要么 $\|1_E-\rho J\|_{\mathrm{op}}\le C_M\sqrt{vw/q}$，要么归一化切范数 $\ge c_M$）：不仅在任意特征、任意维数下解决了**陶哲轩 `arXiv:1211.2894` 例 7 后的 $q^{-1/2}$ 正则性公开问题**，还将 **Pillay–Stonestrom（2026 年 2 月，`arXiv:2412.11206`）** 可定义群非交换算术正则性的 Fourier 界从 $O_M(q^{-1/8})$ 升级至最优 $O_M(q^{-1/2})$（四圈拟随机性从 $q^{-1/2}$ 升至 $q^{-1}$），并给出混合加乘特征扭转的全局有界秩平方根界（`Tao Remark 8`）与二维 $B\otimes J_p$ 抗任意固定秩的局部反例。
 * **主猜想 `(L)`（局部平方根律）：** 存在仅依赖 $\Phi$ 的有限整数 $r = r(\Phi)$，使对任意 $\varepsilon > 0$ 存在 $C_{\Phi,\varepsilon}$，对一切素数 $p$、全函数参数 $\mathbf c$ 与乘性特征 $\chi\bmod p$，都有
   $$
   \boxed{\quad \inf_{\operatorname{rank}_{\mathbb C} D \le r}\ \Lambda(K - D) \ \le \ C_{\Phi,\varepsilon}\, p^\varepsilon . \quad} \tag{L}
@@ -38,4 +38,4 @@ $$
 
 ## 本地一键复核
 
-在本目录可直接运行 `python3 certify_06.py`（192 位 Arb 认证 $p=1009$ 隐式唯一三次根+满阶特征核及椭圆核子块下界）、`python3 variance_05.py`（穷举核验直至 $p=13$ 的全部 $6.20\times 10^{10}$ 组子集三元组精确极值 $D_p$）与 `python3 verify_07.py`（八次全实域 $\mathbb Q(\sqrt 2,\sqrt 3,\sqrt 5)$ 直至 $p=1,000,081$ 的精确单位碰撞拆解，$\Upsilon \le 0.02565$）。完整低次与八次全实域数据见 [`boxes_06.csv`](boxes_06.csv)、[`boxes_07.csv`](boxes_07.csv) 与 [`DELIV-07.md`](../s-tier-arena/deliverables/DELIV-07.md)。
+在本目录可直接运行 `python3 certify_06.py`（192 位 Arb 认证 $p=1009$ 量词核下界）、`python3 variance_05.py`（穷举核验直至 $p=13$ 的 $6.20\times 10^{10}$ 组子集三元组精确极值 $D_p$）、`python3 verify_07.py`（八次域 $\mathbb Q(\sqrt 2,\sqrt 3,\sqrt 5)$ 碰撞拆解）与 `python3 verify_08.py small`（三项单位方程 384 位 Arb 精确归约与退化/非退化穷举验证；完整 16 次域 $\mathbb Q(\sqrt 2,\sqrt 3,\sqrt 5,\sqrt 7)$、15 方向 $g=32,768$、$p=4,001,639$ 记录 $\Upsilon \approx 0.000876$ 见 [`units_mod_08.txt`](units_mod_08.txt) 与 [`DELIV-08.md`](../s-tier-arena/deliverables/DELIV-08.md)）。
