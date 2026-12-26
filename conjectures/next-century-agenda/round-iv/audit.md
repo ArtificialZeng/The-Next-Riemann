@@ -1,0 +1,25 @@
+# Round IV — review, scope and falsification targets
+
+**26 December 2026 UTC.** All three central proposals are Original formulations, subject to fuller mathematical priority review. None has been proved. The project's SSS* label is a prospective internal nomination, not official certification. No new proposition is promoted solely because it contains a famous unsolved problem.
+
+## Selection scorecard
+
+| Candidate | Breadth if true | Existing overlap | Evidence and major unresolved obstacle | Grade |
+|---|---|---|---|---|
+| QLPE | Algebraic complexity, integer arithmetic, deterministic symbolic computation; exact consequence P_C≠NP_C | Shub–Smale ultimate factorial complexity; Cheng and Zhang constructions | Near-matching conditional lower exponent and rigorous PIT/factorial reductions; no universal upper modulus even with larger exponent established | **SSS*** nomination |
+| UHIDU | Arithmetic geometry, rational Diophantine decision, local-global obstructions and heights | Rational H10 and Poonen's varying-presentation transfer; line/stable-map universality | Rigorous conditional consequences and a Bombieri–Lang obstruction; no construction of the rigid locally soluble family | **Speculative S***, SSS-track |
+| TACP | Combinatorial filling, arithmetic matrices, real analysis, local homological determinants | Classical and higher-dimensional Cheeger theory, Lück approximation | New common-support proof, explicit all-field one-sided counterexample, bounded-nullity/local-kernel theorems; full rank-deficient case and natural geometric reach unknown | **S***, SSS-track |
+
+## Rejected or substantially revised branches
+
+- **Polynomial-threshold dyadic prime escape.** Rejected in light of [Zhang's October 20 2026 unconditional preprint](https://arxiv.org/abs/2610.28338); it would imply a contrary lower bound for factorial multiples. The revised quadratic-logarithmic statement explicitly uses the unconditional 3/2 lower exponent and [conditional near-quadratic exponent](https://arxiv.org/abs/2610.36588). It is not an attempt to evade the counterexample by merely relabeling the same conjecture. The new upper exponent and prime-density quantifier are separately falsifiable. Recent [PIT](https://eccc.weizmann.ac.il/report/2026/377/) and [algebraic complexity](https://arxiv.org/abs/2606.25121) results are scoped in the manuscript.
+- **One-sided arithmetic Cheeger.** Disproved by explicit binary tree constraints with leaf anchors, even with all-field expansion and unit signed coefficients. The double-sided correction reflects a proved asymmetry, not an arbitrary extra condition. Full generality remains open in this review; do not present the bounded-nullity theorem as that proof.
+- **Universal reconstruction by twisted Laplace spectra.** Screened but not nominated: [existing inverse spectral program](https://link.springer.com/chapter/10.1007/978-3-031-27704-7_1) and [twisted length spectra](https://link.springer.com/chapter/10.1007/978-3-031-27704-7_12) are too close to the proposed idea for a credible originality claim.
+- **Topological finiteness at critical curvature energy.** Screened but not nominated; substantial versions and compactness hypotheses are covered in [recent diffeomorphism-finiteness work](https://link.springer.com/article/10.1007/s00209-024-03653-y) and [2026 local mollification](https://www.cambridge.org/core/journals/compositio-mathematica/article/local-mollification-of-metrics-with-small-curvature-concentration/03432A5A92BA81AEC04F287342D6232D). A more ambitious variant needs construction, not merely deleting known hypotheses and assigning a higher grade.
+- **Ordinary smooth projective rational-point undecidability.** Not claimed original. The [2026 transfer report](https://aleckriebel.com/research/rational-point-undecidability/) and earlier [Poonen result](https://ems.press/journals/jems/articles/1924) concern arbitrary presentations. UHIDU fixes a single smooth degree and dimension, a local-solubility promise and a computable many-one encoding. [December Vojta/strong Bombieri–Lang](https://github.com/openai/math/tree/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026) is explicitly incorporated into the obstacle; it is not assumed false or ignored.
+
+## Reproduce
+
+Run `python3 verify.py` in this directory. The checked examples are integer or exact finite-field/rational computations. The script verifies all short four-gate circuit paths for arithmetic height and modular gate consistency, random seeded small polynomial circuits for exact Kronecker evaluation and identity, finite support-cover ranks and large-prime equivalence on small matrices, and nonzero Hamming tree syndromes, exact energies, and root preimage support checks. [318,496 checks](verification.txt) passed. These numbers are finite supporting checks only; the classification is not a reward for high check counts.
+
+Keep the [21-seat edition](../round-iii/README.md) unchanged until a separate review approves rank replacement. A newly nominated Original SSS* candidate is not a solved question and is not a certified historical achievement.

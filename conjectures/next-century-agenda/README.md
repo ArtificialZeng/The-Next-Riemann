@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round IV — new original SSS research
+
+[Three new original conjectures](round-iv/README.md) · [中文](round-iv/README.zh.md) · [Audit](round-iv/audit.md). QLPE is nominated SSS* for its proposed sharp quantitative arithmetic law and conditional BSS P≠NP/PIT consequences; UHIDU and two-sided arithmetic Cheeger remain S* candidates. The 21-seat edition below remains a dated snapshot.
+
 ## Round III — Twenty-One Questions for the Next Century
 
 [Ranked 21-seat portfolio (English)](round-iii/README.md) · [中文总目录](round-iii/README.zh.md) · [Audit and AI-era strategy](round-iii/audit.md). It consolidates the initial and Round II nominations plus new **Selected** and **Original** items. The current portfolio has 13 Selected and 8 Original; prior items below are historical rounds, not an additional count. In this archive “Inherited” means Selected and “New proposal” means Original.
