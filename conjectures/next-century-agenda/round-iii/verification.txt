@@ -1,0 +1,13 @@
+Exact finite supporting checks (not proofs of the conjectures)
+exact explicit matching size: 72
+induced matching: 72
+maskwise slice count: 72
+exhaustive bound on independently chosen subset: 67,840
+exhaustive maximum: 6
+same-alphabet counterexample: 1
+monomial count supermultiplicativity: 39
+bounded retained terms: 800
+preserve total rank: 800
+retained entropy exact: 15,741
+chain-bin compression error: 39,549
+TOTAL: 124,992 passed

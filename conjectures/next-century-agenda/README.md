@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round III — Twenty-One Questions for the Next Century
+
+[Ranked 21-seat portfolio (English)](round-iii/README.md) · [中文总目录](round-iii/README.zh.md) · [Audit and AI-era strategy](round-iii/audit.md). It consolidates the initial and Round II nominations plus new **Selected** and **Original** items. The current portfolio has 13 Selected and 8 Original; prior items below are historical rounds, not an additional count. In this archive “Inherited” means Selected and “New proposal” means Original.
+
 ## Round II: further original SSS-scale targets
 
 [Three new research statements](sss-frontier/README.md) ([中文](sss-frontier/README.zh.md)): robust entropy undecidability, finite-relational second-order law, and Yamabe–smoothness universality on S⁴. They are separately screened S* candidates or speculative S* targets, not yet SSS admissions. The [audit](sss-frontier/audit.md) documents exact barriers, closest 2026 results, and rejected proposals.
@@ -24,7 +28,7 @@ Clay's [23 December 2026 update](https://www.claymath.org/news/millennium-prize-
 
 Thus four of seven have either recognized solutions or major resolution announcements, but it would be inaccurate to equate the announcements with four officially adjudicated solutions. The strongest new questions should survive even if all of those manuscripts are ultimately accepted.
 
-## 2. Independent inherited shortlist
+## 2. Independent inherited shortlist (Selected)
 
 Rather than filling seven seats arbitrarily, the initial selection has three deliberately independent bottlenecks: arithmetic/spectral reciprocity, computational/physical verification, and topology/algebra. The new rating scale is described in [the audit](selection-audit.md). SSS* means nominated for Millennium-scale potential, not a recognized prize-level result. S* means a candidate for Fields-scale conceptual impact or stronger; not an award or a claim any specific proof would earn one.
 
@@ -64,7 +68,7 @@ The standard definitions and orientation hypotheses for versions with twisted in
 
 The 2026 counterexamples to reduced Baum–Connes assembly do not dispose of this conjecture: Lück and Schick explicitly distinguish the theories and show the constructed examples satisfy full Farrell–Jones. This is precisely why the statement warrants fresh attention. The more expansive full Farrell–Jones program is a possible SSS-scale agenda, but the single chosen claim is rated S* here.
 
-## 3. New proposals, not inherited trophy problems
+## 3. New proposals (Original), not inherited trophy problems
 
 | Research track | Internal screening | New central question | Strongest rigorously mapped consequences |
 |---|---|---|---|
