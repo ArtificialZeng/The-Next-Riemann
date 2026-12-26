@@ -1,0 +1,10 @@
+FSDGU: c(T)=[1,2,3,0]; Chern numbers=(32,24,0); b3=4; virtual obstruction test q=4.
+QPT: dimension=2, simplex pairs=4, exact total volume=1.
+QPT: dimension=3, simplex pairs=4, exact total volume=1.
+QPT: curved Nash shear determinant=1, exact area=4/3.
+QPT: n=1, sharp connected-chart count=2.
+QPT: n=4, sharp connected-chart count=16.
+QPT: n=10, sharp connected-chart count=1024.
+Rejected Frobenius reconstruction: p=3, heisenberg=False, commuting probability=1, common cycle distribution confirmed.
+Rejected Frobenius reconstruction: p=3, heisenberg=True, commuting probability=11/27, common cycle distribution confirmed.
+PASS: targeted exact calibrations. No universal conjecture proved or tested by finite enumeration.
