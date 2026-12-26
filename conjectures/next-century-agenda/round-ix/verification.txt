@@ -1,0 +1,8 @@
+Scaled-bit select, shifted-grid full-scale witness and exact bit identities: PASS.
+Toy support-difference DAG: exact max/subtraction identity; not universal KKT test.
+16-point blowup calibration: B^2=0, A^2=9, K·A=1 (Vojta obstruction conditional).
+F_2 surface model: (S·C,F·C)=(2,3), tangent degrees 10,6, H-degree=11.
+F_e exact projective height fixture: max primitive homogeneous coordinates=101.
+Plane blowup fixture: multiplicative H / pencil height = N; h_E=log N (+O(1)).
+Entropy red team: rare diagonal likelihood ratio positive KL; slower rate 5m/3 < 2m.
+PASS: targeted identities; NFCR withdrawn under audited KKT, EHCD remains open.

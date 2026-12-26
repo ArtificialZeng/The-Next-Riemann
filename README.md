@@ -12,13 +12,25 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
-## Round VIII — normal-fan curvature and canonical complexity
+## Round IX — universal-fan correction and arithmetic b-height directions
+
+[Round IX agenda](conjectures/next-century-agenda/round-ix/README.md) · [中文导读](conjectures/next-century-agenda/round-ix/README.zh.md) · [KKT audit and constructive withdrawal](conjectures/next-century-agenda/round-ix/audit.md)
+
+**NFCR withdrawn:** the oracle-independent control part of the December 2026 KKT construction yields a polynomial-extension-complexity common host refining every bounded-integer 0/1 normal fan. [Proof and scope](conjectures/next-century-agenda/round-ix/audit.md#2-constructive-refutation-of-nfcr-oracle-independent-common-fan). Thus the proposed superpolynomial curvature complexity of COR and the universal signed arrangement fails if the audited construction is valid. This does not imply P=NP. Round VIII is marked with this correction.
+
+| Priority | Origin | Potential | New research conjecture |
+|---:|---|---|---|
+| 1 | **Original** (precise b-height direction law) | **S*/SSS*-track**, exploratory | [Exceptional-Null Height–Curve Duality](conjectures/next-century-agenda/round-ix/birational-height-curve-duality.md): over one finite field extension a geometrically RC variety realizes its closed very-free curve cone as the generic normalized arithmetic height spectrum without exceptional concentration on any birational model. Strictly implies potential density for geometrically RC varieties. |
+
+Two complete b-direction models (products of lines, split Hirzebruch surfaces), a plane exceptional-height counterexample, and a conditional Vojta warning accompany the conjecture. The continuous-field entropy corridor was screened out: an exact conditional energy-gap readout does not force a positive Yang–Mills gap. No SSS+ certification.
+
+## Round VIII — normal-fan curvature and canonical complexity (historical; NFCR withdrawn)
 
 [Round VIII research agenda](conjectures/next-century-agenda/round-viii/README.md) · [中文导读](conjectures/next-century-agenda/round-viii/README.zh.md) · [CSSC pressure tests and audit](conjectures/next-century-agenda/round-viii/audit.md)
 
 | Priority | Origin | Potential | New conjecture |
 |---:|---|---|---|
-| 1 | **Original** (precise geometric conjecture) | **SSS*** (speculative nomination) | [Normal-Fan Curvature Rigidity](conjectures/next-century-agenda/round-viii/normal-fan-curvature-rigidity.md): every compact polytope with positive objective-Hessian curvature dominating the correlation fan has superpolynomial extension complexity. Conditional on the Dec 2026 Boolean-to-VEF theorem, this implies NP is not contained in P/poly, hence P≠NP. |
+| 1 | **Original** (precise geometric conjecture) | **Withdrawn in Round IX** | [Normal-Fan Curvature Rigidity](conjectures/next-century-agenda/round-viii/normal-fan-curvature-rigidity.md): every compact polytope with positive objective-Hessian curvature dominating the correlation fan has superpolynomial extension complexity. Conditional on the Dec 2026 Boolean-to-VEF theorem, this implies NP is not contained in P/poly, hence P≠NP. |
 
 The intrinsic positive Hessian measure defines an exact equivalent normal-fan refinement / Minkowski-host complexity; two Coxeter calibrations, rational polygon lower bounds, wall-count counterexamples, strict separation from virtual EF complexity and full conditional reductions accompany the law. The independent new proposal remains open; **no SSS+ admission**. The [CSSC audit](conjectures/next-century-agenda/round-viii/audit.md) proves full non-tropical four-coefficient Heisenberg convergence for arbitrary residual chains, and local nonamenable stability near the free-group positive Laplacian for both an expanding SL2 tower and a nonexpanding p-group tower, with exact free Brown geometry and unresolved global nonnormal tails. Earlier rounds remain intact.
 

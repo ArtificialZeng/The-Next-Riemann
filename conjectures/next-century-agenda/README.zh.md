@@ -2,7 +2,11 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
-## 第八轮：法扇曲率刚性与计算复杂性分离
+## 第九轮：NFCR 构造性撤回与算术 b-高度方向
+
+[中文版](round-ix/README.zh.md) · [英文目录](round-ix/README.md) · [审计](round-ix/audit.md)。KKT 通用控制电路的共同细化宿主使 NFCR 被构造性否定（以审计过的证明机制为前提），撤回活跃 SSS* 提名。新候选为零例外积聚高度—曲线对偶 EHCD，S*/SSS* 冲击轨道，严格推出 RC 簇潜在稠密性，两种全模型标定；未认定 SSS+。
+
+## 第八轮：法扇曲率刚性与计算复杂性分离（历史记录；已撤回）
 
 [中文版导读](round-viii/README.zh.md) · [英文数学正文](round-viii/README.md) · [CSSC 压力红队审计](round-viii/audit.md)。仅保留一个原创精确猜想 NFCR，SSS* 潜力提名：典范正 Hessian 曲率的多面体提升成本，结合 2026 年 12 月最新转换定理严格推出 NP 不包含于 P/poly，故 P≠NP。CSSC 新增 Heisenberg 四项非热带全系数定理与自由群正 Laplacian 开邻域双剩余链稳定性。未认定 SSS+。
 

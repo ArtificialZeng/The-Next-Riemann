@@ -1,5 +1,7 @@
 # Round VIII — canonical optimization curvature and a complexity separation
 
+> **Withdrawn (Round IX, 27 December 2026).** [The independent audit and constructive universal fan theorem](../round-ix/audit.md) defeat NFCR under the audited KKT construction. The historical text and earlier CSSC results are preserved below; NFCR is no longer an active SSS* nomination.
+
 **27 December 2026 (UTC+08).** We nominate **one** precise original research target, not a padded list. This round combines an intrinsic positive geometric invariant with a rigorous conditional implication to a major open problem. Speculative SSS* impact nomination only; no SSS+ certification, no proved complexity separation, and the recent conversion theorem used in the reduction is an explicit external dependency.
 
 [中文导读](README.zh.md) · [CSSC non-tropical and nonamenable stress tests; adversarial audit](audit.md) · [Targeted calibrations](verify.py) · [Results](verification.txt) · [SHA-256](SHA256SUMS)

@@ -1,5 +1,7 @@
 # Normal-Fan Curvature Rigidity (NFCR)
 
+> **STATUS CORRECTION (Round IX, 27 Dec 2026): WITHDRAWN.** The audited KKT construction has a polynomial-size oracle-independent control DAG. Taking the common normal fan of the support-polytopes of its control wires gives a polynomial-extension-complexity host refining every bounded-bit integral polytope in fixed dimension. In particular it defeats the conjectured superpolynomial COR and universal signed fan lower bounds. See [Round IX constructive refutation](../round-ix/audit.md#2-constructive-refutation-of-nfcr-oracle-independent-common-fan). This conclusion is conditional on the audited KKT proof mechanisms, not P=NP. The below historical conjecture and valid curvature-equivalence results are preserved, but NFCR is no longer nominated.
+
 **Origin:** Original exact conjecture for an intrinsic geometric resource, prompted by the December 2026 breakthrough on virtual extended formulations. The parent theories of support functions, normal fans, and virtual extended formulations, including their known summand counterexamples, are inherited and explicitly credited. **Status:** Open; speculative SSS* impact nomination with a precise conditional reduction to a stronger nonuniform form of P versus NP. Not a proof of a separation or an established SSS+ result.
 
 ## 1. A canonical geometry of optimization responses, not a representation of feasible points
