@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round VI — two cross-continent century-universality nominations
+
+[Two Original structural candidates](round-vi/README.md) · [中文](round-vi/README.zh.md) · [Audit and comparison](round-vi/audit.md). Fixed-Spacetime Derived Gauge Universality proposes a universal fixed-background PDE/derived/motivic dictionary; Quantitative Positive Period Transport proposes bounded, positive geometric certificates for period identities. Both are speculative SSS* impact nominations, not SSS+ or proofs. Explicit analytic and geometric theorems, counterexamples to stronger forms, implications, and rejection of two other corridors accompany them.
+
 ## Round V — structural laws under exponential AI improvement
 
 [Four new Original conjectures](round-v/README.md) · [中文](round-v/README.zh.md) · [Audit](round-v/audit.md). Online revision, arithmetic parallelization, Gaussian compactification and word-trace compilation prioritize invariant mathematical resources even under unlimited computation, with post-resolution research programs. All four are S* candidates; the earlier QLPE SSS* nomination and 21-seat edition retain their separate status.

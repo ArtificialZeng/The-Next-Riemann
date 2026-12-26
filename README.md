@@ -12,6 +12,17 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round VI — fixed-continuum and period-certificate universality
+
+[Round VI research agenda](conjectures/next-century-agenda/round-vi/README.md) · [中文导读](conjectures/next-century-agenda/round-vi/README.zh.md) · [Adversarial audit](conjectures/next-century-agenda/round-vi/audit.md)
+
+| Priority | Origin | Potential | New conjecture |
+|---:|---|---|---|
+| 1 | **Original** (precise new law) | **SSS*** (speculative nomination) | [Fixed-Spacetime Derived Gauge Universality](conjectures/next-century-agenda/round-vi/fixed-spacetime-gauge.md): one fixed surface, all projective quasi-smooth derived geometries as entire stable bundle components up to a projective-space factor. |
+| 2 | **Original** (quantitative strengthening) | **SSS*** (speculative nomination) | [Quantitative Positive Period Transport](conjectures/next-century-agenda/round-vi/positive-period-transport.md): equal-volume algebraic domains have positive Nash scissors transports after one interval stabilization, with a single-exponential explicit certificate bound. |
+
+Round VI replaces finite-test-driven selection with structural bridges between nonlinear PDE, derived geometry, arithmetic motives, analytic integration and proof complexity. These two are conditional *impact* nominations, not recognized Millennium-level results; no SSS+ admission. Their unconditional analytic rank obstruction, fixed-surface model, connected-chart lower bound, and positive polyhedral/fiberwise transport theorems are explicitly separated from their central conjectures. See [targeted exact calibrations](conjectures/next-century-agenda/round-vi/verification.txt). QLPE retains its strongest explicit hardness reduction; the two new nominations are ordered by prospective structural breadth. The earlier 21-seat edition stays frozen.
+
 ## Round IV — new original Millennium-scale nominations
 
 [Round IV full research agenda](conjectures/next-century-agenda/round-iv/README.md) · [中文导读](conjectures/next-century-agenda/round-iv/README.zh.md) · [Adversarial audit](conjectures/next-century-agenda/round-iv/audit.md)
