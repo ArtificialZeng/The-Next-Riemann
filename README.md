@@ -26,6 +26,18 @@ After the recent Millennium Problem resolution announcements, the project adds a
 
 SSS* marks Millennium-scale potential; S* marks at least Fields-scale conceptual potential under the new extended rubric, both subject to independent review. The existing numbered research portfolio and its grades are preserved below; neither new original candidate is numbered yet. See the [dated Clay status audit](conjectures/next-century-agenda/README.md#1-why-renew-the-agenda-now), [conditional reductions and adversarial review](conjectures/next-century-agenda/selection-audit.md), and [169,682 exact supporting checks](conjectures/next-century-agenda/verification.txt) for limited examples, not formal proof of either conjecture.
 
+### Round II: original SSS-scale research targets
+
+[Full English statements and proofs of reductions](conjectures/next-century-agenda/sss-frontier/README.md) · [中文导读](conjectures/next-century-agenda/sss-frontier/README.zh.md) · [Adversarial audit](conjectures/next-century-agenda/sss-frontier/audit.md)
+
+| Priority | Original question | Target reach | Current screening |
+|---:|---|---|---|
+| 1 | [Robust Entropy Undecidability](conjectures/next-century-agenda/sss-frontier/robust-entropy-undecidability.md) — fixed normalized entropy gap undecidability with binary linear witnesses | **SSS-track** | **S\*** candidate |
+| 2 | [Finite-Relational Second-Order Law](conjectures/next-century-agenda/sss-frontier/finite-relational-law.md) — logarithmic finite-block deficit simultaneously controlling Shannon capacity, cap-set exponents, and asymptotic monomial tensor subrank | **SSS-track** | **S\*** candidate |
+| 3 | [Yamabe–Smoothness Universality on S⁴](conjectures/next-century-agenda/sss-frontier/yamabe-smoothness.md) — halting encoded entirely in smooth structure, with fixed topological type and curvature gap | **SSS-track** | Speculative **S\*** |
+
+None of these is proved or admitted into the SSS historical/potential tier solely by its target scope. All three remain unnumbered, pending deeper mathematical scrutiny. [35,143 exact finite checks](conjectures/next-century-agenda/sss-frontier/verification.txt) support the relational/entropy reductions and boundary examples, not a proof of any conjecture.
+
 ## Original numbered conjectures ranked by potential impact
 
 **10 leads as an S-tier candidate (`S*`). Next are 09 (`A+`), 11 (`A`) and 07 (`B+`).** We rank questions by potential mathematical impact. Within each tier we give priority to broader connections and more decisive tests. The IDs record when we proposed each question. The star marks an internal assessment of potential. The historical impact of a conjecture takes time and independent work to establish.
