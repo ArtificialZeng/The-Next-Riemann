@@ -1,0 +1,19 @@
+H3 cyclic q=3: product P=20, weighted-block determinant=161/8.
+H3 cyclic q=5: product P=125, weighted-block determinant=4001/32.
+H3 non-tropical logdet=0.962423650; Ronkin slope=1/3, curvature=2/(pi*sqrt(3)).
+F2 Brown radial CDF r^2/(4-r^2): F(1)=1/3; area density at r=1 is 4/(9*pi).
+p-tower guaranteed cyclic-factor mode q=8: lambda=0.585786 (approx).
+p-tower guaranteed cyclic-factor mode q=16: lambda=0.152241 (approx).
+p-tower guaranteed cyclic-factor mode q=32: lambda=0.038429 (approx).
+SL2(F_3) prime-factor calibration (not a cofinal chain): size=24, gap=1.267949 approx.
+SL2(F_5) prime-factor calibration (not a cofinal chain): size=120, gap=0.763932 approx.
+SL2(F_7) prime-factor calibration (not a cofinal chain): size=336, gap=0.882086 approx.
+COR(2): 6 distinct exposed edge directions (exact small calibration).
+COR(3): 28 distinct exposed edge directions (exact small calibration).
+COR(4): 120 distinct exposed edge directions (exact small calibration).
+Coxeter fan n=3: A chambers=6, B chambers=48; lower facet bits=3,6.
+Coxeter fan n=5: A chambers=120, B chambers=3840; lower facet bits=7,12.
+Curvature dominator: P segment, R=P+box, epsilon=1/2, all remaining wall weights positive.
+Signed subset-sum toy n=4: distinct chamber witnesses=16.
+Signed subset-sum toy n=6: distinct chamber witnesses=512.
+PASS: targeted calibrations; NFCR and global free-group CSSC remain open.

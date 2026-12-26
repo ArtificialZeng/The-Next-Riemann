@@ -1,0 +1,2 @@
+# For the small numerical SL2 prime-factor spectral calibration only.
+numpy>=1.24
