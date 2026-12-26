@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round VII — one canonical spectral-current duality
+
+[Original structural law](round-vii/README.md) · [中文](round-vii/README.zh.md) · [Retrospective audit](round-vii/audit.md). Coefficient-Space Spectral Current Duality proposes a chain-independent canonical positive projective current as the limit of finite group-ring determinant divisors; includes mean-height equivalence, entire abelian/Heisenberg/infinite-lamp positive models, exact counterexample on a tied coefficient family, L²-topology identification and conditional entropy approximation. One speculative SSS*-track impact nomination only, no SSS+ certification.
+
 ## Round VI — two cross-continent century-universality nominations
 
 [Two Original structural candidates](round-vi/README.md) · [中文](round-vi/README.zh.md) · [Audit and comparison](round-vi/audit.md). Fixed-Spacetime Derived Gauge Universality proposes a universal fixed-background PDE/derived/motivic dictionary; Quantitative Positive Period Transport proposes bounded, positive geometric certificates for period identities. Both are speculative SSS* impact nominations, not SSS+ or proofs. Explicit analytic and geometric theorems, counterexamples to stronger forms, implications, and rejection of two other corridors accompany them.
