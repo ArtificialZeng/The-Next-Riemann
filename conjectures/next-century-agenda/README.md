@@ -1,0 +1,83 @@
+# The Next Riemann — a proposed next-century research agenda
+
+**Selection date: 26 December 2026 (UTC). This is an independent AI-assisted research proposal, not a Clay Mathematics Institute announcement, a prize, or a claim of historical achievement.** Existing problems are credited to their mathematical communities. New candidate statements are separated from inherited conjectures; they are not yet proofs or accepted millennium problems.
+
+[中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
+
+## 1. Why renew the agenda now?
+
+Clay's [23 December 2026 update](https://www.claymath.org/news/millennium-prize-problems-update-2/) recognizes the major RH proof announcement of 20 November and the BSD proposal with a formal verification released on 19 December. Clay also refers to its September statement on the Navier–Stokes resolution claims. This is fundamentally different from awarding a Millennium Prize. The [official rules](https://www.claymath.org/millennium-problems/rules/) require publication, time for scrutiny and broad acceptance. As of the dated check:
+
+| Original problem | Evidence and scope |
+|---|---|
+| Poincaré | Perelman's solution recognized by Clay; awarded in 2010. |
+| Riemann hypothesis | Announced and formally verified proof, as described in Clay's Dec 23 update; evaluation/understanding continues. |
+| Navier–Stokes | Strong solution claims; Clay's September statement is acknowledged again in the Dec 23 update. Not equated with a final prize decision. |
+| Birch–Swinnerton-Dyer | Dec 19 rank equality over Q claimed with formal verification; [OpenAI's scope note](https://github.com/openai/math/blob/main/history.md) says the general leading coefficient remains undetermined. Rank equality is the central Clay formulation. |
+| Hodge | [OpenAI release](https://github.com/openai/math/blob/main/overview.tex) reports a rational Hodge result for CM abelian varieties, not the entire conjecture. |
+| Yang–Mills | The independent [Yang–Mills assessment](https://github.com/yang-mills-group/YM/blob/main/README.md) accepts a construction result but explicitly excludes a mass gap or uniqueness of the infinite-volume limit. |
+| P vs NP | Remains open; no complete proof or disproof identified. |
+
+Thus four of seven have either recognized solutions or major resolution announcements, but it would be inaccurate to equate the announcements with four officially adjudicated solutions. The strongest new questions should survive even if all of those manuscripts are ultimately accepted.
+
+## 2. Independent inherited shortlist
+
+Rather than filling seven seats arbitrarily, the initial selection has three deliberately independent bottlenecks: arithmetic/spectral reciprocity, computational/physical verification, and topology/algebra. The new rating scale is described in [the audit](selection-audit.md). SSS* means nominated for Millennium-scale potential, not a recognized prize-level result. S* means a candidate for Fields-scale conceptual impact or stronger; not an award or a claim any specific proof would earn one.
+
+| Proposed rank | Inherited question | Single central assertion | What genuinely changes if resolved | Dated basis |
+|---:|---|---|---|---|
+| 1 · **SSS*** | Global Langlands functoriality over number fields (weak unramified transfer) | Admissible maps of L-groups induce the corresponding transfer of automorphic representations at almost all unramified places. | A common spectral language for arithmetic Euler factors, automorphic transfer, and harmonic analysis. | Arthur's [survey](https://www.math.utoronto.ca/arthur/pdf/Introduction_to_Langlands_Functoriality_June29.pdf); [2026 Oxford seminar on particular tensor transfer](https://www.maths.ox.ac.uk/node/80971); the [OpenAI catalogue](https://github.com/openai/math/blob/main/overview.tex) contains important function-field and geometric results, not a complete general weak number-field transfer. |
+| 2 · **SSS*** | Quantum PCP (Hamiltonian formulation) | Fixed-locality normalized local Hamiltonian ground-energy approximation with a constant promise gap is QMA-complete. | Whether extensive precision suffices to preserve the hardness of verifying general quantum computations; crosses quantum information, complexity, and interacting quantum matter. | [CCC 2026 Conjecture 2.3](https://drops.dagstuhl.de/storage/00lipics/lipics-vol383-ccc2026/html/LIPIcs.CCC.2026.15/LIPIcs.CCC.2026.15.html); [Guo et al., Dec 9 2026](https://arxiv.org/html/2612.15446v1), §S8.3. |
+| 3 · **S*** | Farrell–Jones assembly in algebraic L-theory after inverting 2 | For all groups and coefficient rings with involution the finite-family assembly map becomes an isomorphism after inverting 2. | A local-to-global calculation of surgery obstructions and higher signatures from finite subgroup data. | [Lück–Schick, Dec 6 2026](https://arxiv.org/html/2612.09636v1), §§3.b, 4.b, 5.c. |
+
+### 1. The arithmetic–spectral dictionary: weak global functoriality
+
+For a number field F and connected quasi-split reductive groups G, H over F, write ^LG and ^LH for their L-groups. With the customary admissibility/algebraicity conditions on an L-homomorphism r:^LG → ^LH over the Weil group of F, the weak global functoriality prediction is that an irreducible cuspidal automorphic representation π of G has an automorphic transfer Π on H whose unramified Satake class agrees, for almost every place v, with r applied to that of π. The precise domain of admissible representations/maps is the standard functoriality formulation, not arbitrary assignments of local parameters. No cuspidality of Π or full ramified-local compatibility is built into this weak target.
+
+The immediate outputs are unramified tensor-product and symmetric-power correspondences, relationships among Euler products, and analytic continuation of appropriate standard L-functions after transfer to general linear groups (with the applicable poles and analytic hypotheses). One cannot infer RH, all ramified factors, or strong Artin cuspidality from the weak formulation alone. Arithmetic Langlands and geometric Langlands are related but not interchangeable; a proof of restricted geometric or function-field results is not a proof of this global number-field assertion.
+
+**Why it is first:** this is not a single isolated special value or integer identity. Its successful proof would build a reusable dictionary across many groups, representations, number fields and analytic functions. The program is historically inherited from Langlands and his successors. We are selecting a sharp recognizable core, not claiming to invent it.
+
+### 2. The quantum verification postulate
+
+For fixed k and fixed thresholds 0 ≤ a < b ≤ 1 with b−a>0, consider H=(1/m)Σ_j h_j on n qubits, each rationally specified h_j acting on at most k qubits and satisfying 0 ≤ h_j ≤ I. Promise either λ_min(H)≤a or λ_min(H)≥b. Does there exist a choice of k,a,b for which this promise problem is QMA-complete under polynomial-time reductions?
+
+The constant gap is a fraction of the total interaction scale. It is not the ordinary spectral gap between the first two eigenvalues of a Hamiltonian; it is a promise on an optimization value across inputs. Kitaev's inverse-polynomial-gap theorem is not sufficient. A positive answer entails constant-precision hard many-body optimization, local verification with constant-sized quantum tests under standard equivalent formulations, and the succinct-game PCP implication under the appropriate translations discussed in the CCC article. It does not by itself prove QMA≠NP, BQP≠QMA, physical quantum advantage, or hardness on a fixed-dimensional geometric lattice. The recent subexponential classical estimator is not a polynomial-time algorithm and is not a refutation.
+
+**Barrier:** gap amplification can increase locality; reducing locality back to a constant while preserving the promise gap and hardness is the central obstruction. This is the most direct successor to the foundational verification question of P vs NP for quantum-local systems.
+
+### 3. Algebraic assembly: L-theory Farrell–Jones after 2 is inverted
+
+For every discrete group G and coefficient ring R with involution, let E_FIN G be the classifying G-space for finite subgroups and let L_R denote the nonconnective L-theory spectrum with decoration <−∞>. The selected statement is
+
+$$
+H_n^G(E_{\mathrm{FIN}}G;\,\mathbf L_R^{\langle-\infty\rangle}[1/2])
+\longrightarrow L_n^{\langle-\infty\rangle}(RG)[1/2]
+\quad\text{is an isomorphism for every integer }n.
+$$
+
+The standard definitions and orientation hypotheses for versions with twisted involutions are in the Lück–Schick source; this is its stated untwisted ring-coefficient version. The full conjecture is stronger, including coefficient categories, K-theory and L-theory; we do not conjoin them to inflate this nominee. The rational injectivity consequence gives the classical higher-signature Novikov conjecture. Its surjectivity portion is a global surgery-obstruction computation. The stronger Borel rigidity and other consequences requiring K-theory, integral statements or additional hypotheses are **not** credited to this one version.
+
+The 2026 counterexamples to reduced Baum–Connes assembly do not dispose of this conjecture: Lück and Schick explicitly distinguish the theories and show the constructed examples satisfy full Farrell–Jones. This is precisely why the statement warrants fresh attention. The more expansive full Farrell–Jones program is a possible SSS-scale agenda, but the single chosen claim is rated S* here.
+
+## 3. New proposals, not inherited trophy problems
+
+| Research track | Internal screening | New central question | Strongest rigorously mapped consequences |
+|---|---|---|---|
+| [Effective finite-witness law for asymptotic tensor transformations](tensor-finite-witness.md) | **S* research candidate**, not a numbered admitted conjecture | Can all asymptotic local-linear tensor conversion costs be approximated by a computably bounded finite tensor power, uniformly in the field and fixed format? | Logic/geometry equivalence through ultraproducts and first-order approximability; characteristic transfer; effective asymptotic rank, subrank and certain entanglement conversion rates. |
+| [Activated Entropy Conjecture](activated-entropy.md) | **A+ / S-track** (not yet S admission) | Is uniform perturbation-stable quantum uniqueness and gap enough to force dilute excitation thermodynamics? | Sharp-order low-energy counting, logarithmic-temperature global ground-state approximation, activated entropy/energy, near-area entanglement bound; explicit ordinary-gap counterexample and comparison theorem. |
+
+Neither is claimed as a first-ever formulation without a complete literature audit. The first is the priority research track. Neither has proved the conjectured universal law. The second deliberately stays outside the S* table until a deeper independent reduction network or stronger originality evidence is obtained.
+
+## 4. What was not selected
+
+- A problem with a reported complete solution/disproof in its exact scope should not be marketed as an untouched open problem simply because editorial or prize adjudication is pending. Recent claims concerning matrix multiplication (2 versus 9/4), abc, Schanuel, rational Diophantine decidability, or smooth four-sphere questions are checked against the [dated release catalogue](https://github.com/openai/math/blob/main/history.md) and independent literature, not recycled as fresh nominees.
+- Weak cosmic censorship is an important next-generation geometry/PDE watchlist problem; a publication-ready nominee must freeze the precise topology and genericity hypotheses for complete future null infinity in the asymptotically flat vacuum Einstein problem. It is not the same as strong censorship near Kerr. [Mathematical survey](https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.284.pdf).
+- Fame, difficulty, a large simulation, and multiple unrelated conjectures joined by “and” are not sufficient to earn an S or SSS rating.
+
+## 5. Next research sequence
+
+1. Independently audit the precise weak Langlands target and the scope of current breakthroughs; recruit specialists only with the user's separate permission.
+2. Target the finite-witness law's non-effective all-characteristic, varying-source case, starting with a concrete proposed failure family with bounded tensor dimensions. Seek either an ultraproduct counterexample or a uniform algebraic certificate.
+3. Attack the Activated Entropy conjecture with locally indistinguishable quantum code sectors and stable near-degenerate excited subspaces, not additional ordinary product-state demonstrations.
+4. Re-evaluate the grades after exact proofs, credible counterexamples, and external specialist review. Do not upgrade a conjecture merely for being difficult or a proof merely for being machine-written.
