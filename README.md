@@ -12,7 +12,21 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
-## Conjectures ranked by potential impact
+## Next-century nominations (26 December 2026)
+
+After the recent Millennium Problem resolution announcements, the project adds a separate **[next-century research agenda](conjectures/next-century-agenda/README.md)** ([中文](conjectures/next-century-agenda/README.zh.md)) that selects existing frontier problems and screens genuinely new proposed laws. These are independent AI-assisted nominations, not Clay Mathematics Institute selections or awarded historical grades.
+
+| Track | Potential tier | Question | Central reach |
+|---|:---:|---|---|
+| Inherited | **SSS\*** | [Weak global Langlands functoriality over number fields](conjectures/next-century-agenda/README.md#1-the-arithmeticspectral-dictionary-weak-global-functoriality) | Arithmetic–automorphic spectral dictionary across reductive groups |
+| Inherited | **SSS\*** | [Quantum PCP, Hamiltonian formulation](conjectures/next-century-agenda/README.md#2-the-quantum-verification-postulate) | Constant-locality, constant-gap quantum verification and many-body energy complexity |
+| Inherited | **S\*** | [Farrell–Jones L-theory assembly after inverting 2](conjectures/next-century-agenda/README.md#3-algebraic-assembly-l-theory-farrelljones-after-2-is-inverted) | Algebraic surgery, group geometry, higher signatures |
+| New candidate | **S\*** (screened, unnumbered) | [Effective finite-witness law for asymptotic tensor transformations](conjectures/next-century-agenda/tensor-finite-witness.md) | An effective finite-block modulus, ultraproduct/definability equivalence, arithmetic characteristic transfer, and computation of asymptotic resource conversion |
+| New candidate | **A+ / S-track** (unnumbered) | [Activated Entropy Conjecture](conjectures/next-century-agenda/activated-entropy.md) | Robust gap versus low-energy entropy, thermal concentration and near-area entanglement law |
+
+SSS* marks Millennium-scale potential; S* marks at least Fields-scale conceptual potential under the new extended rubric, both subject to independent review. The existing numbered research portfolio and its grades are preserved below; neither new original candidate is numbered yet. See the [dated Clay status audit](conjectures/next-century-agenda/README.md#1-why-renew-the-agenda-now), [conditional reductions and adversarial review](conjectures/next-century-agenda/selection-audit.md), and [169,682 exact supporting checks](conjectures/next-century-agenda/verification.txt) for limited examples, not formal proof of either conjecture.
+
+## Original numbered conjectures ranked by potential impact
 
 **10 leads as an S-tier candidate (`S*`). Next are 09 (`A+`), 11 (`A`) and 07 (`B+`).** We rank questions by potential mathematical impact. Within each tier we give priority to broader connections and more decisive tests. The IDs record when we proposed each question. The star marks an internal assessment of potential. The historical impact of a conjecture takes time and independent work to establish.
 

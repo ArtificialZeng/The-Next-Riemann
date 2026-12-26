@@ -1,0 +1,13 @@
+classical_exact_stability: 125
+commuting_defect_count: 80
+matrix_exact_ceiling: 11520
+matrix_factor_two: 11520
+matrix_lower: 11520
+matrix_submultiplicative: 46080
+nonnegative_perturbed_energy: 87380
+onsite_witness: 1425
+perturbation_degeneracy: 8
+state_count: 8
+unique_original_ground: 8
+unit_gap_exponential_states: 8
+TOTAL: 169682 exact checks passed.
