@@ -4,7 +4,11 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
-## Round VIII — normal-fan curvature rigidity with a complexity separation
+## Round IX — constructive NFCR correction; arithmetic b-height directions
+
+[Round IX](round-ix/README.md) · [中文](round-ix/README.zh.md) · [Audit](round-ix/audit.md). The audited KKT construction yields a universal polynomial-cost 0/1 fan host: NFCR is withdrawn rather than kept as an active impact nomination. Exceptional-Null Height–Curve Duality is the single new exploratory S*/SSS*-track conjecture, with two exact models and a strict potential-density implication for geometrically RC varieties. The analytic entropy lane is not promoted to flagship.
+
+## Round VIII — normal-fan curvature rigidity with a complexity separation (historical; withdrawn)
 
 [Original exact conjecture](round-viii/README.md) · [中文](round-viii/README.zh.md) · [CSSC pressure tests](round-viii/audit.md). NFCR defines the cost of positively dominating the distributional Hessian of optimization support functions, equivalently refining the normal fan with a cheaply lifted polytope. The proposed superpolynomial correlation-fan lower bound implies NP not contained in P/poly via the explicit December 2026 conversion theorem. New full four-term non-tropical Heisenberg CSSC and open-neighborhood free-group local convergence theorems answer the requested stress tests. One speculative SSS* impact nomination; no SSS+ certification.
 

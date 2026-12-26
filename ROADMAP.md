@@ -41,7 +41,13 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
-### Round VIII — positive curvature rigidity and complexity (27 December 2026)
+### Round IX — audit correction and arithmetic directions (27 December 2026)
+
+[Universal fan host and KKT audit](conjectures/next-century-agenda/round-ix/audit.md) · [Exceptional-Null Height–Curve Duality](conjectures/next-century-agenda/round-ix/birational-height-curve-duality.md).
+
+The KKT oracle-independent scaled-bit control DAG generates polynomial-size common fan hosts, defeating NFCR conditional on that audited proof. Withdraw the previous lower-bound target; keep the curvature equivalences and CSSC theorems. New arithmetic track: test whether nonconcentrating generic height directions over one finite field exactly match the closed very-free cone, including all exceptional blowup tests. Try nonsplit rational surfaces and unknown-potential-density RC varieties; test converse cone membership against Vojta restrictions rather than assuming full movable-cone equality. Certain geometric duality and fixed-field statements remain open. One exploratory S*/SSS*-track candidate only.
+
+### Round VIII — positive curvature rigidity and complexity (historical; withdrawn in Round IX)
 
 [New conjecture, calculus and conditional separation](conjectures/next-century-agenda/round-viii/normal-fan-curvature-rigidity.md) · [CSSC surgical stress test](conjectures/next-century-agenda/round-viii/audit.md).
 
