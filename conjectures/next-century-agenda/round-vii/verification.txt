@@ -1,0 +1,12 @@
+Weyl block q=3: det(c I + alpha U + beta V)=c^3+alpha^3+beta^3 when U^q=V^q=1.
+Weyl block q=9: det(c I + alpha U + beta V)=c^9+alpha^9+beta^9 when U^q=V^q=1.
+Weyl block q=5: det(c I + alpha U + beta V)=c^5+alpha^5+beta^5 when U^q=V^q=1.
+Weighted cyclic shift: phase=-1, determinant=8389/324, exact product formula confirmed.
+Heisenberg spherical height = (log(8/3)-3/2)/2, exact simplex-cap integration.
+Complex dimension 3: normalized ball height = spherical height - 1/6.
+Open tied-family uniform log deficit: (1/3) log(5/8) < 0.
+Positive rank-four Laplacian toy: normalized Lelong number=1/2.
+Finite independent lamp toy L=3: indicator mean=1/3, variance=2/27.
+Finite independent lamp toy L=5: indicator mean=1/3, variance=2/45.
+Cancellation audit: first-exit map formula confirmed for n=0,...,5; derivatives 2^n.
+PASS: targeted exact identities. CSSC remains unproved in general.

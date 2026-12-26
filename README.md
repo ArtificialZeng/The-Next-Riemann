@@ -12,6 +12,16 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round VII — canonical spectral-current duality
+
+[Round VII research agenda](conjectures/next-century-agenda/round-vii/README.md) · [中文导读](conjectures/next-century-agenda/round-vii/README.zh.md) · [Retrospective and adversarial audit](conjectures/next-century-agenda/round-vii/audit.md)
+
+| Priority | Origin | Potential | New conjecture |
+|---:|---|---|---|
+| 1 | **Original** (precise canonical law) | **SSS*-track** (speculative) | [Coefficient-Space Spectral Current Duality](conjectures/next-century-agenda/round-vii/coefficient-spectral-current.md): normalized finite-quotient determinant divisors converge to a chain-independent projective current defined by the infinite group von Neumann determinant on every full independent coefficient space. |
+
+This round changes the invariant rather than strengthening a failed pointwise determinant law or allowing noncanonical universal encoding. Unconditional equivalences reduce the current to one normalized mean log-height; exact abelian, Heisenberg and infinite-lamp group models, an open tied-family counterexample, and an L²-Betti/Lelong identification accompany the conjecture. Conditional proofs give averaged Brown measures and phase-augmented algebraic dynamical entropy approximation. The audit adds the full nonpositive canonical-slope obstruction and unresolved bubbling gap for FSDGU, and an explicit failure of finite cancellation by tracing a QPT transport. **No SSS+ admission, no proof of the central law.** The historical nominations remain intact.
+
 ## Round VI — fixed-continuum and period-certificate universality
 
 [Round VI research agenda](conjectures/next-century-agenda/round-vi/README.md) · [中文导读](conjectures/next-century-agenda/round-vi/README.zh.md) · [Adversarial audit](conjectures/next-century-agenda/round-vi/audit.md)

@@ -41,6 +41,12 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round VII — canonical coefficient-space spectral current (27 December 2026)
+
+[Exact statement and reductions](conjectures/next-century-agenda/round-vii/coefficient-spectral-current.md) · [Red team](conjectures/next-century-agenda/round-vii/audit.md).
+
+Attack the full independent coefficient-space integrated logarithmic tail defect: find a positive-measure region where a persistent normalized determinant deficit survives all genuinely independent coefficient variation, or prove its absence. A single spherical mean-height convergence is equivalent to the proposed projective current limit. Classify resonant restrictions separately; a tied family is demonstrably not a valid test of the central law. Develop the current's singularity geometry, restriction theory and phase-augmented dynamical/topological calculus only under proved hypotheses. One original speculative SSS*-track nomination, no established SSS+. FSDGU's nonpositive canonical-slope obstruction and QPT's finite cancellation-method failure are recorded without rewriting Round VI.
+
 ### Round VI — century engines beyond finite verification (27 December 2026)
 
 [Exact statements and proofs](conjectures/next-century-agenda/round-vi/README.md) · [Red team](conjectures/next-century-agenda/round-vi/audit.md).
