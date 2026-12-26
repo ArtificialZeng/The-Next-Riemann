@@ -12,11 +12,23 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round IV — new original Millennium-scale nominations
+
+[Round IV full research agenda](conjectures/next-century-agenda/round-iv/README.md) · [中文导读](conjectures/next-century-agenda/round-iv/README.zh.md) · [Adversarial audit](conjectures/next-century-agenda/round-iv/audit.md)
+
+| Priority | Origin | Potential | New conjecture |
+|---:|---|---|---|
+| 1 | **Original** | **SSS*** (provisional nomination) | [Quadratic Logarithmic Prime-Escape](conjectures/next-century-agenda/round-iv/prime-escape.md): universal prime-density escape at a sharp proposed logarithmic exponent. Implies complex BSS P≠NP and general deterministic quasipolynomial integer PIT. |
+| 2 | **Original** | **S*** (SSS-track, speculative) | [Uniform Hasse-Invisible Diophantine Universality](conjectures/next-century-agenda/round-iv/hasse-invisible.md): encode halting in a single smooth fixed-degree general-type hypersurface pencil, with all local points and no Brauer–Manin or finite étale obstruction. |
+| 3 | **Original** | **S*** (SSS-track) | [Two-Sided Arithmetic Cheeger](conjectures/next-century-agenda/round-iv/arithmetic-cheeger.md): uniform real spectral gap from purely arithmetic two-sided Hamming filling, with conditional local determinant laws. |
+
+The first is a new nomination for possible Millennium-scale reach, not a solved or externally recognized SSS result. The second and third are screened at S*. Round IV includes rigorous supporting implications, restricted theorems and counterexamples, including an all-field signed-unit obstruction to one-sided Cheeger, and [318,496 finite exact supporting checks](conjectures/next-century-agenda/round-iv/verification.txt). The previous 21-seat edition and its old grades are preserved as a snapshot.
+
 ## Twenty-One Questions for the Next Century (2027–2127)
 
 [**Complete century research agenda**](conjectures/next-century-agenda/round-iii/README.md) · [中文总目录](conjectures/next-century-agenda/round-iii/README.zh.md) · [Selection audit and AI-era strategy](conjectures/next-century-agenda/round-iii/audit.md)
 
-**21 active nominations: 13 Selected, 8 Original; 8 SSS*, 12 S*, 1 A+ / S-track.** SSS* denotes provisional Millennium-scale potential, S* Fields-scale potential, not official Clay selections or prizes. Original means a concrete candidate formulated in this project with antecedents credited; Selected means an inherited mathematical conjecture. The list consolidates earlier rounds without double counting. All eight Original proposals remain below SSS admission at present. The two censorship entries retain explicit technical-formulation caveats.
+**21 active nominations: 13 Selected, 8 Original; 8 SSS*, 12 S*, 1 A+ / S-track.** SSS* denotes provisional Millennium-scale potential, S* Fields-scale potential, not official Clay selections or prizes. Original means a concrete candidate formulated in this project with antecedents credited; Selected means an inherited mathematical conjecture. The list consolidates earlier rounds without double counting. All eight Original proposals in this 21-seat edition were below SSS admission at its publication; Round IV adds a separate new SSS* candidate. The two censorship entries retain explicit technical-formulation caveats.
 
 | Rank | Tier | Origin | Conjecture / central question | What the century gains if resolved |
 |---:|---|---|---|---|

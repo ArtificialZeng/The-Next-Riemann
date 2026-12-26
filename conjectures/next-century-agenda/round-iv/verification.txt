@@ -1,0 +1,17 @@
+Exact finite supporting checks only; no conjecture proved by enumeration.
+constant-circuit height: 47,667
+modular gate closure: 238,335
+polynomial degree and coefficient bound: 5,238
+Kronecker exponent injectivity: 1,200
+Kronecker exact substitution: 1,200
+Kronecker zero equivalence: 1,200
+modular circuit evaluation: 12,000
+large-prime common lifting transfer: 280
+exact F_17 common-support covering: 204
+small-field lifting bound: 280
+tree all-field finite Hamming bound: 10,810
+tree exact approximate-mode energy: 7
+tree norm: 7
+root sparse preimage: 7
+root preimage lower support: 61
+TOTAL: 318,496 passed
