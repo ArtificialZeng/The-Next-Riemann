@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round II: further original SSS-scale targets
+
+[Three new research statements](sss-frontier/README.md) ([中文](sss-frontier/README.zh.md)): robust entropy undecidability, finite-relational second-order law, and Yamabe–smoothness universality on S⁴. They are separately screened S* candidates or speculative S* targets, not yet SSS admissions. The [audit](sss-frontier/audit.md) documents exact barriers, closest 2026 results, and rejected proposals.
+
 ## 1. Why renew the agenda now?
 
 Clay's [23 December 2026 update](https://www.claymath.org/news/millennium-prize-problems-update-2/) recognizes the major RH proof announcement of 20 November and the BSD proposal with a formal verification released on 19 December. Clay also refers to its September statement on the Navier–Stokes resolution claims. This is fundamentally different from awarding a Millennium Prize. The [official rules](https://www.claymath.org/millennium-problems/rules/) require publication, time for scrutiny and broad acceptance. As of the dated check:

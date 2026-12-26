@@ -1,0 +1,17 @@
+Sperner_exact: 4
+binary_projection_count: 1037
+cap_set_exact: 2
+cap_set_relation_equivalence: 520
+induced_matching_equivalence: 6560
+induced_matching_power_two: 1040
+linear_quasi_uniformity: 1037
+normalized_gap_bound: 287
+projection_exponent_sign: 287
+role_compress_full_entropy: 294
+role_compress_subset_entropy: 1037
+role_shattering: 510
+supermultiplicative_nonlog_defect: 22500
+type_class_cardinality: 4
+type_projection_cardinality: 12
+type_projection_fiber_uniformity: 12
+TOTAL: 35143 exact supporting checks passed.
