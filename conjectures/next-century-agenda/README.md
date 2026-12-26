@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round VIII — normal-fan curvature rigidity with a complexity separation
+
+[Original exact conjecture](round-viii/README.md) · [中文](round-viii/README.zh.md) · [CSSC pressure tests](round-viii/audit.md). NFCR defines the cost of positively dominating the distributional Hessian of optimization support functions, equivalently refining the normal fan with a cheaply lifted polytope. The proposed superpolynomial correlation-fan lower bound implies NP not contained in P/poly via the explicit December 2026 conversion theorem. New full four-term non-tropical Heisenberg CSSC and open-neighborhood free-group local convergence theorems answer the requested stress tests. One speculative SSS* impact nomination; no SSS+ certification.
+
 ## Round VII — one canonical spectral-current duality
 
 [Original structural law](round-vii/README.md) · [中文](round-vii/README.zh.md) · [Retrospective audit](round-vii/audit.md). Coefficient-Space Spectral Current Duality proposes a chain-independent canonical positive projective current as the limit of finite group-ring determinant divisors; includes mean-height equivalence, entire abelian/Heisenberg/infinite-lamp positive models, exact counterexample on a tied coefficient family, L²-topology identification and conditional entropy approximation. One speculative SSS*-track impact nomination only, no SSS+ certification.
