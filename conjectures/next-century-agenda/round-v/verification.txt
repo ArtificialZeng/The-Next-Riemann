@@ -1,0 +1,15 @@
+Exact finite supporting checks only; no central conjecture certified by enumeration.
+unrestricted exact minimax rank: 3
+polymorphism-game upper bound: 9
+singleton-deletion Taylor conservativity: 4,750
+tournament operation-graph preservation: 48
+tournament singleton-deletion obstruction: 384
+lex suffix positive clause closure: 43,945
+equal full V4 word characters: 511
+V4 unequal joint fixed-point statistic: 1
+controlled fiber commutator fixed-point equivalence: 1,374
+explicit fiber permutation composition: 16,710
+random binary-tag joint-statistic identity: 177
+multiquadratic square-class dependence: 960
+tilted interval cubic-moment derivative coefficient: 1
+TOTAL: 68,873 passed

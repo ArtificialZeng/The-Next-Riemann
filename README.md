@@ -24,6 +24,19 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 The first is a new nomination for possible Millennium-scale reach, not a solved or externally recognized SSS result. The second and third are screened at S*. Round IV includes rigorous supporting implications, restricted theorems and counterexamples, including an all-field signed-unit obstruction to one-sided Cheeger, and [318,496 finite exact supporting checks](conjectures/next-century-agenda/round-iv/verification.txt). The previous 21-seat edition and its old grades are preserved as a snapshot.
 
+## Round V — original structural laws in the exponential-AI scenario
+
+[Four new original research programs](conjectures/next-century-agenda/round-v/README.md) · [中文导读](conjectures/next-century-agenda/round-v/README.zh.md) · [Century stress test](conjectures/next-century-agenda/round-v/audit.md)
+
+| Priority | Origin | Potential | New conjecture |
+|---:|---|---|---|
+| 1 | **Original** | **S*** (SSS-track) | [Online Compactness and Revision Dichotomy](conjectures/next-century-agenda/round-v/online-revision.md): classify irreducible causal revision cost by Taylor polymorphisms even with unlimited computation. |
+| 2 | **Original** | **S*** (SSS-track, speculative) | [Arithmetic Parallelization Gap](conjectures/next-century-agenda/round-v/arithmetic-parallelization.md): stable arithmetic joint-degree capacity equals one exactly for potentially dense varieties. |
+| 3 | **Original** | **S*** | [Finite Gaussian Compactification](conjectures/next-century-agenda/round-v/gaussian-compactification.md): finite influential coordinates plus one Gaussian direction exactly represent infinite-product isoperimetry at fixed volume. |
+| 4 | **Original** | **S*** (speculative) | [Uniform Word-Trace Compilation](conjectures/next-century-agenda/round-v/word-trace-compilation.md): represent arbitrary local subgroup-test observables by elementary permutation word traces with auxiliaries. |
+
+This edition assumes exponentially improving AI as a scenario, not a forecast. It prioritizes laws about mathematical structure and inherent information rather than finite proof-search difficulty. Four original candidates are provisionally S*; QLPE in Round IV remains the leading SSS* original nomination. Proven supporting results include the non-Taylor exponential revision lower bound, the Taylor singleton-deletion obstruction and lexicographic counterexample, arithmetic capacity laws, conditional exact hyperelliptic rational-coordinate degree scaling, Gaussian hybrid infimum identity and nonuniformity, and joint fixed-point fiber-commutator representation. [68,873 exact finite checks](conjectures/next-century-agenda/round-v/verification.txt) support limited reductions and examples. None of the four central conjectures is proved.
+
 ## Twenty-One Questions for the Next Century (2027–2127)
 
 [**Complete century research agenda**](conjectures/next-century-agenda/round-iii/README.md) · [中文总目录](conjectures/next-century-agenda/round-iii/README.zh.md) · [Selection audit and AI-era strategy](conjectures/next-century-agenda/round-iii/audit.md)
