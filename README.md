@@ -12,6 +12,16 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XIII — a uniform zero-free phase for arithmetic factorization
+
+[Round XIII and updated flagship ledger](conjectures/next-century-agenda/round-xiii/README.md) · [中文](conjectures/next-century-agenda/round-xiii/README.zh.md) · [Red-team audit](conjectures/next-century-agenda/round-xiii/audit.md)
+
+| Priority | Origin | Study | Status |
+|---:|---|---|---|
+| 1 | **Original open conjecture** | [Uniform Factorization Zero-Free Tube (UFZT)](conjectures/next-century-agenda/round-xiii/uniform-factorization-zero-free-tube.md) | A uniform complex tube of the multivariate prime-support partition polynomial for every admissible macroscopic affine system. Self-contained conditional proof gives correct logarithmic-order Dickson and asymptotic binary Goldbach plus mixed prime-conditioned statistics. Exact local, one-form and finite-field calibrations. New provisional SSS*-track contender, not SSS+ or a proof. |
+
+Provisional flagship order by conditional reach: **UFZT, QLPE, CSSC, JASR** (JASR lower confidence). Historical manuscripts and withdrawals unchanged. No certified SSS or SSS+ achievement.
+
 ## Round XII — protected projective curvature and spectral neck reduction
 
 [Round XII and updated flagship ledger](conjectures/next-century-agenda/round-xii/README.md) · [中文](conjectures/next-century-agenda/round-xii/README.zh.md) · [JASR audit](conjectures/next-century-agenda/round-xii/audit.md)

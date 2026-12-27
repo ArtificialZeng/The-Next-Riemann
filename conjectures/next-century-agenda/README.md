@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XIII — uniform factorization zero-free tube
+
+[Round XIII](round-xiii/README.md) · [中文](round-xiii/README.zh.md) · [Audit](round-xiii/audit.md). One new open original flagship-track candidate UFZT: the canonical joint prime-support polynomial has a uniform complex nonvanishing tube for admissible macroscopic affine systems. The self-contained conditional reduction proves \(X(\log X)^{-k+o(1)}\) simultaneous primes, hence Dickson and asymptotic Goldbach, plus mixed conditional factor-count statistics. Local, one-form and finite-field positive models, and explicit countermodels to naive stronger statements, accompany the conjecture. Provisional priority UFZT, QLPE, CSSC, JASR. No SSS+ certification.
+
 ## Round XII — quantum curvature and variational neck geometry
 
 [Round XII](round-xii/README.md) · [中文](round-xii/README.zh.md) · [Audit](round-xii/audit.md). Positive projective Berry-curvature and holonomy-length theorem in check-sound LDPC bands, conditional spectral neck-index reduction and exact countermodels, and three JASR pressure tests. No new flagship; QLPE, CSSC, JASR remain the provisional order, no SSS+ certification.

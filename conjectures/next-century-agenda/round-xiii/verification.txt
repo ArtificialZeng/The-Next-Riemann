@@ -1,0 +1,22 @@
+shift:50000:(0, 2) prime-power tuples 526 prime tuples 519
+shift:50000:(0, 2, 6) prime-power tuples 102 prime tuples 99
+shift:50000:(0, 6, 12, 18) prime-power tuples 27 prime tuples 26
+Goldbach:100 prime-power tuples 4 prime tuples 4
+Goldbach:1000 prime-power tuples 18 prime tuples 18
+Goldbach:10000 prime-power tuples 70 prime tuples 68
+Goldbach:50000 prime-power tuples 286 prime tuples 270
+Goldbach:100000 prime-power tuples 514 prime tuples 514
+Goldbach:200000 prime-power tuples 910 prime tuples 896
+Exact finite tuple coefficient / prime-power checks: 216
+Exact correlated CRT checks: 66
+Exact positive divisor truncation checks: 1668
+Finite-field q=1009, d= 2 exact TV below 1/50: 0.0004955401387512388
+Finite-field q=1009, d= 4 exact TV below 1/50: 0.00024854694602537375
+Finite-field q=1009, d= 8 exact TV below 1/50: 0.00018893144903518695
+Exact finite-field / permutation checks: 349
+Finite diagonal 1/200 tube certificates: 18 of 18
+Strict rational disk checks: 1819
+Finite multivariate 1/400 tube certificates: 10 of 10
+Multivariate certificates compare all 201^2 rational-center disks per passing sample.
+Total exact finite assertions: 4129
+No finite certificate or simulation proves the asymptotic UFZT statement.
