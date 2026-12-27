@@ -1,0 +1,40 @@
+Schoen conjugate orthogonality: 1 exact assertions
+Schoen degree: 1 exact assertions
+Schoen determinant eigenform: 1 exact assertions
+Schoen eigenform norm: 1 exact assertions
+Schoen polarization automorphism: 1 exact assertions
+Schoen signed class: 1 exact assertions
+Schoen surface class: 1 exact assertions
+Schoen zeta order: 1 exact assertions
+ample shift: 4000 exact assertions
+complex-plane comass squared: 10201 exact assertions
+d=3 B cost: 1 exact assertions
+degree-nine determinant: 1 exact assertions
+degree-nine index: 1 exact assertions
+degree-nine polarization: 1 exact assertions
+degree-sixteen cross trace: 1 exact assertions
+degree-sixteen scale: 1 exact assertions
+diagonal cannot cancel horizontal contraction: 540 exact assertions
+exact majorant: 1140 exact assertions
+graph isoclinic: 4 exact assertions
+graph phase comass: 4 exact assertions
+hexagon adjacent index: 6 exact assertions
+hexagon angle: 6 exact assertions
+hexagon cost norm: 2601 exact assertions
+hexagon denominator: 2601 exact assertions
+hexagon norm: 6 exact assertions
+hyperbolic form: 100 exact assertions
+integral hexagon cover: 2601 exact assertions
+maximal-order norm: 14553 exact assertions
+nonzero maximal-order norm lower: 14256 exact assertions
+phase torus invariant weights: 36 exact assertions
+product scaling: 4000 exact assertions
+product signed degree: 4000 exact assertions
+pure horizontal contraction: 17764 exact assertions
+reciprocal pair power sum: 1140 exact assertions
+sharp isoclinic equality: 10201 exact assertions
+split Hermitian discriminant: 100 exact assertions
+strict lower integer rounding: 2000 exact assertions
+unimodular marking: 100 exact assertions
+vertical contraction injectivity: 17764 exact assertions
+PASS: 109738 exact supporting assertions; algebraic existence and open conjectures are separate.

@@ -41,6 +41,10 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round XXI — variable-field Weil cusp (27 December 2026)
+
+[Full results](conjectures/next-century-agenda/round-xxi/README.md). CCNR now has a numeric actual d=3 certificate, fixed-d non-effective bound and exact sharp positive-cone calibration. The next step must control actual algebraic effectiveness across varying quadratic fields (or prove a lower bound beyond the integral strongly-positive cone), or constrain genuinely non-descending surfaces in the conductor variant. Global automorphic prime-power tails yield an exact diagnostic but not an independent forcing law. Six open tracks; no seventh admission.
+
 ### Round XX — exceptional Weil calibration and twenty-round ledger (27 December 2026)
 
 [Full bilingual reckoning](conjectures/next-century-agenda/round-xx/README.md) · [Audit](conjectures/next-century-agenda/round-xx/audit.md). The CCNR exceptional Gaussian plane now has an actual fixed-multiplier linear certificate, even across unbounded degree-eight CM field discriminants. New mixed cusp exact degree and product bounds. Most urgent falsification: the variable imaginary-quadratic d simple CM cusp with norm √(8d), seek O(√d) certificates for one fixed m or prove superlinear obstruction. Six independent open tracks remain; no seventh admission and no SSS+ certification.
