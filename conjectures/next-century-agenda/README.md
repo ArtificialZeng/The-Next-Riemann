@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XII — quantum curvature and variational neck geometry
+
+[Round XII](round-xii/README.md) · [中文](round-xii/README.zh.md) · [Audit](round-xii/audit.md). Positive projective Berry-curvature and holonomy-length theorem in check-sound LDPC bands, conditional spectral neck-index reduction and exact countermodels, and three JASR pressure tests. No new flagship; QLPE, CSSC, JASR remain the provisional order, no SSS+ certification.
+
 ## Round XI — joint arithmetic spectral realization
 
 [Round XI](round-xi/README.md) · [中文](round-xi/README.zh.md) · [Audit](round-xi/audit.md). New provisional SSS*-track contender JASR gives a precise independent tensor-log positivity converse for single-orbit joint integral spectra. Necessity, exact critical-cube rigidity, nonabelian correlated model and positive trace-lattice correspondence accompany the open d≥2 converse. Finite-resolution polynomial anomaly visibility is a positive supporting theorem, not a second flagship. Current provisional order QLPE, CSSC, JASR; the new candidate is not an unqualified SSS* nomination or SSS+ certification.

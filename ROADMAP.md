@@ -41,6 +41,10 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round XII — positive projective curvature rigidity and spectral necks (27 December 2026)
+
+[Research and audit](conjectures/next-century-agenda/round-xii/README.md). Prioritize independent checking of the nonunitary complex stability extension, matching upper bounds on geometric holonomy cost and derivation of effective kernel-sector neck hypotheses from actual geometric degenerations. JASR: prioritize all-order admissible rough graphs and mixed compatibility, not finite-list tests. No new SSS* nomination; distinguish geometric control cost from general circuit hardness or quantum PCP.
+
 ### Round XI — positive arithmetic joint spectra (27 December 2026)
 
 [Round XI agenda](conjectures/next-century-agenda/round-xi/README.md) · [中文](conjectures/next-century-agenda/round-xi/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xi/audit.md).

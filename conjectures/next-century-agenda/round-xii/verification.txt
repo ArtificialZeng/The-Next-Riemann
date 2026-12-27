@@ -1,0 +1,10 @@
+JASR capacity / finite-polynomial / near-cube calibrations passed: 847
+toric d=3: leading coefficient C=3/2
+toric d=4: leading coefficient C=5/2
+toric d=6: leading coefficient C=63/8
+toric d=10: leading coefficient C=12155/128
+toric d=12: leading coefficient C=88179/256
+Quantum exact calibrations / order tests passed: 6934
+Neck spectral / Robin / Schur calibrations passed: 729
+Total finite calibration assertions: 8510
+Open conjectures and analytic proof hypotheses are not decided by these checks.
