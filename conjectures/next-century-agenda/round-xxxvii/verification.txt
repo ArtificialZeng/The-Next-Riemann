@@ -1,0 +1,20 @@
+Gaussian permanent-cycle identity: 60
+Gaussian positive same-time calibration: 60
+Gaussian tree exponential bound: 60
+Haar winding kernel count: 6,478
+Maxwell curvature correlation coefficient: 49
+biased nonzero coincident third moment: 1
+center real-mark nontrivial: 77
+cork sharp Gram error: 99
+cork sharp norm gap: 99
+every gap divides cumulant: 21
+exact independence cut: 65
+marginal planar variance: 1,197
+noncommuting quadratic mark cycles: 1
+ordered partitions injection: 6
+rare-event scaled zero odds: 98
+refresh tree norm: 168
+scaled mixed obstruction: 1,197
+shared refresh fourth cumulant: 1,197
+two-loop Wilson coefficient: 1
+TOTAL: 10,934 exact supporting checks passed; no conjecture certified.

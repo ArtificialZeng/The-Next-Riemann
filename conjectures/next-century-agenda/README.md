@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign V — Round XXXVII Phase 1 (exploratory, not admitted)
+
+[PPCC](round-xxxvii/README.md) · [中文](round-xxxvii/README.zh.md) · [Audit](round-xxxvii/phase-one-audit.md). **Original proposed joint physical–planar current, Open *, SSS+ exploratory target only.** Conditional uniform SU(N) physical transfer gap and matched OS gap persistence; correlated cutoff/color factorization and subsequential tracial limits; higher joint cumulative response and analytic radius. Exact positive refresh/matrix models and mixed fourth-cumulant plus rare-event zero countermodels. Prior color/genus/strong-coupling and weak-coupling matching programs credited. Full constructive existence, nontrivial master limits and arithmetic-style independence not established. All nine seats below locked.
+
 ## Campaign IV — Round XXXVI final verdict (admitted at SSS*, not SSS+)
 
 [ACR](round-xxxvi/README.md) · [中文](round-xxxvi/README.zh.md) · [Final audit](round-xxxvi/final-audit.md) · [2027–2127 blueprint](round-xxxvi/century-blueprint.md). **Seat #9, SSS* track, Open *.** Exact bounded-profile equivalence and attained marked action dilation close the conditional full marked-volume rigidity proof. Global equivariant quadratic variable-curvature surface estimate and all-dimensional quartic cap retractions, with sharp scoped obstructions and exact angular-certificate optimization. Classical BI/Ruan and max-plus projection ancestry; no proven C3 independence and no general exact budget-one beyond calibrated classes. Previous eight seats untouched; AMCA sole SSS+ architectural target.
