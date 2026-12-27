@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXVIII — final AMCA SSS+ architectural-target campaign
+
+[Phase 3 and master portfolio](conjectures/next-century-agenda/round-xxviii/README.md) · [中文](conjectures/next-century-agenda/round-xxviii/README.zh.md) · [2027–2127 blueprint](conjectures/next-century-agenda/round-xxviii/century-blueprint.md)
+
+**Seven Master Open Flagships. AMCA is admitted as our first SSS+ architectural-target flagship; certified maturity remains provisional open `*`, not a certified SSS+ theorem.** Four conditional pillars from one affine law: higher-rank standard automorphic GRH, Dickson/Goldbach, Ramanujan and distinct-site joint Sato–Tate. Final universal harmonic-integrality branch obstruction with correct signed central boundary, exact CM n²+1 angular collapse, independent primal S5 flags with diagonal S3 marks, typed collision/projector algebra, multi-Mellin polar hyperplane, optional conductor/degree hierarchy and two moving-complexity no-go theorems. Actual arithmetic strict non-equivalence remains open; independent verification required. Six prior seats remain in their order UFZT, QLPE, CCNR, CSSC, BSP, JASR.
+
 ## Round XXVII — vertical SSS+ architecture campaign, Phase 2 of 3
 
 [AMCA Phase 2](conjectures/next-century-agenda/round-xxvii/README.md) · [中文](conjectures/next-century-agenda/round-xxvii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxvii/phase-two-audit.md)

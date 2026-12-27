@@ -4,6 +4,22 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Master Open Flagship Portfolio — Round XXVIII, 27 December 2026
+
+[Phase 3](round-xxviii/README.md) · [中文](round-xxviii/README.zh.md) · [Blueprint](round-xxviii/century-blueprint.md) · [Final audit](round-xxviii/phase-three-audit.md). Vertical AMCA campaign complete; admitted as seventh open flagship, first dedicated **SSS+ architectural target** (not certified SSS+). Order below reflects architectural research priority, not theorem status or recognized award.
+
+| Active Original flagship | Target stature | Certified maturity | Main materials |
+|---|---|---|---|
+| AMCA | SSS+ architecture target | Open `*`: four conditional pillars; actual arithmetic C3 independence unproved | [XXVI](round-xxvi/README.md), [XXVII](round-xxvii/README.md), [XXVIII](round-xxviii/README.md) |
+| UFZT / Poly-UFZT | SSS* track | Open `*` | [XIII](round-xiii/README.md), [XIV](round-xiv/README.md), [XV](round-xv/README.md) |
+| QLPE | SSS* track | Open `*` | [IV](round-iv/README.md) |
+| CCNR | SSS* track | Open `*` | [XIX](round-xix/README.md), [XXIII audit](round-xxiii/README.md) |
+| CSSC | SSS* track | Open `*` | [VII](round-vii/README.md), [VIII](round-viii/README.md) |
+| BSP | SSS* track | Open `*` | [XVI](round-xvi/README.md), [XVIII](round-xviii/README.md) |
+| JASR | SSS* track | Open `*` | [XI](round-xi/README.md), [XII](round-xii/README.md) |
+
+Round XXVIII results: universal bounded-weight GLGA harmonic-mean integrality and branch obstruction; second-order signed central exponent and exact 37a1 rank proof; CM norm angular collapse; actual proper monodromy with independent prime flags; typed hybrid mixed theorem, collision algebra and multi-Mellin pole; optional AMCA-Q degree saving and unconditional growing-cylinder/conductor barriers. All earlier rank-one LGA overlap and true arithmetic C3 limitations retained; no additional flagship or achieved SSS+ certified.
+
 ## Round XXVII — Phase 2, mixed AMCA architecture
 
 [Round XXVII](round-xxvii/README.md) · [中文](round-xxvii/README.zh.md) · [Audit](round-xxvii/phase-two-audit.md). Fourth conditional pillar: distinct-site product Sato–Tate on simultaneous primes and Goldbach, fixed-degree discrepancy using known symmetric-power automorphy; full rank-one overlap with LGA, cusp-derived GLGA branch obstruction, actual data and norm-locus correction, finite-root/square and q-growing limits, character-ring projection and mixed finite-field model. Open * maturity, SSS+ target only, arithmetic strict non-equivalence remains unproved. Six previous open flagships unchanged.

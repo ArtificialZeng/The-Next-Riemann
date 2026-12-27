@@ -1,0 +1,36 @@
+# A CM angular norm-locus obstruction and an affine twist audit
+
+## Exact theorem
+
+Let E/Q be y²=x³−x, K=Q(i), and ψ its algebraic Hecke character over K of infinity type (1,0). Write ξ=ψ/|ψ| and Π_j=AI_{K/Q}(ξ^j), j≥1. Each Π_j is cuspidal: ξ^j and its conjugate differ already on the archimedean unit circle (characters e^{ijθ} and e^{−ijθ}). At every good split prime p=n²+1 with n even and positive, choose a=(-1)^{n/2}, b=n. Its normalized Π_j prime trace is exactly
+
+    T_j(p)=2 Re((a+ib)^j)/(1+n²)^{j/2}.
+
+For j=2 this is the exact weight-three formula T_2(p)=−2+4/p (and b_2(p)=(−2+4/p)log p). In particular E has unnormalized trace 2(-1)^{n/2}. If j=2k, T_j(p)=2(-1)^k+O_j(n^-2); if j is odd, T_j(p)=O_j(n^-1).
+
+Proof of the sign: let λ=1+i, using [i](x,y)=(-x,iy). Direct addition gives P=(i,1−i), λP=(1,0), λ²P=(0,0), λ³P=O. Since P has λ-adic annihilator exactly (λ³), the eight points of its Z[i]-span exhaust E[λ³]. They are rational over K and specialize injectively at odd primes. Frobenius at a split odd prime centralizes Q(i); the standard classification of elliptic endomorphism algebras gives centralizer Q(i) (both in the ordinary quadratic and supersingular quaternion cases), so its integral element lies in Z[i]. Its norm is p. Frobenius−1 kills E[λ³], so factors through the separable λ³-isogeny; the quotient also centralizes i, proving π≡1 modulo λ³. For odd norm, this is equivalent to real part odd, imaginary part even, and real plus imaginary part congruent to 1 mod4. Gaussian unique factorization at p=n²+1 now forces π=a±in. The standard Hecke character/CM theta-series description identifies the two split Satake parameters of Π_j with its normalized j-th powers. The estimates follow by expanding Re((a+in)^j) after dividing by n^j (or Taylor expanding the angle near ±π/2).
+
+## Prime-power weighted consequence
+
+Define b_j(p^m)=log(p) times the sum of m-th powers of normalized local Satake parameters, and b_j=0 elsewhere; at the finite ramified place use the actual local factor. Put L(X)=Σ_{1≤n≤X,n²+1 prime} log(n²+1). Then unconditionally, for fixed k≥1,
+
+    Σ_{n≤X} b_{2k}(n²+1) = 2(-1)^k L(X) + O_k(X^{2/3} log² X).
+    Σ_{n≤X} b_{2k−1}(n²+1) = O_k(X^{2/3} log² X).
+
+Indeed a proper even power would be a square y²=n²+1, impossible for n≥1. For odd exponents m≥3, p≤(X²+1)^(1/3), and there are O(log X) exponents, giving O(X^(2/3) log X) candidate values before using primality; the map n↦n²+1 is injective. Bounded unitary local parameters of these abelian-induced forms give O(log X) per prime-power contribution. The finitely many bad-prime values are harmless: if n odd then n²+1≡2 mod8, hence its only possible power of two is 2 for n=1. At prime values the even-j approximation errors sum O_j(1), while odd-j errors sum O_j(log² X). No assertion of a proper-prime-power solution is needed.
+
+Conditional on Bateman–Horn for f(n)=n²+1, L(X)∼C_f X, where C_f=∏_p (1−ν_f(p)/p)/(1−1/p)>0, ν_f(p)=#roots of f modulo p. Thus the polynomial-index marked mean for Π_{2k} tends to 2(-1)^k C_f, despite cuspidality. This refutes the combination of Bateman–Horn and an indiscriminate zero-cuspidal-residue rule for polynomial arguments. It does NOT unconditionally prove positive density of prime values, nor contradict an affine-only conjecture. The odd angular modes do have zero mean unconditionally. This is a split connected-torus, infinite-image CM phenomenon, not merely a finite splitting-field obstruction: the archimedean Fourier modes of the CM torus are selected by the polynomial norm locus.
+
+## Affine twist audit
+
+For any j≥1, Π_j⊗χ_K≅Π_j since the quadratic character χ_K restricts trivially to K; at inert odd p the two Satake eigenvalues are opposites, so odd local powers have exactly zero mark. Consequently b_j(m)=0 unless m≡1 mod4, apart from powers of two. For two distinct integer affine forms L_1,L_2 whose values are positive and order X, if no residue class n mod4 satisfies L_1(n)≡L_2(n)≡1 mod4, the correlation is supported only on the powers of two exceptions: O(log X) argument values for each nonconstant form, and bounded marks give O(log³X) total. For translates with shift h≠0 mod4 this applies immediately. If such classes exist, the vanishing cusp mean is not established by self-twist alone. The congruence weighting is only a support restriction, not a sign cancellation.
+
+A finite-order Dirichlet twist χ multiplies each unramified local mark by χ(p)^m; thus on good unit cylinder classes it simply reweights the CRT residue/sum. It never turns a cusp Π into a GL1 character. A coefficient-field inner twist Π^σ≅Π⊗χ relates marks at a *single* prime power; it does not identify marks at two distinct affine values. Neither ordinary Sato–Tate nor an inner twist proves joint independence along admissible prime tuples. Repetition of one affine form would be genuinely different: pairing a representation with its contragredient yields absolute squares at primes, and Rankin–Selberg theory supplies nonzero prime-square mean (for bounded Satake parameters, higher powers are negligible in the usual X-scale sum). This is why pairwise nonproportional nonconstant affine forms, not repeated slots, are a substantive hypothesis. Excluding finite primes is harmless at bounded Satake parameters; for general higher rank do not infer negligible exceptional moving-intercept sums without quantitative control.
+
+## Numerical evidence
+
+The companion standard-library Python program uses deterministic Miller–Rabin on the proven 64-bit range, exact integer powers/root searches, Gaussian norm/congruence checks, and independent direct Legendre-symbol point counts at p≤100000. The complete list of all n≤100000 giving good prime f(n) is included in JSON. Floating arithmetic is used solely for displaying real weighted sums. It found 6655 good primes; 3366 in n≡0 mod4, 3289 in n≡2 mod4. The corresponding trace values were +2 and −2, respectively. There were no proper prime powers in this finite sample, and 50 independent point-count matches. 13,360 norm/congruence/point-count checks passed. L(X) excluding p=2 was 138227.44513777265. The marked means b_j/X for j=1,...,8 were −0.0000093083, −2.7645188, 0.0000180333, 2.7644409, −0.0000056894, −2.7643438, −0.0000202898, 2.7642529. Finite computations are calibrations, not evidence of a proved Bateman–Horn asymptotic.
+
+## Sources and firewall
+
+The ingredients are classical, not a claimed discovery of the CM trace formula. For CM group-order formulae and sign conventions see Alice Silverberg, *Group order formulas for CM elliptic curves*, https://www.math.uci.edu/~asilverb/bibliography/silverbergagct.pdf ; for Hecke–Shimura theta modularity and the cuspidal CM correspondence see E. Ghate and V. Vatsal/related CM literature and the explicit Hecke character theorem in *A characterization of ordinary modular eigenforms with CM*, https://publications.uni.lu/bitstream/10993/11500/1/CMcompanionsFinal.pdf . The direct λ³ torsion argument above fixes the convention without importing a sign table. The contribution here is the application of the angular norm-locus concentration to marked correlation residues, and the explicit limitation of the affine extrapolation. A novelty claim for the broader CM phenomenon would require additional dedicated literature review; this is an audit rather than such a claim.
