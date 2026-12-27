@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXXI — Campaign II conclusion and Master Portfolio verdict
+
+[CFDA final phase](conjectures/next-century-agenda/round-xxxi/README.md) · [中文](conjectures/next-century-agenda/round-xxxi/README.zh.md) · [Final audit](conjectures/next-century-agenda/round-xxxi/final-audit.md) · [Century blueprint](conjectures/next-century-agenda/round-xxxi/century-blueprint.md) · [3D phase atlas](conjectures/next-century-agenda/round-xxxi/phase-diagram.svg)
+
+**CFDA is admitted as seat #8, SSS* track, Open *; NOT a second SSS+ architecture.** Exact equality with the puncture-safe distinct-zero Möbius related-key security game establishes the strongest cryptographic comparator; generic conditional deductions are not independent beyond-Millennium unification. New exact F64 split-S3 quotient, invariant dihedral extension barrier and full kernel scans through F4096, explicit quadratic decoder and real Macaulay degree falls, identical base counts/distinct higher Frobenius towers, actual Cauchy-moment error walls and resource-specific phase atlas. Complete typed wild/tame lock and century map. No interior asymptotic counterexample or proof. Seven prior seats and AMCA status remain unchanged. The SSS+ labels in previous CFDA campaign entries were exploratory targets at the time, superseded by this adjudication.
+
 ## Round XXX — Campaign II / Phase 2: CFDA adversarial elevation
 
 [Round XXX](conjectures/next-century-agenda/round-xxx/README.md) · [中文](conjectures/next-century-agenda/round-xxx/README.zh.md) · [Phase-2 audit](conjectures/next-century-agenda/round-xxx/phase-two-audit.md)
