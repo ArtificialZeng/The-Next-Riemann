@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第二十三轮：形变桥接与尖点矩
+
+[中文](round-xxiii/README.zh.md) · [英文](round-xxiii/README.md) · [审计](round-xxiii/audit.md)。RMDT 储备：Rankin–Selberg 易区与复矩无零管严格推出非分歧有限处 Ramanujan；实际 S₃/D₄ 尖点标定及有效 Sato–Tate 标定，尚待反向归约与独立性审计。纽结滤过链型、正密度近似不变及素数角点早杀。CCNR 同标记导子积点本原 B 与有限非分歧商、相同退化锥精确边界。六条旗舰不变。
+
 ## 第二十二轮：导子饱和与布尔正规形
 
 [中文](round-xxii/README.zh.md) · [英文](round-xxii/README.md) · [审计](round-xxii/audit.md)。奇导子最小乘数 n₀ 或 ℓn₀ 二择一；B 系数单位时模 ℓ 收缩/楔积注入；所有 ℓ 整除次数同源整传递 B 投影恰 ℓZ（不等于内禀 CH²）。Gaussian 基底 m8、导子 m8N，全部 torsion 自由与 H₁ 本原性。布尔正规形细化障碍明确归功 Hrubeš 2015 既有一般定理。六座不变，无 SSS+。

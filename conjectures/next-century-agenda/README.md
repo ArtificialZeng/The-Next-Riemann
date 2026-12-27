@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XXIII — deformation bridges
+
+[Round XXIII](round-xxiii/README.md) · [中文](round-xxiii/README.zh.md) · [Audit](round-xxiii/audit.md). RMDT reserve conditionally implies unramified finite-place Ramanujan by complex moment deformation, with actual dihedral and effective Sato–Tate calibrations; independence/converse unresolved. Exact ribbon-slice, bounded positive approximate-invariant and prime-corner countermodels. CCNR cyclic unramified quotient, same-conductor primitive product class and monodromy boundary. Six open flagships unchanged.
+
 ## Round XXII — conductor saturation and Boolean normal forms
 
 [Round XXII](round-xxii/README.md) · [中文](round-xxii/README.zh.md) · [Audit](round-xxii/audit.md). Genuine least multiplier odd-conductor dichotomy, full mod-ℓ contraction and wedge injectivity, exact ℓZ projected subgroup of all ℓ-divisible-degree integral Hodge isogeny transfers; no proof of intrinsic ℓ divisibility. Base Gaussian signed certificate m8, conductor m8N; full torsion/H₁ primitivity and connected generic plane pullback. All-field bounded-occurrence multilinear lift VNP-hard in circuit-size sense, crediting Hrubeš's general prior result. No new flagship.

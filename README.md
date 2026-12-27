@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXIII — deformation bridges and cusp moments
+
+[Round XXIII](conjectures/next-century-agenda/round-xxiii/README.md) · [中文](conjectures/next-century-agenda/round-xxiii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxiii/audit.md)
+
+New reserve RMDT: fixed complex moment tube plus Rankin–Selberg anchor implies finite-place unramified Ramanujan; actual dihedral cusp and effective Sato–Tate calibrations, single-prime pinching, no established independent novelty. Ribbon-slice filtered data nonfaithfulness, bounded positive approximate invariance entropy barrier, prime-corner deletion. CCNR exact finite unramified quotient, primitive product B on same conductor lattice, dense unbounded-degree certificates and toric monodromy limits. Six flagship tracks unchanged.
+
 ## Round XXII — Conductor saturation and the Boolean normal-form barrier
 
 [Round XXII](conjectures/next-century-agenda/round-xxii/README.md) · [中文](conjectures/next-century-agenda/round-xxii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxii/audit.md)
