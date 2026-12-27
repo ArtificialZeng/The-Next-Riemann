@@ -1,0 +1,22 @@
+Round XVI verification sweep, 27 December 2026 UTC
+Base main: 4f01f40bac7fbb01302abb47a86547f6fba57c55
+Prior 15 script blobs verified against base main; all 16 commands exited 0.
+New script blob verified locally; finite tests are not proofs of the conjectures.
+
+git blob SHA | path | result
+cfd3278b7f2ea67648ad40b84fcdf79bbcd33ad8 | conjectures/next-century-agenda/round-x/verify.py | PASS (base hash verified)
+207917ac53fcb92f16b2e2827368ce9cd8df92c2 | conjectures/next-century-agenda/round-xi/verify.py | PASS (base hash verified)
+711572d7a71dd7b4b4a507c7f8122c7e1abb0b2c | conjectures/next-century-agenda/round-xii/verify.py | PASS (base hash verified)
+8fbec4569a57dad222aba65fe406004eca8085bd | conjectures/next-century-agenda/round-xiii/verify.py | PASS (base hash verified)
+dbb1ee2144074ce15496a88ddb47c89565d03fa9 | conjectures/next-century-agenda/round-xiv/verify.py | PASS (base hash verified)
+d7bccbfecccbfdc1f6ba42958b757c94bd08b191 | conjectures/next-century-agenda/round-xv/verify.py | PASS (base hash verified)
+aebd2060d3c387e733dd362cc6dcd62a358e9603 | conjectures/next-century-agenda/round-xvi/verify.py | PASS (new)
+a75e2758949ac744a9b14dfcfa2885d8b7213df1 | conjectures/next-century-agenda/round-iii/verify.py | PASS (base hash verified)
+4278c6cb622df1fe240f90101bd48caaada22fb6 | conjectures/next-century-agenda/round-iv/verify.py | PASS (base hash verified)
+aaa1de2131b4693230f26e365569b7636f96e2f3 | conjectures/next-century-agenda/round-v/verify.py | PASS (base hash verified)
+0797f9eb047e4542dc7f6fb794de3d260277b297 | conjectures/next-century-agenda/round-vi/verify.py | PASS (base hash verified)
+06ae7471846a7e19f2b69b95c3d460d6eb44ae6a | conjectures/next-century-agenda/round-vii/verify.py | PASS (base hash verified)
+10940d09cd749f35a35242f9f29f5e0f6e305238 | conjectures/next-century-agenda/round-viii/verify.py | PASS (base hash verified)
+aa11e79c88b49bf9f3df12cd5847bfb5ee0b7317 | conjectures/next-century-agenda/round-ix/verify.py | PASS (base hash verified)
+e42b195cf12164b2c7828a8acfa90d4b2b8286da | conjectures/next-century-agenda/sss-frontier/verify.py | PASS (base hash verified)
+b90788e1e9c5ee54a902f1f4426a2f620ee636ca | conjectures/next-century-agenda/verify.py | PASS (base hash verified)

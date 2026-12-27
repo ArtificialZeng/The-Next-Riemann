@@ -1,0 +1,5 @@
+CRT max/min splitting, admissibility, roots and survival: 1596
+Gamma/Newton transform, product, moments, hyperbolic integrands, doubling: 12959
+K3 Sym^4 bilinear isometry and nilpotence: 6
+Stabilizer superpositions and optimal-witness variance: 17433
+TOTAL EXACT ASSERTIONS: 31994

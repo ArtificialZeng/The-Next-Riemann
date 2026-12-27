@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XVI — binomial spectral positivity after Singer
+
+[Round XVI](round-xvi/README.md) · [中文](round-xvi/README.zh.md) · [Audit](round-xvi/audit.md). **Original lower-confidence SSS*-track contender BSP**: positive L² gamma coefficient cone with a direct generalized Hopf sign reduction, linked heat version under nonpositive curvature, unconditional all-real-hyperbolic finite-time positivity, and a conditional nonmiddle multicoefficient construction based on the reported 7D counterexample. New K3 categorical block and quantum variance/overlap barriers do not bear a new flagship. Poly-UFZT-M extreme CRT root profiles audited; global zero-free law remains open. Provisional research order UFZT, QLPE, CSSC, BSP, JASR; no SSS+ certification.
+
 ## Round XV — polynomial UFZT and fifteen-round ledger
 
 [Round XV](round-xv/README.md) · [中文](round-xv/README.zh.md) · [Audit](round-xv/audit.md). Fixed polynomial UFZT gives conditional log-order Schinzel H and \(n^2+1\); moving polynomial-height UFZT yields a uniform actual root-profile/Dedekind boundary transfer. Proper prime powers eliminated unconditionally; subexponential monic moving-constant obstruction and finite-field cycle models delimit the hypothesis. Local edge-field pinching in unique gapped shallow states defeats the proposed quantum shortcut. Four independent flagship tracks unchanged, no SSS+ upgrade.

@@ -12,6 +12,18 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XVI — binomial spectral positivity and post-Singer geometry
+
+[Round XVI](conjectures/next-century-agenda/round-xvi/README.md) · [中文十六轮总账](conjectures/next-century-agenda/round-xvi/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xvi/audit.md)
+
+| Priority | Origin | Study | Status |
+|---:|---|---|---|
+| 1 | **Original open candidate** | [BSP](conjectures/next-century-agenda/round-xvi/binomial-spectral-positivity.md) | L² Betti gamma cone directly conditionally implies generalized Hopf–Thurston; all-dimensional real hyperbolic finite-time heat gamma positivity proved; conditional two-coefficient aspherical construction from reported 7D Singer counterexample. New lower-confidence SSS*-track nomination. |
+| 2 | Original supporting proof | [Derived and quantum barriers](conjectures/next-century-agenda/round-xvi/derived-and-quantum-barriers.md) | K3 Jordan profile obstruction, local commuting energy tails and optimal-stabilizer variance. No Hodge or Quantum PCP claim. |
+| 3 | Original supporting audit | [CRT root-profile stress](conjectures/next-century-agenda/round-xvi/audit.md) | Polynomial-height maximal/minimal local splitting and non-Galois examples; intermediate height and global zero-free problem open. |
+
+**Five independent original research tracks (provisional order): UFZT, QLPE, CSSC, BSP, JASR.** BSP is newly screened, not a proven result or externally established SSS. No SSS+ admission.
+
 ## Round XV — polynomial UFZT: Schinzel boundary and height obstruction
 
 [Round XV and fifteen-round ledger](conjectures/next-century-agenda/round-xv/README.md) · [中文十五轮总账](conjectures/next-century-agenda/round-xv/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xv/audit.md)
