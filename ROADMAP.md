@@ -41,6 +41,10 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round XXV — twenty-five-round reckoning (27 December 2026)
+
+[Round XXV](conjectures/next-century-agenda/round-xxv/README.md) · [中文总账](conjectures/next-century-agenda/round-xxv/README.zh.md). Generic moment-polytope/finite-semiclassical-jet multiplicity stability is false even with fixed SL₃; seek actual dense-orbit structures for GCT. Complete even cube profiles can hide progression-free status even in fixed odd characteristic; seek phase/mixed/local data. Nonabelian commutator retains Gaussian long tails; physical continuum trajectory is essential. No independent seventh flag; RMDT equivalent reserve and all 6 open tracks unchanged.
+
 ### Round XXIV — adjudication of RMDT (27 December 2026)
 
 [Round XXIV](conjectures/next-century-agenda/round-xxiv/README.md) · [中文](conjectures/next-century-agenda/round-xxiv/README.zh.md). Case A proved: general fixed-width uniform zero-free theorem, including joint weights, elementary normalized convolution and a Tenenbaum upper-bound alternative. RMDT no longer an independent nomination; seek only genuinely new prime log-scale structures beyond the proven bounded Euler correction. Joint independence fails for actual S3 theta pairs with equal marginal laws. For topology, enhanced maps must genuinely detect exteriors beyond the standard local-knotting-blind maps. No CCNR maintenance. Six open flags unchanged.
