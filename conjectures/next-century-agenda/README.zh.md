@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第二座架构纵向攻坚：第二十九轮（Phase 1）
+
+[中文](round-xxix/README.zh.md) · [英文](round-xxix/README.md) · [审计](round-xxix/phase-one-audit.md)。**CFDA（电路–Frobenius 差异架构），自主提出具体几何假设，SSS+ 架构目标，Open *，尚未纳入总榜。** 统一有符号上同调迹观测律条件推出 NP 不包含于 P/poly 与 BQP、一般整数/有限域 PIT 确定性准多项式算法，另给特定有限域 VNP 见证多项式. 无条件密集奇偶树/Clifford+T 标定、平方根规模子域奇偶反定理与加法子空间商公式。真实逻辑独立性及既有密码学强假设重合仍待 Phase 2 裁决。AMCA 锁定，原七座排序完全不变。
+
 ## 当前 Master Open Flagship Portfolio（第二十八轮）
 
 [第二十八轮中文](round-xxviii/README.zh.md) · [英文](round-xxviii/README.md) · [2027–2127 蓝图](round-xxviii/century-blueprint.md)。AMCA 三轮纵向攻坚完结，正式纳入第七座开放旗舰；首个 **SSS+ 架构目标旗舰**，成熟度仍为**开放 `*`**（非官方千禧年级认证）。以下排序是架构研究优先级，原六座相对排序保持。

@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXIX — Campaign II / Phase 1: Circuit–Frobenius Discrepancy Architecture
+
+[CFDA architecture](conjectures/next-century-agenda/round-xxix/README.md) · [中文](conjectures/next-century-agenda/round-xxix/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxix/phase-one-audit.md)
+
+**SSS+ Campaign #2 architectural target; provisional Open *. Not admitted to the Master Open Flagship Portfolio.** One explicit complexity-filtered Artin–Schreier character-current law conditionally gives NP outside P/poly and BQP, and general deterministic quasipolynomial integer/finite-field PIT. A specific finite-field VNP witness-count polynomial separation is also proved conditionally (general VP/VNP separation already announced independently in November 2026). Unconditional dense parity-tree and Clifford+T observation bounds, actual support entropy, all-parities-tiny nonlinear countermodel, exact quadratic-subfield parity collapse at square-root output length, and additive-coset block-quotient law. Cryptographic overlap and actual logical non-equivalence remain open. Three Phase-2 attack vectors and 2027–2127 blueprint. AMCA locked; seven established seats unchanged.
+
 ## Round XXVIII — final AMCA SSS+ architectural-target campaign
 
 [Phase 3 and master portfolio](conjectures/next-century-agenda/round-xxviii/README.md) · [中文](conjectures/next-century-agenda/round-xxviii/README.zh.md) · [2027–2127 blueprint](conjectures/next-century-agenda/round-xxviii/century-blueprint.md)
