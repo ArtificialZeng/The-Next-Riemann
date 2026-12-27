@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第二十六轮：纵向攻坚 Phase 1
+
+[中文](round-xxvi/README.zh.md) · [英文](round-xxvi/README.md) · [审计](round-xxvi/phase-one-audit.md)。唯一 AMCA 架构，SSS+ 目标上限／开放 * 成熟度。标记相关流统一条件推出高阶自守 GRH、非分歧 Ramanujan、仿射 Dickson 与充分大偶数 Goldbach；两个严格模型及混合信息分离，真实数论非等价未证。六条既有开放旗舰不变，进入第二阶段专项红队。
+
 ## 第二十五轮：三大陆反定理与25轮总账
 
 [中文总账](round-xxv/README.zh.md) · [英文](round-xxv/README.md) · [审计](round-xxv/audit.md)。固定 SL₃ 同矩多面体、支撑、Hilbert、DH 及任意固定阶展开仍有指数重数差；F₂₃ 全阶 raw Gowers 与 Fourier 模长相同而 3AP-free 状态相反；SU(N) 交换子弱耦合多项式尾；规则 graphon 临界零点。不晋升独立旗舰，六条不变。

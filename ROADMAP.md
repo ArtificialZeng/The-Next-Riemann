@@ -41,6 +41,10 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round XXVI — vertical AMCA campaign Phase 1 (27 December 2026)
+
+[AMCA](conjectures/next-century-agenda/round-xxvi/README.md) · [中文](conjectures/next-century-agenda/round-xxvi/README.zh.md). Architectural ceiling target SSS+; certified maturity open * proposal. Conditional higher-rank standard automorphic GRH, unramified RP, affine Dickson/eventual Goldbach from one marked correlation scaling law. Second-round red team must test actual mixed residues, moving rate/localized test and prime-power spikes, and genuine non-equivalence/overlap with LGA/GLGA; model-level mixed separation alone is not arithmetic independence. Phase 3 contingent on these results. Six existing tracks and equivalence reserves intact.
+
 ### Round XXV — twenty-five-round reckoning (27 December 2026)
 
 [Round XXV](conjectures/next-century-agenda/round-xxv/README.md) · [中文总账](conjectures/next-century-agenda/round-xxv/README.zh.md). Generic moment-polytope/finite-semiclassical-jet multiplicity stability is false even with fixed SL₃; seek actual dense-orbit structures for GCT. Complete even cube profiles can hide progression-free status even in fixed odd characteristic; seek phase/mixed/local data. Nonabelian commutator retains Gaussian long tails; physical continuum trajectory is essential. No independent seventh flag; RMDT equivalent reserve and all 6 open tracks unchanged.
