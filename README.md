@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXII — Conductor saturation and the Boolean normal-form barrier
+
+[Round XXII](conjectures/next-century-agenda/round-xxii/README.md) · [中文](conjectures/next-century-agenda/round-xxii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxii/audit.md)
+
+Exact odd-conductor algebraic-order dichotomy n₀ or ℓn₀, full mod-ℓ contraction/wedge rigidity, all ℓ-divisible-degree isogeny transfers have B projection exactly ℓZ as generated integral Hodge subgroup (not intrinsic CH²). Improved Gaussian m8 and conductor m8N; full torsion/H₁ and generic plane no-splitting obstructions. Bounded-occurrence monotone 2-CNF normal-form hardness refinement credits Hrubeš 2015. Six open tracks unchanged; no seventh or SSS+.
+
 ## Round XXI — Variable-field Weil cusp and algebraic effectiveness
 
 [Round XXI](conjectures/next-century-agenda/round-xxi/README.md) · [中文](conjectures/next-century-agenda/round-xxi/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxi/audit.md)

@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XXII — conductor saturation and Boolean normal forms
+
+[Round XXII](round-xxii/README.md) · [中文](round-xxii/README.zh.md) · [Audit](round-xxii/audit.md). Genuine least multiplier odd-conductor dichotomy, full mod-ℓ contraction and wedge injectivity, exact ℓZ projected subgroup of all ℓ-divisible-degree integral Hodge isogeny transfers; no proof of intrinsic ℓ divisibility. Base Gaussian signed certificate m8, conductor m8N; full torsion/H₁ primitivity and connected generic plane pullback. All-field bounded-occurrence multilinear lift VNP-hard in circuit-size sense, crediting Hrubeš's general prior result. No new flagship.
+
 ## Round XXI — Variable-field Weil cusp and algebraic effectiveness
 
 [Round XXI](round-xxi/README.md) · [中文](round-xxi/README.zh.md) · [Audit](round-xxi/audit.md). Exact split discriminant every d; classical Schoen transfer yields numeric actual m36/C=8√6 on d=3 original simple CM family, fixed-field non-effective existence (including d=2), all-d m1 on same marked product subdomain. Strict calibrated lower 16m√d versus exact relaxed and nearly exact integral-positive scales, plus conductor deck obstruction. Global prime-power tail abscissa detects worst local exponent but no independent forcing law; no new flagship.

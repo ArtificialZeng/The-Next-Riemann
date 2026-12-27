@@ -1,0 +1,19 @@
+Gaussian determinant: 1 exact assertions
+Gaussian signed degree: 1 exact assertions
+Gaussian similitude: 1 exact assertions
+conductor certificate normalized: 500 exact assertions
+contraction trace factor three: 4 exact assertions
+mod3 full contraction: 13122 exact assertions
+mod3 full wedge: 13122 exact assertions
+mod3 saturated rank six: 3 exact assertions
+odd conductor dichotomy: 28 exact assertions
+odds transform exact: 192 exact assertions
+other prime full contraction: 1200 exact assertions
+other prime full wedge: 1200 exact assertions
+parsimonious top independent set: 1152 exact assertions
+raw conductor quadratic: 500 exact assertions
+similitude imaginary determinant divisibility: 104 exact assertions
+symmetric alternation zero: 400 exact assertions
+symmetric trace zero: 400 exact assertions
+wedge trace factor three: 4 exact assertions
+PASS: 31934 exact supporting assertions; no proof by sampling of CCNR or VP≠VNP.
