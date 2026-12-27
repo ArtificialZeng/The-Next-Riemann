@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign VII — Round XLIV final verdict (admitted at SSS*, not SSS+)
+
+[Round XLIV](round-xliv/README.md) · [中文](round-xliv/README.zh.md) · [Final law](round-xliv/MEGA-macro.md) · [Audit](round-xliv/final-audit.md) · [Blueprint](round-xliv/century-blueprint.md). **MEGA-macro admitted as Master Open Flagship #11, SSS* track, Open *.** All finite-cover reflection seams and exact nodal hyperbolic closed geodesics fail the exact TZ condition. Full isotropic multiple mixing, 49/12 squared amplitude floor, quadratic Koopman spectral rigidity and higher-order SOS boundary. Exact-eigenspace vs spectral-window distinction; conditional derivative and glancing atlas. E_iso classification and strict independence from strengthened uniform marked Berry unresolved. Original moving arc refuted, macro repair retained. All ten preceding seats unchanged; AMCA sole SSS+ target. 20,302 checks; 44/44 suites.
+
 ## Campaign VII — Round XLIII Phase 2 (original refuted; repaired outside ten seats)
 
 [MEGA-macro and Phase-2 audit](round-xliii/README.md): exact analytic/flat moving-arc refutation with inherited nodal seams even on a surface with trivial full isometry group, fixed positive arc-scale repair, all three revised reductions, new Gaussian-factor and spectral resonance rigidity, and 3D dimensional barriers. Full E_iso classification remains unresolved. **Open * / SSS* research track; SSS+ exploratory ceiling unearned, no admission.** Ten Master seats unchanged. 24,603 supporting checks and 43/43 suites.
@@ -66,7 +70,7 @@
 
 ## Master Open Flagship Portfolio — Round XXXVI, 27 December 2026
 
-[Phase 3](round-xxviii/README.md) · [中文](round-xxviii/README.zh.md) · [Blueprint](round-xxviii/century-blueprint.md) · [Final audit](round-xxviii/phase-three-audit.md). Vertical AMCA campaign complete; admitted as seventh open flagship, first dedicated **SSS+ architectural target** (not certified SSS+). Campaign II now appends CFDA at SSS* only, not as a second SSS+ architecture. Campaign IV appends ACR as seat #9 at SSS* only; all eight previous rows and relative priorities are unchanged. Order below is an internal research priority, not theorem status or recognized award. **Updated Round XXXIX:** Campaign V now appends PPCC at #10 (SSS*, Open *); the preceding nine rows are unchanged.
+[Phase 3](round-xxviii/README.md) · [中文](round-xxviii/README.zh.md) · [Blueprint](round-xxviii/century-blueprint.md) · [Final audit](round-xxviii/phase-three-audit.md). Vertical AMCA campaign complete; admitted as seventh open flagship, first dedicated **SSS+ architectural target** (not certified SSS+). Campaign II now appends CFDA at SSS* only, not as a second SSS+ architecture. Campaign IV appends ACR as seat #9 at SSS* only; all eight previous rows and relative priorities are unchanged. Order below is an internal research priority, not theorem status or recognized award. **Updated Round XXXIX:** Campaign V now appends PPCC at #10 (SSS*, Open *); the preceding nine rows are unchanged. **Updated Round XLIV:** MEGA-macro admitted at seat #11 (SSS*, Open *); all ten preceding rows unchanged.
 
 | Active Original flagship | Target stature | Certified maturity | Main materials |
 |---|---|---|---|
@@ -80,6 +84,7 @@
 | CFDA | SSS* track (downgraded from exploratory SSS+ target) | Open *: exact marked RKA equivalence; core unproved | [XXIX](round-xxix/README.md), [XXX](round-xxx/README.md), [XXXI](round-xxxi/README.md) |
 | ACR | SSS* track (Campaign IV final; not SSS+) | Open *: four conditional consequences, comparator independence unproved | [XXXIV](round-xxxiv/README.md), [XXXV](round-xxxv/README.md), [XXXVI](round-xxxvi/README.md) |
 | PPCC | SSS* track (Campaign V final; not SSS+) | Open *: 4D interacting continuum matching and all-order bounds unproved | [XXXVII](round-xxxvii/README.md), [XXXVIII](round-xxxviii/README.md), [XXXIX](round-xxxix/README.md) |
+| MEGA-macro | SSS* track (Campaign VII final; not SSS+) | Open *: repaired fixed-arc law; E_iso classification and Berry anti-collapse unresolved | [XLII](round-xlii/README.md), [XLIII](round-xliii/README.md), [XLIV](round-xliv/README.md) |
 
 Round XXVIII results: universal bounded-weight GLGA harmonic-mean integrality and branch obstruction; second-order signed central exponent and exact 37a1 rank proof; CM norm angular collapse; actual proper monodromy with independent prime flags; typed hybrid mixed theorem, collision algebra and multi-Mellin pole; optional AMCA-Q degree saving and unconditional growing-cylinder/conductor barriers. All earlier rank-one LGA overlap and true arithmetic C3 limitations retained; no additional flagship or achieved SSS+ certified.
 

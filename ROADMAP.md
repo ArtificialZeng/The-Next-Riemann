@@ -41,6 +41,10 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round XLIV — Campaign VII final verdict (27 December 2026 UTC)
+
+[Final law](conjectures/next-century-agenda/round-xliv/MEGA-macro.md) · [Referee audit](conjectures/next-century-agenda/round-xliv/final-audit.md) · [Century blueprint](conjectures/next-century-agenda/round-xliv/century-blueprint.md). Admit **MEGA-macro #11 at SSS*, Open *, not SSS+**. The original moving arc is withdrawn; exact TZ all-return exclusion of lifted seams retains the macro repair unchanged. Unconditional amplitude floor, motion-group mixing, quadratic spectral multiplicity one and truncated higher-resonance positivity. No known fixed-M exact-state counterexample; spectral-window obstructions forbid replacing exact states. Remaining priorities: E_iso full classification; near-Planck bulk fourth-tail falsification; all-sequence restriction on genuinely admitted fixed curved arcs and sharp nodal integrability. The three-round campaign is closed. All ten earlier seats unchanged.
+
 ### Round XLIII — Campaign VII Phase 2 (27 December 2026 UTC)
 
 - Original moving-arc MEGA refuted; [MEGA-macro](conjectures/next-century-agenda/round-xliii/MEGA-macro.md) replaces only the shrinking curve scale. All three revised conditional sectors persist.
