@@ -12,6 +12,18 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XII — protected projective curvature and spectral neck reduction
+
+[Round XII and updated flagship ledger](conjectures/next-century-agenda/round-xii/README.md) · [中文](conjectures/next-century-agenda/round-xii/README.zh.md) · [JASR audit](conjectures/next-century-agenda/round-xii/audit.md)
+
+| Priority | Origin | Study | Status |
+|---:|---|---|---|
+| 1 | **Original derivation** | [Quantum projective curvature and holonomy rigidity](conjectures/next-century-agenda/round-xii/berry-curvature-holonomy.md) | Exponentially suppressed traceless curvature and large geometric control-length lower bounds in weak local perturbation balls of check-sound stabilizer LDPC codes; complex stability extension and exact calibrations. Positive theorem, not Quantum PCP or general circuit hardness. |
+| 2 | **Original supporting analysis** | [Spectral neck index reduction](conjectures/next-century-agenda/round-xii/neck-index-reduction.md) | Conditional convergence to a kernel-sector Robin problem, exact harmonic-map and Hardy countermodels to energy-only index. |
+| 3 | **Original supplementary audit** | [JASR pressure tests](conjectures/next-century-agenda/round-xii/audit.md) | Capacity, cyclotomic graph rigidity, finite-test obstruction and near-critical Fourier bound; arity and mixed compatibility remain open. |
+
+No new flagship nomination. Current order remains **QLPE, CSSC, JASR** (JASR is a lower-confidence contender). No certified SSS or SSS+.
+
 ## Round XI — positive joint arithmetic spectral realization
 
 [Round XI agenda and updated flagship ledger](conjectures/next-century-agenda/round-xi/README.md) · [中文](conjectures/next-century-agenda/round-xi/README.zh.md) · [Four-gate audit](conjectures/next-century-agenda/round-xi/audit.md)
