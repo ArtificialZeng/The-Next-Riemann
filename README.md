@@ -12,6 +12,19 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XVIII — equal-rank heat and Hodge-lattice realization
+
+[Round XVIII](conjectures/next-century-agenda/round-xviii/README.md) · [中文](conjectures/next-century-agenda/round-xviii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xviii/audit.md)
+
+| Priority | Origin | Study | Status |
+|---:|---|---|---|
+| 1 | Original supporting theorem | [Hodge theta threshold](conjectures/next-century-agenda/round-xviii/hodge-theta-threshold.md) | Exact rank-recovery threshold; principally polarized Picard-rank-one maximal Liouville false rank 4 for every polynomial filter; fully twisted same-metric spectral obstruction. |
+| 2 | Original supporting theorem | [Cycle density](conjectures/next-century-agenda/round-xviii/cycle-density.md) | Exact effective semigroup count and index-volume density factorization; positive density equivalent to rational Hodge, not a new independent route. |
+| 3 | Original spectral proofs | [Equal-rank heat](conjectures/next-century-agenda/round-xviii/equal-rank-heat.md) | Full-time strict positivity on Sp₄(R)/U(2) and quaternionic hyperbolic HH² by shifted-energy cumulative dominance. |
+| 4 | Original early-kill | [Complexity barriers](conjectures/next-century-agenda/round-xviii/complexity-barriers.md) | Smooth tiny arithmetic circuits with exponentially large real and projective primitive topology; no new complexity track. |
+
+Five active provisional tracks unchanged (UFZT > QLPE > CSSC > BSP > JASR); no sixth independent nomination or SSS+ certification.
+
 ## Round XVII — curvature–gamma correspondence and symmetric heat positivity
 
 [Round XVII](conjectures/next-century-agenda/round-xvii/README.md) · [中文十七轮总账](conjectures/next-century-agenda/round-xvii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xvii/audit.md)
