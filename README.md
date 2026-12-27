@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXI — Variable-field Weil cusp and algebraic effectiveness
+
+[Round XXI](conjectures/next-century-agenda/round-xxi/README.md) · [中文](conjectures/next-century-agenda/round-xxi/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxi/audit.md)
+
+All-d split discriminant; explicit actual d=3 simple CM Weil-plane certificate m36/C=8√6 (classical Schoen input), fixed-d non-effective bounds and all-d marked product subdomain m1. Exact calibrated lower 16m√d (strict for simple algebraic surfaces), integral strongly-positive relaxation within O_t(1), conductor non-descending obstruction. Global Ramanujan prime-power-tail identity is a diagnostic, not a new flagship. Six open tracks unchanged; no SSS+.
+
 ## Round XX — exceptional Weil classes and twenty-round ledger
 
 [Round XX](conjectures/next-century-agenda/round-xx/README.md) · [中文总决算](conjectures/next-century-agenda/round-xx/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xx/audit.md)

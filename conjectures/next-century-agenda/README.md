@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XXI — Variable-field Weil cusp and algebraic effectiveness
+
+[Round XXI](round-xxi/README.md) · [中文](round-xxi/README.zh.md) · [Audit](round-xxi/audit.md). Exact split discriminant every d; classical Schoen transfer yields numeric actual m36/C=8√6 on d=3 original simple CM family, fixed-field non-effective existence (including d=2), all-d m1 on same marked product subdomain. Strict calibrated lower 16m√d versus exact relaxed and nearly exact integral-positive scales, plus conductor deck obstruction. Global prime-power tail abscissa detects worst local exponent but no independent forcing law; no new flagship.
+
 ## Round XX — exceptional Weil classes and twenty-round reckoning
 
 [Round XX](round-xx/README.md) · [中文总决算](round-xx/README.zh.md) · [Audit](round-xx/audit.md). CCNR stress tests: explicit simple CM exceptional integral Weil plane and exact variable-d norms; classical van Geemen effective surface plus new uniform m32/C24 certificate on split Q(i) family with unbounded actual CM field discriminants; exact non-diagonal elliptic cusp cost and heterogeneous product m1; variable imaginary-quadratic discriminant/simple cusp upper bound remains open. Six active unproved flagship tracks, no seventh nomination and no SSS+. Twenty-round and post-proof century ledger.
