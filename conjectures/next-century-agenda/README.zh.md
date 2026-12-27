@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第四十二轮 · 第七次纵向计划 Phase 1（MEGA 探索提名，十席锁定）
+
+[中文](round-xlii/README.zh.md) · [英文](round-xlii/README.md) · [MEGA](round-xlii/MEGA.md) · [平面刚性](round-xlii/helmholtz-rigidity.md) · [四门禁](round-xlii/selection-audit.md) · [百年图谱](round-xlii/century-map.md)。**MEGA 多尺度遍历波胚图谱：SSS+ 探索目标、Open *，尚未纳入总榜。** 同一遍历 Helmholtz 波胚 W₄ 拟合条件推出一般负曲率曲面 QUE、小幂 supnorm 与许可曲线三／四点标记相关。无条件精确 Wick 减谱原子平方修正、无原子三阶消失、真实环面多尺度标定与双曲二点恒等；对称／球面峰值反例清晰划界。未推完整 Berry 或结点集猜想；Phase 2 须审微观一致性、隐藏几何对称与等价退化。原十席锁定。
+
 ## 第四十一轮 · 第六次 B 纵向计划预筛（无提名，十席锁定）
 
 [中文](round-xli/README.zh.md) · [英文](round-xli/README.md) · [精确证明](round-xli/rank-filtered-surgery.md) · [四门禁](round-xli/selection-audit.md) · [百年图谱](round-xli/century-map.md)。**主攻低维拓扑与表示几何，不新增第十一席。** 同一三叶结两手术家族完整 SL₂ 表示概形相同、约化 SL₃ 特征簇相同、有向未标记链接配对同构、skein 维数同为 18k−2，但 Floer 秩为 6k 与 14k−2。SU₄ 恰为第一分离秩；Euler 提升同余精确修复此家族。相对 L-space 与既有 skein 纲领不构成独立第二支柱，保留未评级研究纲领。原十席锁定。

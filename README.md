@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XLII — Campaign VII Phase 1: MEGA
+
+[Report](conjectures/next-century-agenda/round-xlii/README.md) · [中文](conjectures/next-century-agenda/round-xlii/README.zh.md) · [MEGA](conjectures/next-century-agenda/round-xlii/MEGA.md) · [Exact planar rigidity](conjectures/next-century-agenda/round-xlii/helmholtz-rigidity.md) · [Audit](conjectures/next-century-agenda/round-xlii/selection-audit.md).
+
+**MEGA — Multiscale Ergodic Germ Atlas, Campaign VII exploratory SSS+ target, provisional Open *, not admitted.** One shared ergodic Helmholtz germ model fitted in W4 over moving volume and asymmetric curve probes conditionally implies general negative-surface QUE, subpower supnorm and all-sequence marked three/four-point fields. Exact stationary planar fourth Wick-minus-atomic current, atomless cubic cancellation, genuine torus multi-scale model, hyperbolic spherical covariance, parity and spiked-sphere obstructions. Full Gaussian Berry and nodal laws are not claimed. Ten Master seats unchanged; microscopic scale, hidden marks and comparator equivalence are Phase-2 gates.
+
 ## Round XLI — character-Floer rank filtration and Euler-marked detection
 
 [Report](conjectures/next-century-agenda/round-xli/README.md) · [中文](conjectures/next-century-agenda/round-xli/README.zh.md) · [Proofs](conjectures/next-century-agenda/round-xli/rank-filtered-surgery.md) · [Audit](conjectures/next-century-agenda/round-xli/selection-audit.md).

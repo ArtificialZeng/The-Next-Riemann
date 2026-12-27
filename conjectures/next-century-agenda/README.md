@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign VII — Round XLII Phase 1 (exploratory MEGA; ten seats locked)
+
+[Round XLII](round-xlii/README.md) · [中文](round-xlii/README.zh.md) · [MEGA](round-xlii/MEGA.md) · [Proofs](round-xlii/helmholtz-rigidity.md) · [Audit](round-xlii/selection-audit.md) · [Century map](round-xlii/century-map.md). **MEGA — Multiscale Ergodic Germ Atlas, Campaign VII exploratory SSS+ target, provisional Open *, not admitted.** One shared ergodic Helmholtz germ model fitted in W4 over moving volume and asymmetric curve probes conditionally implies general negative-surface QUE, subpower supnorm and all-sequence marked three/four-point fields. Exact stationary planar fourth Wick-minus-atomic current, atomless cubic cancellation, genuine torus multi-scale model, hyperbolic spherical covariance, parity and spiked-sphere obstructions. Full Gaussian Berry and nodal laws are not claimed. Ten Master seats unchanged; microscopic scale, hidden marks and comparator equivalence are Phase-2 gates.
+
 ## Campaign VI-B pre-flight — Round XLI (no nomination; ten seats locked)
 
 [Round XLI](round-xli/README.md) · [中文](round-xli/README.zh.md) · [Proofs](round-xli/rank-filtered-surgery.md) · [Audit](round-xli/selection-audit.md) · [Century map](round-xli/century-map.md). **Campaign VI-B preflight: exact low-dimensional topology theorems; no SSS+ nomination.** Infinite trefoil surgery pairs with identical full embedded SL2 representation schemes, reduced SL3 loci and isometric unmarked linking pairings have equal generic skein rank 18k−2 but hat Floer ranks 6k and 14k−2. Explicit SU4 first separating rank and exact Euler-lift congruence reintroduce genuinely missing geometric information. Neither the relative L-space nor the known skein rank program is a new independent second pillar. Ten seats locked; unranked research program retained.
