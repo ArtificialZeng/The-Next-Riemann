@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第四十五轮 · 第八次战役五门预筛（无新增提名）
+
+[完整报告](round-xlv/README.zh.md) · [五门审计](round-xlv/five-gate-audit.md) · [研究路线](round-xlv/century-map.md)。**此前十一座主旗舰全部保持，未新增 SSS+。** 固定秩全酉 holonomy 的 Farber 秩/Betti 一致定理及强收敛蕴含，曲面任意秩拓扑公式；稠密 SU2、Liouville、增长秩近对偶与嵌套塔障碍。主动簇子群标记和 S3 全 Wilson 迹盲性、非等常 p-曲率闭链秩/次数盲性。15,092 项精确支撑检验，45/45 验证通过；无第二阶段假提名。
+
 ## 第四十四轮 · 第七次纵向战役终判（纳入第十一席 SSS*，非 SSS+）
 
 [完整报告](round-xliv/README.zh.md) · [最终公理](round-xliv/MEGA-macro.md) · [终审](round-xliv/final-audit.md) · [百年蓝图](round-xliv/century-blueprint.md)。**MEGA-macro 为第十一座主开放旗舰，SSS*，Open *；非 SSS+。** 精确 TZ 返回条件排除全部有限覆盖反射缝与双曲闭测地精确零线；振幅平方 49/12 下界，全阶混合、二次谱模重数一与五六波截断正性边界；谱窗反例，条件 D/N 掠射谱。E_iso 全分类及对强化 Berry 严格非等价未决。原缩弧版撤回，宏观修复保留。此前十席不变。20,302 项检验，44/44 验证通过。

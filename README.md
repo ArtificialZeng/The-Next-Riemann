@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XLV — Campaign VIII five-gate pre-flight: no nomination
+
+[Report](conjectures/next-century-agenda/round-xlv/README.md) · [中文](conjectures/next-century-agenda/round-xlv/README.zh.md) · [Five-gate audit](conjectures/next-century-agenda/round-xlv/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlv/century-map.md).
+
+**No new SSS+ nomination; all eleven Master seats locked.** In the cover × flat-bundle corridor, exact absorption and uniform fixed-rank strong convergence explicitly prove Gate-5 subsumption; genuine Farber fixed-rank twisted rank/Betti uniformity and all-rank surface Euler identities are positive theorems. Nested base-new strong convergence and dense moving SU2, fixed Liouville, or near-contragredient growing-rank determinant extensions fail. Secondary exact calibrations: active FK subgroup-mark reconstruction and S3 all-word character blindness; polarized filtered differential/p-curvature nonreconstruction of codimension-two rank and divisor degree. December 2026 source firewall excludes already claimed percolation/planar FK targets. No genuine two-open-pillar law found; no Phase-2 nominee. 15,092 supporting checks; 45/45 suites.
+
 ## Round XLIV — Campaign VII conclusion: MEGA-macro admitted at SSS*
 
 [Final report](conjectures/next-century-agenda/round-xliv/README.md) · [中文](conjectures/next-century-agenda/round-xliv/README.zh.md) · [Final law](conjectures/next-century-agenda/round-xliv/MEGA-macro.md) · [Final audit](conjectures/next-century-agenda/round-xliv/final-audit.md) · [2027–2127 blueprint](conjectures/next-century-agenda/round-xliv/century-blueprint.md) · [Eleven-seat Master Portfolio](conjectures/next-century-agenda/README.md#master-open-flagship-portfolio--round-xxxvi-27-december-2026).

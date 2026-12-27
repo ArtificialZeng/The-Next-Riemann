@@ -1,0 +1,29 @@
+S3 actions faithful homomorphisms: 36
+S3 all word cycle type: 6
+S3 marks table: 1
+actual Pauli SU2 unitary: 100
+actual nonabelian actions: 1
+actual spin expansion q8: 2
+all word blind active cluster difference: 1,984
+annealed exact Bernoulli partition: 3
+balanced effective degree: 489
+exact old sector Laplacian: 100
+fixed phase approximation increment: 5
+gauge absorption intertwining: 216
+global fixed count: 1
+minimum color degree: 4
+minimum integer degree: 489
+nested cyclic denominator: 5
+new sector intertwiner identity: 6
+no smaller diagonal budget: 489
+non-CM j arithmetic: 1
+noncommuting Pauli holonomies: 100
+nonzero projection on new sector: 1
+primitive S3 Burnside kernel: 6,561
+q4 boundary loop polynomial: 832
+q4 local and outer conjugacy: 1
+strict ample endpoint: 489
+surface Euler duality: 1,575
+uniform topological error: 1,575
+weighted graph partition difference: 20
+TOTAL: 15,092 exact supporting checks passed; no conjecture certified.

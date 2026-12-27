@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign VIII — Round XLV five-gate pre-flight (no nomination)
+
+[Round XLV](round-xlv/README.md) · [中文](round-xlv/README.zh.md) · [Audit](round-xlv/five-gate-audit.md) · [Century map](round-xlv/century-map.md). **All eleven Master seats locked, no SSS+ approval.** Positive uniform fixed-rank unitary twisted rank/Betti and strong approximation; exact surface all-rank Euler law; fixed-rank comparator subsumption and nested/growing-rank/near-trivial determinant barriers. Active cluster subgroup marks separate all Wilson characters at eight colors; nonisotrivial p-curvature filtered data fail cycle rank/degree reconstruction. 15,092 checks, 45/45 suites; no Phase-2 nomination.
+
 ## Campaign VII — Round XLIV final verdict (admitted at SSS*, not SSS+)
 
 [Round XLIV](round-xliv/README.md) · [中文](round-xliv/README.zh.md) · [Final law](round-xliv/MEGA-macro.md) · [Audit](round-xliv/final-audit.md) · [Blueprint](round-xliv/century-blueprint.md). **MEGA-macro admitted as Master Open Flagship #11, SSS* track, Open *.** All finite-cover reflection seams and exact nodal hyperbolic closed geodesics fail the exact TZ condition. Full isotropic multiple mixing, 49/12 squared amplitude floor, quadratic Koopman spectral rigidity and higher-order SOS boundary. Exact-eigenspace vs spectral-window distinction; conditional derivative and glancing atlas. E_iso classification and strict independence from strengthened uniform marked Berry unresolved. Original moving arc refuted, macro repair retained. All ten preceding seats unchanged; AMCA sole SSS+ target. 20,302 checks; 44/44 suites.
