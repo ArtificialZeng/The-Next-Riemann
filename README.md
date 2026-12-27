@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXXIV — Campaign IV / Phase 1: action-calibrated retraction (exploratory)
+
+[ACR](conjectures/next-century-agenda/round-xxxiv/README.md) · [中文](conjectures/next-century-agenda/round-xxxiv/README.zh.md) · [Day-1 audit](conjectures/next-century-agenda/round-xxxiv/selection-and-literature.md) · [Century roadmap](conjectures/next-century-agenda/round-xxxiv/century-map.md).
+
+**Original exploratory synthesis, Open *, SSS+ research target only; no ninth seat.** Common finite/ideal cotangent-action space, rigid n-Jacobian retraction conjecture, exact convex restriction morphism. Conditional strict minimal filling/Michel boundary rigidity, Burns–Katok marked-length rigidity, and the Gromov hemisphere limit. Full Euclidean/hyperbolic model calibrations, sharp Riemannian vs reversible Finsler/action and nonexpansion obstructions. Explicit Burago–Ivanov/BCG antecedents; strict novelty beyond that established projection program remains a Phase-2 gate. Eight Master seats locked; ORSA closed.
+
 ## Round XXXIII — Campaign III Phase 2: original ORSA refuted
 
 [Phase-2 verdict](conjectures/next-century-agenda/round-xxxiii/README.md) · [中文](conjectures/next-century-agenda/round-xxxiii/README.zh.md) · [Free-field repair](conjectures/next-century-agenda/round-xxxiii/free-atlas.md) · [Counterexample audit](conjectures/next-century-agenda/round-xxxiii/free-counterexample.md).

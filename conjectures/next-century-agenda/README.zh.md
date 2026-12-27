@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第三十四轮 · 第四次纵向计划 Phase 1（探索，未纳入总榜）
+
+[中文](round-xxxiv/README.zh.md) · [英文](round-xxxiv/README.md) · [审计](round-xxxiv/selection-and-literature.md)。**ACR 作用量校准收缩架构：原创探索性综合，Open *；SSS+ 仅作研究目标。** 同一局部体积校准条件推出严格最小填充/Michel、Burns–Katok 带标长度谱全局刚性，并由 simple 球冠极限推出 Gromov 填充面积。欧氏、经典双曲模型及有限-ideal 传递有严格正面证明。注明 Burago–Ivanov 先驱，非等价性的独立检验待续。八座既有旗舰全部锁定。
+
 ## 第三十三轮 · 第三次纵向计划 Phase 2（原猜想已撤回）
 
 [中文](round-xxxiii/README.zh.md) · [英文](round-xxxiii/README.md) · [反例审计](round-xxxiii/free-counterexample.md) · [自由群修复](round-xxxiii/free-atlas.md)。**原始 ORSA 已被固定正特征矩阵的剩余链反例击穿；无第九座，无 SSS+。** 外部构造明确署源，独立复核并转移至 F₂ 与 F₂×F₂ 的精确有限作用；自由群特征零一致性、全域 Cohn 分层、共尾 p-链及有限菜单最大值定理仍获保留。挠秩消失错误，修正为有条件 ℓ¹ 极限。现有八座总榜完全不变。

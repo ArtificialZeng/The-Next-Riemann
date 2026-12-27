@@ -1,0 +1,30 @@
+ACR Jacobian square 210
+BCG Hessian determinant inequality 21760
+BCG equality exactly isotropic 21760
+Euclidean calibrated retraction identity 300
+Finsler derivative even degree two 206
+Finsler nonquadratic derivative 7
+H2 explicit covariance ratio 29
+H2 wrong BCG strict overbudget 29
+additive cross-ratio gauge 108000
+covariance Schur determinant 210
+cross-ratio kernel multiplicative gauge 481
+finite action escape ray 300
+finite action ray realizes support 300
+finite-to-ideal exact exit equality 600
+future timelike boost 500
+hemisphere cap boundary comparison 3240
+hyperbolic action objective gauge 1000
+isotropic equality determinant one 1536
+isotropic equality orthogonal 1536
+linear support lower bound 900
+normalized null preservation 500
+odd homogeneous generator 206
+rational unit vectors 210
+regular simplex norm-one projection obstruction 29
+regular simplex pairwise squared distance 4959
+trace one determinant budget 210
+unique gauge reconstruction 1800
+visual density scale 500
+Round XXXIV exact supporting assertions: 171318
+PASS: finite calibrations and obstructions; ACR remains an open conjecture.
