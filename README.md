@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXXVI — Campaign IV conclusion: ACR admitted at SSS*
+
+[ACR final report](conjectures/next-century-agenda/round-xxxvi/README.md) · [中文](conjectures/next-century-agenda/round-xxxvi/README.zh.md) · [Final audit](conjectures/next-century-agenda/round-xxxvi/final-audit.md) · [2027–2127 blueprint](conjectures/next-century-agenda/round-xxxvi/century-blueprint.md) · [Nine-seat Master Portfolio](conjectures/next-century-agenda/README.md#master-open-flagship-portfolio--round-xxxvi-27-december-2026).
+
+**ACR becomes Master Open Flagship #9, SSS* track, provisional Open *; not a second SSS+ architecture.** Original continuous-profile axiom equivalent to all bounded profiles; optimal marked action dilation now attained, closing conditional general marked-volume equality rigidity. Global cocompact variable-curvature quadratic calibration and all-dimension quartic positive-cap budget, explicit model and strategy barriers. Classical Burago–Ivanov/Ruan and max-plus antecedents credited; exact budget-one beyond symmetric/flat models and structural independence remain open. Campaign IV complete. All eight previous seats remain unchanged, AMCA sole SSS+ architectural-target flagship.
+
 ## Round XXXV — Campaign IV Phase 2: ACR nonconstant-curvature crucible
 
 [Phase-2 report](conjectures/next-century-agenda/round-xxxv/README.md) · [中文](conjectures/next-century-agenda/round-xxxv/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxxv/phase-two-audit.md) · [Marked dominance](conjectures/next-century-agenda/round-xxxv/dominance.md).
