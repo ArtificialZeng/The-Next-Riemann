@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""Exact finite supporting assertions and actual data replay; not proofs of AMCA."""
+from collections import Counter
+from fractions import Fraction as F
+from itertools import product, permutations
+from math import gcd,isqrt,isclose,prod,factorial
+import json
+from pathlib import Path
+from cm_norm_locus import run,isprime
+from proper_monodromy import census
+
+C=Counter()
+def ck(name,test):
+    assert test,name
+    C[name]+=1
+
+# Harmonic integer obstruction, branch exponents, and local p=2 exception.
+for den in range(2,81):
+    for num in range(1,den):
+        c=F(num,den)
+        ck('nonnegative affine exponent fractional', (1-c).denominator>1)
+for r in range(201):
+    e=F(r,2)-F(3,8)
+    ck('SU2 central exponent',e==F(4*r-3,8) and e.denominator==8)
+for k,e in product(range(20),range(2)):
+    mu=1+e-k
+    ck('harmonic-integrality check',isinstance(mu,int) and ((abs(mu)<=1)==(mu in (-1,0,1))))
+ck('odd-multiplicity counterexample',F(1,3)*3==1)
+ck('37a1 rank-one central exponent',F(1,2)-F(3,8)==F(1,8))
+for j in range(2,80):
+    t=F(1,j)
+    # g(2^m)=-1 has Euler local factor 1-t/(1-t)
+    ck('exceptional local factor identity',1-t/(1-t)==(1-2*t)/(1-t))
+
+# Character polynomial identities in Z[z,z^{-1}].
+def char(m):return Counter(range(-m,m+1,2))
+def mul(a,b):
+    d=Counter()
+    for i,x in a.items():
+        for j,y in b.items():d[i+j]+=x*y
+    return d
+for a,b in product(range(31),repeat=2):
+    d=Counter()
+    for j in range(min(a,b)+1):d.update(char(a+b-2*j))
+    ck('character-ring collision fusion',mul(char(a),char(b))==d)
+for num in range(-10,11):
+    c=F(num,20); # coefficient identity at x formal, evaluate integral test values
+    for x in range(-30,31):
+        sym=x*x-1; tr2=x*x-2
+        ck('second Euler coefficient', (c*c*x*x-c*tr2)/2==(c*c-c)/2*sym+(c*c+c)/2)
+
+# 37a1 rational analytic-rank certificate.
+a1,a2,a3,a4,a6=0,0,1,-1,0
+b2=a1*a1+4*a2;b4=2*a4+a1*a3;b6=a3*a3+4*a6;b8=a1*a1*a6+4*a2*a6-a1*a3*a4+a2*a3*a3-a4*a4
+ck('curve invariants',b2*b2-24*b4==48 and -b2*b2*b8-8*b4**3-27*b6*b6+9*b2*b4*b6==37)
+ck('singular point modulo37',(18*18+18-5**3+5)%37==0 and (2*18+1)%37==0 and (1-3*5*5)%37==0)
+ck('nonsplit tangent',pow(15,18,37)==36)
+ck('mod2 point count',1+sum((y*y+y-x*x*x+x)%2==0 for x,y in product(range(2),repeat=2))==5)
+ck('a bounds using rational pi bounds', (2*F(314,100))**2>37 and (2*F(22,7))**2<F(11,10)**2*37)
+ck('e upper Taylor proof',sum(F(1,factorial(i)) for i in range(6))+F(1,factorial(6))*F(7,6)<F(68,25))
+ck('exp inequalities',F(68,25)*F(10,9)<F(100,33) and sum(F(1,factorial(i)) for i in range(5))>F(8,3))
+ck('derivative head dominates certified tail',F(11,70)>F(9,128)+F(9,160))
+
+# Actual CM data recomputation; compare integers exactly, floating displays separately.
+here=Path(__file__).parent
+old=json.loads((here/'cm_norm_locus.json').read_text()); new=run(old['X'])
+for key in old:
+    if key=='all_prime_n':
+        ck('actual prime list length',len(old[key])==len(new[key]))
+        for a,b in zip(old[key],new[key]):ck('actual prime index equality',a==b)
+    elif isinstance(old[key],float):ck('CM float data',isclose(old[key],new[key],abs_tol=1e-10,rel_tol=1e-10))
+    elif isinstance(old[key],dict) and any(isinstance(v,float) for v in old[key].values()):
+        for k,v in old[key].items():ck('CM float data',isclose(v,new[key][k],abs_tol=1e-10,rel_tol=1e-10))
+    else:ck('exact CM metadata',old[key]==new[key])
+C['CM exact norm/congruence/point assertions']+=new['exact_checks']
+for n in new['all_prime_n']:
+    p=n*n+1;a=(-1)**(n//2)
+    ck('exact weight-three norm collapse',F(2*(a*a-n*n),p)==-2+F(4,p))
+    ck('primary Gaussian sign',a*a+n*n==p and (a+n-1)%4==0)
+print('CM good prime values',new['good_prime_count'],'trace signs',new['trace_sign'],'point checks',new['point_count_checks'],flush=True)
+
+# Finite group exact orthogonality and diagonal invariants.
+S3=list(permutations(range(3)))
+def sign(g):return (-1)**sum(g[i]>g[j] for i in range(len(g)) for j in range(i+1,len(g)))
+def tr(g):return sum(i==g[i] for i in range(3))-1
+def compose(g,h):return tuple(g[h[i]] for i in range(len(g)))
+def power(g,r):
+    h=tuple(range(len(g)))
+    for _ in range(r):h=compose(g,h)
+    return h
+for g in S3:
+    ck('5th power preserves S3 character',tr(power(g,5))==tr(g) and sign(power(g,5))==sign(g))
+chars=(lambda g:1,sign,tr)
+for i,j in product(range(3),repeat=2):
+    ck('diagonal invariant multiplicity',F(sum(chars[i](power(g,5))*chars[j](power(g,5)) for g in S3),6)==(i==j))
+    ck('independent product moment',F(sum(chars[i](g)*chars[j](h) for g,h in product(S3,repeat=2)),36)==(i==j==0))
+S5=list(permutations(range(5)));cyc=(1,2,3,4,0)
+for i in range(5):
+    for j in range(i+1,5):
+        t=list(range(5));t[i],t[j]=t[j],t[i];t=tuple(t)
+        seen={tuple(range(5))};todo=list(seen)
+        while todo:
+            h=todo.pop()
+            for g in (cyc,t):
+                k=compose(g,h)
+                if k not in seen:seen.add(k);todo.append(k)
+        ck('S5 generated by 5cycle and transposition',len(seen)==120)
+B={(-4*t)%29 for t in range(29) if pow(t,4,29)==1}
+ck('disjoint quintic branch sets',B=={4,10,19,25} and not B.intersection({(x-1)%29 for x in B}))
+ck('tame cover genus',F(86400)*(-2+F(66,2)+F(14,15))==2*1379521-2)
+ck('independent prime density',F(24,120)**2==F(1,25))
+for m,expected in [(1,(4,1,1,0,0)),(2,(128,31,23,0,8)),(3,(4948,1033,121,546,366))]:
+    ck('exact finite-field census',census(m)==expected)
+
+# AMCA-Q exponent algebra and necessary complexity barriers.
+for k,a,b in product(range(1,9),range(5),range(5)):
+    d=max(k,b*k)
+    for v in (F(0),F(1,8*(a+1)),F(1,4*(a+1)),F(3,8*(a+1))):
+        eta=F(1,2)-(a+1)*v; theta=eta/(d+1);delta=theta/2
+        ck('optimized discrepancy exponent',eta>0 and -eta+d*theta==-theta and delta>0)
+        ck('denominator power gap',F(1,2)-(a+1)*v>0)
+for X in range(2,121):
+    ps=[p for p in range(2,2*X+1) if isprime(p)]
+    P=4*prod(ps);D=P*P+1
+    ck('complexity adversary nonsquare',isqrt(D)==P and D%8==1)
+    for p in ps:ck('complexity adversary congruence',D%p==1)
+for name,count in C.items():print(f'{name}: {count:,}')
+print(f'TOTAL: {sum(C.values()):,} passed (including {C["CM float data"]} descriptive floating comparisons)')

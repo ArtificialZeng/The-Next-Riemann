@@ -2,6 +2,22 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 当前 Master Open Flagship Portfolio（第二十八轮）
+
+[第二十八轮中文](round-xxviii/README.zh.md) · [英文](round-xxviii/README.md) · [2027–2127 蓝图](round-xxviii/century-blueprint.md)。AMCA 三轮纵向攻坚完结，正式纳入第七座开放旗舰；首个 **SSS+ 架构目标旗舰**，成熟度仍为**开放 `*`**（非官方千禧年级认证）。以下排序是架构研究优先级，原六座相对排序保持。
+
+| 原创开放旗舰 | 架构目标上限 | 已核实成熟度 | 论文目录 |
+|---|---|---|---|
+| AMCA | SSS+ 架构目标 | 开放 *；四项严格条件支柱，真实算术 C3 未解决 | [XXVI](round-xxvi/README.md) · [XXVII](round-xxvii/README.md) · [XXVIII](round-xxviii/README.md) |
+| UFZT / Poly-UFZT | SSS* | 开放 * | [XIII](round-xiii/README.md) · [XV](round-xv/README.md) |
+| QLPE | SSS* | 开放 * | [IV](round-iv/README.md) |
+| CCNR | SSS* | 开放 * | [XIX](round-xix/README.md) · [XXIII](round-xxiii/README.md) |
+| CSSC | SSS* | 开放 * | [VII](round-vii/README.md) · [VIII](round-viii/README.md) |
+| BSP | SSS* | 开放 * | [XVI](round-xvi/README.md) · [XVIII](round-xviii/README.md) |
+| JASR | SSS* | 开放 * | [XI](round-xi/README.md) · [XII](round-xii/README.md) |
+
+本轮：GLGA 普适整数谐和均值门禁，符号权中心二阶分支真实指数；n²+1 CM 角度塌缩；独立原事件但对角非阿贝尔标记的五次有限域族；类型化融合、混合角度律与多 Mellin 极面；AMCA-Q 幂次节省条件与增长导子/柱集无条件障碍。七座均为开放猜想，未有 SSS+ 既成成果认证。
+
 ## 第二十七轮：纵向攻坚 Phase 2
 
 [中文](round-xxvii/README.zh.md) · [英文](round-xxvii/README.md) · [审计](round-xxvii/phase-two-audit.md)。第四条件支柱：不同素数位置联合 Sato–Tate（Newton–Thorne 已证对称幂）；LGA 覆盖全部 rank-one，实际尖点衍生 GLGA 权重分支点反例。S₃ 范数互反律、10万真实数据、有限处因子界、平方根锐性、增长柱集反例、函子化不变量投影与真实有限域混合模型。SSS+ 目标上限／开放 *；真实算术非等价未证，六旗舰不变。
