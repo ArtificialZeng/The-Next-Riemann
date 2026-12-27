@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXXVII — Campaign V Phase 1: Physical–Planar Connected Current (exploratory)
+
+[PPCC](conjectures/next-century-agenda/round-xxxvii/README.md) · [中文](conjectures/next-century-agenda/round-xxxvii/README.zh.md) · [Architecture](conjectures/next-century-agenda/round-xxxvii/architecture.md) · [Phase-1 audit](conjectures/next-century-agenda/round-xxxvii/phase-one-audit.md) · [Century map](conjectures/next-century-agenda/round-xxxvii/century-map.md).
+
+**Original exploratory SSS+ architectural target, Open *; no tenth seat.** One uniformly physical-distance/planar-color connected Wilson source current on a joint UV/large-N family. Conditional full lattice physical gap and matched OS-continuum gap persistence (existence not supplied), simultaneous planar trace factorization and subsequential master states, all-order mixed response/analyticity. Exact positive refresh and matrix trace models; independent positive-gap/equal-time planar countermodel and rare-event source zeros. Strong-coupling and 2026 heat-kernel comparator acknowledged; actual continuum nontriviality and independence unresolved. Nine previous seats locked; AMCA remains sole SSS+ architectural target.
+
 ## Round XXXVI — Campaign IV conclusion: ACR admitted at SSS*
 
 [ACR final report](conjectures/next-century-agenda/round-xxxvi/README.md) · [中文](conjectures/next-century-agenda/round-xxxvi/README.zh.md) · [Final audit](conjectures/next-century-agenda/round-xxxvi/final-audit.md) · [2027–2127 blueprint](conjectures/next-century-agenda/round-xxxvi/century-blueprint.md) · [Nine-seat Master Portfolio](conjectures/next-century-agenda/README.md#master-open-flagship-portfolio--round-xxxvi-27-december-2026).

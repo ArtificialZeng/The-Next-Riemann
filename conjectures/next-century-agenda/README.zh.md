@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第三十七轮 · 第五次纵向计划 Phase 1（探索，未纳入总榜）
+
+[中文](round-xxxvii/README.zh.md) · [英文](round-xxxvii/README.md) · [审计](round-xxxvii/phase-one-audit.md)。**PPCC 物理–平面连通流，原创探索性 SSS+ 目标，Open *，无第十座。** 单一 Wilson 连通源律条件推出物理格点谱隙与匹配 OS 连续体谱隙保留、联合色数/截断平面因子化与子序列迹态、混合涨落及解析半径。非高斯标记模型与矩阵迹模型、等时平面圧强加正谱隙仍失败的混合四阶反例及稀有零点障碍。已有强耦合和 heat-kernel 对偶先驱明确注明，完整存在性、主场非平凡性与严格独立性未证。原九座总榜锁定。
+
 ## 第三十六轮 · 第四次纵向计划最终判决（纳入 SSS*，不是 SSS+）
 
 [中文](round-xxxvi/README.zh.md) · [英文](round-xxxvi/README.md) · [最终审计](round-xxxvi/final-audit.md) · [百年蓝图](round-xxxvi/century-blueprint.md)。**ACR 纳入第九座，SSS*，Open *。** 连续与任意有界作用空间严格等价，最优临界等变探针可达，补齐条件长度支配等号刚性；真实闭曲面的全局二次预算及全维球冠四次预算。与既有 BI/Ruan 及经典 max-plus 投影的渊源明确注明，一般恰好预算一与 C3 严格独立性未解，不虚标 SSS+。原八座排序与状态完全不变，AMCA 仍是唯一 SSS+ 架构目标旗舰。
