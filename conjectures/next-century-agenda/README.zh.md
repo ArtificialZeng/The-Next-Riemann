@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第四十一轮 · 第六次 B 纵向计划预筛（无提名，十席锁定）
+
+[中文](round-xli/README.zh.md) · [英文](round-xli/README.md) · [精确证明](round-xli/rank-filtered-surgery.md) · [四门禁](round-xli/selection-audit.md) · [百年图谱](round-xli/century-map.md)。**主攻低维拓扑与表示几何，不新增第十一席。** 同一三叶结两手术家族完整 SL₂ 表示概形相同、约化 SL₃ 特征簇相同、有向未标记链接配对同构、skein 维数同为 18k−2，但 Floer 秩为 6k 与 14k−2。SU₄ 恰为第一分离秩；Euler 提升同余精确修复此家族。相对 L-space 与既有 skein 纲领不构成独立第二支柱，保留未评级研究纲领。原十席锁定。
+
 ## 第四十轮里程碑 · 第六次纵向计划预筛（无提名，十席锁定）
 
 [中文](round-xl/README.zh.md) · [英文](round-xl/README.md) · [四门禁审计](round-xl/selection-audit.md) · [四十轮总账](round-xl/milestone-ledger.md) · [世纪图谱](round-xl/century-map.md)。**主攻混合特征几何次数谱，无独立 SSS+ 提名，不新增第十一席。** 固定 CM 椭圆平方惯性素数精确最优预算 ⌈√(p+1)⌉，分裂素数与特征零预算 2；普通判别式律、固定同源对极化有理实现盲性、固定预算特化转移、高余维产品精确激活。朴素 Hodge/Tate 双端饱和等价合取，缺独立第二支柱。十席锁定，保留未评级研究纲领。
