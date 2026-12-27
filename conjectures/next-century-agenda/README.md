@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign II — Round XXIX Phase 1 (separate nomination, not yet admitted)
+
+[CFDA](round-xxix/README.md) · [中文](round-xxix/README.zh.md) · [Audit](round-xxix/phase-one-audit.md). **Original proposed specific geometric law, SSS+ architectural target, provisional Open *.** Circuit–Frobenius transform on simple-pole Artin–Schreier covers with one circuit-discrepancy scaling axiom; conditional NP outside P/poly and BQP, deterministic quasipolynomial PIT, and a specific finite-field VNP witness-count family. Genuine nonlinear calibration and exact square-root subfield parity obstacle. Model-level anti-collapse only; the precise cryptographic novelty remains a Phase-2 gate. Seven-seat portfolio below unchanged; AMCA locked.
+
 ## Master Open Flagship Portfolio — Round XXVIII, 27 December 2026
 
 [Phase 3](round-xxviii/README.md) · [中文](round-xxviii/README.zh.md) · [Blueprint](round-xxviii/century-blueprint.md) · [Final audit](round-xxviii/phase-three-audit.md). Vertical AMCA campaign complete; admitted as seventh open flagship, first dedicated **SSS+ architectural target** (not certified SSS+). Order below reflects architectural research priority, not theorem status or recognized award.
