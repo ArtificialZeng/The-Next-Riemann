@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XL — forty-round milestone: mixed-characteristic cycle spectrum
+
+[Round XL](conjectures/next-century-agenda/round-xl/README.md) · [中文](conjectures/next-century-agenda/round-xl/README.zh.md) · [Four-gate audit](conjectures/next-century-agenda/round-xl/selection-audit.md) · [40-round ledger](conjectures/next-century-agenda/round-xl/milestone-ledger.md) · [Century map](conjectures/next-century-agenda/round-xl/century-map.md).
+
+**40-round milestone: positive Continent A research, no Campaign VI SSS+ nomination.** Exact optimal effective-degree budget on a fixed CM elliptic square is 2 in characteristic zero/split primes and ceil(sqrt(p+1)) at inert primes; ordinary discriminant law, polarized rational-isogeny blindness across characteristics, fixed-budget specialization, and exact product higher-codimension activation. The naive two-ended saturation is equivalent to an artificial Hodge/Tate conjunction on its stated domain; no independent second major pillar was obtained. Degree-filtered cycle spectrum retained as an unranked program; all ten Master seats locked.
+
 ## Round XXXIX — Campaign V conclusion: PPCC admitted at SSS*
 
 [Final report](conjectures/next-century-agenda/round-xxxix/README.md) · [中文](conjectures/next-century-agenda/round-xxxix/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxxix/final-audit.md) · [2027–2127 blueprint](conjectures/next-century-agenda/round-xxxix/century-blueprint.md) · [Ten-seat Master Portfolio](conjectures/next-century-agenda/README.md#master-open-flagship-portfolio--round-xxxvi-27-december-2026).
