@@ -12,6 +12,17 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XIV — arithmetic activity and the Dirichlet boundary
+
+[Round XIV and flagship ledger](conjectures/next-century-agenda/round-xiv/README.md) · [中文](conjectures/next-century-agenda/round-xiv/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xiv/audit.md)
+
+| Priority | Origin | Study | Status |
+|---:|---|---|---|
+| 1 | Original conditional derivation | [UFZT to Dirichlet L-values](conjectures/next-century-agenda/round-xiv/ufzt-dirichlet-boundary.md) | Negative activity, periodic shifts and real-displacement logarithmic derivative give all-parity log-power real-zero exclusion, Dirichlet boundary lower bounds and conditional class number. Independent shrinking-tube/Goldbach implication. Not full logarithmic endpoint or new historical Siegel-zero resolution. |
+| 2 | Original adversarial models | [Parity and primorial geometry](conjectures/next-century-agenda/round-xiv/parity-collision-zero-geometry.md) | Exact finite pinching despite correct pressure and proper marginals; exact multiway local collision drift, finite global tube certificates. |
+
+**Four open flagship tracks remain UFZT, QLPE, CSSC, JASR.** No fifth nomination passes the early-kill gate, no certified SSS+. The October 2026 uniform exclusion reports are explicitly credited; earlier manuscripts preserved.
+
 ## Round XIII — a uniform zero-free phase for arithmetic factorization
 
 [Round XIII and updated flagship ledger](conjectures/next-century-agenda/round-xiii/README.md) · [中文](conjectures/next-century-agenda/round-xiii/README.zh.md) · [Red-team audit](conjectures/next-century-agenda/round-xiii/audit.md)
