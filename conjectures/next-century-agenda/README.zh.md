@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第二十二轮：导子饱和与布尔正规形
+
+[中文](round-xxii/README.zh.md) · [英文](round-xxii/README.md) · [审计](round-xxii/audit.md)。奇导子最小乘数 n₀ 或 ℓn₀ 二择一；B 系数单位时模 ℓ 收缩/楔积注入；所有 ℓ 整除次数同源整传递 B 投影恰 ℓZ（不等于内禀 CH²）。Gaussian 基底 m8、导子 m8N，全部 torsion 自由与 H₁ 本原性。布尔正规形细化障碍明确归功 Hrubeš 2015 既有一般定理。六座不变，无 SSS+。
+
 ## 第二十一轮：变域 Weil 尖点与代数有效性
 
 [中文](round-xxi/README.zh.md) · [英文](round-xxi/README.md) · [审计](round-xxi/audit.md)。所有 d 的 Hermitian 判别式 1；Schoen 经典曲面经精确同源转移给原简单 d=3 族 m36、C=8√6；d=2 固定域非有效有限界，同标记积子域所有 d 有 m1 实际证书。B 校准下界严格 >16m√d，整强正性放宽仅差 O_t(1)，导子非下降限制。全局素数幂尾横坐标识别最坏 Ramanujan 指数但不等于独立证明机制。六座不变，无 SSS+。

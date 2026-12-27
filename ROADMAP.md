@@ -41,6 +41,10 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round XXII — conductor saturation and Boolean normal-form obstruction (27 December 2026)
+
+[Full results](conjectures/next-century-agenda/round-xxii/README.md). Exact odd-conductor algebraic-order alternatives, all-isogeny integral transfer obstruction and intrinsic surface homological primitivity. Improved explicit multiplier 8N still grows with conductor. The remaining priority is an actual non-transferred surface with unit B coefficient or a genuine integral coniveau obstruction; ordinary topological tests do not decide it. Bounded-occurrence Boolean-ideal normal forms are hard arithmetic lifts (Hrubeš prior work credited), not hard decision problems. Six open tracks; no seventh admission.
+
 ### Round XXI — variable-field Weil cusp (27 December 2026)
 
 [Full results](conjectures/next-century-agenda/round-xxi/README.md). CCNR now has a numeric actual d=3 certificate, fixed-d non-effective bound and exact sharp positive-cone calibration. The next step must control actual algebraic effectiveness across varying quadratic fields (or prove a lower bound beyond the integral strongly-positive cone), or constrain genuinely non-descending surfaces in the conductor variant. Global automorphic prime-power tails yield an exact diagnostic but not an independent forcing law. Six open tracks; no seventh admission.
