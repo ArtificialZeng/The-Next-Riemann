@@ -41,6 +41,12 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round XI — positive arithmetic joint spectra (27 December 2026)
+
+[Round XI agenda](conjectures/next-century-agenda/round-xi/README.md) · [中文](conjectures/next-century-agenda/round-xi/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xi/audit.md).
+
+The new JASR target asks for a converse to all independent tensor norm inequalities for single generic totally real integral joint spectra. Priority is d=2 nonproduct admissible laws outside the exactly rigid critical cube, hidden coupled Galois/Chow restrictions, and finite-obstruction/variational classification rather than scalar reproof. QLPE and CSSC remain the leading provisional flagship tracks; JASR becomes third contender, not a certified SSS or SSS+ nomination. Supporting positive finite-resolution anomaly visibility is established in one-dimensional local U(1) models by local twist and abstract moment-energy arguments; the fixed-resolution-versus-fixed-degree distinction is enforced by a precise countermodel. No continuum mass-gap or Floer reconstruction claim.
+
 ### Round X — negative results and ten-round ledger (27 December 2026)
 
 [Milestone ledger](conjectures/next-century-agenda/round-x/README.md) · [中文](conjectures/next-century-agenda/round-x/README.zh.md) · [Proof audit](conjectures/next-century-agenda/round-x/audit.md).

@@ -1,0 +1,10 @@
+nonabelian model p=5,q=7: irreducible a-degree 6; full joint dimension 18; exact covariance -1
+4 exact integral joint polynomial norm checks: [206811406245319, 2595820436657700139, 6859254464, -1506929935796375]
+3 positive integral trace-form self-adjointness checks
+exact 36-dimensional independent tensor determinant: 608489701926446208961
+nonlinear correlated shear limiting covariance: 2
+20 exact independent coordinate inversion checks of the Laurent norm
+9828 exact localized twist phase identities
+5 exact dimer bond-density calibrations, difference -1/4
+4 exact ellipsoid heat-trace asymptotic coefficient calibrations
+PASS: Round XI exact identities; JASR d>=2 converse and fixed-degree local FPAV remain open
