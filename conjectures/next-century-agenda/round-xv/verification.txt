@@ -1,0 +1,46 @@
+cover X=200 d=2: uncovered-before-CRT=96, modulus bits=921, translate=1
+cover X=200 d=3: uncovered-before-CRT=138, modulus bits=1350, translate=1
+cover X=200 d=4: uncovered-before-CRT=110, modulus bits=1062, translate=1
+cover X=200 d=6: uncovered-before-CRT=200, modulus bits=2008, translate=1
+cover X=500 d=2: uncovered-before-CRT=188, modulus bits=2032, translate=1
+cover X=500 d=3: uncovered-before-CRT=272, modulus bits=2991, translate=1
+cover X=500 d=4: uncovered-before-CRT=188, modulus bits=2032, translate=1
+cover X=500 d=6: uncovered-before-CRT=300, modulus bits=3318, translate=1
+cover X=1000 d=2: uncovered-before-CRT=297, modulus bits=3485, translate=1
+cover X=1000 d=3: uncovered-before-CRT=448, modulus bits=5342, translate=1
+cover X=1000 d=4: uncovered-before-CRT=270, modulus bits=3159, translate=1
+cover X=1000 d=6: uncovered-before-CRT=405, modulus bits=4808, translate=1
+cover X=3000 d=2: uncovered-before-CRT=694, modulus bits=9176, translate=1
+cover X=3000 d=3: uncovered-before-CRT=1070, modulus bits=14358, translate=1
+cover X=3000 d=4: uncovered-before-CRT=538, modulus bits=7069, translate=1
+cover X=3000 d=6: uncovered-before-CRT=739, modulus bits=9788, translate=1
+Exact moving-constant CRT counterexamples: 37680
+Exact positive-divisor/Chebyshev truncation identities: 246
+integer n2+1 X=100: corner=15, primes=15, diagonal 201/201
+integer n3+3 X=100: corner=12, primes=12, diagonal 201/201
+integer pair X=100: corner=7, primes=7, diagonal 201/201, cube 441/441
+integer triple X=100: corner=3, primes=3, diagonal 201/201, cube 9261/9261
+integer moving-constant X=100: corner=11, primes=10, diagonal 201/201
+integer moving-leading X=100: corner=6, primes=6, diagonal 201/201
+integer n4+1 X=100: corner=12, primes=12, diagonal 201/201
+integer n2+1 X=300: corner=29, primes=29, diagonal 201/201
+integer n3+3 X=300: corner=16, primes=16, diagonal 201/201
+integer pair X=300: corner=8, primes=8, diagonal 201/201, cube 441/441
+integer triple X=300: corner=3, primes=3, diagonal 201/201, cube 9261/9261
+integer moving-constant X=300: corner=17, primes=17, diagonal 201/201
+integer moving-leading X=300: corner=61, primes=61, diagonal 201/201
+integer n4+1 X=300: corner=30, primes=30, diagonal 201/201
+integer n2+1 X=1000: corner=97, primes=97, diagonal 201/201
+integer n3+3 X=1000: corner=56, primes=56, diagonal 201/201
+integer pair X=1000: corner=24, primes=24, diagonal 201/201, cube 441/441
+integer triple X=1000: corner=4, primes=4, diagonal 201/201, cube 9261/9261
+integer moving-constant X=1000: corner=30, primes=30, diagonal 201/201
+integer moving-leading X=1000: corner=65, primes=65, diagonal 201/201
+Exact integer polynomial coefficients/prime-power checks: 180
+Fully certified diagonal radius 1/400: 20 / 20 disks passed: 4020
+Fully certified pair/triple cube radius 1/40: 6 / 6 disks passed: 29106
+Exact finite-field quadratic/character identities: 437
+Exact nonsquare-constant even factor degrees: 699
+Exact shallow quantum parity/marginal/flat-basis identities: 6596
+TOTAL exact assertions: 45838
+Finite disk counts separate; any failed sufficient disk test is not a located zero. No infinite Poly-UFZT or complexity conjecture is numerically proved.

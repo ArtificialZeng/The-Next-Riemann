@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XV — polynomial UFZT and fifteen-round ledger
+
+[Round XV](round-xv/README.md) · [中文](round-xv/README.zh.md) · [Audit](round-xv/audit.md). Fixed polynomial UFZT gives conditional log-order Schinzel H and \(n^2+1\); moving polynomial-height UFZT yields a uniform actual root-profile/Dedekind boundary transfer. Proper prime powers eliminated unconditionally; subexponential monic moving-constant obstruction and finite-field cycle models delimit the hypothesis. Local edge-field pinching in unique gapped shallow states defeats the proposed quantum shortcut. Four independent flagship tracks unchanged, no SSS+ upgrade.
+
 ## Round XIV — Dirichlet boundary and parity pinching
 
 [Round XIV](round-xiv/README.md) · [中文](round-xiv/README.zh.md) · [Audit](round-xiv/audit.md). The existing original UFZT candidate gains independent conditional bridges via signed negative activity and periodic shifts (all-parity L-value, real-zero gap and class-number bounds), and a shrinking-tube Goldbach average. Exact finite parity pinching and primorial k-way collision models expose the global vs local distinction. Stronger October 2026 exclusion reports credited, no new SSS+ or fifth flagship. Four current tracks remain UFZT, QLPE, CSSC, JASR.
