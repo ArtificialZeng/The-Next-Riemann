@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign IV — Round XXXIV Phase 1 (exploratory, not admitted)
+
+[ACR](round-xxxiv/README.md) · [中文](round-xxxiv/README.zh.md) · [Day-1 firewall](round-xxxiv/selection-and-literature.md). **Original proposed synthesis, Open *, SSS+ exploratory target only.** Canonical marked action space and calibrated retraction locus, conditional strict filling/Michel and Burns–Katok global rigidity, Gromov filling-area limiting corollary; Euclidean and classical hyperbolic calibration with exact finite-ideal transfer. Prior Burago–Ivanov global projection context explicitly credited; substantive non-equivalence gate remains open. All eight Master seats below locked.
+
 ## Campaign III — Round XXXIII Phase 2 (withdrawn, not admitted)
 
 [ORSA verdict](round-xxxiii/README.md) · [中文](round-xxxiii/README.zh.md) · [Actual counterexample](round-xxxiii/free-counterexample.md) · [Free-field repair](round-xxxiii/free-atlas.md). **The original Open * nomination is superseded: refuted at one fixed positive-characteristic coefficient point.** The core external December 22 Lück counterexample is credited; independent proof audit and induced F₂/F₂×F₂ action transfer. Intrinsic constructibility, characteristic-zero free-group uniformity, cofinal p-chain calibration, finite-menu upper envelope and convex rank spectra survive. No independent topology pole or effective arbitrary-group RIT claim. All eight Master seats frozen.
