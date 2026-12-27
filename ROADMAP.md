@@ -41,6 +41,12 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round X — negative results and ten-round ledger (27 December 2026)
+
+[Milestone ledger](conjectures/next-century-agenda/round-x/README.md) · [中文](conjectures/next-century-agenda/round-x/README.zh.md) · [Proof audit](conjectures/next-century-agenda/round-x/audit.md).
+
+A proposed rank-refined Galois height-spectral gap is refuted by exact full symmetric Galois orbits of arbitrarily small canonical height; a proposed universal full Euler angular defect law is refuted even after logarithmic averaging, with a necessary harmonic shear-null restriction on universal probes. Next prioritize quantitative small-section costs (not rank alone), classify canonical angular probes beyond the known scalar law, and seek independent arithmetic/continuum flagship mechanisms. Current flagship tracks QLPE and CSSC remain unproved; historical Round VI nominations are reserves under the stricter test. No Round X conjecture admitted at SSS* or SSS+.
+
 ### Round IX — audit correction and arithmetic directions (27 December 2026)
 
 [Universal fan host and KKT audit](conjectures/next-century-agenda/round-ix/audit.md) · [Exceptional-Null Height–Curve Duality](conjectures/next-century-agenda/round-ix/birational-height-curve-duality.md).
