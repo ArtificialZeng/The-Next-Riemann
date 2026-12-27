@@ -1,0 +1,34 @@
+F23 AP free: 1
+F23 all-order cube recurrence: 258
+F23 autocorrelation: 46
+F23 nontrivial AP exact: 1
+F23 total AP count: 2
+Prouhet first nonzero: 7
+Prouhet vanishing: 28
+Z8 AP count: 2
+Z8 cube recurrence: 258
+adjoint Casimir: 26
+bundle Hilbert total: 60
+character denominator coefficient: 329
+critical quadratic cancellation: 1
+critical quartic coefficient: 1
+cube exact minor: 15
+finite log jet cancellation: 105
+first differing log jet: 35
+general sparse cube lemma: 4075
+local character U: 100
+local character W: 100
+projective bundle reflection: 1890
+projector fixes curvature: 4
+projector idempotent: 4
+projector symmetric: 4
+ratio lower: 100
+same Hilbert polynomial samples: 100
+strict commutator minor: 347
+subleading difference: 1890
+tensor AP formula: 9
+trace orthonormal basis: 298
+two face P=I: 1
+weighted odd-field AP identity: 4
+TOTAL EXACT SUPPORTING ASSERTIONS: 10101
+PASS (finite supporting identities only)

@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XXV — twenty-five-round portfolio reckoning
+
+[Round XXV](round-xxv/README.md) · [中文25轮总账](round-xxv/README.zh.md) · [Audit](round-xxv/audit.md). Equal smooth fixed-SL₃ moment/support/Hilbert/DH/finite jets yet exponential discrete multiplicity gap; exact F₂₃ all-order raw cube and Fourier-power match yet AP-free vs exponential AP; SU(N) local commutator polynomial tails in iterated Gaussian scaling; graphon critical zeros. Six flags unchanged, no SSS+.
+
 ## Round XXIV — RMDT equivalence verdict
 
 [Round XXIV](round-xxiv/README.md) · [中文](round-xxiv/README.zh.md) · [Audit](round-xxiv/audit.md). General uniform complex zero-free theorem under bounded local growth, without prime distribution; joint version included, logarithmic Euler error O(1). RMDT equivalent to unramified finite-place Ramanujan, not independent; quantitative cumulants and CLT, actual S3 joint-statistical separations, sparse-block nonconvergence, local-knotting cobordism-map blindness. Six tracks unchanged; CCNR not revisited.

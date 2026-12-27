@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXV — twenty-five-round reckoning and new-domain barriers
+
+[Round XXV](conjectures/next-century-agenda/round-xxv/README.md) · [中文二十五轮总账](conjectures/next-century-agenda/round-xxv/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxv/audit.md)
+
+Fixed SL₃ equal moment geometry, all-stretch support, Hilbert polynomial and arbitrarily many leading multiplicity orders yet exponentially different quantizations; F₂₃ full raw Gowers profile/Fourier-power equality but opposite AP-free status. Gauge-invariant nonabelian commutator finite-box calibration and exact polynomial weak-coupling tail; regular graphon quartic critical zeros. No new flagship and no old-track maintenance. Bilingual 25-round theorem ledger.
+
 ## Round XXIV — RMDT equivalence and joint moment geometry
 
 [Round XXIV](conjectures/next-century-agenda/round-xxiv/README.md) · [中文](conjectures/next-century-agenda/round-xxiv/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxiv/audit.md)

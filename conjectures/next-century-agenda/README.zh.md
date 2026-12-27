@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第二十五轮：三大陆反定理与25轮总账
+
+[中文总账](round-xxv/README.zh.md) · [英文](round-xxv/README.md) · [审计](round-xxv/audit.md)。固定 SL₃ 同矩多面体、支撑、Hilbert、DH 及任意固定阶展开仍有指数重数差；F₂₃ 全阶 raw Gowers 与 Fourier 模长相同而 3AP-free 状态相反；SU(N) 交换子弱耦合多项式尾；规则 graphon 临界零点。不晋升独立旗舰，六条不变。
+
 ## 第二十四轮：RMDT 等价裁决
 
 [中文](round-xxiv/README.zh.md) · [英文](round-xxiv/README.md) · [审计](round-xxiv/audit.md)。情形 A 成立：所有一致局部多项式增长正乘性权重及联合版有固定复无零管，Euler 对数修正 O(1)，不需素数分布。RMDT 等价非分歧有限处 Ramanujan，不晋升独立旗舰；联合矩与 CLT、实际 S₃ 非独立对照、稀疏块修正不收敛、局部纽结配边映射障碍。六条不变，本轮不维护 CCNR。
