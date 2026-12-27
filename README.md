@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXIV — RMDT equivalence and joint moment geometry
+
+[Round XXIV](conjectures/next-century-agenda/round-xxiv/README.md) · [中文](conjectures/next-century-agenda/round-xxiv/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxiv/audit.md)
+
+Uniform bounded multiplicative weights have fixed complex zero-free tubes and bounded holomorphic Euler-normalization error without any prime law, even joint/moving weights. RMDT and Joint-RMDT are equivalent to their unramified finite-place Ramanujan assertions; no independent nomination. Tilted cumulant/CLT theorem; actual non-twist-equivalent S3 cusp pairs with equal marginal and distinct mixed pressure, sparse-block correction obstruction; fixed-boundary slice disks with identical usual cobordism maps, distinguished by Alexander modules. No CCNR maintenance; six flags unchanged.
+
 ## Round XXIII — deformation bridges and cusp moments
 
 [Round XXIII](conjectures/next-century-agenda/round-xxiii/README.md) · [中文](conjectures/next-century-agenda/round-xxiii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxiii/audit.md)

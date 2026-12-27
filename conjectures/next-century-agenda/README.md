@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XXIV — RMDT equivalence verdict
+
+[Round XXIV](round-xxiv/README.md) · [中文](round-xxiv/README.zh.md) · [Audit](round-xxiv/audit.md). General uniform complex zero-free theorem under bounded local growth, without prime distribution; joint version included, logarithmic Euler error O(1). RMDT equivalent to unramified finite-place Ramanujan, not independent; quantitative cumulants and CLT, actual S3 joint-statistical separations, sparse-block nonconvergence, local-knotting cobordism-map blindness. Six tracks unchanged; CCNR not revisited.
+
 ## Round XXIII — deformation bridges
 
 [Round XXIII](round-xxiii/README.md) · [中文](round-xxiii/README.zh.md) · [Audit](round-xxiii/audit.md). RMDT reserve conditionally implies unramified finite-place Ramanujan by complex moment deformation, with actual dihedral and effective Sato–Tate calibrations; independence/converse unresolved. Exact ribbon-slice, bounded positive approximate-invariant and prime-corner countermodels. CCNR cyclic unramified quotient, same-conductor primitive product class and monodromy boundary. Six open flagships unchanged.
