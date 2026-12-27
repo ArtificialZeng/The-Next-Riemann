@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign VI pre-flight — Round XL (no nomination; ten seats locked)
+
+[Round XL](round-xl/README.md) · [中文](round-xl/README.zh.md) · [Audit](round-xl/selection-audit.md) · [40-round milestone](round-xl/milestone-ledger.md) · [Century map](round-xl/century-map.md). **40-round milestone: positive Continent A research, no Campaign VI SSS+ nomination.** Exact optimal effective-degree budget on a fixed CM elliptic square is 2 in characteristic zero/split primes and ceil(sqrt(p+1)) at inert primes; ordinary discriminant law, polarized rational-isogeny blindness across characteristics, fixed-budget specialization, and exact product higher-codimension activation. The naive two-ended saturation is equivalent to an artificial Hodge/Tate conjunction on its stated domain; no independent second major pillar was obtained. Degree-filtered cycle spectrum retained as an unranked program; all ten Master seats locked.
+
 ## Campaign V — Round XXXIX final verdict (admitted at SSS*, not SSS+)
 
 [Round XXXIX](round-xxxix/README.md) · [中文](round-xxxix/README.zh.md) · [Final audit](round-xxxix/final-audit.md) · [2027–2127 blueprint](round-xxxix/century-blueprint.md). **PPCC admitted as Master Open Flagship #10, SSS* track, provisional Open *; not SSS+.** All-N SU(N) real/imaginary fundamental source disk radius 1/32 and holomorphic commutator disk 1/(4e); real commutator all-rank disk remains open. Genuine 2D critical tilt pinching, explicit OS-local spatial slice flow and exact 4D quadratic lattice-to-continuum nondegenerate covariance calibration; full finite center-sector density. Interacting 4D nontrivial matching and independent fourth pillar not established. Campaign V closed, nine earlier seats locked; AMCA remains sole SSS+ architectural target.

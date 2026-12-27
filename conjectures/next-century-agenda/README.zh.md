@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第四十轮里程碑 · 第六次纵向计划预筛（无提名，十席锁定）
+
+[中文](round-xl/README.zh.md) · [英文](round-xl/README.md) · [四门禁审计](round-xl/selection-audit.md) · [四十轮总账](round-xl/milestone-ledger.md) · [世纪图谱](round-xl/century-map.md)。**主攻混合特征几何次数谱，无独立 SSS+ 提名，不新增第十一席。** 固定 CM 椭圆平方惯性素数精确最优预算 ⌈√(p+1)⌉，分裂素数与特征零预算 2；普通判别式律、固定同源对极化有理实现盲性、固定预算特化转移、高余维产品精确激活。朴素 Hodge/Tate 双端饱和等价合取，缺独立第二支柱。十席锁定，保留未评级研究纲领。
+
 ## 第三十九轮 · 第五次纵向计划最终裁决（纳入 SSS*，不是 SSS+）
 
 [中文](round-xxxix/README.zh.md) · [英文](round-xxxix/README.md) · [审计](round-xxxix/final-audit.md) · [百年蓝图](round-xxxix/century-blueprint.md)。**PPCC 纳入第十席，SSS* 研究轨，Open *，不是第二座 SSS+。** 全秩 SU(N) 实迹与虚迹联合盘 1/32、全纯对易子盘 1/(4e)，实迹对易子固定盘仍未决。实际二维 GWW 临界源零点趋零、纯空间切片平滑及四维二次模型精确非退化、全部有限中心扇区稠密性。四维相互作用非平凡匹配与独立第四支柱仍未证。第五次战役结束，原九座总榜锁定，AMCA 仍为唯一 SSS+ 架构目标。

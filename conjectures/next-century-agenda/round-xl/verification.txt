@@ -1,0 +1,33 @@
+Dedekind psi divisor sum: 298
+Frobenius order discriminant: 1
+Kunneth middle pushforward: 495
+balanced Hermitian upper certificate: 185
+characteristic zero conductor two j: 1
+conductor two budget: 1
+conductor two j: 1
+exact completion lower threshold: 185
+fixed split arithmetic pair Frobenius: 44
+fixed split arithmetic pair j: 44
+half Frobenius norm exact: 185
+higher codimension optimal degree: 4,950
+inert Frobenius trace: 185
+integer order minimum: 750
+integer ordinary completion: 750
+maximal order automorphism j: 1
+maximal order budget: 1
+minimum attained at v=1: 750
+no lower budget: 185
+ordinary norm lattice: 97,500
+other components vanish under pushforward: 495
+quaternion Frobenius square: 185
+quaternion anticommutation: 185
+quaternion i square: 185
+same Frobenius count: 1
+sample Rosati arithmetic: 13,320
+separable endpoint factor degree: 16
+split Hasse invariant: 180
+split ordinarity trace: 180
+strict Hermitian Schur complement: 169
+two independent new directions: 185
+two-isogeny rational identity: 6,024
+TOTAL: 127,637 exact supporting checks passed; no conjecture certified.
