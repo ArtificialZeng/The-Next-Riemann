@@ -1,0 +1,20 @@
+CH2 anisotropic exact overbudget: 1
+CH2 entropy bound: 15,600
+CH2 paired formula: 480
+atomic isotropic measure: 649
+cap antipodal gradient sum nonzero: 171
+cap cosine projection expands: 551
+chord global budget: 171
+chord inverse volume: 171
+constant Riccati first variation: 41
+constant Riccati second variation: 41
+isotropic determinant equality: 21
+orthographic inverse volume: 171
+pair derivative nonnegative: 9,800
+pair smoothing squared: 9,800
+residual inverse expands: 220
+residual traceless: 220
+symmetric derivative equality: 21
+upper half plane cosh identity: 420
+volume scale sandwich: 152
+TOTAL: 38,701 exact supporting checks passed; no conjecture certified.

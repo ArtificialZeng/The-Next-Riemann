@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXXV — Campaign IV Phase 2: ACR nonconstant-curvature crucible
+
+[Phase-2 report](conjectures/next-century-agenda/round-xxxv/README.md) · [中文](conjectures/next-century-agenda/round-xxxv/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxxv/phase-two-audit.md) · [Marked dominance](conjectures/next-century-agenda/round-xxxv/dominance.md).
+
+**Original exploratory synthesis, Open *, SSS* research-track; SSS+ target not earned, no ninth seat.** Exact isotropic tangent measure characterization; full rank-one symmetric calibration (Ruan prior construction credited), new weight interval and anisotropic CH² counterexample. Variable-curvature Riccati variations; cap projections fail but quantitative full retraction budget tends to one. Unconditional optimal equivariant action-probe dilation theorem and fourth conditional pillar of global volume domination, without claiming general critical attainment or equality rigidity. All eight seats locked.
+
 ## Round XXXIV — Campaign IV / Phase 1: action-calibrated retraction (exploratory)
 
 [ACR](conjectures/next-century-agenda/round-xxxiv/README.md) · [中文](conjectures/next-century-agenda/round-xxxiv/README.zh.md) · [Day-1 audit](conjectures/next-century-agenda/round-xxxiv/selection-and-literature.md) · [Century roadmap](conjectures/next-century-agenda/round-xxxiv/century-map.md).

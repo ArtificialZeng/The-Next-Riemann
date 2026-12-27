@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign IV — Round XXXV Phase 2 (exploratory, not admitted)
+
+[ACR Phase 2](round-xxxv/README.md) · [中文](round-xxxv/README.zh.md) · [Audit](round-xxxv/phase-two-audit.md). **Open *, currently SSS* research-track, not earned SSS+.** Optimal isotropic tangent representation, nonconstant-curvature symmetric calibration with Ruan credit, extended exponent interval and CH² overbudget, exact perturbation equations and near-calibrated cap bounds. Exact optimal equivariant action dilation and conditional global volume comparison; critical attainment and general equality rigidity remain open. No ninth seat; all eight Master seats locked.
+
 ## Campaign IV — Round XXXIV Phase 1 (exploratory, not admitted)
 
 [ACR](round-xxxiv/README.md) · [中文](round-xxxiv/README.zh.md) · [Day-1 firewall](round-xxxiv/selection-and-literature.md). **Original proposed synthesis, Open *, SSS+ exploratory target only.** Canonical marked action space and calibrated retraction locus, conditional strict filling/Michel and Burns–Katok global rigidity, Gromov filling-area limiting corollary; Euclidean and classical hyperbolic calibration with exact finite-ideal transfer. Prior Burago–Ivanov global projection context explicitly credited; substantive non-equivalence gate remains open. All eight Master seats below locked.
