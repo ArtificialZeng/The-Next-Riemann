@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign VII — Round XLIII Phase 2 (original refuted; repaired outside ten seats)
+
+[MEGA-macro and Phase-2 audit](round-xliii/README.md): exact analytic/flat moving-arc refutation with inherited nodal seams even on a surface with trivial full isometry group, fixed positive arc-scale repair, all three revised reductions, new Gaussian-factor and spectral resonance rigidity, and 3D dimensional barriers. Full E_iso classification remains unresolved. **Open * / SSS* research track; SSS+ exploratory ceiling unearned, no admission.** Ten Master seats unchanged. 24,603 supporting checks and 43/43 suites.
+
 ## Campaign VII — Round XLII Phase 1 (exploratory MEGA; ten seats locked)
 
 [Round XLII](round-xlii/README.md) · [中文](round-xlii/README.zh.md) · [MEGA](round-xlii/MEGA.md) · [Proofs](round-xlii/helmholtz-rigidity.md) · [Audit](round-xlii/selection-audit.md) · [Century map](round-xlii/century-map.md). **MEGA — Multiscale Ergodic Germ Atlas, Campaign VII exploratory SSS+ target, provisional Open *, not admitted.** One shared ergodic Helmholtz germ model fitted in W4 over moving volume and asymmetric curve probes conditionally implies general negative-surface QUE, subpower supnorm and all-sequence marked three/four-point fields. Exact stationary planar fourth Wick-minus-atomic current, atomless cubic cancellation, genuine torus multi-scale model, hyperbolic spherical covariance, parity and spiked-sphere obstructions. Full Gaussian Berry and nodal laws are not claimed. Ten Master seats unchanged; microscopic scale, hidden marks and comparator equivalence are Phase-2 gates.

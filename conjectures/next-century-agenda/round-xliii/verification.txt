@@ -1,0 +1,35 @@
+3D L2 threshold: 299
+3D L4 threshold: 299
+Bessel sign certificate: 1
+Gaussian fourth covariance combinatorics: 3
+analytic tangency scale: 2,277
+annulus crossover: 2
+annulus exact coefficient: 40
+arc crossing constant: 1
+band crossover exponent: 2,277
+boundary commutators: 6
+bulk crossing constant: 1
+cosets and sheets: 12
+decreasing Bessel tail: 98
+fifth moment coefficient: 1
+flat cutoff majorant: 99
+isotropic gradient tensor: 1
+nodal probability: 1
+non-Gaussian latitude fourth: 1
+nonantipodal: 228
+nonpaired sum: 38
+orthogonal product on shell: 16
+phase fourth: 2
+phase variance: 2
+primitive resonance first order: 13
+primitive six-wave relation: 15,625
+projector variance: 1,000
+self-normalizing point stabilizer: 6
+sixth cumulant: 1
+sixth moment: 1
+sphere fourth contraction: 1,000
+surface subpower model: 99
+three-sheet monodromy: 1
+uniform coefficient factor: 1,000
+unit four-wave 3D shell: 152
+TOTAL: 24,603 exact supporting checks passed; no conjecture certified.
