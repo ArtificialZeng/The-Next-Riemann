@@ -1,0 +1,72 @@
+Numerical polygon optimization (sampled maxima of inverse-chart Jacobian; not certified global maxima)
+r=0.10 m= 3 sample=1.0000047169 s=0.0998334 theta=0.5235881
+r=0.10 m= 4 sample=1.0000125418 s=0.0998334 theta=0.7853982
+r=0.10 m= 5 sample=1.0000047032 s=0.0998334 theta=0.3140570
+r=0.10 m= 6 sample=1.0000047169 s=0.0998334 theta=0.5235961
+r=0.10 m= 7 sample=1.0000047032 s=0.0998334 theta=0.1869996
+r=0.10 m= 8 sample=1.0000047032 s=0.0998334 theta=0.3928264
+r=0.10 m=12 sample=1.0000047032 s=0.0998334 theta=0.0218166
+r=0.10 m=24 sample=1.0000047032 s=0.0998334 theta=0.1745329
+r=0.10 m=64 sample=1.0000047032 s=0.0998334 theta=0.0163625
+r=0.30 m= 3 sample=1.0004019623 s=0.2955202 theta=0.5235988
+r=0.30 m= 4 sample=1.0010440453 s=0.2955202 theta=0.7853983
+r=0.30 m= 5 sample=1.0003914959 s=0.2955202 theta=0.9424524
+r=0.30 m= 6 sample=1.0004019623 s=0.2955202 theta=0.5236001
+r=0.30 m= 7 sample=1.0003914915 s=0.2955202 theta=0.2246917
+r=0.30 m= 8 sample=1.0003917042 s=0.2955202 theta=0.3926993
+r=0.30 m=12 sample=1.0003914916 s=0.2955202 theta=0.2618844
+r=0.30 m=24 sample=1.0003914915 s=0.2955202 theta=0.2508911
+r=0.30 m=64 sample=1.0003914915 s=0.2955202 theta=0.0328528
+r=0.60 m= 3 sample=1.0077071677 s=0.5646425 theta=1.5707963
+r=0.60 m= 4 sample=1.0184819647 s=0.5646425 theta=0.7853982
+r=0.60 m= 5 sample=1.0069285132 s=0.5646425 theta=0.9424780
+r=0.60 m= 6 sample=1.0077071677 s=0.5646425 theta=0.5235988
+r=0.60 m= 7 sample=1.0069228100 s=0.5646425 theta=0.6731984
+r=0.60 m= 8 sample=1.0069888472 s=0.5646425 theta=0.3926991
+r=0.60 m=12 sample=1.0069232724 s=0.5646425 theta=0.2617995
+r=0.60 m=24 sample=1.0069227646 s=0.5646425 theta=0.1317517
+r=0.60 m=64 sample=1.0069227646 s=0.5646425 theta=0.0736311
+r=1.00 m= 3 sample=1.0988359937 s=0.8414710 theta=1.5707963
+r=1.00 m= 4 sample=1.1955590118 s=0.8414710 theta=0.7853981
+r=1.00 m= 5 sample=1.0743027880 s=0.8414710 theta=0.3141593
+r=1.00 m= 6 sample=1.0988359937 s=0.8414710 theta=0.5235988
+r=1.00 m= 7 sample=1.0726161889 s=0.8414710 theta=0.2243995
+r=1.00 m= 8 sample=1.0792519360 s=0.8414710 theta=0.3926991
+r=1.00 m=12 sample=1.0729787375 s=0.8414710 theta=0.2617994
+r=1.00 m=24 sample=1.0724765591 s=0.8414710 theta=0.1309007
+r=1.00 m=64 sample=1.0724763012 s=0.8414710 theta=0.0531780
+r=1.40 m= 3 sample=2.3477116334 s=0.9854497 theta=1.5707963
+r=1.40 m= 4 sample=3.0267286139 s=0.9854497 theta=0.7853982
+r=1.40 m= 5 sample=1.9322153298 s=0.9854497 theta=0.3141593
+r=1.40 m= 6 sample=2.3477116334 s=0.9854497 theta=0.5235988
+r=1.40 m= 7 sample=1.7944017393 s=0.9854497 theta=0.6731984
+r=1.40 m= 8 sample=2.0760750075 s=0.9854497 theta=0.3926991
+r=1.40 m=12 sample=1.8473171699 s=0.9854497 theta=0.2617994
+r=1.40 m=24 sample=1.7066519339 s=0.9854497 theta=0.1308997
+r=1.40 m=64 sample=1.6923249990 s=0.9854497 theta=0.0490871
+Riccati integrable growth: 441
+Riccati integral: 441
+affine covariance: 1,200
+all-dimensional quartic cancellation: 99
+angular harmonic exact diagonal: 1,521
+angular model expansion: 1,521
+angular moment sequence: 49
+angular second moment: 99
+arcsine cubic moment: 99
+arcsine quintic moment: 99
+chart quadratic coefficient: 99
+max-plus dominated by input: 1,200
+max-plus idempotence: 1,200
+max-plus nonexpansion: 1,200
+nested-envelope strict noncommutation: 1
+offset invariant under projector: 8,350
+pointwise Liouville trace zero: 4,725
+positive Taylor product lower bound: 4,950
+quadratic lower determinant: 4,725
+sheet fixed: 8,350
+trace-free angular determinant identity: 1,521
+trace-free determinant exact: 4,725
+uniform squared cap bound: 4,950
+unit angular vector: 21
+visual exponential modulus on tree: 64,008
+TOTAL: 115,594 exact supporting checks passed; 33,345 floating-point polygon evaluations (not proof certificates).
