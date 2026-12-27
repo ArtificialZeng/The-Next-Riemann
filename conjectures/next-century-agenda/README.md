@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XI — joint arithmetic spectral realization
+
+[Round XI](round-xi/README.md) · [中文](round-xi/README.zh.md) · [Audit](round-xi/audit.md). New provisional SSS*-track contender JASR gives a precise independent tensor-log positivity converse for single-orbit joint integral spectra. Necessity, exact critical-cube rigidity, nonabelian correlated model and positive trace-lattice correspondence accompany the open d≥2 converse. Finite-resolution polynomial anomaly visibility is a positive supporting theorem, not a second flagship. Current provisional order QLPE, CSSC, JASR; the new candidate is not an unqualified SSS* nomination or SSS+ certification.
+
 ## Round X — arithmetic and Euler structural countertheorems
 
 [Ten-round ledger and main results](round-x/README.md) · [中文](round-x/README.zh.md) · [Audit](round-x/audit.md). The Galois-Orbit Regulator Gap is refuted before admission by small canonical-height points with full S_n orbits, maximal trace-zero rank, and an exact scalar positive Gram spectrum. Critical, energy-conserving stationary Euler shears destroy raw angular tensor convergence and even unique logarithmic means, with a general necessary angular-probe restriction. No new SSS* candidate; QLPE and CSSC remain the two active flagship tracks under the stricter review, Round VI nominations are reserves, EHCD S* and NFCR withdrawn. No certified SSS+.

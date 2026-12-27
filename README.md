@@ -12,6 +12,17 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XI — positive joint arithmetic spectral realization
+
+[Round XI agenda and updated flagship ledger](conjectures/next-century-agenda/round-xi/README.md) · [中文](conjectures/next-century-agenda/round-xi/README.zh.md) · [Four-gate audit](conjectures/next-century-agenda/round-xi/audit.md)
+
+| Priority | Origin | Research | Status |
+|---:|---|---|---|
+| 1 | **Original higher-dimensional conjecture** | [Joint Arithmetic Spectral Realization (JASR)](conjectures/next-century-agenda/round-xi/joint-arithmetic-spectral-realization.md): all independent tensor log-polynomial norm inequalities characterize single generic integral joint Galois spectra; canonical positive trace-lattice dictionary. | **New provisional SSS*-track contender**; necessary direction, exact critical box, nonabelian correlated model and d=1 prior theorem established; higher-dimensional reverse direction open, no named Clay implication. |
+| 2 | **Original supporting derivation** | [Finite-resolution charge-polynomial anomaly visibility](conjectures/next-century-agenda/round-xi/polynomial-anomaly-visibility.md): two positive proofs, abstract moment-energy theorem and exact obstruction to fixed-degree upgrade. | Unconditional supporting theorem, not a new SSS* conjecture. |
+
+Current provisional flagship-track order: **QLPE, CSSC, JASR**. JASR is a new lower-confidence contender rather than an unqualified SSS* nomination. No proof of the central conjectures or SSS+ admission. The [Round X ten-round ledger](conjectures/next-century-agenda/round-x/README.md) is preserved as historical.
+
 ## Round X — exact obstructions in arithmetic spectra and critical Euler flows
 
 [Round X milestone and ten-round ledger](conjectures/next-century-agenda/round-x/README.md) · [中文十轮总账](conjectures/next-century-agenda/round-x/README.zh.md) · [Adversarial audit](conjectures/next-century-agenda/round-x/audit.md)
