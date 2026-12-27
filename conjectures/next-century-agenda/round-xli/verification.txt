@@ -1,0 +1,33 @@
+Euler-lift exact counts: 70
+Floer rank gap: 70
+Hensel lift: 90
+abelian inversion orbits: 70
+central extension residues distinct: 25,105
+cyclotomic primitive cube: 1
+cyclotomic roots: 1
+exact matrix nontrivial cubic central power: 1
+exact real form counts: 70
+exact real weight: 3
+exact reflection and third root: 1
+exact target trace: 1
+exact trace convexity identity: 1
+exact weight sum: 1
+exact weighted-unitary X: 1
+exact weighted-unitary Y: 1
+generic skein dimension: 70
+higher-rank trace bound rational: 77
+identical signed fiber exponent: 77
+marked linking distinction: 10
+oriented linking isometry: 10
+primitive slopes: 77
+rank-four cubic center: 231
+rank-four eigenangle determinant: 77
+rank-four signed filling center: 77
+rank-two nonsingular locus: 77
+rational cone negative exact: 70
+rational cone positive exact: 70
+simple irreducible eigenvalue angle: 150,630
+taut zero Euler condition excluded: 10
+trefoil staircase A rank-one homology: 25
+trefoil staircase induced maps: 25
+TOTAL: 177,100 exact supporting checks passed; no conjecture certified.

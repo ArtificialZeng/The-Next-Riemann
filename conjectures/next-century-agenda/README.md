@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign VI-B pre-flight — Round XLI (no nomination; ten seats locked)
+
+[Round XLI](round-xli/README.md) · [中文](round-xli/README.zh.md) · [Proofs](round-xli/rank-filtered-surgery.md) · [Audit](round-xli/selection-audit.md) · [Century map](round-xli/century-map.md). **Campaign VI-B preflight: exact low-dimensional topology theorems; no SSS+ nomination.** Infinite trefoil surgery pairs with identical full embedded SL2 representation schemes, reduced SL3 loci and isometric unmarked linking pairings have equal generic skein rank 18k−2 but hat Floer ranks 6k and 14k−2. Explicit SU4 first separating rank and exact Euler-lift congruence reintroduce genuinely missing geometric information. Neither the relative L-space nor the known skein rank program is a new independent second pillar. Ten seats locked; unranked research program retained.
+
 ## Campaign VI pre-flight — Round XL (no nomination; ten seats locked)
 
 [Round XL](round-xl/README.md) · [中文](round-xl/README.zh.md) · [Audit](round-xl/selection-audit.md) · [40-round milestone](round-xl/milestone-ledger.md) · [Century map](round-xl/century-map.md). **40-round milestone: positive Continent A research, no Campaign VI SSS+ nomination.** Exact optimal effective-degree budget on a fixed CM elliptic square is 2 in characteristic zero/split primes and ceil(sqrt(p+1)) at inert primes; ordinary discriminant law, polarized rational-isogeny blindness across characteristics, fixed-budget specialization, and exact product higher-codimension activation. The naive two-ended saturation is equivalent to an artificial Hodge/Tate conjunction on its stated domain; no independent second major pillar was obtained. Degree-filtered cycle spectrum retained as an unranked program; all ten Master seats locked.

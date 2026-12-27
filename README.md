@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XLI — character-Floer rank filtration and Euler-marked detection
+
+[Report](conjectures/next-century-agenda/round-xli/README.md) · [中文](conjectures/next-century-agenda/round-xli/README.zh.md) · [Proofs](conjectures/next-century-agenda/round-xli/rank-filtered-surgery.md) · [Audit](conjectures/next-century-agenda/round-xli/selection-audit.md).
+
+**Campaign VI-B preflight: exact low-dimensional topology theorems; no SSS+ nomination.** Infinite trefoil surgery pairs with identical full embedded SL2 representation schemes, reduced SL3 loci and isometric unmarked linking pairings have equal generic skein rank 18k−2 but hat Floer ranks 6k and 14k−2. Explicit SU4 first separating rank and exact Euler-lift congruence reintroduce genuinely missing geometric information. Neither the relative L-space nor the known skein rank program is a new independent second pillar. Ten seats locked; unranked research program retained.
+
 ## Round XL — forty-round milestone: mixed-characteristic cycle spectrum
 
 [Round XL](conjectures/next-century-agenda/round-xl/README.md) · [中文](conjectures/next-century-agenda/round-xl/README.zh.md) · [Four-gate audit](conjectures/next-century-agenda/round-xl/selection-audit.md) · [40-round ledger](conjectures/next-century-agenda/round-xl/milestone-ledger.md) · [Century map](conjectures/next-century-agenda/round-xl/century-map.md).
