@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXXIX — Campaign V conclusion: PPCC admitted at SSS*
+
+[Final report](conjectures/next-century-agenda/round-xxxix/README.md) · [中文](conjectures/next-century-agenda/round-xxxix/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxxix/final-audit.md) · [2027–2127 blueprint](conjectures/next-century-agenda/round-xxxix/century-blueprint.md) · [Ten-seat Master Portfolio](conjectures/next-century-agenda/README.md#master-open-flagship-portfolio--round-xxxvi-27-december-2026).
+
+**PPCC admitted as Master Open Flagship #10, SSS* track, provisional Open *; not SSS+.** All-N SU(N) real/imaginary fundamental source disk radius 1/32 and holomorphic commutator disk 1/(4e); real commutator all-rank disk remains open. Genuine 2D critical tilt pinching, explicit OS-local spatial slice flow and exact 4D quadratic lattice-to-continuum nondegenerate covariance calibration; full finite center-sector density. Interacting 4D nontrivial matching and independent fourth pillar not established. Campaign V closed, nine earlier seats locked; AMCA remains sole SSS+ architectural target.
+
 ## Round XXXVIII — Campaign V Phase 2: PPCC UV and source-zero crucible
 
 [Report](conjectures/next-century-agenda/round-xxxviii/README.md) · [中文](conjectures/next-century-agenda/round-xxxviii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxxviii/phase-two-audit.md) · [Source-zero theorem](conjectures/next-century-agenda/round-xxxviii/source-zeros.md).

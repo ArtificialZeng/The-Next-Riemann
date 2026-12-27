@@ -1,0 +1,5 @@
+Exploratory 3D quadrature: tau=.15, square side=1, mass=.3, t=.5; V(0), V(t)
+a=  0.5 K100=[0.0683306  0.02476871] K140=[0.0683306 0.0247687]; scaled leading coefficient at g=1: 0.0003067443206
+a= 0.25 K100=[0.06221479 0.02225916] K140=[0.06221386 0.02225824]; scaled leading coefficient at g=1: 0.0002477145356
+a=0.125 K100=[0.06152363 0.02186548] K140=[0.06149118 0.0218339 ]; scaled leading coefficient at g=1: 0.000238359632
+a=    0 K100=[0.06130401 0.02169576] K140=[0.06130382 0.02169557]; scaled leading coefficient at g=1: 0.0002353488341
