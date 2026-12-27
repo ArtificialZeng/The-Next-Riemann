@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign II — Round XXX Phase 2 (separate nomination, not yet admitted)
+
+[CFDA Phase 2](round-xxx/README.md) · [中文](round-xxx/README.zh.md) · [Audit](round-xxx/phase-two-audit.md). **SSS+ target, provisional Open *.** Full quadratic-subfield residue-kernel classification, improved global lower bound, exact N_min(64)=6; extensive finite-field tests and restricted nonlinear/decoder theorems. Conditional PQ-OWF, average-case NP, succinct PRS and marked leakage (generic mechanism/geometry distinction), false nonuniform Avoid inference, actual super-Weil mass, repeated-pole nonlinear barrier, typed AS/Kummer functor. Actual cryptographic/logical anti-equivalence unresolved. Seven Master seats unchanged; AMCA locked.
+
 ## Campaign II — Round XXIX Phase 1 (separate nomination, not yet admitted)
 
 [CFDA](round-xxix/README.md) · [中文](round-xxix/README.zh.md) · [Audit](round-xxix/phase-one-audit.md). **Original proposed specific geometric law, SSS+ architectural target, provisional Open *.** Circuit–Frobenius transform on simple-pole Artin–Schreier covers with one circuit-discrepancy scaling axiom; conditional NP outside P/poly and BQP, deterministic quasipolynomial PIT, and a specific finite-field VNP witness-count family. Genuine nonlinear calibration and exact square-root subfield parity obstacle. Model-level anti-collapse only; the precise cryptographic novelty remains a Phase-2 gate. Seven-seat portfolio below unchanged; AMCA locked.
