@@ -1,0 +1,27 @@
+HH2 Weyl subtraction: 729 exact assertions
+HH2 branching: 1 exact assertions
+HH2 cumulative breakpoints: 2 exact assertions
+HH2 dimension check: 9 exact assertions
+HH2 exact cumulative mass: 2 exact assertions
+HH2 gamma1: 4 exact assertions
+HH2 hyperbolic moments: 2 exact assertions
+HH2 infinite tail positivity: 2 exact assertions
+HH2 initial packet positivity: 2 exact assertions
+HH2 interval positivity: 8 exact assertions
+HH2 root polynomials: 7 exact assertions
+HH2 shifted density: 10 exact assertions
+HH2 total negative correction: 4 exact assertions
+Hodge independent near-Hodge vectors: 1640 exact assertions
+Hodge lattice: 2 exact assertions
+Hodge rational approximate kernel: 6560 exact assertions
+Hodge residuals: 27 exact assertions
+Sp4 branching: 20 exact assertions
+Sp4 rational energy inequality: 5 exact assertions
+branching: 4 exact assertions
+cycle density rank/index: 69 exact assertions
+gamma reconstruction: 13 exact assertions
+principal polarization: 2 exact assertions
+quartic Euler characteristic: 99 exact assertions
+quartic primitive rank: 99 exact assertions
+semigroup translated saturation: 1250 exact assertions
+PASS: 10572 exact assertions; analytic proofs are separate.

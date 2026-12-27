@@ -1,0 +1,37 @@
+# Round XVIII audit — exact scope of the heat conjectures
+
+## 1. Separate the metric classes and the scales
+
+Retain BSP (the topological L² Betti gamma conjecture of Round XVI) unchanged. For a closed oriented nonpositively curved manifold let \(G_j(s)\) be the coefficients of the *equivariant integrated* de Rham heat trace polynomial in the binomial gamma basis. The following are distinct statements.
+
+* **BSP-heat/sec:** \(G_j(s)\ge0\) for all \(s>0,j\), on all closed metrics of nonpositive sectional curvature. This is open here.
+* **BSP-heat/op:** the same integrated inequality restricted to metrics whose curvature operator \(Q:\Lambda^2 TM\to\Lambda^2 TM\) is nonpositive. This is a protected subclass, not a theorem at finite time. Of course sec-version would imply op-version; the reverse is not asserted.
+* A **pointwise** sec-version using the heat-kernel diagonal rather than its integral was unconditionally disproved in Round XVII. The local obstruction does not prove a negative global integral or disprove BSP. No change is made to that historical proof. Its correct coefficient is \((-1)^j/j!\), not its reciprocal.
+
+For op-metrics the exact Round XVII small-time formula
+\[
+ g_j(s,x)=(4\pi s)^{-n/2}\left[\frac{(-1)^j}{j!}s^j L_j(g,x)+O(s^{j+1})\right]
+\]
+has nonnegative leading curvature coefficient pointwise: diagonalize \(-Q=\sum \lambda_i \xi_i\otimes\xi_i\) with \(\lambda_i\ge0\). The trace of its \(j\)-fold double-form exterior product is a sum of nonnegative squared norms \(\lambda_{i_1}\cdots\lambda_{i_j}\|\xi_{i_1}\wedge\cdots\wedge\xi_{i_j}\|^2\). Under the normalization \(L_j=2^j\operatorname{tr} Q^j\) this gives \((-1)^j L_j\ge0\). If the integrated leading coefficient is strictly positive, \(G_j(s)>0\) for sufficiently small positive \(s\); if it vanishes, this leading term alone proves nothing about the remainder. Noncompact symmetric spaces are op-metrics: for tangent vectors, the curvature operator quadratic form is minus the squared norm of the bracket map \(\Lambda^2\mathfrak p\to\mathfrak k\) with the compact-sign inner product, after common positive metric normalization. Thus these spaces are immune to the *specific Geroch leading-term obstruction*, not automatically to all finite-time sign failures.
+
+At \(s=\infty\), monotone convergence of each heat trace to its L² Betti number gives the ordinary BSP coefficients by a finite linear transformation. Positivity of the heat law on either metric class proves the topological statement only for manifolds in that class. Round XVII's actual closed negatively curved implant is not in the op-class on its bad chart. Its integrated \(G_3\) was not shown negative. No new general integrated counterexample is asserted here.
+
+## 2. Two nontrivial protected finite-time models
+
+The companion [equal-rank-heat.md](equal-rank-heat.md) proves strict positivity for **every** heat time on the irreducible rank-two space \(\mathrm{Sp}_4(\mathbb R)/U(2)\) of real dimension 6, and on quaternionic hyperbolic \(\mathbb H H^2\) of real dimension 8. Both have nonzero middle L² cohomology. Unlike previous real and complex hyperbolic arguments, some signed sums of *unshifted* Plancherel densities in these examples need not be positive pointwise: the successful comparison is by cumulative mass as a function of the **actual Casimir energy**. Laplace transforms preserve that partial order. The inequalities in the paper are exact analytic ones, not heat-time grid checks.
+
+These results enlarge BSP-heat/op's verified models, without proving the general op-law or moving either conjecture to SSS+. The next difficult test is an irreducible noncompact symmetric space of higher rank, where several nonassociate parabolics and spectral offsets coexist. General CH dimension is still open beyond the previous certificate range. The pointwise variable-curvature Geroch issue and global integral problem remain separate.
+
+## 3. Early-kill record for the sixth flagship
+
+| Lane | New evidence | Failed admission gate |
+|---|---|---|
+| Hodge / integral cycle lattice | [Theta threshold](hodge-theta-threshold.md): exact polynomial-resolution boundary, all-order Liouville false rank at rank 1; [cycle density](cycle-density.md): exact index-volume factorization and Hodge equivalence | Strong positivity of the counting rate is equivalent to Hodge and not yet forced by an independent mechanism. Uniform analytic recovery is false over complex projective moduli; even effective Hodge-rank recovery would not give actual cycles. |
+| Complexity / proof topology | [Complexity obstructions](complexity-barriers.md): smooth constant-degree linear-size circuits have exponentially large topology and primitive middle Betti rank; known monotone/easy-unrestricted split and recent reported VP/VNP results | Positivity or unweighted topology alone cannot force unrestricted lower bounds. No construction that preserves both cancellation and locality and proves a major new reduction. |
+| PDE / dynamical geometry | Retain the Round X shear and Round XII neck tests; no route offered by the present cumulative-energy comparison for arbitrary nonlinear flows | A defect depending solely on already known dissipative transfer is blind to loss of regularity in rough energy-conserving shears; a scalar energy measure cannot bound independent neck indices. A new proposal must prove rather than assume compactness for a refined operator. |
+
+The November 2026 reported arithmetic-circuit hierarchy separations materially change the complexity target. The December 2026 [Depth-optimal coherent encoding of good quantum LDPC codes](https://arxiv.org/abs/2612.26879) reports exact logarithmic-depth encoding and Gibbs preparation for its specific good-code families; consequently a purported generic superlogarithmic preparation obstruction cannot use good rate and distance alone without a careful model distinction. This is not a theorem about every qLDPC, Quantum PCP, or arbitrary pure-state preparation; we cite the report as a firewall, not a dependency.
+
+PDE literature boundary: Constantin–Ignatova–Vicol, [Regularity for axisymmetric Navier–Stokes with an Euler length](https://arxiv.org/abs/2609.20762) and [Regularity of asymptotically axisymmetric solutions with analytic forcing](https://arxiv.org/abs/2609.20803) (September 2026) use explicit anisotropic bounds and forcing assumptions; Petrillo–Glimm, [The Positive Defect Problem](https://arxiv.org/abs/2609.23868), formulates an energy-defect/flux target for unforced blowup, while distinguishing sufficiency from unknown necessity. The November [Landau–Raychaudhuri geometry of forced blowup](https://arxiv.org/abs/2611.38082) explicitly analyzes the reported forced construction, not the general unforced problem. These are precisely the restrictions a proposed universal defect invariant would have to improve. No new PDE theorem is asserted from these reports.
+
+A successful next candidate must bind rational period embedding to actual cycle generation, or preserve unrestricted algebraic cancellations in a tractable obstruction, or directly connect nonlinear regularity to a protected local invariant. The current round **does not nominate a sixth flagship**. Keep provisional order UFZT > QLPE > CSSC > BSP > JASR; all are hypotheses, not certified prize-level results. The density theorem is the strongest new conditional bridge this round, but equivalent statements alone are not sufficient for the independent-flagship criterion.

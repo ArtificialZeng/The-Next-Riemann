@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XVIII — shifted energy dominance and Hodge lattice thresholds
+
+[Round XVIII](round-xviii/README.md) · [中文](round-xviii/README.zh.md) · [Audit](round-xviii/audit.md). Strict full-time heat gamma positivity on equal-rank Sp4(R)/U(2) and quaternionic HH²; curvature-operator shield carefully bounded to leading terms. Two-scale Hodge-lattice theta threshold, principally polarized Picard-rank-one maximal false rank and twisted spectral blindness; effective cycle density exactly factors lattice index and cone volumes, positive iff rational Hodge. No independent forcing mechanism yet; smooth linear-circuit exponential topology obstruction. Five flagship tracks unchanged; no SSS+.
+
 ## Round XVII — all-order curvature and non-real-hyperbolic heat tests
 
 [Round XVII](round-xvii/README.md) · [中文](round-xvii/README.zh.md) · [Audit](round-xvii/audit.md). BSP supporting proofs: exact leading gamma/Lovelock law, closed strictly negative curvature pointwise counterexample with global integral still open, strict full-time CH^m positivity through m=50 (exact continuum certificate), strict SL₃(R)/SO(3) positivity, and exact Gal link transform. Flat projective tori have equal full bidegree spectra but differing divisor ranks, blocking one spectral-cycle shortcut. Five independent tracks unchanged, no SSS+ upgrade.
