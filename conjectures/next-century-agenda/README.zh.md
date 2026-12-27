@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第十六轮：BSP 二项谱正性与后 Singer 几何
+
+[中文十六轮总账](round-xvi/README.zh.md) · [英文目录](round-xvi/README.md) · [审计](round-xvi/audit.md)。新增原创 BSP 较低信心 SSS* 冲击候选：L²-Betti 多项式典范 γ 正锥，自包含条件推出一般 Hopf–Thurston 符号；全实双曲维数有限时间谱正性无条件证明；明确条件于近期 7D 反例构造，新切割—乘积—加倍给连通非中维多系数模型。K3 导出 Jordan 障碍与量子最优 stabilizer 方差支撑定理，无其他独立新旗舰。暂定 UFZT、QLPE、CSSC、BSP、JASR，未认证 SSS+。
+
 ## 第十五轮：Poly-UFZT 高次边界与十五轮全景总账
 
 [中文十五轮总账](round-xv/README.zh.md) · [英文目录](round-xv/README.md) · [审计](round-xv/audit.md)。固定高次无零管严格条件推出 Schinzel H、n²+1 与 Bateman–Horn 对数阶；更强移动多项式高度管有 Dedekind 根谱公式与最小素数/短区间条件推论。无条件统一素数幂剔除、首一移动常数次指数高度反例、有限域循环标定；常数深局域平凡基态重叠复零点排除量子快捷归约。四座独立旗舰不变，UFZT 含高次扩展，无 SSS+ 认证。
