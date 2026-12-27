@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第十四轮：无零管的 Dirichlet 边界与奇偶夹逼
+
+[中文总账](round-xiv/README.zh.md) · [英文目录](round-xiv/README.md) · [审计](round-xiv/audit.md)。UFZT 新增负活度周期平移—Dirichlet 边界条件归约，对奇偶本原实特征均给出对数幂零点排斥并推出条件类数下界；另有收缩管奇特征 Goldbach 多尺度归约。有限正系数高阶奇偶零点模型、primorial 多元碰撞精确局域漂移。2026 年 10 月已有更强的完整零点排除证明报告，明确划界。本轮零新增旗舰，四项继续按 UFZT、QLPE、CSSC、JASR 排序，无 SSS+ 认证。
+
 ## 第十三轮：统一因子分解无零管
 
 [中文总账](round-xiii/README.zh.md) · [英文目录](round-xiii/README.md) · [红队审计](round-xiii/audit.md)。本轮唯一原创开放母猜想 UFZT：可容许仿射整数族的多元素因子计数配分多项式具有统一复无零管。完全自包含的条件归约严格给出同素数簇正确对数计数指数，推出 Dickson、充分大偶数 Goldbach 和混合条件因子计数极限。暂定旗舰研究序 UFZT、QLPE、CSSC、JASR；无 SSS+ 认证。

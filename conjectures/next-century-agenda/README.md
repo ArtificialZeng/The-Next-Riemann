@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XIV — Dirichlet boundary and parity pinching
+
+[Round XIV](round-xiv/README.md) · [中文](round-xiv/README.zh.md) · [Audit](round-xiv/audit.md). The existing original UFZT candidate gains independent conditional bridges via signed negative activity and periodic shifts (all-parity L-value, real-zero gap and class-number bounds), and a shrinking-tube Goldbach average. Exact finite parity pinching and primorial k-way collision models expose the global vs local distinction. Stronger October 2026 exclusion reports credited, no new SSS+ or fifth flagship. Four current tracks remain UFZT, QLPE, CSSC, JASR.
+
 ## Round XIII — uniform factorization zero-free tube
 
 [Round XIII](round-xiii/README.md) · [中文](round-xiii/README.zh.md) · [Audit](round-xiii/audit.md). One new open original flagship-track candidate UFZT: the canonical joint prime-support polynomial has a uniform complex nonvanishing tube for admissible macroscopic affine systems. The self-contained conditional reduction proves \(X(\log X)^{-k+o(1)}\) simultaneous primes, hence Dickson and asymptotic Goldbach, plus mixed conditional factor-count statistics. Local, one-form and finite-field positive models, and explicit countermodels to naive stronger statements, accompany the conjecture. Provisional priority UFZT, QLPE, CSSC, JASR. No SSS+ certification.

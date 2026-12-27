@@ -1,0 +1,37 @@
+Exact parity & marginal identities: 2032
+Exact primorial local factors: 525
+global H=    30 X=  2000 k=2: corner=  114 primes=  109; diagonal disks 201/201
+  cube disks mesh 1/20: 441/441
+global H=    30 X=  2000 k=3: corner=   51 primes=   47; diagonal disks 201/201
+  cube disks mesh 1/20: 9261/9261
+global H=    30 X=  2000 k=4: corner=   22 primes=   19; diagonal disks 201/201
+global H=    30 X=  2000 k=5: corner=    5 primes=    4; diagonal disks 201/201
+global H=   210 X=  2000 k=2: corner=  137 primes=  132; diagonal disks 201/201
+global H=   210 X=  2000 k=3: corner=   71 primes=   66; diagonal disks 201/201
+global H=   210 X=  2000 k=4: corner=   33 primes=   30; diagonal disks 201/201
+global H=   210 X=  2000 k=5: corner=   13 primes=   12; diagonal disks 201/201
+global H=  2310 X=  2310 k=2: corner=  161 primes=  155; diagonal disks 201/201
+  cube disks mesh 1/20: 441/441
+global H=  2310 X=  2310 k=3: corner=   84 primes=   81; diagonal disks 201/201
+  cube disks mesh 1/20: 9261/9261
+global H=  2310 X=  2310 k=4: corner=   47 primes=   45; diagonal disks 201/201
+global H=  2310 X=  2310 k=5: corner=   23 primes=   21; diagonal disks 201/201
+global H= 30030 X= 30030 k=2: corner= 1285 primes= 1270; diagonal disks 201/201
+  cube disks mesh 1/20: 441/441
+global H= 30030 X= 30030 k=3: corner=  541 primes=  535; diagonal disks 201/201
+  cube disks mesh 1/20: 9261/9261
+global H= 30030 X= 30030 k=4: corner=  224 primes=  224; diagonal disks 201/201
+global H= 30030 X= 30030 k=5: corner=   90 primes=   90; diagonal disks 201/201
+global H=510510 X=510510 k=2: corner=14768 primes=14729; diagonal disks 201/201
+  cube disks mesh 1/20: 441/441
+global H=510510 X=510510 k=3: corner= 5518 primes= 5500; diagonal disks 201/201
+  cube disks mesh 1/20: 9261/9261
+global H=510510 X=510510 k=4: corner= 2031 primes= 2022; diagonal disks 201/201
+global H=510510 X=510510 k=5: corner=  707 primes=  706; diagonal disks 201/201
+Global coefficient/prime-power checks: 60
+Fully certified finite diagonal tubes radius 1/400: 20 / 20  disks passed: 4020
+Fully certified finite cube tubes radius 1/40: 8 / 8  disks passed: 38808
+Exact sieve-weight identities: 361
+Exact character/Euler/shift identities: 1469
+TOTAL exact assertions: 4447
+All exact assertions passed. Finite disk certificates are reported separately; neither infinite UFZT nor any L-zero result is numerically proved.
