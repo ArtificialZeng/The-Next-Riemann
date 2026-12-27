@@ -1,0 +1,31 @@
+# Algebraic cycles: an exact spectral blindness counterexample
+
+Round XVII independent screening theorem. Original explicit construction from classical elliptic curve isogeny and Hodge theory. No new flagship is admitted.
+
+**Theorem.** There is one flat Riemannian four-torus with two compatible projective complex structures giving abelian surfaces A and B such that their spectra (including multiplicities) of every de Rham Hodge Laplacian and every (p,q) Dolbeault Laplacian coincide, but their ranks of rational divisor cycle classes are different: 3 and 2, respectively. All elliptic factors can be chosen non-CM. Both complex structures may be chosen with the same orientation.
+
+**Construction and proof.** Identify the real torus with R⁴/Z⁴ and use diagonal metric with side lengths
+\[
+ (l_1,l_2,l_3,l_4)=(1,a,b,b/a),\quad a=2^{1/4},\ b=3^{1/4}.
+\]
+In the orthonormal coordinate frame, the first complex structure J pairs directions (1,2),(3,4) with their standard oriented ninety-degree rotations. Its complex torus is the product of elliptic curves E_(ia) and E_(i/a), where E_(it)=C/(Z+i t Z). These two elliptic curves are isomorphic (τ↦−1/τ), and non-CM: if τ=it is imaginary quadratic then t² is rational, whereas a²=√2 is irrational. The second orthogonal complex structure J' pairs (1,3),(4,2) in this order, preserving the orientation since the permutation (1,3,4,2) is even. It gives E_(ib)×E_(i a²/b). Each of these is an elliptic curve, so both product tori are projective by product polarization; the given flat metric is in each case Kähler. In the second case neither τ is imaginary quadratic, since b²=√3 and a⁴/b²=2/√3 are irrational.
+
+Two rectangular elliptic curves with parameters it,is (t,s>0) are isogenous if and only if an invertible rational Möbius transformation maps it to is; this follows by comparing finite-index lattices up to complex scalar. If its matrix is (A,B;C,D), the real and imaginary parts of A it+B=i s(C it+D) give
+\[
+ B=-stC,\qquad At=sD.
+\]
+If both st and s/t are irrational, these identities force all four rational entries to vanish. For t=b,s=a²/b, st=a²=√2 and s/t=√(2/3), both irrational. Thus the two factors of B are nonisogenous.
+
+The rational Hodge class subspace H²∩H^{1,1} of a product of two elliptic curves has dimension 2+dim_Q Hom(E_1,E_2)_Q. Indeed the Künneth decomposition gives two one-dimensional factor fundamental classes of type (1,1). The cross term H¹(E_1,Q)⊗H¹(E_2,Q) gives rational Hodge maps between the two weight-one Hodge structures using the polarization pairing (the dual Tate twist accounts for the degree shift). Such maps correspond to homomorphisms of elliptic curves up to rational multiples, since a complex-linear lattice map on rational homology becomes a holomorphic homomorphism after clearing a denominator. The two factor classes and all such rational cross terms are divisor classes by Lefschetz (1,1). For isomorphic non-CM factors the Hom dimension is 1 (endomorphisms up to rational multiples are Q); for nonisogenous factors it is zero. Hence ρ(A)=3 and ρ(B)=2.
+
+The Riemannian metric on the real torus is literally the same. All ordinary de Rham operators coincide, not merely their spectra. On a flat complex torus each type-(p,q) bundle has a global parallel frame of rank binom(2,p)binom(2,q); the Dolbeault Laplacian is componentwise half the scalar de Rham Laplacian by the Kähler identity. Thus for either complex structure the scalar eigenvalues are 4π²Σ_i k_i²/l_i² for k∈Z⁴, and the (p,q) Dolbeault eigenvalues are half these, with the same rank multiplicities. The entire heat/zeta spectral information in every bidegree therefore coincides. Yet the rational cycle ranks differ as proved. QED.
+
+The result is a simple but sharp obstruction to a prospective canonical cycle-detection law using only Hodge numbers, heat coefficients, eigenvalue distributions, gamma transforms, or scalar bidegree spectral zeta functions. Even fixing the full Riemannian metric and retaining the type-resolved spectra is insufficient. It does **not** rule out invariants using the rational lattice together with the actual Hodge projectors, periods, labeled eigenspaces or algebraic correspondences; indeed those data distinguish the models. Nor does it say that Hodge is false: both are surfaces and the divisor assertion follows unconditionally from the classical theorem.
+
+### Current frontier filter
+
+The exact CM/non-CM distinction matters because the [October 2026 CM abelian Hodge proof report](https://github.com/openai/math/tree/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026) and [K3 quadratic locus proof report](https://github.com/openai/math/tree/main/preprints/Algebraic-Kuga-Satake-correspondences-and-Hodge-conjectures-on-a-K3-quadratic-locus-September-30-2026) already concern stronger arithmetic cycle problems on specific families. Neither is used here. The [2026 Orlov kernel counterexample](https://arxiv.org/abs/2612.33890), alongside [Maulik–Shen–Yin's hyper-Kähler homological-motive progress](https://arxiv.org/abs/2601.20289), further narrows naive derived-cycle reconstruction as explained in XVI. A scalar spectral positivity reformulation that fails already at codimension one cannot supply a new nontrivial Hodge/Tate reduction without retaining arithmetic Hodge lattice data.
+
+The alternative symplectic direction also requires care: [Haim-Kislev–Ostrover, Annals of Mathematics 2026](https://annals.math.princeton.edu/2026/203-2/p05) provides a negative solution of the Viterbo volume-capacity conjecture, and the [August 2026 Arnold–Givental proof report](https://arxiv.org/abs/2608.27242) is a serious recent boundary on trying to repackage classical Floer positivity. We did not identify a surviving new canonical capacity conjecture with a self-contained distinct major implication. Proposed nonlinear PDE flux-energy criteria likewise failed to yield a new reduction rather than a familiar continuation hypothesis in different notation.
+
+**Admission.** No sixth independent flagship passed the early screening for Round XVII. This obstruction addresses one concrete natural mechanism and does not prove that no such new mechanism can exist. BSP and the earlier four provisional research tracks remain unchanged in count.
