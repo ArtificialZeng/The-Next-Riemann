@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第二座纵向攻坚最终判决：第三十一轮（Phase 3）
+
+[中文](round-xxxi/README.zh.md) · [英文](round-xxxi/README.md) · [最终审计](round-xxxi/final-audit.md) · [百年蓝图](round-xxxi/century-blueprint.md) · [3D 相图](round-xxxi/phase-diagram.svg)。**CFDA 降为 SSS* 研究轨，Open *，纳入第八座，不是第二座 SSS+。** 证明与特定公开、互异零点 Möbius 相关密钥安全游戏严格等价，故不能声称独立统摄多个千禧年难题。F64 六极点 S₃ 几何精确解释，二面体推广障碍，实际代数解码，等基域分布异 Frobenius 塔，新真实误差下界。原猜想未证，也未发现核心渐近反例；第一至第七座及 AMCA 状态不变。第二十九、三十轮下列 SSS+ 标注是原探索目标，以本轮判决为准。
+
 ## 第二座架构纵向攻坚：第三十轮（Phase 2）
 
 [中文](round-xxx/README.zh.md) · [英文](round-xxx/README.md) · [审计](round-xxx/phase-two-audit.md)。**CFDA：SSS+ 架构目标，Open *，不纳入总榜。** 所有平方二元子域权重核精确分类、全局半线性有理动力学新下界、F64 全局最小 6；真实有限域与非线性解码红队。条件 PQ-OWF、平均情形 NP、PRS 及任意一比特线性密钥泄漏鲁棒性；固定非一致 Avoid 困难性不成立。真实 Frobenius 绝对值总量障碍、重复极点满单值化仍可非线性区分、奇特征 AS/Kummer 分界。原猜想未证，密码学同义风险留待 Phase 3。AMCA 锁定，七座总榜不变。
@@ -10,9 +14,9 @@
 
 [中文](round-xxix/README.zh.md) · [英文](round-xxix/README.md) · [审计](round-xxix/phase-one-audit.md)。**CFDA（电路–Frobenius 差异架构），自主提出具体几何假设，SSS+ 架构目标，Open *，尚未纳入总榜。** 统一有符号上同调迹观测律条件推出 NP 不包含于 P/poly 与 BQP、一般整数/有限域 PIT 确定性准多项式算法，另给特定有限域 VNP 见证多项式. 无条件密集奇偶树/Clifford+T 标定、平方根规模子域奇偶反定理与加法子空间商公式。真实逻辑独立性及既有密码学强假设重合仍待 Phase 2 裁决。AMCA 锁定，原七座排序完全不变。
 
-## 当前 Master Open Flagship Portfolio（第二十八轮）
+## 当前 Master Open Flagship Portfolio（第三十一轮）
 
-[第二十八轮中文](round-xxviii/README.zh.md) · [英文](round-xxviii/README.md) · [2027–2127 蓝图](round-xxviii/century-blueprint.md)。AMCA 三轮纵向攻坚完结，正式纳入第七座开放旗舰；首个 **SSS+ 架构目标旗舰**，成熟度仍为**开放 `*`**（非官方千禧年级认证）。以下排序是架构研究优先级，原六座相对排序保持。
+[第二十八轮中文](round-xxviii/README.zh.md) · [英文](round-xxviii/README.md) · [2027–2127 蓝图](round-xxviii/century-blueprint.md)。AMCA 三轮纵向攻坚完结，正式纳入第七座开放旗舰；首个 **SSS+ 架构目标旗舰**，成熟度仍为**开放 `*`**（非官方千禧年级认证）。第三十一轮追加 CFDA 为 SSS* 研究轨，而非第二座 SSS+。原七座排序保持，以下为内部研究优先级，不是外部权威认证。
 
 | 原创开放旗舰 | 架构目标上限 | 已核实成熟度 | 论文目录 |
 |---|---|---|---|
@@ -23,8 +27,9 @@
 | CSSC | SSS* | 开放 * | [VII](round-vii/README.md) · [VIII](round-viii/README.md) |
 | BSP | SSS* | 开放 * | [XVI](round-xvi/README.md) · [XVIII](round-xviii/README.md) |
 | JASR | SSS* | 开放 * | [XI](round-xi/README.md) · [XII](round-xii/README.md) |
+| CFDA | SSS*（原 SSS+ 探索目标降级） | 开放 *；标记相关密钥严格等价，核心未证 | [XXIX](round-xxix/README.md) · [XXX](round-xxx/README.md) · [XXXI](round-xxxi/README.md) |
 
-本轮：GLGA 普适整数谐和均值门禁，符号权中心二阶分支真实指数；n²+1 CM 角度塌缩；独立原事件但对角非阿贝尔标记的五次有限域族；类型化融合、混合角度律与多 Mellin 极面；AMCA-Q 幂次节省条件与增长导子/柱集无条件障碍。七座均为开放猜想，未有 SSS+ 既成成果认证。
+第二十八轮结果：GLGA 普适整数谐和均值门禁，符号权中心二阶分支真实指数；n²+1 CM 角度塌缩；独立原事件但对角非阿贝尔标记的五次有限域族；类型化融合、混合角度律与多 Mellin 极面；AMCA-Q 幂次节省条件与增长导子/柱集无条件障碍。当时七座均为开放猜想，未有 SSS+ 既成成果认证；当前八座仍全部开放。
 
 ## 第二十七轮：纵向攻坚 Phase 2
 

@@ -1,0 +1,40 @@
+6 3 {0: 7, 1: 3}
+8 3 {0: 42}
+8 5 {0: 25}
+10 3 {0: 170}
+10 11 {0: 46}
+12 3 {0: 682}
+12 5 {0: 409}
+12 7 {0: 292}
+12 9 {0: 227}
+12 13 {0: 157}
+12 15 {0: 136}
+12 21 {0: 97}
+dihedral orbit exact supporting checks/evaluations 36396
+decoding raw 2 6 N 64 ranks (32, 63) chosen 96 matching 1
+XL 2 6 6 (128, 2510, 127, 0)
+XL 2 6 7 (1664, 3302, 1036, 12)
+decoding raw 3 4 N 16 ranks (15, 16) chosen 2 matching 1
+XL 3 4 4 (32, 794, 32, 0)
+XL 3 4 5 (416, 1586, 352, 8)
+XL 3 4 6 (2528, 2510, 1681, 12)
+decoding raw 4 3 N 8 ranks (8, 8) chosen 9 matching 7
+XL 4 3 3 (16, 299, 16, 0)
+XL 4 3 4 (208, 794, 184, 3)
+XL 4 3 5 (1264, 1586, 994, 3)
+decoding raw 4 4 N 16 ranks (16, 16) chosen 292 matching 3
+XL 4 4 4 (32, 2517, 32, 0)
+XL 4 4 5 (544, 6885, 479, 3)
+decoding raw 3 6 N 64 ranks (63, 64) chosen 2 matching 1
+XL 3 6 6 (128, 31180, 128, 0)
+truncated core d20 n4 m5 N22 raw (22, 22) chosen 33 marked-root-free matching 2 all-H-root-free 2
+XL truncated 5 (44, 21700, 44, 0)
+XL truncated 6 (924, 60460, 814, 0)
+monomial and rectangular-matrix bounds checked
+direct quadratic period/translation decoder verified
+same-source different Frobenius tower verified [[1, 2, -11, 32, 256], [1, 2, 25, 32, 256]]
+actual floor test q 64 max selected full parity sum 23
+actual floor test q 256 max selected full parity sum 55
+actual floor test q 1024 max selected full parity sum 117
+actual error-floor and deletion-wall tests complete
+Round XXXI exact supporting checks/evaluations: 42443

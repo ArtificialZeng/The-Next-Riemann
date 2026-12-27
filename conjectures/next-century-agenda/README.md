@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign II — Round XXXI final verdict (admitted at SSS*, not SSS+)
+
+[CFDA](round-xxxi/README.md) · [中文](round-xxxi/README.zh.md) · [Final audit](round-xxxi/final-audit.md) · [Century blueprint](round-xxxi/century-blueprint.md) · [Phase atlas](round-xxxi/phase-diagram.svg). **SSS* track, provisional Open *, seat #8.** Exact equivalence to the safe marked Möbius related-key security experiment blocks independent SSS+ promotion. Explicit S3 F64 exceptional geometry, invariant dihedral barrier, arbitrary-residue actual scans, actual subfield decoding/degree falls, equal base word law/distinct Frobenius tower, true moment error wall and typed wild/tame atlas. Core unproved; no interior asymptotic counterexample. Campaign complete. Older CFDA entries below are historical exploratory targets, not the current rating.
+
 ## Campaign II — Round XXX Phase 2 (separate nomination, not yet admitted)
 
 [CFDA Phase 2](round-xxx/README.md) · [中文](round-xxx/README.zh.md) · [Audit](round-xxx/phase-two-audit.md). **SSS+ target, provisional Open *.** Full quadratic-subfield residue-kernel classification, improved global lower bound, exact N_min(64)=6; extensive finite-field tests and restricted nonlinear/decoder theorems. Conditional PQ-OWF, average-case NP, succinct PRS and marked leakage (generic mechanism/geometry distinction), false nonuniform Avoid inference, actual super-Weil mass, repeated-pole nonlinear barrier, typed AS/Kummer functor. Actual cryptographic/logical anti-equivalence unresolved. Seven Master seats unchanged; AMCA locked.
@@ -12,9 +16,9 @@
 
 [CFDA](round-xxix/README.md) · [中文](round-xxix/README.zh.md) · [Audit](round-xxix/phase-one-audit.md). **Original proposed specific geometric law, SSS+ architectural target, provisional Open *.** Circuit–Frobenius transform on simple-pole Artin–Schreier covers with one circuit-discrepancy scaling axiom; conditional NP outside P/poly and BQP, deterministic quasipolynomial PIT, and a specific finite-field VNP witness-count family. Genuine nonlinear calibration and exact square-root subfield parity obstacle. Model-level anti-collapse only; the precise cryptographic novelty remains a Phase-2 gate. Seven-seat portfolio below unchanged; AMCA locked.
 
-## Master Open Flagship Portfolio — Round XXVIII, 27 December 2026
+## Master Open Flagship Portfolio — Round XXXI, 27 December 2026
 
-[Phase 3](round-xxviii/README.md) · [中文](round-xxviii/README.zh.md) · [Blueprint](round-xxviii/century-blueprint.md) · [Final audit](round-xxviii/phase-three-audit.md). Vertical AMCA campaign complete; admitted as seventh open flagship, first dedicated **SSS+ architectural target** (not certified SSS+). Order below reflects architectural research priority, not theorem status or recognized award.
+[Phase 3](round-xxviii/README.md) · [中文](round-xxviii/README.zh.md) · [Blueprint](round-xxviii/century-blueprint.md) · [Final audit](round-xxviii/phase-three-audit.md). Vertical AMCA campaign complete; admitted as seventh open flagship, first dedicated **SSS+ architectural target** (not certified SSS+). Campaign II now appends CFDA at SSS* only, not as a second SSS+ architecture. The original seven relative priorities are unchanged. Order below is an internal research priority, not theorem status or recognized award.
 
 | Active Original flagship | Target stature | Certified maturity | Main materials |
 |---|---|---|---|
@@ -25,6 +29,7 @@
 | CSSC | SSS* track | Open `*` | [VII](round-vii/README.md), [VIII](round-viii/README.md) |
 | BSP | SSS* track | Open `*` | [XVI](round-xvi/README.md), [XVIII](round-xviii/README.md) |
 | JASR | SSS* track | Open `*` | [XI](round-xi/README.md), [XII](round-xii/README.md) |
+| CFDA | SSS* track (downgraded from exploratory SSS+ target) | Open *: exact marked RKA equivalence; core unproved | [XXIX](round-xxix/README.md), [XXX](round-xxx/README.md), [XXXI](round-xxxi/README.md) |
 
 Round XXVIII results: universal bounded-weight GLGA harmonic-mean integrality and branch obstruction; second-order signed central exponent and exact 37a1 rank proof; CM norm angular collapse; actual proper monodromy with independent prime flags; typed hybrid mixed theorem, collision algebra and multi-Mellin pole; optional AMCA-Q degree saving and unconditional growing-cylinder/conductor barriers. All earlier rank-one LGA overlap and true arithmetic C3 limitations retained; no additional flagship or achieved SSS+ certified.
 

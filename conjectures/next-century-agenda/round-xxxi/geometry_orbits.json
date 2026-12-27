@@ -1,0 +1,226 @@
+{
+  "scans": [
+    {
+      "degree": 6,
+      "q": 64,
+      "r": 3,
+      "pole_count": 6,
+      "regular_orbits": 10,
+      "kernel_dimension_histogram": {
+        "0": 7,
+        "1": 3
+      },
+      "exceptional_orbits": [
+        {
+          "t": 15,
+          "poles": [
+            8,
+            15,
+            17,
+            25,
+            54,
+            57
+          ],
+          "kernel_dimension": 1,
+          "invariant_kernel_basis": [
+            15
+          ],
+          "full_support_witnesses": [
+            [
+              8,
+              15,
+              17,
+              25,
+              54,
+              57
+            ]
+          ]
+        },
+        {
+          "t": 22,
+          "poles": [
+            3,
+            13,
+            14,
+            22,
+            40,
+            62
+          ],
+          "kernel_dimension": 1,
+          "invariant_kernel_basis": [
+            22
+          ],
+          "full_support_witnesses": [
+            [
+              3,
+              13,
+              14,
+              22,
+              40,
+              62
+            ]
+          ]
+        },
+        {
+          "t": 24,
+          "poles": [
+            5,
+            18,
+            23,
+            24,
+            43,
+            51
+          ],
+          "kernel_dimension": 1,
+          "invariant_kernel_basis": [
+            24
+          ],
+          "full_support_witnesses": [
+            [
+              5,
+              18,
+              23,
+              24,
+              43,
+              51
+            ]
+          ]
+        }
+      ],
+      "checks": 605
+    },
+    {
+      "degree": 8,
+      "q": 256,
+      "r": 3,
+      "pole_count": 6,
+      "regular_orbits": 42,
+      "kernel_dimension_histogram": {
+        "0": 42
+      },
+      "exceptional_orbits": [],
+      "checks": 339
+    },
+    {
+      "degree": 8,
+      "q": 256,
+      "r": 5,
+      "pole_count": 10,
+      "regular_orbits": 25,
+      "kernel_dimension_histogram": {
+        "0": 25
+      },
+      "exceptional_orbits": [],
+      "checks": 305
+    },
+    {
+      "degree": 10,
+      "q": 1024,
+      "r": 3,
+      "pole_count": 6,
+      "regular_orbits": 170,
+      "kernel_dimension_histogram": {
+        "0": 170
+      },
+      "exceptional_orbits": [],
+      "checks": 1363
+    },
+    {
+      "degree": 10,
+      "q": 1024,
+      "r": 11,
+      "pole_count": 22,
+      "regular_orbits": 46,
+      "kernel_dimension_histogram": {
+        "0": 46
+      },
+      "exceptional_orbits": [],
+      "checks": 1115
+    },
+    {
+      "degree": 12,
+      "q": 4096,
+      "r": 3,
+      "pole_count": 6,
+      "regular_orbits": 682,
+      "kernel_dimension_histogram": {
+        "0": 682
+      },
+      "exceptional_orbits": [],
+      "checks": 5459
+    },
+    {
+      "degree": 12,
+      "q": 4096,
+      "r": 5,
+      "pole_count": 10,
+      "regular_orbits": 409,
+      "kernel_dimension_histogram": {
+        "0": 409
+      },
+      "exceptional_orbits": [],
+      "checks": 4913
+    },
+    {
+      "degree": 12,
+      "q": 4096,
+      "r": 7,
+      "pole_count": 14,
+      "regular_orbits": 292,
+      "kernel_dimension_histogram": {
+        "0": 292
+      },
+      "exceptional_orbits": [],
+      "checks": 4679
+    },
+    {
+      "degree": 12,
+      "q": 4096,
+      "r": 9,
+      "pole_count": 18,
+      "regular_orbits": 227,
+      "kernel_dimension_histogram": {
+        "0": 227
+      },
+      "exceptional_orbits": [],
+      "checks": 4549
+    },
+    {
+      "degree": 12,
+      "q": 4096,
+      "r": 13,
+      "pole_count": 26,
+      "regular_orbits": 157,
+      "kernel_dimension_histogram": {
+        "0": 157
+      },
+      "exceptional_orbits": [],
+      "checks": 4409
+    },
+    {
+      "degree": 12,
+      "q": 4096,
+      "r": 15,
+      "pole_count": 30,
+      "regular_orbits": 136,
+      "kernel_dimension_histogram": {
+        "0": 136
+      },
+      "exceptional_orbits": [],
+      "checks": 4367
+    },
+    {
+      "degree": 12,
+      "q": 4096,
+      "r": 21,
+      "pole_count": 42,
+      "regular_orbits": 97,
+      "kernel_dimension_histogram": {
+        "0": 97
+      },
+      "exceptional_orbits": [],
+      "checks": 4289
+    }
+  ],
+  "checks": 36396
+}
