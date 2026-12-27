@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第三十三轮 · 第三次纵向计划 Phase 2（原猜想已撤回）
+
+[中文](round-xxxiii/README.zh.md) · [英文](round-xxxiii/README.md) · [反例审计](round-xxxiii/free-counterexample.md) · [自由群修复](round-xxxiii/free-atlas.md)。**原始 ORSA 已被固定正特征矩阵的剩余链反例击穿；无第九座，无 SSS+。** 外部构造明确署源，独立复核并转移至 F₂ 与 F₂×F₂ 的精确有限作用；自由群特征零一致性、全域 Cohn 分层、共尾 p-链及有限菜单最大值定理仍获保留。挠秩消失错误，修正为有条件 ℓ¹ 极限。现有八座总榜完全不变。
+
 ## 第三次纵向攻坚：第三十二轮（Phase 1）
 
 [中文](round-xxxii/README.zh.md) · [英文](round-xxxii/README.md) · [审计](round-xxxii/phase-one-audit.md)。**ORSA 可观测秩分层架构，原创探索性候选，Open *；SSS+ 仅为探索目标，不纳入总榜。** 同一秩极限律条件推出全体无挠群复强 Atiyah、正特征 Lück 逼近及 Farber 覆盖同调增长，另有代数特征值与表示扭曲归约。自由阿贝尔群、Heisenberg 群完整全域秩分层定理；clock–shift 近似表示精确反例。与 Jaikin 纲领的实际非等价性、Singer/Novikov 独立第二支柱仍未过关，绝不虚标 SSS+。既有八座均保持锁定。
