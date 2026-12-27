@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXXIII — Campaign III Phase 2: original ORSA refuted
+
+[Phase-2 verdict](conjectures/next-century-agenda/round-xxxiii/README.md) · [中文](conjectures/next-century-agenda/round-xxxiii/README.zh.md) · [Free-field repair](conjectures/next-century-agenda/round-xxxiii/free-atlas.md) · [Counterexample audit](conjectures/next-century-agenda/round-xxxiii/free-counterexample.md).
+
+**Original ORSA withdrawn, no ninth seat and no SSS+ nomination.** The actual December 22 positive-characteristic Lück counterexample of Anthropic note 000195 disproves its fixed-matrix all-observer axiom. We checked the proof and transferred it to F₂ and F₂×F₂ exact finite actions. Positive results survive: intrinsic free-field rank strata over Z, full characteristic-zero free-group uniformity, selected cofinal p-chain uniformity and finite-menu mixed-characteristic upper envelope; compact convex observable rank profiles. Corrected torsion-rank and RIT consequences, higher-signature blindness. All eight Master seats locked; previous Round XXXII description is historical.
+
 ## Round XXXII — Campaign III / Phase 1: observable rank-stratification architecture
 
 [ORSA](conjectures/next-century-agenda/round-xxxii/README.md) · [中文](conjectures/next-century-agenda/round-xxxii/README.zh.md) · [Phase-1 audit](conjectures/next-century-agenda/round-xxxii/phase-one-audit.md)

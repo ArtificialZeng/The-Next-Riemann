@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign III — Round XXXIII Phase 2 (withdrawn, not admitted)
+
+[ORSA verdict](round-xxxiii/README.md) · [中文](round-xxxiii/README.zh.md) · [Actual counterexample](round-xxxiii/free-counterexample.md) · [Free-field repair](round-xxxiii/free-atlas.md). **The original Open * nomination is superseded: refuted at one fixed positive-characteristic coefficient point.** The core external December 22 Lück counterexample is credited; independent proof audit and induced F₂/F₂×F₂ action transfer. Intrinsic constructibility, characteristic-zero free-group uniformity, cofinal p-chain calibration, finite-menu upper envelope and convex rank spectra survive. No independent topology pole or effective arbitrary-group RIT claim. All eight Master seats frozen.
+
 ## Campaign III — Round XXXII Phase 1 (exploratory, not admitted)
 
 [ORSA](round-xxxii/README.md) · [中文](round-xxxii/README.zh.md) · [Audit](round-xxxii/phase-one-audit.md). **Original proposed rank-stratification law, Open *, SSS+ exploratory research target only.** Conditional full torsion-free strong Atiyah, positive-characteristic Lück/Farber homology growth, algebraic eigenvalues and twists; conditional finite determinantal realization, unconditional free abelian and Heisenberg full uniform rank atlases and sharp clock-shift observation obstruction. Closest prior program Jaikin; no second independent Singer/Novikov pillar or proven actual non-equivalence. All eight Master seats below are locked.
