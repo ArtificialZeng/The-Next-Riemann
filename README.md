@@ -12,6 +12,18 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XIX — CM cycle-norm rigidity
+
+[Round XIX](conjectures/next-century-agenda/round-xix/README.md) · [中文](conjectures/next-century-agenda/round-xix/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xix/early-kill-audit.md)
+
+| Priority | Origin | Study | Status |
+|---:|---|---|---|
+| 1 | **Original open proposal** | [CCNR](conjectures/next-century-agenda/round-xix/cm-cycle-norm-rigidity.md) | Fixed multiplier and optimal-linear signed cycle degree bound on all CM ppav; strict conditional transfer to general abelian Hodge and rational correspondence realization. New lower-confidence SSS*-track; qualitative bounded-cycle CM transfer credited. |
+| 2 | Original unconditional theorem | [Elliptic linear certificates](conjectures/next-century-agenda/round-xix/elliptic-linear-certificates.md) | All E^g, all codimensions, fixed denominators and optimal linear degree, independent of CM discriminants; exact product calibration and primitive CM obstruction. |
+| 3 | Original early kills | [Independent audit](conjectures/next-century-agenda/round-xix/early-kill-audit.md) | All-good-prime local cycles with no rational Hodge class, finite Satake inertia, finite Euler modification, minimal local UNSAT exponential nerve with linear resolution and IPS. No second nomination. |
+
+Six provisional independent tracks by conditional reach: **UFZT > QLPE > CCNR > CSSC > BSP > JASR**. CCNR is open and lower confidence, not an established SSS achievement. No SSS+ certified. Earlier flagship files unchanged.
+
 ## Round XVIII — equal-rank heat and Hodge-lattice realization
 
 [Round XVIII](conjectures/next-century-agenda/round-xviii/README.md) · [中文](conjectures/next-century-agenda/round-xviii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xviii/audit.md)

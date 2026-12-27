@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XIX — CM cycle-norm rigidity
+
+[Round XIX](round-xix/README.md) · [中文](round-xix/README.zh.md) · [Audit](round-xix/early-kill-audit.md). New original lower-confidence SSS*-track CCNR: fixed-multiplier optimal-linear signed effective cycle lifting controlled by the Hodge norm over all CM ppav. Strict no-loss conditional extension gives all abelian Hodge, not merely CM Hodge; familiar compactness strategy credited. All-codimension uniform E^g linear certificate theorem and norm-independent bound obstruction; Tate marginal, finite Satake, and essential-clause proof-nerve early kills. Six provisional tracks, no SSS+.
+
 ## Round XVIII — shifted energy dominance and Hodge lattice thresholds
 
 [Round XVIII](round-xviii/README.md) · [中文](round-xviii/README.zh.md) · [Audit](round-xviii/audit.md). Strict full-time heat gamma positivity on equal-rank Sp4(R)/U(2) and quaternionic HH²; curvature-operator shield carefully bounded to leading terms. Two-scale Hodge-lattice theta threshold, principally polarized Picard-rank-one maximal false rank and twisted spectral blindness; effective cycle density exactly factors lattice index and cone volumes, positive iff rational Hodge. No independent forcing mechanism yet; smooth linear-circuit exponential topology obstruction. Five flagship tracks unchanged; no SSS+.

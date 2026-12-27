@@ -1,0 +1,31 @@
+CM effective nonzero offdiagonal bound: 9409 exact assertions
+CM minimal nonzero hom degree: 23952 exact assertions
+CM surface optimal scale: 499 exact assertions
+CM surface trace comparison: 499 exact assertions
+Clebsch-Gordan dimensions: 29 exact assertions
+Hodge-circle invariant tensor: 196 exact assertions
+IPS exact rational model: 252 exact assertions
+IPS guard identity: 2646 exact assertions
+IPS telescoping identity: 2646 exact assertions
+Q-type divisor norm: 1815 exact assertions
+Satake Hermitian: 78 exact assertions
+Satake Vandermonde congruence: 78 exact assertions
+Satake hidden moments: 900 exact assertions
+Satake hidden negative minor: 90 exact assertions
+Tate Frobenius quadratic: 134 exact assertions
+Tate nonzero symmetric product: 804 exact assertions
+ample shift: 1815 exact assertions
+distinct-field l1/l2 formula: 147 exact assertions
+equivariant reconstruction: 378 exact assertions
+exhaustive UNSAT: 2176 exact assertions
+guard nerve join: 5397 exact assertions
+middle-degree linear rate: 1815 exact assertions
+middle-degree lower/upper: 1815 exact assertions
+minimal UNSAT witnesses: 476 exact assertions
+nonzero reconstruction: 196 exact assertions
+primitive positive binary quadratic: 21 exact assertions
+primitive symmetric powers: 196 exact assertions
+signed coordinate cycles: 147 exact assertions
+simplicial retraction: 8855 exact assertions
+width and occurrence: 14 exact assertions
+PASS: 67475 exact assertions; proofs and the open conjecture are separate.
