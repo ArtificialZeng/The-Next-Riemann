@@ -1,0 +1,33 @@
+K period compatibility: 29
+Weil determinant expansion: 29
+balanced radix uniqueness: 1539
+cone K compatibility: 29
+degenerate pair divisor pullback: 58
+degree linear ratio squared: 29
+deleted prime constant: 85
+deleted prime identity: 340
+density KL constant lower: 1
+density L1 constant lower: 1
+dihedral cardinality: 2
+dihedral trace weights: 2
+disjoint dilated bands: 38
+distinct multiplicity vectors: 100
+equal total prime factors: 100
+finite image tempered coefficient bound: 350
+fourth moment bound: 5
+full rank combined monodromy: 29
+independent block fourth moment: 5
+pressure exponent exact integer moments: 50
+prime valuation endpoint: 30
+prime valuation frequencies: 109
+primitive coefficient: 29
+primitive signed B: 29
+product divisor pullback: 58
+rank two monodromy: 29
+rectangular basis cardinality: 19
+shift norm squared exact: 38
+spike exact series: 180
+spike rational numerator: 180
+twisted Alexander width witness: 1
+TOTAL EXACT SUPPORTING ASSERTIONS: 3523
+PASS (finite supporting checks only)
