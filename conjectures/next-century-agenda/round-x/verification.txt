@@ -1,0 +1,16 @@
+E(-1,+1), p=5: #E(F_p)=8, #E(F_p^2)=32, trace-fiber bounds k=7..61 pass
+E(-1,+1), p=7: #E(F_p)=12, #E(F_p^2)=48, trace-fiber bounds k=7..61 pass
+E(-1,+1), p=11: #E(F_p)=10, #E(F_p^2)=140, trace-fiber bounds k=7..61 pass
+E(+1,+1), p=5: #E(F_p)=9, #E(F_p^2)=27, trace-fiber bounds k=7..61 pass
+E(+1,+1), p=7: #E(F_p)=5, #E(F_p^2)=55, trace-fiber bounds k=7..61 pass
+E(+1,+1), p=11: #E(F_p)=14, #E(F_p^2)=140, trace-fiber bounds k=7..61 pass
+330 exact trace-fiber inequalities
+S_5 representative cycle generators: 120
+S_7 representative cycle generators: 5040
+30 exact trace-zero Gram scalar-projector calibrations
+96 exact cubic Laurent-polynomial resonance checks (no trigonometric floating point)
+4 exact analytic-gap certificates from pi<22/7
+7 exact signed-density endpoint calibrations; b=16 coefficient -3/4
+quadratic twist at 5: E(-1,+1) traces -2, 2
+quadratic twist at 5: E(+1,+1) traces -3, 3
+PASS: Round X exact calibrations; no numerical proof or priority claim

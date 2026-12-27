@@ -4,13 +4,17 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round X — arithmetic and Euler structural countertheorems
+
+[Ten-round ledger and main results](round-x/README.md) · [中文](round-x/README.zh.md) · [Audit](round-x/audit.md). The Galois-Orbit Regulator Gap is refuted before admission by small canonical-height points with full S_n orbits, maximal trace-zero rank, and an exact scalar positive Gram spectrum. Critical, energy-conserving stationary Euler shears destroy raw angular tensor convergence and even unique logarithmic means, with a general necessary angular-probe restriction. No new SSS* candidate; QLPE and CSSC remain the two active flagship tracks under the stricter review, Round VI nominations are reserves, EHCD S* and NFCR withdrawn. No certified SSS+.
+
 ## Round IX — constructive NFCR correction; arithmetic b-height directions
 
 [Round IX](round-ix/README.md) · [中文](round-ix/README.zh.md) · [Audit](round-ix/audit.md). The audited KKT construction yields a universal polynomial-cost 0/1 fan host: NFCR is withdrawn rather than kept as an active impact nomination. Exceptional-Null Height–Curve Duality is the single new exploratory S*/SSS*-track conjecture, with two exact models and a strict potential-density implication for geometrically RC varieties. The analytic entropy lane is not promoted to flagship.
 
 ## Round VIII — normal-fan curvature rigidity with a complexity separation (historical; withdrawn)
 
-[Original exact conjecture](round-viii/README.md) · [中文](round-viii/README.zh.md) · [CSSC pressure tests](round-viii/audit.md). NFCR defines the cost of positively dominating the distributional Hessian of optimization support functions, equivalently refining the normal fan with a cheaply lifted polytope. The proposed superpolynomial correlation-fan lower bound implies NP not contained in P/poly via the explicit December 2026 conversion theorem. New full four-term non-tropical Heisenberg CSSC and open-neighborhood free-group local convergence theorems answer the requested stress tests. One speculative SSS* impact nomination; no SSS+ certification.
+[Original exact conjecture](round-viii/README.md) · [中文](round-viii/README.zh.md) · [CSSC pressure tests](round-viii/audit.md). NFCR defines the cost of positively dominating the distributional Hessian of optimization support functions, equivalently refining the normal fan with a cheaply lifted polytope. The proposed superpolynomial correlation-fan lower bound implies NP not contained in P/poly via the explicit December 2026 conversion theorem. New full four-term non-tropical Heisenberg CSSC and open-neighborhood free-group local convergence theorems answer the requested stress tests. Historical SSS* nomination, withdrawn in Round IX; no SSS+ certification.
 
 ## Round VII — one canonical spectral-current duality
 

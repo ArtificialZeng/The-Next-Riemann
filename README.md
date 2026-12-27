@@ -12,6 +12,17 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round X — exact obstructions in arithmetic spectra and critical Euler flows
+
+[Round X milestone and ten-round ledger](conjectures/next-century-agenda/round-x/README.md) · [中文十轮总账](conjectures/next-century-agenda/round-x/README.zh.md) · [Adversarial audit](conjectures/next-century-agenda/round-x/audit.md)
+
+| Priority | Origin | Research study | Status |
+|---:|---|---|---|
+| 1 | **Original derivation** | [Small points with full symmetric Galois monodromy](conjectures/next-century-agenda/round-x/galois-height-spectral-obstruction.md): degree n, Galois group S_n, trace-zero and arbitrarily small canonical height on any fixed elliptic curve, all n-1 positive orbit Gram eigenvalues equal. | Unconditional countertheorem; GORG withdrawn before admission. |
+| 2 | **Original derivation** | [Critical Euler angular tensors](conjectures/next-century-agenda/round-x/angular-euler-obstruction.md): zero energy anomaly with nonconvergent angular third-order distributions even after logarithmic scale averaging; necessary angular-probe shear-null criterion. | Unconditional obstruction / necessity; no SSS conjecture. |
+
+**Current flagship research targets:** QLPE (SSS* potential), CSSC (SSS*-track). Under the Round X gate FSDGU and QPT are historical nominations retained as reserves, EHCD is S*, and NFCR is withdrawn. No new flagship admitted in Round X; no SSS+ or certified SSS achievement. Read the ten-round ledger for the exact distinction between proofs, conjectures, and withdrawn proposals.
+
 ## Round IX — universal-fan correction and arithmetic b-height directions
 
 [Round IX agenda](conjectures/next-century-agenda/round-ix/README.md) · [中文导读](conjectures/next-century-agenda/round-ix/README.zh.md) · [KKT audit and constructive withdrawal](conjectures/next-century-agenda/round-ix/audit.md)
@@ -32,7 +43,7 @@ Two complete b-direction models (products of lines, split Hirzebruch surfaces), 
 |---:|---|---|---|
 | 1 | **Original** (precise geometric conjecture) | **Withdrawn in Round IX** | [Normal-Fan Curvature Rigidity](conjectures/next-century-agenda/round-viii/normal-fan-curvature-rigidity.md): every compact polytope with positive objective-Hessian curvature dominating the correlation fan has superpolynomial extension complexity. Conditional on the Dec 2026 Boolean-to-VEF theorem, this implies NP is not contained in P/poly, hence P≠NP. |
 
-The intrinsic positive Hessian measure defines an exact equivalent normal-fan refinement / Minkowski-host complexity; two Coxeter calibrations, rational polygon lower bounds, wall-count counterexamples, strict separation from virtual EF complexity and full conditional reductions accompany the law. The independent new proposal remains open; **no SSS+ admission**. The [CSSC audit](conjectures/next-century-agenda/round-viii/audit.md) proves full non-tropical four-coefficient Heisenberg convergence for arbitrary residual chains, and local nonamenable stability near the free-group positive Laplacian for both an expanding SL2 tower and a nonexpanding p-group tower, with exact free Brown geometry and unresolved global nonnormal tails. Earlier rounds remain intact.
+The intrinsic positive Hessian measure defines an exact equivalent normal-fan refinement / Minkowski-host complexity; two Coxeter calibrations, rational polygon lower bounds, wall-count counterexamples, strict separation from virtual EF complexity and full conditional reductions accompany the law. The independent NFCR proposal is withdrawn in Round IX; **no SSS+ admission**. The [CSSC audit](conjectures/next-century-agenda/round-viii/audit.md) proves full non-tropical four-coefficient Heisenberg convergence for arbitrary residual chains, and local nonamenable stability near the free-group positive Laplacian for both an expanding SL2 tower and a nonexpanding p-group tower, with exact free Brown geometry and unresolved global nonnormal tails. Earlier rounds remain intact.
 
 ## Round VII — canonical spectral-current duality
 
