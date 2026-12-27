@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XX — exceptional Weil classes and twenty-round reckoning
+
+[Round XX](round-xx/README.md) · [中文总决算](round-xx/README.zh.md) · [Audit](round-xx/audit.md). CCNR stress tests: explicit simple CM exceptional integral Weil plane and exact variable-d norms; classical van Geemen effective surface plus new uniform m32/C24 certificate on split Q(i) family with unbounded actual CM field discriminants; exact non-diagonal elliptic cusp cost and heterogeneous product m1; variable imaginary-quadratic discriminant/simple cusp upper bound remains open. Six active unproved flagship tracks, no seventh nomination and no SSS+. Twenty-round and post-proof century ledger.
+
 ## Round XIX — CM cycle-norm rigidity
 
 [Round XIX](round-xix/README.md) · [中文](round-xix/README.zh.md) · [Audit](round-xix/early-kill-audit.md). New original lower-confidence SSS*-track CCNR: fixed-multiplier optimal-linear signed effective cycle lifting controlled by the Hodge norm over all CM ppav. Strict no-loss conditional extension gives all abelian Hodge, not merely CM Hodge; familiar compactness strategy credited. All-codimension uniform E^g linear certificate theorem and norm-independent bound obstruction; Tate marginal, finite Satake, and essential-clause proof-nerve early kills. Six provisional tracks, no SSS+.

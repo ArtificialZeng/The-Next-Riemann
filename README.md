@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XX — exceptional Weil classes and twenty-round ledger
+
+[Round XX](conjectures/next-century-agenda/round-xx/README.md) · [中文总决算](conjectures/next-century-agenda/round-xx/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xx/audit.md)
+
+Six surviving original open tracks by conditional reach: **UFZT > QLPE > CCNR > CSSC > BSP > JASR**. New actual exceptional Q(i) CM Weil-plane certificates (m=32, C=24) across unbounded CM field discriminants, exact norm for variable imaginary-quadratic fields, heterogeneous elliptic cusp m=1 and exact signed-degree/product transfer. The simple variable-d cusp bound is still open. No seventh flagship or SSS+ upgrade. The bilingual twenty-round ledger distinguishes unconditional results, classical external inputs, conditional implications, dangerous falsifiers and the 2027–2127 research agenda.
+
 ## Round XIX — CM cycle-norm rigidity
 
 [Round XIX](conjectures/next-century-agenda/round-xix/README.md) · [中文](conjectures/next-century-agenda/round-xix/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xix/early-kill-audit.md)

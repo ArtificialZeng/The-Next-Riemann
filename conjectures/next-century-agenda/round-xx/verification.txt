@@ -1,0 +1,34 @@
+Frobenius cycle types: 2 exact assertions
+PSD trace certificate: 2500 exact assertions
+Weil imaginary norm square: 60 exact assertions
+Weil orthogonal: 60 exact assertions
+Weil real norm square: 60 exact assertions
+balanced type rank: 1 exact assertions
+codifferent matrix: 100 exact assertions
+common-m Weil certificate bound: 3721 exact assertions
+degree scale: 1 exact assertions
+determinant phase: 1 exact assertions
+divisor weights: 56 exact assertions
+eight distinct Hodge weights: 56 exact assertions
+exact Euler vorticity derivative: 2 exact assertions
+exact NS shell derivative: 8 exact assertions
+exceptional determinant weight: 1 exact assertions
+four real intervals: 100 exact assertions
+integer Gaussian clearing: 1 exact assertions
+integral hyperbolic splitting: 100 exact assertions
+linear cost bound: 2500 exact assertions
+opposite high mode transfer: 2 exact assertions
+plane cycle identity: 1 exact assertions
+plane degree: 1 exact assertions
+primitive imaginary: 60 exact assertions
+primitive real: 60 exact assertions
+principal trace form: 100 exact assertions
+product cusp binomial degree: 650 exact assertions
+quartic discriminant: 1 exact assertions
+reduced tensor weighted l1: 275625 exact assertions
+saturated Weil lattice: 60 exact assertions
+sharp smaller trace infeasible: 2500 exact assertions
+tensor Gram eigenvalue: 1764 exact assertions
+theta volume: 1 exact assertions
+unitary transform: 1 exact assertions
+PASS: 290156 exact supporting assertions; no finite verification of any open conjecture.
