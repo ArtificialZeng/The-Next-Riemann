@@ -1,0 +1,408 @@
+=== next-riemann-round3/conjectures/next-century-agenda/round-iii/verify.py ===
+a75e2758949ac744a9b14dfcfa2885d8b7213df1
+Exact finite supporting checks (not proofs of the conjectures)
+exact explicit matching size: 72
+induced matching: 72
+maskwise slice count: 72
+exhaustive bound on independently chosen subset: 67,840
+exhaustive maximum: 6
+same-alphabet counterexample: 1
+monomial count supermultiplicativity: 39
+bounded retained terms: 800
+preserve total rank: 800
+retained entropy exact: 15,741
+chain-bin compression error: 39,549
+TOTAL: 124,992 passed
+=== next-riemann-round4/conjectures/next-century-agenda/round-iv/verify.py ===
+4278c6cb622df1fe240f90101bd48caaada22fb6
+Exact finite supporting checks only; no conjecture proved by enumeration.
+constant-circuit height: 47,667
+modular gate closure: 238,335
+polynomial degree and coefficient bound: 5,238
+Kronecker exponent injectivity: 1,200
+Kronecker exact substitution: 1,200
+Kronecker zero equivalence: 1,200
+modular circuit evaluation: 12,000
+large-prime common lifting transfer: 280
+exact F_17 common-support covering: 204
+small-field lifting bound: 280
+tree all-field finite Hamming bound: 10,810
+tree exact approximate-mode energy: 7
+tree norm: 7
+root sparse preimage: 7
+root preimage lower support: 61
+TOTAL: 318,496 passed
+=== next-riemann-round5/conjectures/next-century-agenda/round-v/verify.py ===
+aaa1de2131b4693230f26e365569b7636f96e2f3
+Exact finite supporting checks only; no central conjecture certified by enumeration.
+unrestricted exact minimax rank: 3
+polymorphism-game upper bound: 9
+singleton-deletion Taylor conservativity: 4,750
+tournament operation-graph preservation: 48
+tournament singleton-deletion obstruction: 384
+lex suffix positive clause closure: 43,945
+equal full V4 word characters: 511
+V4 unequal joint fixed-point statistic: 1
+controlled fiber commutator fixed-point equivalence: 1,374
+explicit fiber permutation composition: 16,710
+random binary-tag joint-statistic identity: 177
+multiquadratic square-class dependence: 960
+tilted interval cubic-moment derivative coefficient: 1
+TOTAL: 68,873 passed
+=== next-riemann-round6/conjectures/next-century-agenda/round-vi/verify.py ===
+0797f9eb047e4542dc7f6fb794de3d260277b297
+FSDGU: c(T)=[1,2,3,0]; Chern numbers=(32,24,0); b3=4; virtual obstruction test q=4.
+QPT: dimension=2, simplex pairs=4, exact total volume=1.
+QPT: dimension=3, simplex pairs=4, exact total volume=1.
+QPT: curved Nash shear determinant=1, exact area=4/3.
+QPT: n=1, sharp connected-chart count=2.
+QPT: n=4, sharp connected-chart count=16.
+QPT: n=10, sharp connected-chart count=1024.
+Rejected Frobenius reconstruction: p=3, heisenberg=False, commuting probability=1, common cycle distribution confirmed.
+Rejected Frobenius reconstruction: p=3, heisenberg=True, commuting probability=11/27, common cycle distribution confirmed.
+PASS: targeted exact calibrations. No universal conjecture proved or tested by finite enumeration.
+=== next-riemann-round7/conjectures/next-century-agenda/round-vii/verify.py ===
+06ae7471846a7e19f2b69b95c3d460d6eb44ae6a
+Weyl block q=3: det(c I + alpha U + beta V)=c^3+alpha^3+beta^3 when U^q=V^q=1.
+Weyl block q=9: det(c I + alpha U + beta V)=c^9+alpha^9+beta^9 when U^q=V^q=1.
+Weyl block q=5: det(c I + alpha U + beta V)=c^5+alpha^5+beta^5 when U^q=V^q=1.
+Weighted cyclic shift: phase=-1, determinant=8389/324, exact product formula confirmed.
+Heisenberg spherical height = (log(8/3)-3/2)/2, exact simplex-cap integration.
+Complex dimension 3: normalized ball height = spherical height - 1/6.
+Open tied-family uniform log deficit: (1/3) log(5/8) < 0.
+Positive rank-four Laplacian toy: normalized Lelong number=1/2.
+Finite independent lamp toy L=3: indicator mean=1/3, variance=2/27.
+Finite independent lamp toy L=5: indicator mean=1/3, variance=2/45.
+Cancellation audit: first-exit map formula confirmed for n=0,...,5; derivatives 2^n.
+PASS: targeted exact identities. CSSC remains unproved in general.
+=== next-riemann-round8/conjectures/next-century-agenda/round-viii/verify.py ===
+10940d09cd749f35a35242f9f29f5e0f6e305238
+H3 cyclic q=3: product P=20, weighted-block determinant=161/8.
+H3 cyclic q=5: product P=125, weighted-block determinant=4001/32.
+H3 non-tropical logdet=0.962423650; Ronkin slope=1/3, curvature=2/(pi*sqrt(3)).
+F2 Brown radial CDF r^2/(4-r^2): F(1)=1/3; area density at r=1 is 4/(9*pi).
+p-tower guaranteed cyclic-factor mode q=8: lambda=0.585786 (approx).
+p-tower guaranteed cyclic-factor mode q=16: lambda=0.152241 (approx).
+p-tower guaranteed cyclic-factor mode q=32: lambda=0.038429 (approx).
+SL2(F_3) prime-factor calibration (not a cofinal chain): size=24, gap=1.267949 approx.
+SL2(F_5) prime-factor calibration (not a cofinal chain): size=120, gap=0.763932 approx.
+SL2(F_7) prime-factor calibration (not a cofinal chain): size=336, gap=0.882086 approx.
+COR(2): 6 distinct exposed edge directions (exact small calibration).
+COR(3): 28 distinct exposed edge directions (exact small calibration).
+COR(4): 120 distinct exposed edge directions (exact small calibration).
+Coxeter fan n=3: A chambers=6, B chambers=48; lower facet bits=3,6.
+Coxeter fan n=5: A chambers=120, B chambers=3840; lower facet bits=7,12.
+Curvature dominator: P segment, R=P+box, epsilon=1/2, all remaining wall weights positive.
+Signed subset-sum toy n=4: distinct chamber witnesses=16.
+Signed subset-sum toy n=6: distinct chamber witnesses=512.
+PASS: targeted calibrations; NFCR and global free-group CSSC remain open.
+=== next-riemann-round9/conjectures/next-century-agenda/round-ix/verify.py ===
+aa11e79c88b49bf9f3df12cd5847bfb5ee0b7317
+Scaled-bit select, shifted-grid full-scale witness and exact bit identities: PASS.
+Toy support-difference DAG: exact max/subtraction identity; not universal KKT test.
+16-point blowup calibration: B^2=0, A^2=9, K·A=1 (Vojta obstruction conditional).
+F_2 surface model: (S·C,F·C)=(2,3), tangent degrees 10,6, H-degree=11.
+F_e exact projective height fixture: max primitive homogeneous coordinates=101.
+Plane blowup fixture: multiplicative H / pencil height = N; h_E=log N (+O(1)).
+Entropy red team: rare diagonal likelihood ratio positive KL; slower rate 5m/3 < 2m.
+PASS: targeted identities; NFCR withdrawn under audited KKT, EHCD remains open.
+=== next-riemann-round10/conjectures/next-century-agenda/round-x/verify.py ===
+cfd3278b7f2ea67648ad40b84fcdf79bbcd33ad8
+E(-1,+1), p=5: #E(F_p)=8, #E(F_p^2)=32, trace-fiber bounds k=7..61 pass
+E(-1,+1), p=7: #E(F_p)=12, #E(F_p^2)=48, trace-fiber bounds k=7..61 pass
+E(-1,+1), p=11: #E(F_p)=10, #E(F_p^2)=140, trace-fiber bounds k=7..61 pass
+E(+1,+1), p=5: #E(F_p)=9, #E(F_p^2)=27, trace-fiber bounds k=7..61 pass
+E(+1,+1), p=7: #E(F_p)=5, #E(F_p^2)=55, trace-fiber bounds k=7..61 pass
+E(+1,+1), p=11: #E(F_p)=14, #E(F_p^2)=140, trace-fiber bounds k=7..61 pass
+330 exact trace-fiber inequalities
+S_5 representative cycle generators: 120
+S_7 representative cycle generators: 5040
+30 exact trace-zero Gram scalar-projector calibrations
+96 exact cubic Laurent-polynomial resonance checks (no trigonometric floating point)
+4 exact analytic-gap certificates from pi<22/7
+7 exact signed-density endpoint calibrations; b=16 coefficient -3/4
+quadratic twist at 5: E(-1,+1) traces -2, 2
+quadratic twist at 5: E(+1,+1) traces -3, 3
+PASS: Round X exact calibrations; no numerical proof or priority claim
+=== next-riemann-round11/conjectures/next-century-agenda/round-xi/verify.py ===
+207917ac53fcb92f16b2e2827368ce9cd8df92c2
+nonabelian model p=5,q=7: irreducible a-degree 6; full joint dimension 18; exact covariance -1
+4 exact integral joint polynomial norm checks: [206811406245319, 2595820436657700139, 6859254464, -1506929935796375]
+3 positive integral trace-form self-adjointness checks
+exact 36-dimensional independent tensor determinant: 608489701926446208961
+nonlinear correlated shear limiting covariance: 2
+20 exact independent coordinate inversion checks of the Laurent norm
+9828 exact localized twist phase identities
+5 exact dimer bond-density calibrations, difference -1/4
+4 exact ellipsoid heat-trace asymptotic coefficient calibrations
+PASS: Round XI exact identities; JASR d>=2 converse and fixed-degree local FPAV remain open
+=== next-riemann-round12/conjectures/next-century-agenda/round-xii/verify.py ===
+711572d7a71dd7b4b4a507c7f8122c7e1abb0b2c
+JASR capacity / finite-polynomial / near-cube calibrations passed: 847
+toric d=3: leading coefficient C=3/2
+toric d=4: leading coefficient C=5/2
+toric d=6: leading coefficient C=63/8
+toric d=10: leading coefficient C=12155/128
+toric d=12: leading coefficient C=88179/256
+Quantum exact calibrations / order tests passed: 6934
+Neck spectral / Robin / Schur calibrations passed: 729
+Total finite calibration assertions: 8510
+Open conjectures and analytic proof hypotheses are not decided by these checks.
+=== next-riemann-round13/conjectures/next-century-agenda/round-xiii/verify.py ===
+8fbec4569a57dad222aba65fe406004eca8085bd
+shift:50000:(0, 2) prime-power tuples 526 prime tuples 519
+shift:50000:(0, 2, 6) prime-power tuples 102 prime tuples 99
+shift:50000:(0, 6, 12, 18) prime-power tuples 27 prime tuples 26
+Goldbach:100 prime-power tuples 4 prime tuples 4
+Goldbach:1000 prime-power tuples 18 prime tuples 18
+Goldbach:10000 prime-power tuples 70 prime tuples 68
+Goldbach:50000 prime-power tuples 286 prime tuples 270
+Goldbach:100000 prime-power tuples 514 prime tuples 514
+Goldbach:200000 prime-power tuples 910 prime tuples 896
+Exact finite tuple coefficient / prime-power checks: 216
+Exact correlated CRT checks: 66
+Exact positive divisor truncation checks: 1668
+Finite-field q=1009, d= 2 exact TV below 1/50: 0.0004955401387512388
+Finite-field q=1009, d= 4 exact TV below 1/50: 0.00024854694602537375
+Finite-field q=1009, d= 8 exact TV below 1/50: 0.00018893144903518695
+Exact finite-field / permutation checks: 349
+Finite diagonal 1/200 tube certificates: 18 of 18
+Strict rational disk checks: 1819
+Finite multivariate 1/400 tube certificates: 10 of 10
+Multivariate certificates compare all 201^2 rational-center disks per passing sample.
+Total exact finite assertions: 4129
+No finite certificate or simulation proves the asymptotic UFZT statement.
+=== next-riemann-round14/conjectures/next-century-agenda/round-xiv/verify.py ===
+dbb1ee2144074ce15496a88ddb47c89565d03fa9
+Exact parity & marginal identities: 2032
+Exact primorial local factors: 525
+global H=    30 X=  2000 k=2: corner=  114 primes=  109; diagonal disks 201/201
+  cube disks mesh 1/20: 441/441
+global H=    30 X=  2000 k=3: corner=   51 primes=   47; diagonal disks 201/201
+  cube disks mesh 1/20: 9261/9261
+global H=    30 X=  2000 k=4: corner=   22 primes=   19; diagonal disks 201/201
+global H=    30 X=  2000 k=5: corner=    5 primes=    4; diagonal disks 201/201
+global H=   210 X=  2000 k=2: corner=  137 primes=  132; diagonal disks 201/201
+global H=   210 X=  2000 k=3: corner=   71 primes=   66; diagonal disks 201/201
+global H=   210 X=  2000 k=4: corner=   33 primes=   30; diagonal disks 201/201
+global H=   210 X=  2000 k=5: corner=   13 primes=   12; diagonal disks 201/201
+global H=  2310 X=  2310 k=2: corner=  161 primes=  155; diagonal disks 201/201
+  cube disks mesh 1/20: 441/441
+global H=  2310 X=  2310 k=3: corner=   84 primes=   81; diagonal disks 201/201
+  cube disks mesh 1/20: 9261/9261
+global H=  2310 X=  2310 k=4: corner=   47 primes=   45; diagonal disks 201/201
+global H=  2310 X=  2310 k=5: corner=   23 primes=   21; diagonal disks 201/201
+global H= 30030 X= 30030 k=2: corner= 1285 primes= 1270; diagonal disks 201/201
+  cube disks mesh 1/20: 441/441
+global H= 30030 X= 30030 k=3: corner=  541 primes=  535; diagonal disks 201/201
+  cube disks mesh 1/20: 9261/9261
+global H= 30030 X= 30030 k=4: corner=  224 primes=  224; diagonal disks 201/201
+global H= 30030 X= 30030 k=5: corner=   90 primes=   90; diagonal disks 201/201
+global H=510510 X=510510 k=2: corner=14768 primes=14729; diagonal disks 201/201
+  cube disks mesh 1/20: 441/441
+global H=510510 X=510510 k=3: corner= 5518 primes= 5500; diagonal disks 201/201
+  cube disks mesh 1/20: 9261/9261
+global H=510510 X=510510 k=4: corner= 2031 primes= 2022; diagonal disks 201/201
+global H=510510 X=510510 k=5: corner=  707 primes=  706; diagonal disks 201/201
+Global coefficient/prime-power checks: 60
+Fully certified finite diagonal tubes radius 1/400: 20 / 20  disks passed: 4020
+Fully certified finite cube tubes radius 1/40: 8 / 8  disks passed: 38808
+Exact sieve-weight identities: 361
+Exact character/Euler/shift identities: 1469
+TOTAL exact assertions: 4447
+All exact assertions passed. Finite disk certificates are reported separately; neither infinite UFZT nor any L-zero result is numerically proved.
+=== next-riemann-round15/conjectures/next-century-agenda/round-xv/verify.py ===
+d7bccbfecccbfdc1f6ba42958b757c94bd08b191
+cover X=200 d=2: uncovered-before-CRT=96, modulus bits=921, translate=1
+cover X=200 d=3: uncovered-before-CRT=138, modulus bits=1350, translate=1
+cover X=200 d=4: uncovered-before-CRT=110, modulus bits=1062, translate=1
+cover X=200 d=6: uncovered-before-CRT=200, modulus bits=2008, translate=1
+cover X=500 d=2: uncovered-before-CRT=188, modulus bits=2032, translate=1
+cover X=500 d=3: uncovered-before-CRT=272, modulus bits=2991, translate=1
+cover X=500 d=4: uncovered-before-CRT=188, modulus bits=2032, translate=1
+cover X=500 d=6: uncovered-before-CRT=300, modulus bits=3318, translate=1
+cover X=1000 d=2: uncovered-before-CRT=297, modulus bits=3485, translate=1
+cover X=1000 d=3: uncovered-before-CRT=448, modulus bits=5342, translate=1
+cover X=1000 d=4: uncovered-before-CRT=270, modulus bits=3159, translate=1
+cover X=1000 d=6: uncovered-before-CRT=405, modulus bits=4808, translate=1
+cover X=3000 d=2: uncovered-before-CRT=694, modulus bits=9176, translate=1
+cover X=3000 d=3: uncovered-before-CRT=1070, modulus bits=14358, translate=1
+cover X=3000 d=4: uncovered-before-CRT=538, modulus bits=7069, translate=1
+cover X=3000 d=6: uncovered-before-CRT=739, modulus bits=9788, translate=1
+Exact moving-constant CRT counterexamples: 37680
+Exact positive-divisor/Chebyshev truncation identities: 246
+integer n2+1 X=100: corner=15, primes=15, diagonal 201/201
+integer n3+3 X=100: corner=12, primes=12, diagonal 201/201
+integer pair X=100: corner=7, primes=7, diagonal 201/201, cube 441/441
+integer triple X=100: corner=3, primes=3, diagonal 201/201, cube 9261/9261
+integer moving-constant X=100: corner=11, primes=10, diagonal 201/201
+integer moving-leading X=100: corner=6, primes=6, diagonal 201/201
+integer n4+1 X=100: corner=12, primes=12, diagonal 201/201
+integer n2+1 X=300: corner=29, primes=29, diagonal 201/201
+integer n3+3 X=300: corner=16, primes=16, diagonal 201/201
+integer pair X=300: corner=8, primes=8, diagonal 201/201, cube 441/441
+integer triple X=300: corner=3, primes=3, diagonal 201/201, cube 9261/9261
+integer moving-constant X=300: corner=17, primes=17, diagonal 201/201
+integer moving-leading X=300: corner=61, primes=61, diagonal 201/201
+integer n4+1 X=300: corner=30, primes=30, diagonal 201/201
+integer n2+1 X=1000: corner=97, primes=97, diagonal 201/201
+integer n3+3 X=1000: corner=56, primes=56, diagonal 201/201
+integer pair X=1000: corner=24, primes=24, diagonal 201/201, cube 441/441
+integer triple X=1000: corner=4, primes=4, diagonal 201/201, cube 9261/9261
+integer moving-constant X=1000: corner=30, primes=30, diagonal 201/201
+integer moving-leading X=1000: corner=65, primes=65, diagonal 201/201
+Exact integer polynomial coefficients/prime-power checks: 180
+Fully certified diagonal radius 1/400: 20 / 20 disks passed: 4020
+Fully certified pair/triple cube radius 1/40: 6 / 6 disks passed: 29106
+Exact finite-field quadratic/character identities: 437
+Exact nonsquare-constant even factor degrees: 699
+Exact shallow quantum parity/marginal/flat-basis identities: 6596
+TOTAL exact assertions: 45838
+Finite disk counts separate; any failed sufficient disk test is not a located zero. No infinite Poly-UFZT or complexity conjecture is numerically proved.
+=== next-riemann-round16/conjectures/next-century-agenda/round-xvi/verify.py ===
+aebd2060d3c387e733dd362cc6dcd62a358e9603
+CRT max/min splitting, admissibility, roots and survival: 1596
+Gamma/Newton transform, product, moments, hyperbolic integrands, doubling: 12959
+K3 Sym^4 bilinear isometry and nilpotence: 6
+Stabilizer superpositions and optimal-witness variance: 17433
+TOTAL EXACT ASSERTIONS: 31994
+=== next-riemann-round17/conjectures/next-century-agenda/round-xvii/verify.py ===
+b9b49923df464a0310284fa1743a4850d77d0039
+Curvature double form, Bianchi, normalization, Geroch rational signs: 7814
+CH branching/Casimir/Newton and SL3 multiplicities: 37483
+CH^m continuum certificates m=2,...,50: 42193 finite sign checks; max tail threshold 56
+Gal link reconstruction and BSP low-dimensional coefficients: 3756
+TOTAL EXACT ASSERTIONS (including certified CH coefficient signs): 91246
+=== next-riemann-round18/conjectures/next-century-agenda/round-xviii/verify.py ===
+5bf0c334e212d8ab8bc08c607996a3551305367b
+HH2 Weyl subtraction: 729 exact assertions
+HH2 branching: 1 exact assertions
+HH2 cumulative breakpoints: 2 exact assertions
+HH2 dimension check: 9 exact assertions
+HH2 exact cumulative mass: 2 exact assertions
+HH2 gamma1: 4 exact assertions
+HH2 hyperbolic moments: 2 exact assertions
+HH2 infinite tail positivity: 2 exact assertions
+HH2 initial packet positivity: 2 exact assertions
+HH2 interval positivity: 8 exact assertions
+HH2 root polynomials: 7 exact assertions
+HH2 shifted density: 10 exact assertions
+HH2 total negative correction: 4 exact assertions
+Hodge independent near-Hodge vectors: 1640 exact assertions
+Hodge lattice: 2 exact assertions
+Hodge rational approximate kernel: 6560 exact assertions
+Hodge residuals: 27 exact assertions
+Sp4 branching: 20 exact assertions
+Sp4 rational energy inequality: 5 exact assertions
+branching: 4 exact assertions
+cycle density rank/index: 69 exact assertions
+gamma reconstruction: 13 exact assertions
+principal polarization: 2 exact assertions
+quartic Euler characteristic: 99 exact assertions
+quartic primitive rank: 99 exact assertions
+semigroup translated saturation: 1250 exact assertions
+PASS: 10572 exact assertions; analytic proofs are separate.
+=== next-riemann-round19/conjectures/next-century-agenda/round-xix/verify.py ===
+71c4de6c7b786222ed99de3cf22d1ce1111c72da
+CM effective nonzero offdiagonal bound: 9409 exact assertions
+CM minimal nonzero hom degree: 23952 exact assertions
+CM surface optimal scale: 499 exact assertions
+CM surface trace comparison: 499 exact assertions
+Clebsch-Gordan dimensions: 29 exact assertions
+Hodge-circle invariant tensor: 196 exact assertions
+IPS exact rational model: 252 exact assertions
+IPS guard identity: 2646 exact assertions
+IPS telescoping identity: 2646 exact assertions
+Q-type divisor norm: 1815 exact assertions
+Satake Hermitian: 78 exact assertions
+Satake Vandermonde congruence: 78 exact assertions
+Satake hidden moments: 900 exact assertions
+Satake hidden negative minor: 90 exact assertions
+Tate Frobenius quadratic: 134 exact assertions
+Tate nonzero symmetric product: 804 exact assertions
+ample shift: 1815 exact assertions
+distinct-field l1/l2 formula: 147 exact assertions
+equivariant reconstruction: 378 exact assertions
+exhaustive UNSAT: 2176 exact assertions
+guard nerve join: 5397 exact assertions
+middle-degree linear rate: 1815 exact assertions
+middle-degree lower/upper: 1815 exact assertions
+minimal UNSAT witnesses: 476 exact assertions
+nonzero reconstruction: 196 exact assertions
+primitive positive binary quadratic: 21 exact assertions
+primitive symmetric powers: 196 exact assertions
+signed coordinate cycles: 147 exact assertions
+simplicial retraction: 8855 exact assertions
+width and occurrence: 14 exact assertions
+PASS: 67475 exact assertions; proofs and the open conjecture are separate.
+=== next-riemann-round20/conjectures/next-century-agenda/round-xx/verify.py ===
+23b9e198766d5bd85c4ed737651befb0a434669b
+Frobenius cycle types: 2 exact assertions
+PSD trace certificate: 2500 exact assertions
+Weil imaginary norm square: 60 exact assertions
+Weil orthogonal: 60 exact assertions
+Weil real norm square: 60 exact assertions
+balanced type rank: 1 exact assertions
+codifferent matrix: 100 exact assertions
+common-m Weil certificate bound: 3721 exact assertions
+degree scale: 1 exact assertions
+determinant phase: 1 exact assertions
+divisor weights: 56 exact assertions
+eight distinct Hodge weights: 56 exact assertions
+exact Euler vorticity derivative: 2 exact assertions
+exact NS shell derivative: 8 exact assertions
+exceptional determinant weight: 1 exact assertions
+four real intervals: 100 exact assertions
+integer Gaussian clearing: 1 exact assertions
+integral hyperbolic splitting: 100 exact assertions
+linear cost bound: 2500 exact assertions
+opposite high mode transfer: 2 exact assertions
+plane cycle identity: 1 exact assertions
+plane degree: 1 exact assertions
+primitive imaginary: 60 exact assertions
+primitive real: 60 exact assertions
+principal trace form: 100 exact assertions
+product cusp binomial degree: 650 exact assertions
+quartic discriminant: 1 exact assertions
+reduced tensor weighted l1: 275625 exact assertions
+saturated Weil lattice: 60 exact assertions
+sharp smaller trace infeasible: 2500 exact assertions
+tensor Gram eigenvalue: 1764 exact assertions
+theta volume: 1 exact assertions
+unitary transform: 1 exact assertions
+PASS: 290156 exact supporting assertions; no finite verification of any open conjecture.
+=== next-riemann-sss-stage/conjectures/next-century-agenda/sss-frontier/verify.py ===
+e42b195cf12164b2c7828a8acfa90d4b2b8286da
+Sperner_exact: 4
+binary_projection_count: 1037
+cap_set_exact: 2
+cap_set_relation_equivalence: 520
+induced_matching_equivalence: 6560
+induced_matching_power_two: 1040
+linear_quasi_uniformity: 1037
+normalized_gap_bound: 287
+projection_exponent_sign: 287
+role_compress_full_entropy: 294
+role_compress_subset_entropy: 1037
+role_shattering: 510
+supermultiplicative_nonlog_defect: 22500
+type_class_cardinality: 4
+type_projection_cardinality: 12
+type_projection_fiber_uniformity: 12
+TOTAL: 35143 exact supporting checks passed.
+=== next-riemann-stage/conjectures/next-century-agenda/verify.py ===
+b90788e1e9c5ee54a902f1f4426a2f620ee636ca
+classical_exact_stability: 125
+commuting_defect_count: 80
+matrix_exact_ceiling: 11520
+matrix_factor_two: 11520
+matrix_lower: 11520
+matrix_submultiplicative: 46080
+nonnegative_perturbed_energy: 87380
+onsite_witness: 1425
+perturbation_degeneracy: 8
+state_count: 8
+unique_original_ground: 8
+unit_gap_exponential_states: 8
+TOTAL: 169682 exact checks passed.
+PASS: all 20 verification scripts.
