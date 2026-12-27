@@ -12,6 +12,19 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XVII — curvature–gamma correspondence and symmetric heat positivity
+
+[Round XVII](conjectures/next-century-agenda/round-xvii/README.md) · [中文十七轮总账](conjectures/next-century-agenda/round-xvii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xvii/audit.md)
+
+| Priority | Origin | Study | Status |
+|---:|---|---|---|
+| 1 | Original supporting derivation | [Curvature–gamma](conjectures/next-century-agenda/round-xvii/curvature-gamma.md) | All-order precise leading heat invariant; actual closed negatively curved pointwise Geroch failure, not an integrated counterexample. |
+| 2 | Original spectral proofs | [Symmetric heat](conjectures/next-century-agenda/round-xvii/symmetric-heat.md) | Full-time CH^m positivity (2≤m≤50, exact continuum certificate); irreducible rank-two SL₃(R)/SO(3) strict positivity. |
+| 3 | Original comparison | [BSP–Gal link transform](conjectures/next-century-agenda/round-xvii/bsp-topology.md) | Exact top link reconstruction and nonrecoverability from unweighted BSP; no verified 6–8D negative gamma. |
+| 4 | Original early-kill | [Cycle spectral blindness](conjectures/next-century-agenda/round-xvii/cycle-spectral-barrier.md) | Same flat metric, same bidegree spectra, different rational divisor ranks. No sixth track. |
+
+Five provisional independent tracks unchanged (**UFZT, QLPE, CSSC, BSP, JASR**); no SSS+ certification.
+
 ## Round XVI — binomial spectral positivity and post-Singer geometry
 
 [Round XVI](conjectures/next-century-agenda/round-xvi/README.md) · [中文十六轮总账](conjectures/next-century-agenda/round-xvi/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xvi/audit.md)

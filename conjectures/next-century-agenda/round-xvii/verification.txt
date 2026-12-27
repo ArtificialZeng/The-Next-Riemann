@@ -1,0 +1,5 @@
+Curvature double form, Bianchi, normalization, Geroch rational signs: 7814
+CH branching/Casimir/Newton and SL3 multiplicities: 37483
+CH^m continuum certificates m=2,...,50: 42193 finite sign checks; max tail threshold 56
+Gal link reconstruction and BSP low-dimensional coefficients: 3756
+TOTAL EXACT ASSERTIONS (including certified CH coefficient signs): 91246

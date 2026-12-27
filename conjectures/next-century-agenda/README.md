@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XVII — all-order curvature and non-real-hyperbolic heat tests
+
+[Round XVII](round-xvii/README.md) · [中文](round-xvii/README.zh.md) · [Audit](round-xvii/audit.md). BSP supporting proofs: exact leading gamma/Lovelock law, closed strictly negative curvature pointwise counterexample with global integral still open, strict full-time CH^m positivity through m=50 (exact continuum certificate), strict SL₃(R)/SO(3) positivity, and exact Gal link transform. Flat projective tori have equal full bidegree spectra but differing divisor ranks, blocking one spectral-cycle shortcut. Five independent tracks unchanged, no SSS+ upgrade.
+
 ## Round XVI — binomial spectral positivity after Singer
 
 [Round XVI](round-xvi/README.md) · [中文](round-xvi/README.zh.md) · [Audit](round-xvi/audit.md). **Original lower-confidence SSS*-track contender BSP**: positive L² gamma coefficient cone with a direct generalized Hopf sign reduction, linked heat version under nonpositive curvature, unconditional all-real-hyperbolic finite-time positivity, and a conditional nonmiddle multicoefficient construction based on the reported 7D counterexample. New K3 categorical block and quantum variance/overlap barriers do not bear a new flagship. Poly-UFZT-M extreme CRT root profiles audited; global zero-free law remains open. Provisional research order UFZT, QLPE, CSSC, BSP, JASR; no SSS+ certification.
