@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXXVIII — Campaign V Phase 2: PPCC UV and source-zero crucible
+
+[Report](conjectures/next-century-agenda/round-xxxviii/README.md) · [中文](conjectures/next-century-agenda/round-xxxviii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxxviii/phase-two-audit.md) · [Source-zero theorem](conjectures/next-century-agenda/round-xxxviii/source-zeros.md).
+
+**Conditional GO, Open *, SSS* research-track; SSS+ exploratory target not earned, no tenth seat.** Actual finite-periodic SU(N) Wilson torus has a winding source zero within 12/N, but its vacuum limit differs. Exact UV renormalization and time-flow OS obstructions; slice-local smearing spectral-density theorem, actual 2D continuum planar model and nonzero fluctuation variance; gauge-marginal mixed-cumulant and source pinch countermodels, no automatic genus expansion. Core 4D PPCC remains open; interacting UV nondegeneracy and uniform SU(N) source bounds are Phase-3 gates. All nine seats locked.
+
 ## Round XXXVII — Campaign V Phase 1: Physical–Planar Connected Current (exploratory)
 
 [PPCC](conjectures/next-century-agenda/round-xxxvii/README.md) · [中文](conjectures/next-century-agenda/round-xxxvii/README.zh.md) · [Architecture](conjectures/next-century-agenda/round-xxxvii/architecture.md) · [Phase-1 audit](conjectures/next-century-agenda/round-xxxvii/phase-one-audit.md) · [Century map](conjectures/next-century-agenda/round-xxxvii/century-map.md).

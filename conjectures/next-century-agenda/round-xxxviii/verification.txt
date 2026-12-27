@@ -1,0 +1,37 @@
+N, m=2..6 normalized Haar/commutator connected cumulants (exact)
+2 ['1', '0', '-4', '0', '80'] ['13/12', '-1', '-121/30', '64/3', '3028/63']
+3 ['1/2', '3/4', '0', '-135/16', '-1215/32'] ['101/144', '37/45', '-8893/3840', '-3221/168', '860789/215040']
+4 ['1/2', '0', '2', '0', '-48'] ['29/48', '31/120', '395/168', '-1075/126', '-6801/70']
+5 ['1/2', '0', '0', '125/16', '0'] ['677/1200', '67/525', '94369/134400', '113971/12600', '-1015163567/27095040']
+6 ['1/2', '0', '0', '0', '81/2'] ['137/252', '97/1260', '1573/4704', '18689/7840', '43462211/905520']
+7 ['1/2', '0', '0', '0', '0'] ['2501/4704', '229/4410', '444457/2257920', '2362981/2328480', '8675810065/715309056']
+8 ['1/2', '0', '0', '0', '0'] ['2113/4032', '379/10080', '304273/2328480', '948727/1746360', '2396126219/476756280']
+9 ['1/2', '0', '0', '0', '0'] ['1345/2592', '1783/62370', '199379/2128896', '110899/332640', '450815068387/170481991680']
+10 ['1/2', '0', '0', '0', '0'] ['5101/9900', '223/9900', '16826869/237837600', '159836197/713512800', '3779112437/2354592240']
+11 ['1/2', '0', '0', '0', '0'] ['2977/5808', '1291/70785', '1408735/25369344', '1908721/11891880', '50860778009/47491411968']
+12 ['1/2', '0', '0', '0', '0'] ['10513/20592', '5437/360360', '256869/5725720', '2071759/17177160', '111664892917/146151865860']
+Rouche lead lower 0.0019865781126514673 remainder upper 1.1344788652240264e-05
+Rouche lead lower 0.000956080063167855 remainder upper 4.698354910802054e-06
+2D heat variance coefficient convergence: 184
+Fredholm analytic disk bound: 1
+Haar and commutator mean: 11
+Haar fixed-degree Gaussian moments: 45
+Haar refresh Gaussian fourth moment: 8
+Haar refresh fourth obstruction: 152
+Haar variance: 11
+Pieri dimension conservation: 184
+character moment bounds: 184
+commutator variance: 11
+curl projector idempotence: 540
+curl projector rank: 15
+finite volume plaquette diagonal: 1
+heat-smoothed reflection determinant coefficient: 322
+holomorphic determinant sector ratio: 165
+holomorphic trace Toeplitz minor: 165
+macroscopic rare-event scale: 4,949
+moment cumulant reconstruction: 154
+quadratic exact cumulants: 1,008
+quaternion independent beta moments: 7
+rank rare-event source scale: 4,949
+rational Rouche certificate: 2
+TOTAL: 13,068 exact supporting checks passed; no conjecture certified.
