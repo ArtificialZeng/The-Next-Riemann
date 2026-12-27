@@ -1,0 +1,33 @@
+Chern local degree sum: 1 exact assertions
+Heisenberg Følner boundary: 60 exact assertions
+Heisenberg Følner size: 15 exact assertions
+Heisenberg actual block rank: 231 exact assertions
+Heisenberg actual commutator block rank: 67 exact assertions
+Heisenberg all-parameter scalar Schur: 435 exact assertions
+Heisenberg commutator Schur: 85 exact assertions
+Shearer cover multiplicity: 180 exact assertions
+Shearer exact missing singleton count: 180 exact assertions
+abelian rank strata point versus line: 261 exact assertions
+actual nonabelian group law: 5 exact assertions
+all-characteristic finite products: 600 exact assertions
+central order: 5 exact assertions
+clock shift exact commutator: 38 exact assertions
+clock shift fixed-word trace: 4124 exact assertions
+clock shift full rank error: 38 exact assertions
+clock shift three-block obstruction: 38 exact assertions
+factorial table positive characteristic: 126 exact assertions
+finite nonabelian representation: 64 exact assertions
+finite torsion half-rank boundary: 7 exact assertions
+finite twist exact rank multiplication: 8 exact assertions
+genuine prime rank wall: 49 exact assertions
+heisenberg left order: 600 exact assertions
+heisenberg right order: 600 exact assertions
+leading product: 600 exact assertions
+local independent equations: 522 exact assertions
+local restriction contains all terms: 522 exact assertions
+noncommuting regular permutations: 5 exact assertions
+opposite Chern degree: 1 exact assertions
+tensor twist block conjugation: 64 exact assertions
+unique leading product: 600 exact assertions
+window uniform scalar nullity bound: 540 exact assertions
+PASS: 10671 exact supporting assertions. ORSA remains open.

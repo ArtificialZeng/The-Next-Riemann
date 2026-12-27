@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXXII — Campaign III / Phase 1: observable rank-stratification architecture
+
+[ORSA](conjectures/next-century-agenda/round-xxxii/README.md) · [中文](conjectures/next-century-agenda/round-xxxii/README.zh.md) · [Phase-1 audit](conjectures/next-century-agenda/round-xxxii/phase-one-audit.md)
+
+**Original exploratory proposal, Open *, SSS+ research target only; the full Day-1 anti-collapse/multi-pillar gates are not yet passed.** One uniform constructible mixed-characteristic rank atlas conditionally yields strong Atiyah for every torsion-free group, positive-characteristic Lück approximation/Farber homology growth for torsion-free sofic groups, algebraic eigenvalues and all-field representation twists. Finite determinantal realization, full uniform positive models for free abelian and Heisenberg groups, exact clock-shift rank obstruction and scheme-level separations. Closest comparator is the Jaikin rank/localization program; no Singer/Novikov implication or earned SSS+. Eight Master seats completely locked.
+
 ## Round XXXI — Campaign II conclusion and Master Portfolio verdict
 
 [CFDA final phase](conjectures/next-century-agenda/round-xxxi/README.md) · [中文](conjectures/next-century-agenda/round-xxxi/README.zh.md) · [Final audit](conjectures/next-century-agenda/round-xxxi/final-audit.md) · [Century blueprint](conjectures/next-century-agenda/round-xxxi/century-blueprint.md) · [3D phase atlas](conjectures/next-century-agenda/round-xxxi/phase-diagram.svg)
