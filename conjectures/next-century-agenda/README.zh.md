@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第三十五轮 · 第四次纵向计划 Phase 2（未纳入总榜）
+
+[中文](round-xxxv/README.zh.md) · [英文](round-xxxv/README.md) · [审计](round-xxxv/phase-two-audit.md)。**ACR：Open *，当前 SSS* 研究轨，未达到 SSS+ 正式架构入选门槛。** 精确各向同性无穷小表示、秩一非恒截曲率对称模型（明确注明 Ruan 先驱）、权重区间与 CH² 反例、变曲率真实变分、球冠定量预算。严格证明最优作用探针常数下确界与条件长度支配体积不等式；一般临界探针连续性和等号刚性未解。八座旗舰锁定。
+
 ## 第三十四轮 · 第四次纵向计划 Phase 1（探索，未纳入总榜）
 
 [中文](round-xxxiv/README.zh.md) · [英文](round-xxxiv/README.md) · [审计](round-xxxiv/selection-and-literature.md)。**ACR 作用量校准收缩架构：原创探索性综合，Open *；SSS+ 仅作研究目标。** 同一局部体积校准条件推出严格最小填充/Michel、Burns–Katok 带标长度谱全局刚性，并由 simple 球冠极限推出 Gromov 填充面积。欧氏、经典双曲模型及有限-ideal 传递有严格正面证明。注明 Burago–Ivanov 先驱，非等价性的独立检验待续。八座既有旗舰全部锁定。
