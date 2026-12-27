@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXVI — vertical SSS+ architecture campaign, Phase 1 of 3
+
+[AMCA architecture](conjectures/next-century-agenda/round-xxvi/README.md) · [中文](conjectures/next-century-agenda/round-xxvi/README.zh.md) · [Phase-1 audit](conjectures/next-century-agenda/round-xxvi/phase-one-audit.md)
+
+**Architectural ceiling: SSS+ target. Certified maturity: open * proposal, not certified SSS/SSS+ or a mature seventh flagship.** One adelic marked scale correlation law conditionally gives higher-rank automorphic GRH, unramified Ramanujan, Dickson and eventual Goldbach. Two rigorous finite-P/marked stochastic models and strict model-category separation of the mixed sector; literal arithmetic non-equivalence remains unproved. XXVII attacks residue, uniformity, actual independence; XXVIII structural completion contingent on evidence. Six prior open flagship tracks unchanged.
+
 ## Round XXV — twenty-five-round reckoning and new-domain barriers
 
 [Round XXV](conjectures/next-century-agenda/round-xxv/README.md) · [中文二十五轮总账](conjectures/next-century-agenda/round-xxv/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxv/audit.md)

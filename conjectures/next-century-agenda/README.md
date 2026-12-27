@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XXVI — Phase 1, vertical AMCA architecture
+
+[Round XXVI](round-xxvi/README.md) · [中文](round-xxvi/README.zh.md) · [Audit](round-xxvi/phase-one-audit.md). SSS+ **architectural target only**, open * maturity: one marked adelic correlation scale law, complete conditional GRH for higher-rank cusp standard L, unramified RP, affine Dickson/Goldbach reductions, two unconditional finite-prime model theorems and rigorous projection nonfactorization in that model category. Actual arithmetic strict non-equivalence is still unproved. Six mature-track open hypotheses unchanged; three-round campaign proceeds to Phase 2 red team.
+
 ## Round XXV — twenty-five-round portfolio reckoning
 
 [Round XXV](round-xxv/README.md) · [中文25轮总账](round-xxv/README.zh.md) · [Audit](round-xxv/audit.md). Equal smooth fixed-SL₃ moment/support/Hilbert/DH/finite jets yet exponential discrete multiplicity gap; exact F₂₃ all-order raw cube and Fourier-power match yet AP-free vs exponential AP; SU(N) local commutator polynomial tails in iterated Gaussian scaling; graphon critical zeros. Six flags unchanged, no SSS+.

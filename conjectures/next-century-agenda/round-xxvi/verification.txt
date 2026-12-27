@@ -1,0 +1,28 @@
+CRT factorization finite: 188
+CRT mixed residue: 1
+Mellin geometric cancellation: 1
+S3 mean trace zero: 1
+S3 variance one: 1
+cylinder consistency: 752
+even trace average: 1
+identity from trace: 3
+independent-model dependency degree: 2703
+localized intercept geometry: 108
+mixed countermodel residue quarter: 1
+moving Goldbach finite lower: 98
+moving prime-power sites distinct: 108
+noncancelling radius toy: 108
+nonfactorizing double twist: 1
+nonfactorizing first twin residue: 1
+paired split probability: 1
+period prefix bound: 940
+shared-index conditional trace product: 4
+shared-index dependency degree: 2703
+single unmarked mean: 1
+site permutation: 188
+twin cylinder class: 5
+twin singular model: 1
+twisted one point zero: 1
+TOTAL EXACT SUPPORTING ASSERTIONS: 7920
+PASS (finite exact identities only)
+Seeded stochastic illustration only, X=20000: unmarked=1.241001 (target 1.406250), independent trace pair=0.141902 (target 0), shared-selector trace pair=0.392991 (target 0.351562)
