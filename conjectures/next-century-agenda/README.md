@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign V — Round XXXIX final verdict (admitted at SSS*, not SSS+)
+
+[Round XXXIX](round-xxxix/README.md) · [中文](round-xxxix/README.zh.md) · [Final audit](round-xxxix/final-audit.md) · [2027–2127 blueprint](round-xxxix/century-blueprint.md). **PPCC admitted as Master Open Flagship #10, SSS* track, provisional Open *; not SSS+.** All-N SU(N) real/imaginary fundamental source disk radius 1/32 and holomorphic commutator disk 1/(4e); real commutator all-rank disk remains open. Genuine 2D critical tilt pinching, explicit OS-local spatial slice flow and exact 4D quadratic lattice-to-continuum nondegenerate covariance calibration; full finite center-sector density. Interacting 4D nontrivial matching and independent fourth pillar not established. Campaign V closed, nine earlier seats locked; AMCA remains sole SSS+ architectural target.
+
 ## Campaign V — Round XXXVIII Phase 2 (exploratory, not admitted)
 
 [Round XXXVIII](round-xxxviii/README.md) · [中文](round-xxxviii/README.zh.md) · [Audit](round-xxxviii/phase-two-audit.md). **Conditional GO, Open *, SSS* research-track; SSS+ exploratory target not earned, no tenth seat.** Actual finite-periodic SU(N) Wilson torus has a winding source zero within 12/N, but its vacuum limit differs. Exact UV renormalization and time-flow OS obstructions; slice-local smearing spectral-density theorem, actual 2D continuum planar model and nonzero fluctuation variance; gauge-marginal mixed-cumulant and source pinch countermodels, no automatic genus expansion. Core 4D PPCC remains open; interacting UV nondegeneracy and uniform SU(N) source bounds are Phase-3 gates. All nine seats locked.
@@ -46,7 +50,7 @@
 
 ## Master Open Flagship Portfolio — Round XXXVI, 27 December 2026
 
-[Phase 3](round-xxviii/README.md) · [中文](round-xxviii/README.zh.md) · [Blueprint](round-xxviii/century-blueprint.md) · [Final audit](round-xxviii/phase-three-audit.md). Vertical AMCA campaign complete; admitted as seventh open flagship, first dedicated **SSS+ architectural target** (not certified SSS+). Campaign II now appends CFDA at SSS* only, not as a second SSS+ architecture. Campaign IV appends ACR as seat #9 at SSS* only; all eight previous rows and relative priorities are unchanged. Order below is an internal research priority, not theorem status or recognized award.
+[Phase 3](round-xxviii/README.md) · [中文](round-xxviii/README.zh.md) · [Blueprint](round-xxviii/century-blueprint.md) · [Final audit](round-xxviii/phase-three-audit.md). Vertical AMCA campaign complete; admitted as seventh open flagship, first dedicated **SSS+ architectural target** (not certified SSS+). Campaign II now appends CFDA at SSS* only, not as a second SSS+ architecture. Campaign IV appends ACR as seat #9 at SSS* only; all eight previous rows and relative priorities are unchanged. Order below is an internal research priority, not theorem status or recognized award. **Updated Round XXXIX:** Campaign V now appends PPCC at #10 (SSS*, Open *); the preceding nine rows are unchanged.
 
 | Active Original flagship | Target stature | Certified maturity | Main materials |
 |---|---|---|---|
@@ -59,6 +63,7 @@
 | JASR | SSS* track | Open `*` | [XI](round-xi/README.md), [XII](round-xii/README.md) |
 | CFDA | SSS* track (downgraded from exploratory SSS+ target) | Open *: exact marked RKA equivalence; core unproved | [XXIX](round-xxix/README.md), [XXX](round-xxx/README.md), [XXXI](round-xxxi/README.md) |
 | ACR | SSS* track (Campaign IV final; not SSS+) | Open *: four conditional consequences, comparator independence unproved | [XXXIV](round-xxxiv/README.md), [XXXV](round-xxxv/README.md), [XXXVI](round-xxxvi/README.md) |
+| PPCC | SSS* track (Campaign V final; not SSS+) | Open *: 4D interacting continuum matching and all-order bounds unproved | [XXXVII](round-xxxvii/README.md), [XXXVIII](round-xxxviii/README.md), [XXXIX](round-xxxix/README.md) |
 
 Round XXVIII results: universal bounded-weight GLGA harmonic-mean integrality and branch obstruction; second-order signed central exponent and exact 37a1 rank proof; CM norm angular collapse; actual proper monodromy with independent prime flags; typed hybrid mixed theorem, collision algebra and multi-Mellin pole; optional AMCA-Q degree saving and unconditional growing-cylinder/conductor barriers. All earlier rank-one LGA overlap and true arithmetic C3 limitations retained; no additional flagship or achieved SSS+ certified.
 

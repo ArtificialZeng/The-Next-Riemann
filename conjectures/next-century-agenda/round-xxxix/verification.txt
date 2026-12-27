@@ -1,0 +1,35 @@
+Rouche 0.0019865781126514673 1.1344788652240264e-05
+Rouche 0.0011721106158895296 6.593806135576432e-06
+certified commutator rank 3
+Rouche 0.00178214543828231 1.8478188867129193e-05
+certified commutator rank 4
+Fredholm relative error: 1
+GWW derivative continuity: 1
+GWW pressure continuity: 1
+GWW second derivative continuity: 1
+GWW third derivative jump: 1
+Jacobi shifted minor: 176
+Neumann coefficient: 1
+Pieri dimension identities: 120
+Rouche certificates: 3
+center character geometric sum: 2,010
+complete winding sum bound: 1
+content product coarse rational bound: 1,759
+determinant ratio: 1
+exponential argument: 1
+finite inverse Schur identity: 176
+holomorphic commutator exact coefficient: 108
+holomorphic disk majorant: 1
+neutral sector: 150
+partition composition bound: 108
+physical time Green recurrence: 1,900
+planar separated Wick coefficient: 396
+q monotonicity: 1
+rational exponential bound: 1
+shift ratio q at N=5: 1
+shrinking real commutator disk conservative check: 1
+small rank half-plane: 3
+temporal Green prefactor: 76
+weighted inverse minor: 176
+weighted-power constants: 1
+TOTAL: 7,176 exact supporting checks passed; no conjecture certified.
