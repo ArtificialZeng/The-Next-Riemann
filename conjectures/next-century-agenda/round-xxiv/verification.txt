@@ -1,0 +1,23 @@
+absence domination: 4296
+actual Frobenius group table: 2
+at most one fresh large prime: 6040
+convolution recovery at cutoff: 45
+degree-one monomial condition: 800
+exact normalized cutoff telescoping: 225
+exact size-biased identity: 600
+fresh block exact sum: 20
+joint pressure polynomial: 338
+linear Schur pairing: 2
+local generating identity: 225
+local normalized mass: 225
+old periodic mean: 20
+prime indicator covariance: 2
+product total mass: 225
+raw mixed quadratic mean: 2
+raw quadratic diagonal means: 2
+sharp floor identity: 45
+size-bias inequalities: 600
+trefoil Alexander determinant: 1
+trefoil module direct sum determinant: 10
+TOTAL EXACT SUPPORTING ASSERTIONS: 13725
+PASS (finite supporting identities only)
