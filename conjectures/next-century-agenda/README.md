@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign III — Round XXXII Phase 1 (exploratory, not admitted)
+
+[ORSA](round-xxxii/README.md) · [中文](round-xxxii/README.zh.md) · [Audit](round-xxxii/phase-one-audit.md). **Original proposed rank-stratification law, Open *, SSS+ exploratory research target only.** Conditional full torsion-free strong Atiyah, positive-characteristic Lück/Farber homology growth, algebraic eigenvalues and twists; conditional finite determinantal realization, unconditional free abelian and Heisenberg full uniform rank atlases and sharp clock-shift observation obstruction. Closest prior program Jaikin; no second independent Singer/Novikov pillar or proven actual non-equivalence. All eight Master seats below are locked.
+
 ## Campaign II — Round XXXI final verdict (admitted at SSS*, not SSS+)
 
 [CFDA](round-xxxi/README.md) · [中文](round-xxxi/README.zh.md) · [Final audit](round-xxxi/final-audit.md) · [Century blueprint](round-xxxi/century-blueprint.md) · [Phase atlas](round-xxxi/phase-diagram.svg). **SSS* track, provisional Open *, seat #8.** Exact equivalence to the safe marked Möbius related-key security experiment blocks independent SSS+ promotion. Explicit S3 F64 exceptional geometry, invariant dihedral barrier, arbitrary-residue actual scans, actual subfield decoding/degree falls, equal base word law/distinct Frobenius tower, true moment error wall and typed wild/tame atlas. Core unproved; no interior asymptotic counterexample. Campaign complete. Older CFDA entries below are historical exploratory targets, not the current rating.

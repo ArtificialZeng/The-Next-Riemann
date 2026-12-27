@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第三次纵向攻坚：第三十二轮（Phase 1）
+
+[中文](round-xxxii/README.zh.md) · [英文](round-xxxii/README.md) · [审计](round-xxxii/phase-one-audit.md)。**ORSA 可观测秩分层架构，原创探索性候选，Open *；SSS+ 仅为探索目标，不纳入总榜。** 同一秩极限律条件推出全体无挠群复强 Atiyah、正特征 Lück 逼近及 Farber 覆盖同调增长，另有代数特征值与表示扭曲归约。自由阿贝尔群、Heisenberg 群完整全域秩分层定理；clock–shift 近似表示精确反例。与 Jaikin 纲领的实际非等价性、Singer/Novikov 独立第二支柱仍未过关，绝不虚标 SSS+。既有八座均保持锁定。
+
 ## 第二座纵向攻坚最终判决：第三十一轮（Phase 3）
 
 [中文](round-xxxi/README.zh.md) · [英文](round-xxxi/README.md) · [最终审计](round-xxxi/final-audit.md) · [百年蓝图](round-xxxi/century-blueprint.md) · [3D 相图](round-xxxi/phase-diagram.svg)。**CFDA 降为 SSS* 研究轨，Open *，纳入第八座，不是第二座 SSS+。** 证明与特定公开、互异零点 Möbius 相关密钥安全游戏严格等价，故不能声称独立统摄多个千禧年难题。F64 六极点 S₃ 几何精确解释，二面体推广障碍，实际代数解码，等基域分布异 Frobenius 塔，新真实误差下界。原猜想未证，也未发现核心渐近反例；第一至第七座及 AMCA 状态不变。第二十九、三十轮下列 SSS+ 标注是原探索目标，以本轮判决为准。
