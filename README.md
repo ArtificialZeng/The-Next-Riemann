@@ -12,6 +12,10 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XLIII — Campaign VII Phase 2: moving-arc MEGA refuted and repaired
+
+[Round XLIII](conjectures/next-century-agenda/round-xliii/README.md) proves the shrinking-arc tangency counterexample even on a nonnormal cover with trivial isometry group, derives the exact odd-band crossover, and replaces the false quantifier by MEGA-macro (fixed positive curve lengths, moving volume balls unchanged). The three revised conditional pillars survive. New spectral-convolution and Gaussian-factor rigidity results sharply restrict the reference class; an atomless ergodic 3D field breaks planar Wick rigidity, and actual arithmetic 3D spikes break the near-wavelength fit. Full reference-class Gaussianity/non-Gaussianity remains open. **Open * / SSS* research track, SSS+ not earned; all ten Master seats locked.** 24,603 new finite supporting checks; all 43 available round verification suites pass. No conjecture certified.
+
 ## Round XLII — Campaign VII Phase 1: MEGA
 
 [Report](conjectures/next-century-agenda/round-xlii/README.md) · [中文](conjectures/next-century-agenda/round-xlii/README.zh.md) · [MEGA](conjectures/next-century-agenda/round-xlii/MEGA.md) · [Exact planar rigidity](conjectures/next-century-agenda/round-xlii/helmholtz-rigidity.md) · [Audit](conjectures/next-century-agenda/round-xlii/selection-audit.md).

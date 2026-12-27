@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第四十三轮 · 第七次纵向计划 Phase 2（原命题反证，修复版十席之外）
+
+[本轮详见](round-xliii/README.zh.md)：解析及平坦相切无条件击穿缩小子弧；非正规覆盖等距群平凡仍发生。MEGA-macro 固定曲线长度下界而保留移动体积球，三条修订后的条件归约均保留。谱卷积、高斯及 Poisson 因子刚性、三维真实遍历反例及峰值障碍。E_iso 全分类未决。**Open *、SSS* 研究轨道；SSS+ 尚未取得，不新增主旗舰。** 24,603 项有限支撑检验，43/43 验证套件通过，十席锁定。
+
 ## 第四十二轮 · 第七次纵向计划 Phase 1（MEGA 探索提名，十席锁定）
 
 [中文](round-xlii/README.zh.md) · [英文](round-xlii/README.md) · [MEGA](round-xlii/MEGA.md) · [平面刚性](round-xlii/helmholtz-rigidity.md) · [四门禁](round-xlii/selection-audit.md) · [百年图谱](round-xlii/century-map.md)。**MEGA 多尺度遍历波胚图谱：SSS+ 探索目标、Open *，尚未纳入总榜。** 同一遍历 Helmholtz 波胚 W₄ 拟合条件推出一般负曲率曲面 QUE、小幂 supnorm 与许可曲线三／四点标记相关。无条件精确 Wick 减谱原子平方修正、无原子三阶消失、真实环面多尺度标定与双曲二点恒等；对称／球面峰值反例清晰划界。未推完整 Berry 或结点集猜想；Phase 2 须审微观一致性、隐藏几何对称与等价退化。原十席锁定。
