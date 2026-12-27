@@ -12,6 +12,18 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XV — polynomial UFZT: Schinzel boundary and height obstruction
+
+[Round XV and fifteen-round ledger](conjectures/next-century-agenda/round-xv/README.md) · [中文十五轮总账](conjectures/next-century-agenda/round-xv/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xv/audit.md)
+
+| Priority | Origin | Study | Status |
+|---:|---|---|---|
+| 1 | **Original linked extension** | [Poly-UFZT root profile](conjectures/next-century-agenda/round-xv/poly-ufzt-root-profile.md) | Fixed tuple tube conditionally implies log-order Schinzel H / \(n^2+1\); polynomial-height moving tube gives uniform Dedekind root profile and stronger linear prime consequences. Uniform proper-power exclusion proved. Open, not full Bateman–Horn. |
+| 2 | Original obstruction | [Moving height / finite-field cycles](conjectures/next-century-agenda/round-xv/height-counterexamples-and-finite-field.md) | Monic irreducible admissible superpolynomial-height examples with exact zero corner at subexponential height; genuine finite-field positive and block-obstruction models. |
+| 3 | Original supporting obstruction | [Local overlap pinching in shallow states](conjectures/next-century-agenda/round-xv/local-overlap-obstruction.md) | Sparse binary parity weight enumerators in a unique gapped trivial phase; local zeros and full fixed-axis data fail as circuit-depth witnesses. |
+
+**Four independent flagship tracks remain UFZT (including Poly-UFZT), QLPE, CSSC, JASR.** Neither a fifth independent flagship nor SSS+ is admitted; historical papers and grades retained.
+
 ## Round XIV — arithmetic activity and the Dirichlet boundary
 
 [Round XIV and flagship ledger](conjectures/next-century-agenda/round-xiv/README.md) · [中文](conjectures/next-century-agenda/round-xiv/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xiv/audit.md)
