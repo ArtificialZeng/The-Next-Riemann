@@ -1,0 +1,36 @@
+{
+  "X": 100000,
+  "prime_count": 9592,
+  "checks": 17610,
+  "runtime_seconds": 27.723,
+  "output": "/tmp/tmp600glt51/data.json"
+}
+finite-field calibration 5 {'count': 4, 'trace1': 0, 'trace2': -2, 'double': 0, 'both_split': 0}
+finite-field calibration 7 {'count': 7, 'trace1': -3, 'trace2': 0, 'double': -2, 'both_split': 0}
+finite-field calibration 11 {'count': 22, 'trace1': -7, 'trace2': -1, 'double': 0, 'both_split': 0}
+finite-field calibration 13 {'count': 39, 'trace1': -3, 'trace2': -1, 'double': -4, 'both_split': 1}
+finite-field calibration 17 {'count': 68, 'trace1': 1, 'trace2': -7, 'double': -3, 'both_split': 1}
+finite-field calibration 19 {'count': 76, 'trace1': -6, 'trace2': 1, 'double': 4, 'both_split': 3}
+finite-field calibration 23 {'count': 115, 'trace1': 2, 'trace2': -4, 'double': 8, 'both_split': 3}
+finite-field calibration 29 {'count': 202, 'trace1': -28, 'trace2': -4, 'double': -4, 'both_split': 4}
+finite-field calibration 31 {'count': 216, 'trace1': 4, 'trace2': -14, 'double': 6, 'both_split': 6}
+finite-field calibration 37 {'count': 333, 'trace1': -1, 'trace2': -16, 'double': 0, 'both_split': 10}
+finite-field calibration 41 {'count': 408, 'trace1': -10, 'trace2': -16, 'double': -2, 'both_split': 12}
+finite-field calibration 43 {'count': 429, 'trace1': -24, 'trace2': -28, 'double': -19, 'both_split': 8}
+SU2 Clebsch-Gordan: 676
+SU2 Haar orthogonality: 1,600
+reuse model mixed coefficient: 1,600
+S3 coset trace zero: 2
+S3 coset character norm: 2
+S3 identity character expansion: 6
+wreath cycle product uniform: 6
+wreath joint uniform: 36
+quadratic root exact: 7,968
+S3 cubic Frobenius trace: 1,919
+root choice invariance: 1,919
+data object keys: 157
+exact dataset fields: 296
+data array length: 27
+descriptive floating checks: 950
+arithmetic exact coefficient assertions (separate script): 17,610
+TOTAL: 34,774 passed

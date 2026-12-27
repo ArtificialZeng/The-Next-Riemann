@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round XXVII — Phase 2, mixed AMCA architecture
+
+[Round XXVII](round-xxvii/README.md) · [中文](round-xxvii/README.zh.md) · [Audit](round-xxvii/phase-two-audit.md). Fourth conditional pillar: distinct-site product Sato–Tate on simultaneous primes and Goldbach, fixed-degree discrepancy using known symmetric-power automorphy; full rank-one overlap with LGA, cusp-derived GLGA branch obstruction, actual data and norm-locus correction, finite-root/square and q-growing limits, character-ring projection and mixed finite-field model. Open * maturity, SSS+ target only, arithmetic strict non-equivalence remains unproved. Six previous open flagships unchanged.
+
 ## Round XXVI — Phase 1, vertical AMCA architecture
 
 [Round XXVI](round-xxvi/README.md) · [中文](round-xxvi/README.zh.md) · [Audit](round-xxvi/phase-one-audit.md). SSS+ **architectural target only**, open * maturity: one marked adelic correlation scale law, complete conditional GRH for higher-rank cusp standard L, unramified RP, affine Dickson/Goldbach reductions, two unconditional finite-prime model theorems and rigorous projection nonfactorization in that model category. Actual arithmetic strict non-equivalence is still unproved. Six mature-track open hypotheses unchanged; three-round campaign proceeds to Phase 2 red team.

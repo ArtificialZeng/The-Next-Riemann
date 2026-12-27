@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXVII — vertical SSS+ architecture campaign, Phase 2 of 3
+
+[AMCA Phase 2](conjectures/next-century-agenda/round-xxvii/README.md) · [中文](conjectures/next-century-agenda/round-xxvii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxvii/phase-two-audit.md)
+
+**SSS+ architectural target only; open * maturity.** New mixed fourth pillar: conditional product Sato–Tate at distinct prime-tuple/Goldbach sites via Newton–Thorne. LGA supplies full rank-one sector; actual cusp-derived extension of GLGA fails by fractional Euler branch. Exact norm-locus reciprocity, signed square-scale current, ramified Euler-root bound, growing-level obstruction, 100,000-input actual Δ/E11/S3 calibration and finite-field mixed wreath group theorem. Character-ring/conditional coset structure and stronger model anti-collapse, not actual arithmetic independence. Six earlier tracks unchanged; Phase 3 remains contingent.
+
 ## Round XXVI — vertical SSS+ architecture campaign, Phase 1 of 3
 
 [AMCA architecture](conjectures/next-century-agenda/round-xxvi/README.md) · [中文](conjectures/next-century-agenda/round-xxvi/README.zh.md) · [Phase-1 audit](conjectures/next-century-agenda/round-xxvi/phase-one-audit.md)

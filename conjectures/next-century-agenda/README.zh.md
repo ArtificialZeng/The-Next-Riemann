@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第二十七轮：纵向攻坚 Phase 2
+
+[中文](round-xxvii/README.zh.md) · [英文](round-xxvii/README.md) · [审计](round-xxvii/phase-two-audit.md)。第四条件支柱：不同素数位置联合 Sato–Tate（Newton–Thorne 已证对称幂）；LGA 覆盖全部 rank-one，实际尖点衍生 GLGA 权重分支点反例。S₃ 范数互反律、10万真实数据、有限处因子界、平方根锐性、增长柱集反例、函子化不变量投影与真实有限域混合模型。SSS+ 目标上限／开放 *；真实算术非等价未证，六旗舰不变。
+
 ## 第二十六轮：纵向攻坚 Phase 1
 
 [中文](round-xxvi/README.zh.md) · [英文](round-xxvi/README.md) · [审计](round-xxvi/phase-one-audit.md)。唯一 AMCA 架构，SSS+ 目标上限／开放 * 成熟度。标记相关流统一条件推出高阶自守 GRH、非分歧 Ramanujan、仿射 Dickson 与充分大偶数 Goldbach；两个严格模型及混合信息分离，真实数论非等价未证。六条既有开放旗舰不变，进入第二阶段专项红队。
