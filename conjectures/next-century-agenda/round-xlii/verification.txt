@@ -1,0 +1,31 @@
+Bessel formal limit: 2
+degree eight exact norm polynomial: 1
+degree eight positivity and bad-prime avoidance: 499
+equilateral triple zero sum: 1
+exact atomic marked fourth moment: 120
+exact one point kurtosis: 120
+exact torus eigenfrequency: 6
+exact torus no short projected resonance: 26,964
+exact torus no short vector resonance: 8,988
+exact unit shell: 80
+finite phase fourth: 100
+finite phase sixth: 100
+highest-weight kurtosis increasing: 99
+nonzero pair sum determines unordered pair: 3,200
+quadratic pullback parity mask: 2,000
+quadratic root accessible primes: 3,257
+quadratic terminal prime: 1,989
+radial ODE formal exact coefficient: 140
+radial coefficient h² small perturbation: 112
+radial first nonconstant coefficient: 8
+radial quartic with curvature: 8
+six point exact unit shell: 6
+six point no antipodal pair: 21
+six point zero sum: 1
+sphere beta factorial exact: 100
+sphere normalized quartic exact positive: 100
+strict nondegenerate fourth range: 99
+three marked phase cancellation: 120
+unequal two-mode correction: 99
+zero-sum shell pairings: 4,800
+TOTAL: 53,140 exact supporting checks passed; no conjecture certified.
