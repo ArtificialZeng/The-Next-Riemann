@@ -1,0 +1,20 @@
+12 completed
+13 completed
+14 completed
+15 completed
+16 completed
+Finite-field exact checks/evaluations: 520444
+normalized orbit sizes [((0, 1, 2, 22, 28, 64), 20), ((0, 1, 4, 24, 31, 64), 20), ((0, 1, 8, 14, 21, 64), 20)]
+F64 normalized sets: h=5 1891 zero nullities; h=6 37820 with 60 full-support collapses, three PGL2 orbits forming one semilinear orbit.
+F64 modulus 67 exact witness [(0, 1, 64, 2, 22, 28), [41, 29, 53, 58, 26, 29], 0]
+Hermitian moment and exact residue perturbation checks complete
+trace-zero slope kernel m 2 dimension 3
+trace-zero slope kernel m 3 dimension 5
+trace-zero slope kernel m 4 dimension 7
+trace-zero slope kernel m 5 dimension 9
+trace-zero slope kernel m 6 dimension 11
+trace-zero slope kernel m 7 dimension 13
+trace-zero slope kernel m 8 dimension 15
+full-monodromy repeated-pole nonlinear identity verified
+real-sign/Haar moment blocks checked
+Total Round XXX exact supporting checks/evaluations: 629837

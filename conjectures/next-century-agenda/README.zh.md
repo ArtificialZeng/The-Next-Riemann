@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第二座架构纵向攻坚：第三十轮（Phase 2）
+
+[中文](round-xxx/README.zh.md) · [英文](round-xxx/README.md) · [审计](round-xxx/phase-two-audit.md)。**CFDA：SSS+ 架构目标，Open *，不纳入总榜。** 所有平方二元子域权重核精确分类、全局半线性有理动力学新下界、F64 全局最小 6；真实有限域与非线性解码红队。条件 PQ-OWF、平均情形 NP、PRS 及任意一比特线性密钥泄漏鲁棒性；固定非一致 Avoid 困难性不成立。真实 Frobenius 绝对值总量障碍、重复极点满单值化仍可非线性区分、奇特征 AS/Kummer 分界。原猜想未证，密码学同义风险留待 Phase 3。AMCA 锁定，七座总榜不变。
+
 ## 第二座架构纵向攻坚：第二十九轮（Phase 1）
 
 [中文](round-xxix/README.zh.md) · [英文](round-xxix/README.md) · [审计](round-xxix/phase-one-audit.md)。**CFDA（电路–Frobenius 差异架构），自主提出具体几何假设，SSS+ 架构目标，Open *，尚未纳入总榜。** 统一有符号上同调迹观测律条件推出 NP 不包含于 P/poly 与 BQP、一般整数/有限域 PIT 确定性准多项式算法，另给特定有限域 VNP 见证多项式. 无条件密集奇偶树/Clifford+T 标定、平方根规模子域奇偶反定理与加法子空间商公式。真实逻辑独立性及既有密码学强假设重合仍待 Phase 2 裁决。AMCA 锁定，原七座排序完全不变。

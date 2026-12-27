@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XXX — Campaign II / Phase 2: CFDA adversarial elevation
+
+[Round XXX](conjectures/next-century-agenda/round-xxx/README.md) · [中文](conjectures/next-century-agenda/round-xxx/README.zh.md) · [Phase-2 audit](conjectures/next-century-agenda/round-xxx/phase-two-audit.md)
+
+**SSS+ architectural target only; provisional Open *.** Weighted quadratic-subfield collapse at s−1, complete all-field subfield kernel via Hermitian Vandermonde and trace-zero directions, improved global lower s/2+ceil((1+√(8s−15))/8), exact unrestricted N_min(64)=6 and semilinear orbit classification. 20 actual d=12–16 configurations, nonlinear positive observation and restricted decoding theorems, trace-logarithmic-derivative attack surface. Conditional polynomial-time PQ-OWF, average-case NP, PRS, distinct marked multi-view and arbitrary one-bit linear key leakage; fixed-source nonuniform Avoid is easy. Actual absolute super-Weil mass, full-monodromy repeated-pole nonlinear barrier, typed odd-characteristic AS/Kummer extensions. Core conjecture unproved, C3 cryptographic overlap unresolved; no eighth seat. All seven Master Open Flagships and AMCA locked.
+
 ## Round XXIX — Campaign II / Phase 1: Circuit–Frobenius Discrepancy Architecture
 
 [CFDA architecture](conjectures/next-century-agenda/round-xxix/README.md) · [中文](conjectures/next-century-agenda/round-xxix/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xxix/phase-one-audit.md)
