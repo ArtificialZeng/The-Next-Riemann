@@ -1,0 +1,43 @@
+Bessel lower Gram: 61
+Bessel sharp Gram equality: 61
+Dirichlet arcsine moments: 40
+Dirichlet total: 1
+Neumann pushforward moments: 40
+Neumann total: 1
+Q fourth: 1
+Q gradient second product: 1
+amplitude floor threshold: 300
+angular beta recurrence: 441
+angular radial moment: 64
+angular sphere identity: 441
+centered Bernstein square: 1,274
+common reflection refinement: 1
+degree-six cross PSD determinant: 61
+degree-six cubic PSD coefficient: 61
+exact convolution moment: 64
+explicit squared bound: 1
+independent half monodromies: 1
+independent phase fourth: 998
+jet gradient fourth: 1
+jet mixed fourth: 1
+jet scalar fourth: 1
+jet variance: 1
+odd oldform Weyl density: 1
+pair-sum circle radius: 3,784
+pair-sum orthogonality: 3,784
+pentagon primitive relation: 243
+rare amplitude exact covariance: 998
+rare amplitude first-law separation: 998
+rare amplitude fourth: 998
+refinement invariant: 1
+refinement subgroup closure: 16
+reflection involution: 36
+reflection monodromy automorphism: 144
+same-sheet reflected translation: 4
+same-time reflected deck algebra: 144
+sheet degree: 1
+six-wave primitive relation: 729
+spectral window obstruction exponent: 420
+stationary divergence difference: 300
+unordered pair inverse: 3,784
+TOTAL: 20,302 exact supporting checks passed; no conjecture certified.

@@ -1,0 +1,58 @@
+# Exact quadratic spectral module and a higher-resonance positivity boundary
+
+This manuscript addresses whether continuous isotropy, translation ergodicity and the exact planar fourth law determine fifth and sixth moments. We prove stronger constraints on these currents, and an obstruction to a low-order positivity proof. The latter is deliberately a truncated moment model, not a probability law in E_iso.
+
+## 1. The intrinsic quadratic spectral module
+
+Let H₁ be the real closed L² span of the evaluations F(x) of a field in E_iso, with complexification as needed. The real fourth identity implies E X⁴=3(E X²)² for every real finite linear combination X; therefore L² approximation within this space also converges in L4. Products extend continuously into L² by Hölder.
+
+Let H₂ be the closed L² span of the centered quadratic observables XY−E XY for X,Y∈H₁. The mean and the linear module are orthogonal to H₂ by the proved first and third identities. The fourth Wick identity gives
+$$ \langle XY-E XY, UV-E UV\rangle
+=\langle X,U\rangle\langle Y,V\rangle+\langle X,V\rangle\langle Y,U\rangle $$
+for real variables, and the Hermitian extension for complexified variables. Thus H₂ is precisely the symmetric square of H₁, with the norm multiplied by √2 under the map X⊙Y↦XY−E XY; this is an isometric isomorphism after rescaling, not just an upper spectral domination. Translations commute with this map.
+
+The covariance of H₁ is the uniform circular probability σ, with multiplicity one: send F(x) to ξ↦exp(i x·ξ) in L²(S¹,σ); characters span densely by Fourier uniqueness. The summed-frequency spectral measure of H₂ is ν=σ*σ. Its density is
+$$ \frac{d\nu}{d^2s}=\frac{1}{\pi^2 |s|\sqrt{4-|s|^2}},\quad 0<|s|<2, $$
+and zero off the disk. To derive it, the relative angle of two independent uniform directions is uniform on [0,2π); the length of their sum is 2|cos(θ/2)|, with radial density 2/(π√(4−r²)). Divide by 2πr. For nonzero sum s in the open disk, the unordered endpoints are uniquely determined:
+$$ \xi,\eta=s/2\pm \frac{Js}{|s|}\sqrt{1-|s|^2/4}, $$
+where J is the π/2 rotation. Thus the symmetric square has multiplicity **one** over ν by the measurable inverse of this unordered-pair map; the exceptional endpoints r=0,2 are ν-null. This identifies the *entire* quadratic Koopman module, not merely one covariance.
+
+**Consequence.** Every pair-block correlation ⟨T_t U,V⟩, U∈H₂ and V∈L² of the full action, is Fourier transform of an L¹ Lebesgue density supported on |s|≤2: project V orthogonally to H₂ (a reducing subspace), identify with L²(ν), and take the product of the two L² densities relative to ν. Its L¹ norm is bounded by ||U||₂||V||₂. Thus there can be no nonzero singular circular atom in the spectral measure of any such pair-block correlation.
+
+## 2. Concrete fifth and sixth constraints
+
+If the field has a finite sixth point moment, any fixed triple product is in L² by Hölder and stationarity. For five samples, all lower disconnected terms of odd order vanish by the established first/third identities; the fifth cumulant is the raw moment. For fixed x₁,…,x₅ and the first pair translated by t, it is
+$$ \kappa_5(t)=E[(F(x_1+t)F(x_2+t)-R_{12})F(x_3)F(x_4)F(x_5)]. $$
+It therefore lies in the exact AC spectral module of §1. More specifically, Wick4 shows the projection of a triple onto H₁ is
+$$ R_{34}F(x_5)+R_{35}F(x_4)+R_{45}F(x_3); $$
+pairing with any spanning linear variable verifies the identity. Subtracting this projection reduces the norm controlling the spectral density of the fifth current. Such a current cannot be a nonzero finite combination of fixed-radius ring Fourier transforms (or more generally any finite measure with singular spectrum), by uniqueness of Fourier transforms. In particular the naive rotation-average of a single fixed pentagonal resonance has pair sums of finitely many lengths and cannot supply a nonzero actual E_iso fifth current of this type. Continuously varying resonance shapes remain possible.
+
+At a single point X, the orthogonal variables X and X²−1 have squared norms 1 and 2. Pairing X³ with them gives 3 and E X⁵, respectively. Bessel's inequality implies
+$$ E X^6\ge 9+(E X^5)^2/2. $$
+In fact equality is impossible: equality means X³=3X+(E X⁵/2)(X²−1) almost surely. By countable dense translations and smoothness this identity would hold along each sample everywhere, forcing its range into a finite real root set. A continuous function on the plane with finite range is constant and Helmholtz forces zero, contradicting unit variance. This is a rigorous higher moment constraint, not a proof that the Gaussian value 15 is forced.
+
+With finite eighth moments (in particular for bounded candidates), the sixth pair-block connected current obeys the same AC restriction after subtracting the full disconnected terms. Indeed the centered pair times the other four belongs to the previous representation by L² Hölder; subtracting pairings with crossing pairs gives products of two crossing circular kernels times an internal pair kernel. Each crossing product has spectral measure a modulated convolution of two uniform circular measures, thus AC on B₂. Other partitions contain a vanishing odd moment or the already removed internal pair. This gives exact pair-block frequency regularity at order six too. No claim is made for order-six pair-block L² regularity without a finite eighth moment.
+
+## 3. Primitive continuous resonances survive all qualitative mixing and degree-six SOS tests
+
+We give a precise limitation to a tempting route to universal Gaussianity. Consider the resonance manifold
+$$ \mathcal R_m=\{(\xi_1,\ldots,\xi_m)\in(S^1)^m:\sum \xi_i=0\},\quad m=5,6. $$
+Near the regular pentagon for m=5 and the primitive nonpaired six-wave example (−ζ₃,−ζ₃²,ζ₅,ζ₅²,ζ₅³,ζ₅⁴) of XLIII, choose a small smooth patch avoiding every parallel pair. The total-sum map is a submersion there, because the derivative of each angular variable is Jξ_i and at least two independent directions occur. Every two- or three-subset sum map is also a submersion on this patch. Put a nonzero nonnegative smooth compactly supported density on the patch relative to the level-set measure obtained by delta restriction of product angular measure to zero sum. Average over SO(2) rotations, all permutations and simultaneous negation (the last is already a rotation). The resulting finite positive M_m is symmetric, real under conjugate reflection, supported on exact shell resonance, and has no antipodal pairs.
+
+The Fourier kernel K_m(x₁,…,x_m)=∫exp(i∑ξ_i·x_i)dM_m is nonzero at the origin, real, invariant under common translation and rotation, symmetric, and solves Helmholtz in each variable.
+
+**Ordinary separated-block decay.** On a local branch of the resonance manifold a linear function ∑a_i·ξ_i is constant on an open patch only if all a_i coincide. Here is an explicit proof. For m=6 group into three pairs with sums s₁,s₂,−s₁−s₂. On each fixed-sign branch the endpoints of each pair are the formula of §1. A pair contribution for coefficient vectors a,b is
+$$ H_{a,b}(s)=(a+b)\cdot s/2 \ \pm\ (a-b)\cdot Js\sqrt{4-|s|^2}/(2|s|). $$
+If H₁(s₁)+H₂(s₂)+H₃(−s₁−s₂) is constant on an open set, mixed derivatives force Hess H₃=0 there and then Hess H₁=Hess H₂=0. Each H is analytic on the connected punctured disk. The nonlinear term cannot be affine unless a=b, as its directional limits at zero would otherwise differ. Thus all paired coefficients equal within pairs, and differentiation in the independent s_i forces equality across pairs.
+
+For m=5 group into two pairs and singleton ξ. Let s be the first pair sum, r=−s−ξ the second. The mixed s/angle derivative of H₁(s)+H₂(−s−ξ)+a₅·ξ shows Hess H₂(r) Jξ=0 on an open patch. Hold r in a smaller common open region and vary ξ over an interval; the corresponding Jξ span the plane. Hess H₂=0 there, and then H₁ is affine too. Again all coefficients must coincide. These arguments apply to each permuted patch and rotated copy.
+
+If a sequence of x_i separates into diverging blocks modulo common translation, normalize by the largest pair separation, pass to limiting coefficient vectors a_i with at least two different, and apply the preceding nonconstancy. On each analytic chart the gradient of the limiting phase is nonzero except on a measure-zero set (a nonconstant real analytic function has this property). Remove an arbitrarily small measure neighborhood of its stationary set; on the compact remainder integrate by parts uniformly for sufficiently close normalized phases. Hence the kernel tends to zero. A dominated average over rotated patches preserves this decay. This is consistent with qualitative multiple mixing; it is not a proof of the stronger cumulant square-energy bound from XLIII.
+
+**Positive semidefinite truncation.** More than formal geometry is available. For m=5 split into 2+3 and for m=6 into 3+3 variables. The resonance pairing
+$$ B_m(g,h)=\int g(\xi_1,\ldots,\xi_p)h(\xi_{p+1},\ldots,\xi_m)\,dM_m $$
+is bounded by C_m||g||_{L²(σ^p)}||h||_{L²(σ^{m-p})}. To see this, use finitely many compact local submersion charts for the two independently parameterized groups with sum s and −s. The coarea Jacobians are uniformly bounded away from zero on these compact patches, with bounded fiber volumes; integrate the smooth bounded cutoff on the constrained product by first integrating along group fibers at s,−s and then in ds. Cauchy–Schwarz in the fibers followed by Cauchy–Schwarz in s gives the asserted bound, with the L² integrals against original product angular measures. The finite symmetrization and compact rotation average preserve a common bound. This also proves the pair spectral regularity constraint on these models when split 2+3 (and, with the same argument, 2+4).
+
+Define a real polynomial moment functional of total degree ≤6 in field evaluation variables by taking all Gaussian RPW moments except adding ε K_m as the connected m-th moment at order m (for m=5 there is no partition with a nonzero singleton, so degree six stays Gaussian). Linearity relations among evaluations are respected because their spectral representatives e^{i x·ξ} enter multilinearly. For any polynomial P of degree at most three in finitely many linear evaluation variables, Gaussian Wick ordering gives Gaussian expectation of P² equal to ∑_{j=0}³ j!||P_j||², with the P_j symmetric spectral kernels in L²(σ^j). For m=5 the perturbation of P² consists only of degree-two times degree-three leading terms, bounded in magnitude by 2|ε|C₅||P₂||||P₃||; for m=6 only degree-three squared leading terms, bounded by |ε|C₆||P₃||². Choose |ε| sufficiently small compared with C_m (e.g. |ε|C₅≤1 and |ε|C₆≤1). These are dominated by the Gaussian positive terms uniformly in the number and location of all variables. Therefore the functional is positive on **every square of degree ≤3**, with exact Wick data through degree four, and nonzero order-five or order-six connected kernel. It obeys the PDE, stationarity, continuous rotation invariance and separated-block decay of the perturbed cumulant.
+
+This is a truncated positivity obstruction, not existence of a full non-Gaussian law. Positivity on these squares need not imply multivariate moment representability, and higher-order positivity may impose additional constraints. In fact simply keeping *all* higher Gaussian moments while perturbing isolated fifth moments would conflict with other Hilbert spectral decompositions (one-versus-four products); a full law must adjust the higher hierarchy. These explicit models rule out a proof of Gaussianity that uses only order-six sums-of-squares positivity and the listed algebraic/qualitative conditions, but leave the actual infinite hierarchy open.
