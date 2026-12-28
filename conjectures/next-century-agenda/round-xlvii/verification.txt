@@ -1,0 +1,45 @@
+Exact finite/symbolic supporting checks (not proofs of the open limits)
+Abel zero-frequency limit: 1
+Kesten-McKay denominator: 1
+actual resolvent conjugacy upper-lower: 488
+actual twisted Hermitian matrix: 8
+cavity quadratic: 1
+clean ballistic coefficient: 66
+clean current sign cancellation: 132
+clock-pair CDF discrepancy: 8,320
+clock-pair total mass: 64
+cosecant matrix envelope geometry: 9,880
+cubic exact zeta coefficient: 1
+cubic tensor variance additivity: 50
+distant cut distance: 3,230
+exact Abel kernel identity: 1
+exact actual resolvent Ward identity: 88
+exact block cosine sum cyclotomic identity: 1,596
+finite tree positive imaginary resolvent: 540
+finite-propagation factorial tail: 192
+finite-propagation series ratio: 192
+first winding Hessian: 51
+first winding coefficient: 51
+fractional-moment path geometric majorant: 660
+kernel envelope constant: 1,005
+large-disorder contraction: 60
+low-moment flux blindness: 189
+mesoscopic Stieltjes derivative estimate: 960
+native directional separation: 3
+parametric Gaussian marginal variance: 208
+parametric covariance ambiguity: 208
+path-power local agreement: 150
+positive continuous current density: 1
+renewal exact Euler coefficient: 1
+renewal exact zeta coefficient: 1
+renewal interior fraction: 192
+renewal rare-block event scale: 64
+renewal second-moment tail upper: 64
+reversal Fourier symmetry: 594
+rotated scalar moment equality: 25
+short-time winding Dyson envelope: 900
+signed curvature annihilation: 285
+two-stay line formula: 51
+unfolded simple gaps: 4,096
+winding support: 594
+TOTAL: 35,264 exact supporting checks passed; no conjecture certified.
