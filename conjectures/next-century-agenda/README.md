@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Campaign IX — Round XLVI five-gate pre-flight (no nomination)
+
+[Report](round-xlvi/README.md) · [中文](round-xlvi/README.zh.md) · [Audit](round-xlvi/five-gate-audit.md) · [Research map](round-xlvi/century-map.md). **No new SSS+ nomination; all eleven Master seats locked.** Principal corridor: exact mixed-characteristic Weyl cotangent atlas. The explicit 2026 Keller map has generic degree three in every odd characteristic; its noninvertible Weyl lift has exact relative Azumaya isomorphism, Poisson center and all Witt lifts. Positive results: finite large-prime global inverse certificate, sharp Frobenius shear correction, moving-power quantum trace envelope and cat-map calibration, and cubic constant-margin real positivity with linear SOS degree obstruction and small associated IPS. TV⇒AMU is antecedent; expanded degree is not unrestricted proof complexity. No independently established two-open-pillar law or logical anti-subsumption; no Phase 2. 68,442 exact checks; 46/46 suites.
+
 ## Campaign VIII — Round XLV five-gate pre-flight (no nomination)
 
 [Round XLV](round-xlv/README.md) · [中文](round-xlv/README.zh.md) · [Audit](round-xlv/five-gate-audit.md) · [Century map](round-xlv/century-map.md). **All eleven Master seats locked, no SSS+ approval.** Positive uniform fixed-rank unitary twisted rank/Betti and strong approximation; exact surface all-rank Euler law; fixed-rank comparator subsumption and nested/growing-rank/near-trivial determinant barriers. Active cluster subgroup marks separate all Wilson characters at eight colors; nonisotrivial p-curvature filtered data fail cycle rank/degree reconstruction. 15,092 checks, 45/45 suites; no Phase-2 nomination.

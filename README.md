@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XLVI — Campaign IX five-gate pre-flight: no nomination
+
+[Report](conjectures/next-century-agenda/round-xlvi/README.md) · [中文](conjectures/next-century-agenda/round-xlvi/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlvi/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlvi/century-map.md).
+
+**No new SSS+ nomination; all eleven Master seats locked.** Principal corridor: exact mixed-characteristic Weyl cotangent atlas. The explicit 2026 Keller map has generic degree three in every odd characteristic; its noninvertible Weyl lift has exact relative Azumaya isomorphism, Poisson center and all Witt lifts. Positive results: finite large-prime global inverse certificate, sharp Frobenius shear correction, moving-power quantum trace envelope and cat-map calibration, and cubic constant-margin real positivity with linear SOS degree obstruction and small associated IPS. TV⇒AMU is antecedent; expanded degree is not unrestricted proof complexity. No independently established two-open-pillar law or logical anti-subsumption; no Phase 2. 68,442 exact checks; 46/46 suites.
+
 ## Round XLV — Campaign VIII five-gate pre-flight: no nomination
 
 [Report](conjectures/next-century-agenda/round-xlv/README.md) · [中文](conjectures/next-century-agenda/round-xlv/README.zh.md) · [Five-gate audit](conjectures/next-century-agenda/round-xlv/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlv/century-map.md).

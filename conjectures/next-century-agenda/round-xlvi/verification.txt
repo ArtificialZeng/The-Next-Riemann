@@ -1,0 +1,35 @@
+Alpoge exact polynomial-Jacobian: 1
+IPS placeholder linear telescope: 100
+Newton recovers characteristic polynomial: 900
+Newton trace envelope lower: 900
+Newton trace envelope upper: 900
+Petersen minimum attained: 1
+Petersen small-cut sides: 52
+Thurston entropy matrix determinant: 600
+Thurston entropy trace: 600
+Weyl cocycle associativity: 800
+Weyl derivation commutation: 9
+actual constant positive vertex margin: 32,768
+actual degree4 PSD sign blocks: 14,641
+actual rational threefold collision: 3
+all twist phases killed by 8r: 2,499
+augmented consistency transfer: 150
+cat map Fibonacci entry: 99
+central cubic reduction: 2,271
+central rational inverse: 2,271
+collision all tested odd primes: 25
+cotangent derivation p-iterate zero: 1,485
+critical log-time exact alias: 66
+dual coefficient exact Jacobian: 9
+every center shear exact lift: 800
+exact Newton recurrence: 4,500
+exact Weyl Frobenius shear PBW: 55
+exact cat Egorov cocycle: 800
+finite minor rank transfer: 150
+generic cubic symbolic elimination: 1
+generic inverse x formula: 1
+generic inverse y formula: 1
+primitive root power cancellation: 819
+sharp moving degree correction: 5
+truncated XOR constraint multipliers: 160
+TOTAL: 68,442 exact supporting checks passed; no conjecture certified.
