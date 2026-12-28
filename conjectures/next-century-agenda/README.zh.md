@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第五十五轮 · 第十七次攻坚（未提名）
+
+[英文](round-lv/README.md) · [中文](round-lv/README.zh.md) · [防火墙](round-lv/firewall.md) · [五门审计](round-lv/five-gate-audit.md) · [百年路线](round-lv/century-map.md)。全二次 White 和精确 Rota 的弱定量合取陷阱；Larson 全交换修复；彩虹密度 3/98、1/21 均低于 1/18；固定彩虹切片不连通；归一化指数慢间隙但双行热浴间隙恰为 1/3。无新提名；11 个席位与第五十轮防火墙保持不变。414,737 项精确支持性检验；55/55 轮通过；1,025 个历史对象未改。
+
 ## 第五十四轮 · 第十六次攻坚（未提名）
 
 [报告](round-liv/README.md) · [中文](round-liv/README.zh.md) · [防火墙](round-liv/firewall.md) · [五门审查](round-liv/five-gate-audit.md) · [百年路线](round-liv/century-map.md)。

@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round LV — Campaign XVII: color-marked full-quadratic matroid transport (no nomination)
+
+[Report](conjectures/next-century-agenda/round-lv/README.md) · [中文](conjectures/next-century-agenda/round-lv/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-lv/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-lv/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-lv/century-map.md).
+
+**NO-GO for nomination; all eleven Master seats and Round L firewall unchanged.** Exact labeled quotient and White–Rota endpoint subsumption; Larson 5,568-state full regrouping repair with 82,944 distance-two bridges; cyclic and transversal contingency support, no unrefined Q hole proved; sub-Latin sparse-paving density 3/98 and non-Fano 1/21, raw midpoint counts 1,3,11 and fixed-rainbow slice disconnection. Connected direct-sum exponential normalized-gap obstruction O((13/18)^q) with exact pair-bath gap 1/3; uniform gap, finite-time marked kernels and same-graph 24-vs-30 separation. **414,737 exact checks; 55/55 suites; 1,025 historical blobs unchanged.** LVI recommendation: BSP × oriented index/character heat currents, fresh five-gate screen only.
+
 ## Round LIV — Campaign XVI: inhomogeneous kinetic-current atlas (no nomination)
 
 [Report](conjectures/next-century-agenda/round-liv/README.md) · [中文](conjectures/next-century-agenda/round-liv/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-liv/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-liv/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-liv/century-map.md).

@@ -1,0 +1,8 @@
+labeled quotient: 8,284 exact checks passed
+exponential rate bottleneck: 522 exact checks passed
+Larson regrouping: 11,145 exact checks passed
+contingency support: 62,193 exact checks passed
+named matroid fibers: 2,600 exact checks passed
+spectral kernels: 180,137 exact checks passed
+partition density: 149,856 exact checks passed
+TOTAL: 414,737 exact checks passed.
