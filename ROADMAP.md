@@ -41,6 +41,12 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round XLIX — Campaign XII five-gate pre-flight (28 December 2026 UTC)
+
+[Report](conjectures/next-century-agenda/round-xlix/README.md) · [中文](conjectures/next-century-agenda/round-xlix/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlix/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlix/century-map.md).
+
+**No new SSS+ nomination; all eleven Master seats locked.** Verified Levin batch work max/logsum law and feasible proof-count inflation; exact dual Reed–Muller joint row minimum with perfect-soundness quantum tensor direct-sum, classical MCSP row floor and native promise one-query quantum gap. Sharp higher-K isogeny Smith distortion with all extensions/degrees and moving precision, including smooth proper mixed-characteristic Z[1/2] families. Exact degree-resolved surface×flat spectral germ, Sol low-energy prefactor and first correction, product log rate and unitary twist absorption. Krajíček/PAP/KH, recent SoI/coding results, Bass⇒Parshin and Dec Singer/Atiyah firewalls. Gates 4–5 unpassed; no independent two-open-pillar law or Phase II. 553,614 exact checks; 49/49 suites. Future work: native succinct syntax vs access, fixed-budget conditional coding rather than logarithmic batch sum, integral all-prime and unabsorbed geometric marks.
+
 ### Round XLVIII — Campaign XI five-gate pre-flight (28 December 2026 UTC)
 
 [Report](conjectures/next-century-agenda/round-xlviii/README.md) · [中文](conjectures/next-century-agenda/round-xlviii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlviii/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlviii/century-map.md).

@@ -1,0 +1,58 @@
+Gaussian recurrence norm: 150
+Gaussian valuations: 150
+Hodge binomial total: 240
+Hodge degree range: 240
+Hodge duality: 240
+Möbius exact coefficient: 1092
+RM dual dimension: 15
+RM dual pairing: 807
+Sol Jensen product exponent: 1554
+Sol coordinate Jacobian: 484
+Sol cosh wall identity: 1452
+all-degree all-extension Smith formula: 4500
+at most one low Walsh representative: 158
+coefficient precision window: 72000
+common image distortion: 3500
+coordinate derivative witness: 804
+disjoint code exact support: 133
+disjoint marks: 2660
+doubling search total: 65
+dovetail budget: 65
+dual minimum distance: 13
+dual weight floor: 100597
+elliptic base point count: 2
+elliptic rational two torsion: 2
+exact shared support: 112
+exact t-wise independence: 374
+exhaustive no smaller joint row set: 243520
+first Sol correction: 1
+heat saddle optimality: 361
+heat saddle value: 19
+interpolation every sample: 6648
+interpolation gate count: 6648
+isogeny equation: 2
+isogeny to second cubic: 2
+joint syndrome identity: 1246
+log gamma odd sign: 29
+max logsum bound: 3280
+minimal vanishing Fourier difference: 6
+mixed-characteristic Smith all r,j: 4500
+mixed-characteristic discriminant: 2
+mixed-characteristic finite precision: 72000
+mixed-characteristic isogeny equation: 68
+mixed-characteristic sharp distortion: 4500
+mixed-characteristic trace and torsion: 2
+one Deutsch query parity: 4
+one-query soundness missing variable: 1080
+optimal set certifies all combos: 16
+padding marked cardinality: 72
+parity Fourier acceptance: 3
+projective bundle amplification: 9600
+sharp isogeny infinity and l1: 4500
+simplex subcode weight: 1808
+tensor amplitude degree: 372
+tensor zero coset line sum: 1548
+twist exact intertwiner: 256
+weight averaging identity: 112
+TOTAL EXACT SUPPORTING ASSERTIONS: 553614
+PASS (finite exact identities only; no claim these prove open conjectures)
