@@ -2,6 +2,10 @@
 
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
+## 第五十一轮 · 第十三次攻坚 B 路线（未提名）
+
+[中文报告](round-li/README.zh.md) · [英文](round-li/README.md) · [防火墙](round-li/firewall.md) · [五门审计](round-li/five-gate-audit.md) · [百年地图](round-li/century-map.md)。Clifford 零谱投影四阶缺陷恢复主分布；局部形状交换子 Gram 与 Cartan 偶标记失明、四主块单纯形恢复；圆柱三窗轴向张量及指数局部收敛；移动中心 Gaussian 精确阈值、锥 Hardy 等价与实际球面乘积 MCF 模态传输；多层谱流加法、正分离/负 Jacobi 指标、扩展能量、加权平移曲面及曲率有界时变谱反例。晚期 Chern n=4,5 宣称及直接耦合 MCF 先例需要明确排除，未获得两个独立开放支柱，第4、5门未通过，不开启Phase II。512,741 项精确支持检查，51/51 套件实际运行。十一席与第50轮活跃范围保持字节不变；第52轮再单独攻坚 JASR 整格度量。
+
 ## 第五十轮 · 五十轮总里程碑（十一席 12 月 28 日复审）
 
 [中文报告](round-l/README.zh.md) · [英文](round-l/README.md) · [十一席原始来源防火墙](round-l/firewall.md) · [五十轮总账与撤回清单](round-l/milestone-ledger.md) · [第十三次攻坚蓝图](round-l/campaign-xiii-blueprint.md)。全部十一席仍为 provisional Open *，AMCA 唯一 SSS+ 架构目标，不是已认证成熟等级。临界线/椭圆曲线对称幂、普通 Sato–Tate、CM 和低维 Hodge、二维标记长度支配等已被外部文献覆盖的范围不再重复计柱；CCNR 偶乘子约束与曲线乘积/阿贝尔簇 Hodge 等价明确。新增 BSP 四元数 HH^3–5 与 Cayley 全热时间严格正性及 SL4 最小谱包反例、JASR 临界多项式逆像精确二分、CSSC 紧块维数权重及全虚阿贝尔群定理。108,071 项精确支持检查，所有 50/50 套件实际运行。第51轮推荐外在形状—法向 Jacobi 多尺度谱传输；JASR 整格标记备选；先过五门，不预先晋级。
