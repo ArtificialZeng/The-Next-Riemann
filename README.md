@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XLIX — Campaign XII five-gate pre-flight: no nomination
+
+[Report](conjectures/next-century-agenda/round-xlix/README.md) · [中文](conjectures/next-century-agenda/round-xlix/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlix/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlix/century-map.md).
+
+**No new SSS+ nomination; all eleven Master seats locked.** Verified Levin batch work max/logsum law and feasible proof-count inflation; exact dual Reed–Muller joint row minimum with perfect-soundness quantum tensor direct-sum, classical MCSP row floor and native promise one-query quantum gap. Sharp higher-K isogeny Smith distortion with all extensions/degrees and moving precision, including smooth proper mixed-characteristic Z[1/2] families. Exact degree-resolved surface×flat spectral germ, Sol low-energy prefactor and first correction, product log rate and unitary twist absorption. Krajíček/PAP/KH, recent SoI/coding results, Bass⇒Parshin and Dec Singer/Atiyah firewalls. Gates 4–5 unpassed; no independent two-open-pillar law or Phase II. 553,614 exact checks; 49/49 suites.
+
 ## Round XLVIII — Campaign XI five-gate pre-flight: no nomination
 
 [Report](conjectures/next-century-agenda/round-xlviii/README.md) · [中文](conjectures/next-century-agenda/round-xlviii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlviii/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlviii/century-map.md).

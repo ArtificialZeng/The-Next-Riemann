@@ -1,0 +1,17 @@
+# 2027–2127 program map (unranked research, no earned flagship)
+
+In an era of automated theorem generation, proof length, search time, information in a verified proof, and resources for sharing/verifying many certificates are distinct mathematical objects. Even independent solutions of P vs NP or MCSP would leave the following precise problems.
+
+1. **2027–2040: certificate resource atlas.** Quantify conditional description length at a *fixed* time budget, logarithmic resource-bounded search, parallel wall-clock vs total work, and output length. Develop invariants under feasible proof translations, with direct-sum or amortization appropriate to each. The proven verified Levin law is a calibrating impossibility of naive additivity.
+2. **2035–2055: dual proof-support geometry.** Classify marked relative generalized Hamming weights, exact quantum perfect-soundness query direct sums, bounded-error relaxations, and geometric overlap of constraints beyond Reed–Muller. Determine when a succinct algebraic description permits bypassing the row-access invariant. Study simultaneous proof-search schedules rather than an unweighted proof census.
+3. **2045–2070: feasible proof of hardness.** Build typed reflection frameworks distinguishing truth of circuit-lower-bound statements from feasible derivability, conditional coding and uniform vs nonuniform adversaries. Compare to PAP, Krajíček, Pich–Santhanam, KH and known metamathematics. Find actual nonrelativizing links between total meta-complexity and general proof-size/search bounds, without assuming cryptographic security.
+4. **2060–2090: integral motive precision.** Extend the exact Smith-distortion comparison to higher-dimensional varieties with explicit multiplicity bounds; classify moving-prime coefficient-order detection and operations, rational invisible defects and infinite-prime support. Keep rational, ℓ-adic and integral information separate even if Tate/Parshin are proved.
+5. **2080–2127: degree-resolved spectral germ atlas.** Compute actual low-energy constants for homogeneous solvable and nonhomogeneous aspherical manifolds, tensor convolution and anisotropy. Develop genuinely nonabsorbed marks beyond ordinary unitary twisting, distinguish geometric Laplace spectra from algebraic matrix spectra, and connect only with proofs to zero-spectrum and rigidity programs.
+
+### Three lethal next attacks for Round L
+
+- **Oracle-to-syntax leakage:** every row bound must survive (or be explicitly limited against) direct succinct access to input functions, arbitrary EF extensions, IPS compressed identities, and bounded-error quantum witnesses. In particular test the exact tensor direct-sum in the bounded-soundness regime, not only perfect soundness.
+- **Compression interface anti-collapse:** try to show any proposed law is just universal Levin search, a proof-system simulation condition, a known MINpKT gap characterization, or a Liu–Pass/Monroe assumption. Separate running time from advice, finite-time precision and raw proof multiplicity; no simple sum of complexities is canonical.
+- **Beyond scalar local probes:** K-theory requires simultaneous control of rational invisibility and infinitely many torsion primes, not a stack of separate vanishing conjectures. Universal-cover spectral laws require actual geometric, nonabsorbed marks; compare sharply with same-group logarithmic group-ring examples and moving supports.
+
+No Phase II nominee exists yet. Do not treat these attacks as evidence for an already-earned SSS+ architecture.
