@@ -4,6 +4,10 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round L — fifty-round milestone (eleven-seat Dec 28 re-audit)
+
+[Milestone](round-l/README.md) · [中文](round-l/README.zh.md) · [11-seat current firewall](round-l/firewall.md) · [50-round register and withdrawal ledger](round-l/milestone-ledger.md) · [Campaign XIII blueprint](round-l/campaign-xiii-blueprint.md). **No new seat.** AMCA SSS+ architectural target and ten SSS* tracks remain provisional Open *. Scope updates: external critical-line/elliptic and ordinary Sato–Tate claims, CM and dim≤5 Hodge, and surface marked-volume dominance are no longer fresh open-pillar credit. Fixed-multiplier CCNR parity and Hodge endpoint equivalence documented. Full-time quaternionic HH^3–5 and Cayley BSP positivity, exact SL4 negative minimal split packet, critical JASR regular integral pullback dichotomy, all virtually abelian CSSC and quantitative integrated log tails. 108,071 exact supporting checks; 50/50 fresh suites. Priorities for LI: B > A > D > C; recommend shape–normal-Jacobi spectral transport with JASR metric reserve, subject to all five gates.
+
 ## Campaign XII — Round XLIX five-gate pre-flight (no nomination)
 
 [Round XLIX](round-xlix/README.md) · [中文](round-xlix/README.zh.md) · [Audit](round-xlix/five-gate-audit.md) · [Century map](round-xlix/century-map.md). **No new SSS+ nomination; all eleven Master seats locked.** Verified Levin batch work max/logsum law and feasible proof-count inflation; exact dual Reed–Muller joint row minimum with perfect-soundness quantum tensor direct-sum, classical MCSP row floor and native promise one-query quantum gap. Sharp higher-K isogeny Smith distortion with all extensions/degrees and moving precision, including smooth proper mixed-characteristic Z[1/2] families. Exact degree-resolved surface×flat spectral germ, Sol low-energy prefactor and first correction, product log rate and unitary twist absorption. Krajíček/PAP/KH, recent SoI/coding results, Bass⇒Parshin and Dec Singer/Atiyah firewalls. Gates 4–5 unpassed; no independent two-open-pillar law or Phase II. 553,614 exact checks; 49/49 suites.
@@ -91,6 +95,8 @@
 ## Master Open Flagship Portfolio — Round XXXVI, 27 December 2026
 
 [Phase 3](round-xxviii/README.md) · [中文](round-xxviii/README.zh.md) · [Blueprint](round-xxviii/century-blueprint.md) · [Final audit](round-xxviii/phase-three-audit.md). Vertical AMCA campaign complete; admitted as seventh open flagship, first dedicated **SSS+ architectural target** (not certified SSS+). Campaign II now appends CFDA at SSS* only, not as a second SSS+ architecture. Campaign IV appends ACR as seat #9 at SSS* only; all eight previous rows and relative priorities are unchanged. Order below is an internal research priority, not theorem status or recognized award. **Updated Round XXXIX:** Campaign V now appends PPCC at #10 (SSS*, Open *); the preceding nine rows are unchanged. **Updated Round XLIV:** MEGA-macro admitted at seat #11 (SSS*, Open *); all ten preceding rows unchanged.
+
+**Round L update (28 December 2026):** see the [current eleven-seat firewall register](round-l/firewall.md) for corrected open-pillar scopes. All rows below preserve their historical internal target/maturity; the current scope register supersedes outdated claims, including one-point elliptic and ordinary Sato–Tate overlaps. No external certification.
 
 | Active Original flagship | Target stature | Certified maturity | Main materials |
 |---|---|---|---|
@@ -225,6 +231,8 @@ Clay's [23 December 2026 update](https://www.claymath.org/news/millennium-prize-
 | Hodge | [OpenAI release](https://github.com/openai/math/blob/main/overview.tex) reports a rational Hodge result for CM abelian varieties, not the entire conjecture. |
 | Yang–Mills | The independent [Yang–Mills assessment](https://github.com/yang-mills-group/YM/blob/main/README.md) accepts a construction result but explicitly excludes a mass gap or uniqueness of the infinite-volume limit. |
 | P vs NP | Remains open; no complete proof or disproof identified. |
+
+**Round L date correction:** the December 25 [full BSD family 387 release](https://github.com/openai/math/blob/main/lean/docs/387.md) reports leading coefficient and rank for abelian varieties over number fields, and ordinary Sato–Tate. That scope updates the earlier December 19-only snapshot above; general global analytic continuation/functional equation are not claimed by that paper. Likewise family 386 explicitly distinguishes elliptic RH formal scope from the higher symmetric-power manuscript. These are reported proof developments, not an award or an unconditional premise for this project.
 
 Thus four of seven have either recognized solutions or major resolution announcements, but it would be inaccurate to equate the announcements with four officially adjudicated solutions. The strongest new questions should survive even if all of those manuscripts are ultimately accepted.
 
