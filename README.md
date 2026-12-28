@@ -1,5 +1,71 @@
 # The Next Riemann
 
+## Questions for the Next Century (2027–2127)
+
+**Independent scientific-advisory agenda, updated 28 December 2026.** We evaluate prospective impact with the ambition of the Clay Millennium Problems, not as CMI or an official prize panel. SSS+ is an internal architectural target beyond a single Millennium problem; SSS* is prospective Millennium-scale importance; S* is foundational, Fields-scale potential. These labels are not proof status or awards. The agenda is not limited to 21 questions; it expands or contracts by mathematical merit, not quotas. All Original claims are project formulations with antecedents credited, not verified priority.
+
+**Reading the register:** M1–M11 are the locked Original Master seats, in their established order, all Open *. S rows are Selected inherited targets (separate from the Master ranking); R rows are previously rated Original reserves, not admitted flagships and not claimed freshly firewall-verified. Formulation candidates and historical ratings are explicitly marked. Overlapping implications are not counted as independent discoveries. The [CMI update of 23 December 2026](https://www.claymath.org/news/millennium-prize-problems-update-2/) reports RH, BSD and Navier–Stokes announcements; they are not recycled as untouched targets or treated as final prize adjudications. Generality and precise open scopes matter more than the name of a problem.
+
+**Register: 11 locked Original flagships, 20 Selected targets (including formulation reserves), 17 historical Original reserves.**
+
+[English](conjectures/next-century-agenda/README.md) · [中文](conjectures/next-century-agenda/README.zh.md) · [Round L firewall](conjectures/next-century-agenda/round-l/firewall.md) · [LVII](conjectures/next-century-agenda/round-lvii/README.md) · [Round III snapshot](conjectures/next-century-agenda/round-iii/README.md)
+
+| ID | Tier | Origin | Central question / manuscript | Scope, status and century value |
+|---|---|---|---|---|
+| M1 | `SSS+ target` | Original | [AMCA](conjectures/next-century-agenda/round-xxviii/README.md) | Open*: additive primes × automorphic marks; general cuspidal and mixed affine pillars, [optional AMCA-NL](conjectures/next-century-agenda/round-lvii/AMCA-NL.md) |
+| M2 | `SSS*` | Original | [UFZT / Poly-UFZT](conjectures/next-century-agenda/round-xv/README.md) | Open*: prime tuple, polynomial, short-interval laws; Dirichlet scope corrected |
+| M3 | `SSS*` | Original | [QLPE](conjectures/next-century-agenda/round-iv/README.md) | Open*: complex BSS separation and integer PIT conditional, not Boolean P≠NP |
+| M4 | `SSS*` | Original | [CCNR](conjectures/next-century-agenda/round-xix/README.md) | Open*: algebraic cycle certification; exclude already claimed CM/low-dimensional cases |
+| M5 | `SSS*` | Original | [CSSC](conjectures/next-century-agenda/round-vii/README.md) | Open*: characteristic-zero independent-coefficient determinant currents; no tied-slice theorem |
+| M6 | `SSS*` | Original | [BSP](conjectures/next-century-agenda/round-xvi/README.md) | Open*: integrated Hopf sign and heat-gamma; not pointwise or arbitrary metrics |
+| M7 | `SSS*` | Original | [JASR](conjectures/next-century-agenda/round-xi/README.md) | Open*: joint integral spectral/capacity realization d≥2 |
+| M8 | `SSS*` | Original | [CFDA](conjectures/next-century-agenda/round-xxxi/README.md) | Open*: precise marked RKA equivalence, not independent SSS+ |
+| M9 | `SSS*` | Original | [ACR](conjectures/next-century-agenda/round-xxxvi/README.md) | Open*: boundary/marked-length and filling rigidity; BI/Ruan comparator |
+| M10 | `SSS*` | Original | [PPCC](conjectures/next-century-agenda/round-xxxix/README.md) | Open*: physical transfer gap and planar sector conditional; continuum matching external |
+| M11 | `SSS*` | Original | [MEGA-macro](conjectures/next-century-agenda/round-xliv/README.md) | Open*: repaired macro arc law; Berry anti-subsumption unresolved |
+| S1 | `SSS*` | Selected | [Weak global Langlands functoriality](conjectures/next-century-agenda/README.md#1-the-arithmeticspectral-dictionary-weak-global-functoriality) | General unramified transfer; not known special cases |
+| S2 | `SSS*` | Selected | [General rational Tate conjecture](conjectures/next-century-agenda/round-iii/selected.md#1-general-rational-tate-conjecture-over-finite-fields-sss) | Residual higher-codimension algebraic cycles; divisor claims excluded |
+| S3 | `SSS*` | Selected | [Absolute Grothendieck period conjecture](conjectures/next-century-agenda/round-iii/additional-selected.md#grothendiecks-absolute-period-conjecture-sss) | Motivic explanation of period relations; no solved special-case credit |
+| S4 | `SSS*` | Selected | [Quantum PCP](conjectures/next-century-agenda/README.md#2-the-quantum-verification-postulate) | Normalized constant-promise-gap QMA hardness, beyond NLTS |
+| S5 | `SSS*` | Selected | [Beilinson noncentral regulator conjecture](conjectures/next-century-agenda/round-iii/additional-selected.md#beilinsons-noncentral-regulator-conjecture-sss) | Arithmetic special values and motivic regulators; not BSD |
+| S6 | `SSS*` | Selected | [Uniform promise derandomization](conjectures/next-century-agenda/round-iii/additional-selected.md#uniform-derandomization-promise-version-sss) | prBPP=prP; does randomness enlarge computation? |
+| S7 | `SSS*` | Selected | [P versus NP (residual Millennium)](https://www.claymath.org/millennium-problems/p-vs-np/) | Classical Boolean decision complexity; VP/VNP or ETH does not settle it |
+| S8 | `SSS*` | Selected | [General rational Hodge (residual)](conjectures/next-century-agenda/round-l/firewall.md) | General cycles beyond confirmed/claimed special cases |
+| S9 | `SSS*` | Selected | [4D Yang–Mills existence and mass gap (residual)](conjectures/next-century-agenda/round-xxxix/README.md) | CMI open continuum/gap scope; no independent proof from PPCC |
+| S10 | `SSS* reserve` | Selected | [Weak cosmic censorship, vacuum large data](conjectures/next-century-agenda/round-iii/additional-selected.md#weak-cosmic-censorship-in-large-data-vacuum-general-relativity-sss-formulation-candidate) | Formulation candidate; fresh precise genericity audit required |
+| S11 | `SSS* reserve` | Selected | [Strong cosmic censorship, vacuum large data](conjectures/next-century-agenda/round-iii/additional-selected.md#strong-cosmic-censorship-in-large-data-vacuum-general-relativity-sss-formulation-candidate) | Distinct determinism question; formulation candidate |
+| S12 | `S*` | Selected | [L-theoretic Farrell–Jones after inverting 2](conjectures/next-century-agenda/README.md#3-algebraic-assembly-l-theory-farrelljones-after-2-is-inverted) | General residual assembly; includes rational Novikov direction |
+| S13 | `S*` | Selected | [Quantum unique ergodicity in negative curvature](conjectures/next-century-agenda/round-iii/selected.md#2-quantum-unique-ergodicity-in-negative-curvature-s) | All eigenfunctions beyond known arithmetic cases; overlaps MEGA-macro |
+| S14 | `S*` | Selected | [Grigorchuk growth gap](conjectures/next-century-agenda/round-iii/selected.md#3-grigorchuk-growth-gap-conjecture-s) | Intermediate-growth rigidity; historical selected scope |
+| S15 | `S*` | Selected | [Cherlin–Zilber algebraicity](conjectures/next-century-agenda/round-iii/additional-selected.md#cherlinzilber-algebraicity-conjecture-s) | Finite Morley-rank simple group classification; dated scope |
+| S16 | `S*` | Selected | [Matsumoto 11/8](conjectures/next-century-agenda/round-iii/additional-selected.md#matsumotos-118-conjecture-s) | Spin 4-manifold intersection form obstruction; exclude established subcases |
+| S17 | `S*` | Selected | [White residual full-quadratic generation](conjectures/next-century-agenda/round-lv/firewall.md) | Not falsified single symmetric exchange version; arbitrary quadratic matroid fiber |
+| S18 | `S*` | Selected | [Rota exact one-copy basis conjecture](conjectures/next-century-agenda/round-lv/firewall.md) | Residual all-matroid scope; not approximate or replicated variants |
+| S19 | `S*` | Selected | [Higher-dimensional Hamiltonian closing](conjectures/next-century-agenda/round-liii/firewall.md) | Residual non-autonomous setting; surface scope excluded |
+| S20 | `S*` | Selected | [High-dimensional Mahler volume product](conjectures/next-century-agenda/round-lvi/century-map.md) | Residual polar volume extremum; not claimed KLS/slicing cases |
+| R1 | `S* reserve` | Original | [Robust Entropy Undecidability](conjectures/next-century-agenda/sss-frontier/robust-entropy-undecidability.md) | Constant-error computability boundary; fixed-variable barriers |
+| R2 | `S* reserve` | Original | [Finite-Relational Second-Order Law](conjectures/next-century-agenda/sss-frontier/finite-relational-law.md) | Finite-block asymptotic deficit; conditional reductions |
+| R3 | `S* reserve` | Original | [Pairwise Capacity Universality](conjectures/next-century-agenda/round-iii/pairwise-capacity.md) | Speculative pairwise encoding of finite-relational capacities |
+| R4 | `S* reserve` | Original | [Effective finite-witness law](conjectures/next-century-agenda/tensor-finite-witness.md) | Computable block modulus; uniformity open |
+| R5 | `S* reserve` | Original | [Bounded-VC Entropy Compression](conjectures/next-century-agenda/round-iii/entropy-vc-compression.md) | Restricted models; naive extension refuted |
+| R6 | `S* reserve` | Original | [Uniform Radial-Variation](conjectures/next-century-agenda/round-iii/radial-variation.md) | Tangent-cone uniqueness conditional |
+| R7 | `S* reserve` | Original | [Yamabe–Smoothness Universality](conjectures/next-century-agenda/sss-frontier/yamabe-smoothness.md) | Speculative; no established smooth S4 hardness |
+| R8 | `S* reserve` | Original | [Uniform Hasse-Invisible Universality](conjectures/next-century-agenda/round-iv/hasse-invisible.md) | Local/global hardness formulation; high risk |
+| R9 | `S* reserve` | Original | [Two-Sided Arithmetic Cheeger](conjectures/next-century-agenda/round-iv/arithmetic-cheeger.md) | Uniform gap law; one-sided version fails |
+| R10 | `S* reserve` | Original | [Online Compactness and Revision](conjectures/next-century-agenda/round-v/online-revision.md) | Static CSP overlap; not Master |
+| R11 | `S* reserve` | Original | [Arithmetic Parallelization Gap](conjectures/next-century-agenda/round-v/arithmetic-parallelization.md) | Campana/potential density anchor; high risk |
+| R12 | `S* reserve` | Original | [Finite Gaussian Compactification](conjectures/next-century-agenda/round-v/gaussian-compactification.md) | Parametric uniformity not proved |
+| R13 | `S* reserve` | Original | [Uniform Word-Trace Compilation](conjectures/next-century-agenda/round-v/word-trace-compilation.md) | Variable precision only; constant gap unresolved |
+| R14 | `SSS* historical reserve` | Original | [Fixed-Spacetime Derived Gauge Universality](conjectures/next-century-agenda/round-vi/fixed-spacetime-gauge.md) | Historical high-risk SSS* nomination; surface/bubbling barriers |
+| R15 | `SSS* historical reserve` | Original | [Quantitative Positive Period Transport](conjectures/next-century-agenda/round-vi/positive-period-transport.md) | Historical high-risk SSS* nomination; classical anchor |
+| R16 | `S* reserve` | Original | [EHCD birational height–curve duality](conjectures/next-century-agenda/round-ix/birational-height-curve-duality.md) | Conditional research reserve; not a Millennium reduction |
+| R17 | `S* reserve` | Original | [Local square-root law (numbered 10)](conjectures/next-century-agenda/../../conjectures/local-square-root-law/10-square-root-law.md) | Historical S* candidate; independent review required |
+
+## Research archive
+
+<details>
+<summary>Expand historical round records (I–LVI)</summary>
+
 **Give a machine all the mathematics known in 1858. Would it think to ask Riemann’s question?**
 
 In [1859](https://www.claymath.org/collections/riemanns-1859-manuscript/), Riemann was trying to count primes. He suggested that every nontrivial zero of the zeta function lies on one vertical line. Then he [put the proof aside](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf#page=5). He could take the next step without it.
@@ -417,39 +483,9 @@ The first is a new nomination for possible Millennium-scale reach, not a solved 
 
 This edition assumes exponentially improving AI as a scenario, not a forecast. It prioritizes laws about mathematical structure and inherent information rather than finite proof-search difficulty. Four original candidates are provisionally S*; QLPE in Round IV remains the leading SSS* original nomination. Proven supporting results include the non-Taylor exponential revision lower bound, the Taylor singleton-deletion obstruction and lexicographic counterexample, arithmetic capacity laws, conditional exact hyperelliptic rational-coordinate degree scaling, Gaussian hybrid infimum identity and nonuniformity, and joint fixed-point fiber-commutator representation. [68,873 exact finite checks](conjectures/next-century-agenda/round-v/verification.txt) support limited reductions and examples. None of the four central conjectures is proved.
 
-## Twenty-One Questions for the Next Century (2027–2127)
+## Historical Round III edition (21 questions)
 
-[**Complete century research agenda**](conjectures/next-century-agenda/round-iii/README.md) · [中文总目录](conjectures/next-century-agenda/round-iii/README.zh.md) · [Selection audit and AI-era strategy](conjectures/next-century-agenda/round-iii/audit.md)
-
-**21 active nominations: 13 Selected, 8 Original; 8 SSS*, 12 S*, 1 A+ / S-track.** SSS* denotes provisional Millennium-scale potential, S* Fields-scale potential, not official Clay selections or prizes. Original means a concrete candidate formulated in this project with antecedents credited; Selected means an inherited mathematical conjecture. The list consolidates earlier rounds without double counting. All eight Original proposals in this 21-seat edition were below SSS admission at its publication; Round IV adds a separate new SSS* candidate. The two censorship entries retain explicit technical-formulation caveats.
-
-| Rank | Tier | Origin | Conjecture / central question | What the century gains if resolved |
-|---:|---|---|---|---|
-| 01 | **SSS*** | **Selected** | [Weak global Langlands functoriality over number fields](conjectures/next-century-agenda/README.md#1-the-arithmeticspectral-dictionary-weak-global-functoriality) | A universal arithmetic–automorphic spectral transfer, not merely another L-function identity. |
-| 02 | **SSS*** | **Selected** | [General rational Tate conjecture over finite fields](conjectures/next-century-agenda/round-iii/selected.md#1-general-rational-tate-conjecture-over-finite-fields-sss) | Algebraic cycles as exactly Frobenius-invariant rational ℓ-adic cohomology; foundational motives beyond divisors and abelian varieties. |
-| 03 | **SSS*** | **Selected** | [Absolute Grothendieck period conjecture](conjectures/next-century-agenda/round-iii/additional-selected.md#grothendiecks-absolute-period-conjecture-sss) | A motivic explanation of every algebraic relation among periods. |
-| 04 | **SSS*** | **Selected** | [Quantum PCP](conjectures/next-century-agenda/README.md#2-the-quantum-verification-postulate) | Constant-gap quantum verification and fundamental limits of local many-body optimization. |
-| 05 | **SSS*** | **Selected** | [Beilinson noncentral regulator conjecture](conjectures/next-century-agenda/round-iii/additional-selected.md#beilinsons-noncentral-regulator-conjecture-sss) | Special L-values from algebraic K-theory and regulators, unifying general noncentral arithmetic values. |
-| 06 | **SSS*** | **Selected** | [Uniform derandomization (prBPP = prP)](conjectures/next-century-agenda/round-iii/additional-selected.md#uniform-derandomization-promise-version-sss) | Determine whether randomness fundamentally extends efficient classical promise computation. |
-| 07 | **SSS*** (formulation candidate) | **Selected** | [Weak cosmic censorship, full vacuum large data](conjectures/next-century-agenda/round-iii/additional-selected.md#weak-cosmic-censorship-in-large-data-vacuum-general-relativity-sss-formulation-candidate) | Generic completeness of future null infinity during nonlinear gravitational collapse. |
-| 08 | **SSS*** (formulation candidate) | **Selected** | [Strong cosmic censorship, full vacuum large data](conjectures/next-century-agenda/round-iii/additional-selected.md#strong-cosmic-censorship-in-large-data-vacuum-general-relativity-sss-formulation-candidate) | Generic determinism of general-relativistic evolution at C² regularity. |
-| 09 | **S*** (SSS-track) | **Original** | [Robust Entropy Undecidability](conjectures/next-century-agenda/sss-frontier/robust-entropy-undecidability.md) | Does normalized information theory have a fixed-error incomputability boundary, even with classical binary linear witnesses? |
-| 10 | **S*** (SSS-track) | **Original** | [Finite-Relational Second-Order Law](conjectures/next-century-agenda/sss-frontier/finite-relational-law.md) | One logarithmic finite-block deficit law for Shannon capacity, cap-set exponents and monomial tensor subrank. |
-| 11 | **S*** (SSS-track, speculative) | **Original** | [Pairwise Capacity Universality](conjectures/next-century-agenda/round-iii/pairwise-capacity.md) | Can all finite multiway relational capacities be encoded in ordinary pairwise zero-error capacity? Transfers computability and transcendental arithmetic. |
-| 12 | **S*** | **Original** | [Effective finite-witness law for tensor transformations](conjectures/next-century-agenda/tensor-finite-witness.md) | A computable finite-block modulus connecting asymptotic tensor resources, logic and all characteristics. |
-| 13 | **S*** | **Selected** | [L-theoretic Farrell–Jones after inverting 2](conjectures/next-century-agenda/README.md#3-algebraic-assembly-l-theory-farrelljones-after-2-is-inverted) | Global surgery obstructions and higher signatures assembled from local finite-subgroup data. |
-| 14 | **S*** | **Selected** | [Quantum unique ergodicity in negative curvature](conjectures/next-century-agenda/round-iii/selected.md#2-quantum-unique-ergodicity-in-negative-curvature-s) | Every high-frequency state, rather than a typical subsequence, obeys classical chaotic equidistribution. |
-| 15 | **S*** | **Original** | [Bounded-VC Entropy Compression](conjectures/next-century-agenda/round-iii/entropy-vc-compression.md) | Universal information-law approximation boundary controlled by combinatorial set-system complexity. |
-| 16 | **S*** | **Original** | [Uniform Radial-Variation of area-minimizing currents](conjectures/next-century-agenda/round-iii/radial-variation.md) | Arbitrary-dimensional interior tangent-cone uniqueness and accumulated radial variation from density defect. |
-| 17 | **S*** | **Selected** | [Grigorchuk growth gap](conjectures/next-century-agenda/round-iii/selected.md#3-grigorchuk-growth-gap-conjecture-s) | Quantitative rigidity between polynomial and intermediate group growth. |
-| 18 | **S*** | **Selected** | [Cherlin–Zilber algebraicity](conjectures/next-century-agenda/round-iii/additional-selected.md#cherlinzilber-algebraicity-conjecture-s) | Classification of infinite simple groups governed by model-theoretic finite rank. |
-| 19 | **S*** | **Selected** | [Matsumoto 11/8](conjectures/next-century-agenda/round-iii/additional-selected.md#matsumotos-118-conjecture-s) | Sharp topological obstruction to smooth spin four-manifold intersection forms. |
-| 20 | **S*** (SSS-track, speculative) | **Original** | [Yamabe–Smoothness Universality on S⁴](conjectures/next-century-agenda/sss-frontier/yamabe-smoothness.md) | Halting hardness encoded solely in smooth structure at fixed topology, with a curvature gap. |
-| 21 | **A+ / S-track** | **Original** | [Activated Entropy](conjectures/next-century-agenda/activated-entropy.md) | Whether perturbation-stable uniqueness and spectral gap force dilute low-temperature excitation thermodynamics. |
-
-**New supporting theorems:** [bounded-width entropy compression and VC=2 obstruction](conjectures/next-century-agenda/round-iii/entropy-vc-compression.md); [explicit infinitely many transcendental ternary capacities / exact tensor subranks and a natural boundary](conjectures/next-century-agenda/round-iii/pairwise-capacity.md); [radial variation and tangent-cone uniqueness](conjectures/next-century-agenda/round-iii/radial-variation.md). [124,992 exact finite checks](conjectures/next-century-agenda/round-iii/verification.txt) support limited reductions, not the conjectures.
-
-Previous rounds: [initial next-century agenda](conjectures/next-century-agenda/README.md) · [Round II original SSS targets](conjectures/next-century-agenda/sss-frontier/README.md). The existing numbered portfolio is preserved below with its earlier independent rubric.
+[Original dated 21-question edition](conjectures/next-century-agenda/round-iii/README.md) · [中文](conjectures/next-century-agenda/round-iii/README.zh.md). Superseded as a live catalog by the consolidated register above; the underlying Round III files are unchanged.
 
 ## Original numbered conjectures ranked by potential impact
 
@@ -556,3 +592,10 @@ Aim a swarm of light beams toward a common center under one rule: **every beam h
 ## A question for the reader
 
 Which part would you attack first? Can a growing-degree totally real number-field tower ([Bloom–Sawin–Schildkraut–Zhelezov §7](https://arxiv.org/abs/2605.28781)) or a coset-twisted multiplicative subgroup break the integer counting variance law of [**10**](conjectures/local-square-root-law/10-square-root-law.md) by a fixed power $p^{\varepsilon_0}$? Can a multi-block quantum state break $[1 - h(\delta) - h(p)] _ +$ for [**09**](conjectures/distance-and-decoherence/09-decoherence.md) inside the open window $p \in (p _ {\ast}(\delta),\thinspace \frac12 - \sqrt{\delta(1-\delta)}]$? If you know an earlier formulation of either law—or if one of these questions leads you to a deeper principle—**tell us what you saw.**
+
+</details>
+
+## Round LVII — Next-generation AMCA: moving-weight norm-locus currents
+
+[Report](conjectures/next-century-agenda/round-lvii/README.md) · [中文](conjectures/next-century-agenda/round-lvii/README.zh.md) · [Firewall](conjectures/next-century-agenda/round-lvii/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-lvii/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-lvii/century-map.md). **Open * extension of M1, no new seat.** All-integer exact Vandermonde r-wise Haar/next-site locking, mixed Chebyshev 2^(-r), sharp independent-weight 2J−1 jets, class/ray nonreconstruction, Kummer active conductor–weight lock with both marginals Haar; local-density full-arity separation and conditional LGA block transfer. 173,914 exact checks; 57/57 suites; 1,066 historical blobs intact. LVIII: connected geometric-incidence geodesic and relative representation transport, no preapproval.
+

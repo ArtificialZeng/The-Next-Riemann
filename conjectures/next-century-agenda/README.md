@@ -1,5 +1,71 @@
 # The Next Riemann — a proposed next-century research agenda
 
+## Questions for the Next Century (2027–2127)
+
+**Independent scientific-advisory agenda, updated 28 December 2026.** We evaluate prospective impact with the ambition of the Clay Millennium Problems, not as CMI or an official prize panel. SSS+ is an internal architectural target beyond a single Millennium problem; SSS* is prospective Millennium-scale importance; S* is foundational, Fields-scale potential. These labels are not proof status or awards. The agenda is not limited to 21 questions; it expands or contracts by mathematical merit, not quotas. All Original claims are project formulations with antecedents credited, not verified priority.
+
+**Reading the register:** M1–M11 are the locked Original Master seats, in their established order, all Open *. S rows are Selected inherited targets (separate from the Master ranking); R rows are previously rated Original reserves, not admitted flagships and not claimed freshly firewall-verified. Formulation candidates and historical ratings are explicitly marked. Overlapping implications are not counted as independent discoveries. The [CMI update of 23 December 2026](https://www.claymath.org/news/millennium-prize-problems-update-2/) reports RH, BSD and Navier–Stokes announcements; they are not recycled as untouched targets or treated as final prize adjudications. Generality and precise open scopes matter more than the name of a problem.
+
+**Register: 11 locked Original flagships, 20 Selected targets (including formulation reserves), 17 historical Original reserves.**
+
+[中文](README.zh.md) · [Round L firewall](round-l/firewall.md) · [LVII](round-lvii/README.md) · [Round III snapshot](round-iii/README.md)
+
+| ID | Tier | Origin | Central question / manuscript | Scope, status and century value |
+|---|---|---|---|---|
+| M1 | `SSS+ target` | Original | [AMCA](round-xxviii/README.md) | Open*: additive primes × automorphic marks; general cuspidal and mixed affine pillars, [optional AMCA-NL](round-lvii/AMCA-NL.md) |
+| M2 | `SSS*` | Original | [UFZT / Poly-UFZT](round-xv/README.md) | Open*: prime tuple, polynomial, short-interval laws; Dirichlet scope corrected |
+| M3 | `SSS*` | Original | [QLPE](round-iv/README.md) | Open*: complex BSS separation and integer PIT conditional, not Boolean P≠NP |
+| M4 | `SSS*` | Original | [CCNR](round-xix/README.md) | Open*: algebraic cycle certification; exclude already claimed CM/low-dimensional cases |
+| M5 | `SSS*` | Original | [CSSC](round-vii/README.md) | Open*: characteristic-zero independent-coefficient determinant currents; no tied-slice theorem |
+| M6 | `SSS*` | Original | [BSP](round-xvi/README.md) | Open*: integrated Hopf sign and heat-gamma; not pointwise or arbitrary metrics |
+| M7 | `SSS*` | Original | [JASR](round-xi/README.md) | Open*: joint integral spectral/capacity realization d≥2 |
+| M8 | `SSS*` | Original | [CFDA](round-xxxi/README.md) | Open*: precise marked RKA equivalence, not independent SSS+ |
+| M9 | `SSS*` | Original | [ACR](round-xxxvi/README.md) | Open*: boundary/marked-length and filling rigidity; BI/Ruan comparator |
+| M10 | `SSS*` | Original | [PPCC](round-xxxix/README.md) | Open*: physical transfer gap and planar sector conditional; continuum matching external |
+| M11 | `SSS*` | Original | [MEGA-macro](round-xliv/README.md) | Open*: repaired macro arc law; Berry anti-subsumption unresolved |
+| S1 | `SSS*` | Selected | [Weak global Langlands functoriality](README.md#1-the-arithmeticspectral-dictionary-weak-global-functoriality) | General unramified transfer; not known special cases |
+| S2 | `SSS*` | Selected | [General rational Tate conjecture](round-iii/selected.md#1-general-rational-tate-conjecture-over-finite-fields-sss) | Residual higher-codimension algebraic cycles; divisor claims excluded |
+| S3 | `SSS*` | Selected | [Absolute Grothendieck period conjecture](round-iii/additional-selected.md#grothendiecks-absolute-period-conjecture-sss) | Motivic explanation of period relations; no solved special-case credit |
+| S4 | `SSS*` | Selected | [Quantum PCP](README.md#2-the-quantum-verification-postulate) | Normalized constant-promise-gap QMA hardness, beyond NLTS |
+| S5 | `SSS*` | Selected | [Beilinson noncentral regulator conjecture](round-iii/additional-selected.md#beilinsons-noncentral-regulator-conjecture-sss) | Arithmetic special values and motivic regulators; not BSD |
+| S6 | `SSS*` | Selected | [Uniform promise derandomization](round-iii/additional-selected.md#uniform-derandomization-promise-version-sss) | prBPP=prP; does randomness enlarge computation? |
+| S7 | `SSS*` | Selected | [P versus NP (residual Millennium)](https://www.claymath.org/millennium-problems/p-vs-np/) | Classical Boolean decision complexity; VP/VNP or ETH does not settle it |
+| S8 | `SSS*` | Selected | [General rational Hodge (residual)](round-l/firewall.md) | General cycles beyond confirmed/claimed special cases |
+| S9 | `SSS*` | Selected | [4D Yang–Mills existence and mass gap (residual)](round-xxxix/README.md) | CMI open continuum/gap scope; no independent proof from PPCC |
+| S10 | `SSS* reserve` | Selected | [Weak cosmic censorship, vacuum large data](round-iii/additional-selected.md#weak-cosmic-censorship-in-large-data-vacuum-general-relativity-sss-formulation-candidate) | Formulation candidate; fresh precise genericity audit required |
+| S11 | `SSS* reserve` | Selected | [Strong cosmic censorship, vacuum large data](round-iii/additional-selected.md#strong-cosmic-censorship-in-large-data-vacuum-general-relativity-sss-formulation-candidate) | Distinct determinism question; formulation candidate |
+| S12 | `S*` | Selected | [L-theoretic Farrell–Jones after inverting 2](README.md#3-algebraic-assembly-l-theory-farrelljones-after-2-is-inverted) | General residual assembly; includes rational Novikov direction |
+| S13 | `S*` | Selected | [Quantum unique ergodicity in negative curvature](round-iii/selected.md#2-quantum-unique-ergodicity-in-negative-curvature-s) | All eigenfunctions beyond known arithmetic cases; overlaps MEGA-macro |
+| S14 | `S*` | Selected | [Grigorchuk growth gap](round-iii/selected.md#3-grigorchuk-growth-gap-conjecture-s) | Intermediate-growth rigidity; historical selected scope |
+| S15 | `S*` | Selected | [Cherlin–Zilber algebraicity](round-iii/additional-selected.md#cherlinzilber-algebraicity-conjecture-s) | Finite Morley-rank simple group classification; dated scope |
+| S16 | `S*` | Selected | [Matsumoto 11/8](round-iii/additional-selected.md#matsumotos-118-conjecture-s) | Spin 4-manifold intersection form obstruction; exclude established subcases |
+| S17 | `S*` | Selected | [White residual full-quadratic generation](round-lv/firewall.md) | Not falsified single symmetric exchange version; arbitrary quadratic matroid fiber |
+| S18 | `S*` | Selected | [Rota exact one-copy basis conjecture](round-lv/firewall.md) | Residual all-matroid scope; not approximate or replicated variants |
+| S19 | `S*` | Selected | [Higher-dimensional Hamiltonian closing](round-liii/firewall.md) | Residual non-autonomous setting; surface scope excluded |
+| S20 | `S*` | Selected | [High-dimensional Mahler volume product](round-lvi/century-map.md) | Residual polar volume extremum; not claimed KLS/slicing cases |
+| R1 | `S* reserve` | Original | [Robust Entropy Undecidability](sss-frontier/robust-entropy-undecidability.md) | Constant-error computability boundary; fixed-variable barriers |
+| R2 | `S* reserve` | Original | [Finite-Relational Second-Order Law](sss-frontier/finite-relational-law.md) | Finite-block asymptotic deficit; conditional reductions |
+| R3 | `S* reserve` | Original | [Pairwise Capacity Universality](round-iii/pairwise-capacity.md) | Speculative pairwise encoding of finite-relational capacities |
+| R4 | `S* reserve` | Original | [Effective finite-witness law](tensor-finite-witness.md) | Computable block modulus; uniformity open |
+| R5 | `S* reserve` | Original | [Bounded-VC Entropy Compression](round-iii/entropy-vc-compression.md) | Restricted models; naive extension refuted |
+| R6 | `S* reserve` | Original | [Uniform Radial-Variation](round-iii/radial-variation.md) | Tangent-cone uniqueness conditional |
+| R7 | `S* reserve` | Original | [Yamabe–Smoothness Universality](sss-frontier/yamabe-smoothness.md) | Speculative; no established smooth S4 hardness |
+| R8 | `S* reserve` | Original | [Uniform Hasse-Invisible Universality](round-iv/hasse-invisible.md) | Local/global hardness formulation; high risk |
+| R9 | `S* reserve` | Original | [Two-Sided Arithmetic Cheeger](round-iv/arithmetic-cheeger.md) | Uniform gap law; one-sided version fails |
+| R10 | `S* reserve` | Original | [Online Compactness and Revision](round-v/online-revision.md) | Static CSP overlap; not Master |
+| R11 | `S* reserve` | Original | [Arithmetic Parallelization Gap](round-v/arithmetic-parallelization.md) | Campana/potential density anchor; high risk |
+| R12 | `S* reserve` | Original | [Finite Gaussian Compactification](round-v/gaussian-compactification.md) | Parametric uniformity not proved |
+| R13 | `S* reserve` | Original | [Uniform Word-Trace Compilation](round-v/word-trace-compilation.md) | Variable precision only; constant gap unresolved |
+| R14 | `SSS* historical reserve` | Original | [Fixed-Spacetime Derived Gauge Universality](round-vi/fixed-spacetime-gauge.md) | Historical high-risk SSS* nomination; surface/bubbling barriers |
+| R15 | `SSS* historical reserve` | Original | [Quantitative Positive Period Transport](round-vi/positive-period-transport.md) | Historical high-risk SSS* nomination; classical anchor |
+| R16 | `S* reserve` | Original | [EHCD birational height–curve duality](round-ix/birational-height-curve-duality.md) | Conditional research reserve; not a Millennium reduction |
+| R17 | `S* reserve` | Original | [Local square-root law (numbered 10)](../../conjectures/local-square-root-law/10-square-root-law.md) | Historical S* candidate; independent review required |
+
+## Research archive
+
+<details>
+<summary>Expand historical round records (I–LVI)</summary>
+
 **Selection date: 26 December 2026 (UTC). This is an independent AI-assisted research proposal, not a Clay Mathematics Institute announcement, a prize, or a claim of historical achievement.** Existing problems are credited to their mathematical communities. New candidate statements are separated from inherited conjectures; they are not yet proofs or accepted millennium problems.
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
@@ -124,27 +190,9 @@
 
 [CFDA](round-xxix/README.md) · [中文](round-xxix/README.zh.md) · [Audit](round-xxix/phase-one-audit.md). **Original proposed specific geometric law, SSS+ architectural target, provisional Open *.** Circuit–Frobenius transform on simple-pole Artin–Schreier covers with one circuit-discrepancy scaling axiom; conditional NP outside P/poly and BQP, deterministic quasipolynomial PIT, and a specific finite-field VNP witness-count family. Genuine nonlinear calibration and exact square-root subfield parity obstacle. Model-level anti-collapse only; the precise cryptographic novelty remains a Phase-2 gate. Seven-seat portfolio below unchanged; AMCA locked.
 
-## Master Open Flagship Portfolio — Round XXXVI, 27 December 2026
+## Historical Master Portfolio updates (Rounds XXXVI–XLIV)
 
-[Phase 3](round-xxviii/README.md) · [中文](round-xxviii/README.zh.md) · [Blueprint](round-xxviii/century-blueprint.md) · [Final audit](round-xxviii/phase-three-audit.md). Vertical AMCA campaign complete; admitted as seventh open flagship, first dedicated **SSS+ architectural target** (not certified SSS+). Campaign II now appends CFDA at SSS* only, not as a second SSS+ architecture. Campaign IV appends ACR as seat #9 at SSS* only; all eight previous rows and relative priorities are unchanged. Order below is an internal research priority, not theorem status or recognized award. **Updated Round XXXIX:** Campaign V now appends PPCC at #10 (SSS*, Open *); the preceding nine rows are unchanged. **Updated Round XLIV:** MEGA-macro admitted at seat #11 (SSS*, Open *); all ten preceding rows unchanged.
-
-**Round L update (28 December 2026):** see the [current eleven-seat firewall register](round-l/firewall.md) for corrected open-pillar scopes. All rows below preserve their historical internal target/maturity; the current scope register supersedes outdated claims, including one-point elliptic and ordinary Sato–Tate overlaps. No external certification.
-
-| Active Original flagship | Target stature | Certified maturity | Main materials |
-|---|---|---|---|
-| AMCA | SSS+ architecture target | Open `*`: four conditional pillars; actual arithmetic C3 independence unproved | [XXVI](round-xxvi/README.md), [XXVII](round-xxvii/README.md), [XXVIII](round-xxviii/README.md) |
-| UFZT / Poly-UFZT | SSS* track | Open `*` | [XIII](round-xiii/README.md), [XIV](round-xiv/README.md), [XV](round-xv/README.md) |
-| QLPE | SSS* track | Open `*` | [IV](round-iv/README.md) |
-| CCNR | SSS* track | Open `*` | [XIX](round-xix/README.md), [XXIII audit](round-xxiii/README.md) |
-| CSSC | SSS* track | Open `*` | [VII](round-vii/README.md), [VIII](round-viii/README.md) |
-| BSP | SSS* track | Open `*` | [XVI](round-xvi/README.md), [XVIII](round-xviii/README.md) |
-| JASR | SSS* track | Open `*` | [XI](round-xi/README.md), [XII](round-xii/README.md) |
-| CFDA | SSS* track (downgraded from exploratory SSS+ target) | Open *: exact marked RKA equivalence; core unproved | [XXIX](round-xxix/README.md), [XXX](round-xxx/README.md), [XXXI](round-xxxi/README.md) |
-| ACR | SSS* track (Campaign IV final; not SSS+) | Open *: four conditional consequences, comparator independence unproved | [XXXIV](round-xxxiv/README.md), [XXXV](round-xxxv/README.md), [XXXVI](round-xxxvi/README.md) |
-| PPCC | SSS* track (Campaign V final; not SSS+) | Open *: 4D interacting continuum matching and all-order bounds unproved | [XXXVII](round-xxxvii/README.md), [XXXVIII](round-xxxviii/README.md), [XXXIX](round-xxxix/README.md) |
-| MEGA-macro | SSS* track (Campaign VII final; not SSS+) | Open *: repaired fixed-arc law; E_iso classification and Berry anti-collapse unresolved | [XLII](round-xlii/README.md), [XLIII](round-xliii/README.md), [XLIV](round-xliv/README.md) |
-
-Round XXVIII results: universal bounded-weight GLGA harmonic-mean integrality and branch obstruction; second-order signed central exponent and exact 37a1 rank proof; CM norm angular collapse; actual proper monodromy with independent prime flags; typed hybrid mixed theorem, collision algebra and multi-Mellin pole; optional AMCA-Q degree saving and unconditional growing-cylinder/conductor barriers. All earlier rank-one LGA overlap and true arithmetic C3 limitations retained; no additional flagship or achieved SSS+ certified.
+The original eleven rows are now the live M1–M11 rows above; see the unchanged [Round L scope register](round-l/firewall.md).
 
 ## Round XXVII — Phase 2, mixed AMCA architecture
 
@@ -329,3 +377,10 @@ Neither is claimed as a first-ever formulation without a complete literature aud
 2. Target the finite-witness law's non-effective all-characteristic, varying-source case, starting with a concrete proposed failure family with bounded tensor dimensions. Seek either an ultraproduct counterexample or a uniform algebraic certificate.
 3. Attack the Activated Entropy conjecture with locally indistinguishable quantum code sectors and stable near-degenerate excited subspaces, not additional ordinary product-state demonstrations.
 4. Re-evaluate the grades after exact proofs, credible counterexamples, and external specialist review. Do not upgrade a conjecture merely for being difficult or a proof merely for being machine-written.
+
+</details>
+
+## Round LVII — Next-generation AMCA: moving-weight norm-locus currents
+
+[Report](round-lvii/README.md) · [中文](round-lvii/README.zh.md) · [Firewall](round-lvii/firewall.md) · [Five-gate audit](round-lvii/five-gate-audit.md) · [Century map](round-lvii/century-map.md). **Open * extension of M1, no new seat.** All-integer exact Vandermonde r-wise Haar/next-site locking, mixed Chebyshev 2^(-r), sharp independent-weight 2J−1 jets, class/ray nonreconstruction, Kummer active conductor–weight lock with both marginals Haar; local-density full-arity separation and conditional LGA block transfer. 173,914 exact checks; 57/57 suites; 1,066 historical blobs intact. LVIII: connected geometric-incidence geodesic and relative representation transport, no preapproval.
+

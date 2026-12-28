@@ -1,5 +1,71 @@
 # 新世纪数学研究议程（2026 年 12 月）
 
+## 2027–2127 百年数学研究总表
+
+**独立百年科学咨询议程，更新于 2026 年 12 月 28 日。** 以 Clay 千禧年难题的视角衡量未来的数学影响，而非冒充 CMI 官方评选或授奖。SSS+ 是超越单一千禧年难题的内部架构目标；SSS* 是千禧年级潜力；S* 是基础性、菲尔兹级潜力。不是已证结论或获奖认证。不设 21 项上限，凭数学价值增减，绝不凑数。原创指本项目提出的表述，既有方法与猜想注明来源，不声称已完成独立优先权审查。
+
+**总表阅读方法：** M1–M11 是锁定的原创 Master 旗舰，原排序不变，均为 Open *。S 为精选经典或继承的开放目标，不纳入原创席位排名；R 为历轮获 S 或 SSS 潜力评价的研究储备，并未晋级旗舰，也不声称已完成最新防火墙复审。表述候选、历史评级明确标注；有交叉归约不重复计为独立突破。[Clay 12 月 23 日声明](https://www.claymath.org/news/millennium-prize-problems-update-2/) 已报告 RH、BSD、Navier–Stokes 相关进展，既不把它们当作未经触碰的新难题，也不把宣称等同最终授奖。
+
+**总览：11 个锁定原创旗舰、20 个精选目标（含表述储备）、17 个历史原创储备。**
+
+[English](README.md) · [Round L firewall](round-l/firewall.md) · [LVII](round-lvii/README.md) · [Round III snapshot](round-iii/README.md)
+
+| 编号 | 级别 | 来源 | 核心问题 / 论文 | 范围、现状与百年价值 |
+|---|---|---|---|---|
+| M1 | `SSS+ 目标` | 原创 | [AMCA · 阿代尔标记相关架构](round-xxviii/README.md) | 开放*：加性素数×自守标记；一般尖点与混合仿射支柱；[AMCA-NL 可选扩展](round-lvii/AMCA-NL.md) |
+| M2 | `SSS*` | 原创 | [UFZT / Poly-UFZT · 统一分解无零管](round-xv/README.md) | 开放*：素数元组、多项式、短区间；Dirichlet 边界已校正 |
+| M3 | `SSS*` | 原创 | [QLPE · 二次对数素数逃逸](round-iv/README.md) | 开放*：条件推出复 BSS 分离与整数 PIT，不是布尔 P≠NP |
+| M4 | `SSS*` | 原创 | [CCNR · CM 闭链范数刚性](round-xix/README.md) | 开放*：代数闭链证书；排除已有 CM/低维宣称 |
+| M5 | `SSS*` | 原创 | [CSSC · 系数空间谱流对偶](round-vii/README.md) | 开放*：特征零独立系数行列式流，不含被反证的绑定切片 |
+| M6 | `SSS*` | 原创 | [BSP · 二项谱正性](round-xvi/README.md) | 开放*：积分 Hopf 符号及热 γ，不含点态或任意度量 |
+| M7 | `SSS*` | 原创 | [JASR · 联合算术谱实现](round-xi/README.md) | 开放*：d≥2 联合整谱与容量实现 |
+| M8 | `SSS*` | 原创 | [CFDA · 电路—Frobenius 差异架构](round-xxxi/README.md) | 开放*：明确标记 RKA 等价，非独立 SSS+ |
+| M9 | `SSS*` | 原创 | [ACR · 作用坐标校准收缩](round-xxxvi/README.md) | 开放*：边界、标记长度、填充刚性；BI/Ruan 比较 |
+| M10 | `SSS*` | 原创 | [PPCC · 物理—平面连通流](round-xxxix/README.md) | 开放*：条件物理传递隙与平面扇区；连续体匹配仍外在 |
+| M11 | `SSS*` | 原创 | [MEGA-macro · 多尺度本征函数宏观弧](round-xliv/README.md) | 开放*：修复宏观弧律；与 Berry 的非归约仍未决 |
+| S1 | `SSS*` | 精选 | [数域弱整体 Langlands 函子性](README.md#1-the-arithmeticspectral-dictionary-weak-global-functoriality) | 一般非分歧传递，不重复已知特例 |
+| S2 | `SSS*` | 精选 | [一般有理 Tate 猜想](round-iii/selected.md#1-general-rational-tate-conjecture-over-finite-fields-sss) | 剩余高余维代数闭链；排除除子宣称 |
+| S3 | `SSS*` | 精选 | [绝对 Grothendieck 周期猜想](round-iii/additional-selected.md#grothendiecks-absolute-period-conjecture-sss) | 周期关系的动机解释；不重复已解特例 |
+| S4 | `SSS*` | 精选 | [量子 PCP 猜想](README.md#2-the-quantum-verification-postulate) | 常数承诺间隙 QMA 困难性，超越 NLTS |
+| S5 | `SSS*` | 精选 | [Beilinson 非中心监管子猜想](round-iii/additional-selected.md#beilinsons-noncentral-regulator-conjecture-sss) | 一般算术特殊值与动机监管子，不等于 BSD |
+| S6 | `SSS*` | 精选 | [一致承诺去随机化](round-iii/additional-selected.md#uniform-derandomization-promise-version-sss) | prBPP=prP；随机性是否拓展计算 |
+| S7 | `SSS*` | 精选 | [P 与 NP（剩余千禧年问题）](https://www.claymath.org/millennium-problems/p-vs-np/) | 经典布尔判定复杂度；VP/VNP 或 ETH 不等价 |
+| S8 | `SSS*` | 精选 | [一般有理 Hodge 猜想（剩余范围）](round-l/firewall.md) | 超越已知或已宣称特例的一般代数闭链 |
+| S9 | `SSS*` | 精选 | [四维杨–米尔斯存在性与质量间隙（剩余）](round-xxxix/README.md) | 连续体与质量间隙剩余；PPCC 不独立证明 |
+| S10 | `SSS* 储备` | 精选 | [弱宇宙监督：真空大数据](round-iii/additional-selected.md#weak-cosmic-censorship-in-large-data-vacuum-general-relativity-sss-formulation-candidate) | 表述候选；需重新审计精确泛性 |
+| S11 | `SSS* 储备` | 精选 | [强宇宙监督：真空大数据](round-iii/additional-selected.md#strong-cosmic-censorship-in-large-data-vacuum-general-relativity-sss-formulation-candidate) | 独立决定论问题；表述候选 |
+| S12 | `S*` | 精选 | [2 可逆的 L 理论 Farrell–Jones](README.md#3-algebraic-assembly-l-theory-farrelljones-after-2-is-inverted) | 一般剩余装配；涵盖有理 Novikov 方向 |
+| S13 | `S*` | 精选 | [负曲率量子唯一遍历性](round-iii/selected.md#2-quantum-unique-ergodicity-in-negative-curvature-s) | 超越已知算术特例的全本征函数；与 MEGA-macro 有重叠 |
+| S14 | `S*` | 精选 | [Grigorchuk 群增长间隙](round-iii/selected.md#3-grigorchuk-growth-gap-conjecture-s) | 中间增长刚性；历史精选范围 |
+| S15 | `S*` | 精选 | [Cherlin–Zilber 代数性](round-iii/additional-selected.md#cherlinzilber-algebraicity-conjecture-s) | 有限 Morley 秩单群分类；注明历史范围 |
+| S16 | `S*` | 精选 | [Matsumoto 11/8 猜想](round-iii/additional-selected.md#matsumotos-118-conjecture-s) | 自旋四维交叉形式障碍；排除已证子类 |
+| S17 | `S*` | 精选 | [White 剩余全二次生成](round-lv/firewall.md) | 不是已反证的单对称交换版；任意二次拟阵纤维 |
+| S18 | `S*` | 精选 | [Rota 精确单份基猜想](round-lv/firewall.md) | 全拟阵剩余；不是近似或复制版 |
+| S19 | `S*` | 精选 | [高维 Hamiltonian 光滑闭轨引理](round-liii/firewall.md) | 非自治剩余；排除曲面已知范围 |
+| S20 | `S*` | 精选 | [高维 Mahler 体积积](round-lvi/century-map.md) | 极体体积极值剩余；不是 KLS/切片宣称 |
+| R1 | `S* 储备` | 原创 | [鲁棒熵不可判定](sss-frontier/robust-entropy-undecidability.md) | 常误差可计算性边界；固定变量障碍 |
+| R2 | `S* 储备` | 原创 | [有限关系二阶律](sss-frontier/finite-relational-law.md) | 有限块渐近亏损；条件归约 |
+| R3 | `S* 储备` | 原创 | [成对容量普适性](round-iii/pairwise-capacity.md) | 推测性成对编码有限关系容量 |
+| R4 | `S* 储备` | 原创 | [有效有限见证律](tensor-finite-witness.md) | 可计算有限块模数；一致性未决 |
+| R5 | `S* 储备` | 原创 | [有界 VC 熵压缩](round-iii/entropy-vc-compression.md) | 限制模型；朴素加强版已反证 |
+| R6 | `S* 储备` | 原创 | [一致径向变化](round-iii/radial-variation.md) | 条件切锥唯一性 |
+| R7 | `S* 储备` | 原创 | [Yamabe 光滑普适性](sss-frontier/yamabe-smoothness.md) | 推测；未建立光滑四维球面困难性 |
+| R8 | `S* 储备` | 原创 | [一致 Hasse 隐形普适性](round-iv/hasse-invisible.md) | 局部整体困难性表述，高风险 |
+| R9 | `S* 储备` | 原创 | [双侧算术 Cheeger](round-iv/arithmetic-cheeger.md) | 一致谱隙律；单侧版失败 |
+| R10 | `S* 储备` | 原创 | [在线紧性与修订二分](round-v/online-revision.md) | 静态 CSP 重叠；非旗舰 |
+| R11 | `S* 储备` | 原创 | [算术并行化间隙](round-v/arithmetic-parallelization.md) | 潜在稠密性/Campana 锚定，高风险 |
+| R12 | `S* 储备` | 原创 | [有限高斯紧化](round-v/gaussian-compactification.md) | 参数一致性未证 |
+| R13 | `S* 储备` | 原创 | [一致字迹编译](round-v/word-trace-compilation.md) | 仅变精度；常间隙未决 |
+| R14 | `SSS* 历史储备` | 原创 | [固定时空导出规范普适性](round-vi/fixed-spacetime-gauge.md) | 历史高风险 SSS* 提名；曲面与起泡障碍 |
+| R15 | `SSS* 历史储备` | 原创 | [定量正性周期输运](round-vi/positive-period-transport.md) | 历史高风险 SSS* 提名；经典纲领锚定 |
+| R16 | `S* 储备` | 原创 | [EHCD 双有理高度—曲线对偶](round-ix/birational-height-curve-duality.md) | 条件研究储备；非千禧年归约 |
+| R17 | `S* 储备` | 原创 | [局部平方根律（编号 10）](../../conjectures/local-square-root-law/10-square-root-law.md) | 历史 S* 候选；仍需独立审查 |
+
+## 历轮研究记录
+
+<details>
+<summary>展开历轮研究记录（I–LVI）</summary>
+
 这不是 Clay 数学研究所的正式评选，而是一项独立的 AI 辅助研究计划。原有猜想与自主候选严格区分；SSS*、S* 是**影响力潜力的内部提名**，不是已有的千禧年奖、菲尔兹奖认证或已证明的结论。
 
 ## 第五十六轮 · 第十八次攻坚（未提名）
@@ -118,25 +184,9 @@
 
 [中文](round-xxix/README.zh.md) · [英文](round-xxix/README.md) · [审计](round-xxix/phase-one-audit.md)。**CFDA（电路–Frobenius 差异架构），自主提出具体几何假设，SSS+ 架构目标，Open *，尚未纳入总榜。** 统一有符号上同调迹观测律条件推出 NP 不包含于 P/poly 与 BQP、一般整数/有限域 PIT 确定性准多项式算法，另给特定有限域 VNP 见证多项式. 无条件密集奇偶树/Clifford+T 标定、平方根规模子域奇偶反定理与加法子空间商公式。真实逻辑独立性及既有密码学强假设重合仍待 Phase 2 裁决。AMCA 锁定，原七座排序完全不变。
 
-## 当前 Master Open Flagship Portfolio（第三十六轮）
+## 历史旗舰表（第三十六轮至第四十四轮）
 
-[第二十八轮中文](round-xxviii/README.zh.md) · [英文](round-xxviii/README.md) · [2027–2127 蓝图](round-xxviii/century-blueprint.md)。AMCA 三轮纵向攻坚完结，正式纳入第七座开放旗舰；首个 **SSS+ 架构目标旗舰**，成熟度仍为**开放 `*`**（非官方千禧年级认证）。第三十一轮追加 CFDA 为 SSS* 研究轨，而非第二座 SSS+。第三十六轮追加 ACR 为第九座 SSS*，此前八座排序与成熟度完全保持。以下为内部研究优先级，不是外部权威认证。 **第三十九轮更新：** 第五次战役追加 PPCC 为第十座 SSS*，Open *；原九行不改。 **第四十四轮更新：** MEGA-macro 追加为第十一座 SSS*，Open *；此前十行不改。
-
-| 原创开放旗舰 | 架构目标上限 | 已核实成熟度 | 论文目录 |
-|---|---|---|---|
-| AMCA | SSS+ 架构目标 | 开放 *；四项严格条件支柱，真实算术 C3 未解决 | [XXVI](round-xxvi/README.md) · [XXVII](round-xxvii/README.md) · [XXVIII](round-xxviii/README.md) |
-| UFZT / Poly-UFZT | SSS* | 开放 * | [XIII](round-xiii/README.md) · [XV](round-xv/README.md) |
-| QLPE | SSS* | 开放 * | [IV](round-iv/README.md) |
-| CCNR | SSS* | 开放 * | [XIX](round-xix/README.md) · [XXIII](round-xxiii/README.md) |
-| CSSC | SSS* | 开放 * | [VII](round-vii/README.md) · [VIII](round-viii/README.md) |
-| BSP | SSS* | 开放 * | [XVI](round-xvi/README.md) · [XVIII](round-xviii/README.md) |
-| JASR | SSS* | 开放 * | [XI](round-xi/README.md) · [XII](round-xii/README.md) |
-| CFDA | SSS*（原 SSS+ 探索目标降级） | 开放 *；标记相关密钥严格等价，核心未证 | [XXIX](round-xxix/README.md) · [XXX](round-xxx/README.md) · [XXXI](round-xxxi/README.md) |
-| ACR | SSS*（第四次纵向攻坚终判，非 SSS+） | 开放 *；四项条件结论，既有投影纲领非等价性未证 | [XXXIV](round-xxxiv/README.md) · [XXXV](round-xxxv/README.md) · [XXXVI](round-xxxvi/README.md) |
-| PPCC | SSS*（第五次纵向攻坚终判，非 SSS+） | 开放 *；四维相互作用匹配与全阶律未证 | [XXXVII](round-xxxvii/README.md) · [XXXVIII](round-xxxviii/README.md) · [XXXIX](round-xxxix/README.md) |
-| MEGA-macro | SSS*（第七次纵向战役终判，非 SSS+） | 开放 *；固定宏观弧修复，E_iso 全分类与 Berry 非等价未决 | [XLII](round-xlii/README.md) · [XLIII](round-xliii/README.md) · [XLIV](round-xliv/README.md) |
-
-第二十八轮结果：GLGA 普适整数谐和均值门禁，符号权中心二阶分支真实指数；n²+1 CM 角度塌缩；独立原事件但对角非阿贝尔标记的五次有限域族；类型化融合、混合角度律与多 Mellin 极面；AMCA-Q 幂次节省条件与增长导子/柱集无条件障碍。当时七座均为开放猜想，未有 SSS+ 既成成果认证；当前十一座仍全部开放。
+原表已并入上方总表 M1–M11；[第五十轮冻结审计](round-l/firewall.md) 保持不变。
 
 ## 第二十七轮：纵向攻坚 Phase 2
 
@@ -273,3 +323,10 @@
 ## 研究原则
 
 两个自主候选仍待专业审查与完整原创性核查，不自动加入已有的编号猜想排名。详细[评分与反证记录](selection-audit.md)、[可复现检查](verify.py)、[核验输出](verification.txt)。我们优先试图击碎最强猜想，而不是为增加排名数量而制造未经验证的“SSS”。
+
+</details>
+
+## 第五十七轮 · AMCA 下一代范数轨迹标记流
+
+[英文](round-lvii/README.md) · [中文](round-lvii/README.zh.md) · [防火墙](round-lvii/firewall.md) · [五门审计](round-lvii/five-gate-audit.md) · [百年路线](round-lvii/century-map.md)。**M1 可选开放扩展，不新增席位。** 全整数 Vandermonde 层级 r 点独立、下一点锁定，Chebyshev 混合矩 2^(-r)，独立移动权重 2J−1 阶射流，射线类非重建及两个 Haar 边缘的主动导子–权重锁相，任意阶局部密度非重建与条件 LGA 分块转移。173,914 项精确检验；57/57 轮通过；1,066 个历史对象未动。下一轮连通测地线相对表示输运，未预提名。
+
