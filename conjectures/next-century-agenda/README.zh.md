@@ -46,7 +46,7 @@
 | R1 | `S* 储备` | 原创 | [鲁棒熵不可判定](sss-frontier/robust-entropy-undecidability.md) | 常误差可计算性边界；固定变量障碍 |
 | R2 | `S* 储备` | 原创 | [有限关系二阶律](sss-frontier/finite-relational-law.md) | 有限块渐近亏损；条件归约 |
 | R3 | `S* 储备` | 原创 | [成对容量普适性](round-iii/pairwise-capacity.md) | 推测性成对编码有限关系容量 |
-| R4 | `S* 储备` | 原创 | [有效有限见证律](tensor-finite-witness.md) | 可计算有限块模数；一致性未决 |
+| R4 | `S* 储备` | 原创 | [有效有限见证律](tensor-finite-witness.md) | 可计算有限块模数；一致性未决；[第 59 轮推荐攻坚](round-lviii/century-map.md) |
 | R5 | `S* 储备` | 原创 | [有界 VC 熵压缩](round-iii/entropy-vc-compression.md) | 限制模型；朴素加强版已反证 |
 | R6 | `S* 储备` | 原创 | [一致径向变化](round-iii/radial-variation.md) | 条件切锥唯一性 |
 | R7 | `S* 储备` | 原创 | [Yamabe 光滑普适性](sss-frontier/yamabe-smoothness.md) | 推测；未建立光滑四维球面困难性 |
@@ -330,3 +330,6 @@
 
 [英文](round-lvii/README.md) · [中文](round-lvii/README.zh.md) · [防火墙](round-lvii/firewall.md) · [五门审计](round-lvii/five-gate-audit.md) · [百年路线](round-lvii/century-map.md)。**M1 可选开放扩展，不新增席位。** 全整数 Vandermonde 层级 r 点独立、下一点锁定，Chebyshev 混合矩 2^(-r)，独立移动权重 2J−1 阶射流，射线类非重建及两个 Haar 边缘的主动导子–权重锁相，任意阶局部密度非重建与条件 LGA 分块转移。173,914 项精确检验；57/57 轮通过；1,066 个历史对象未动。下一轮连通测地线相对表示输运，未预提名。
 
+## 第五十八轮 · 第十九次攻坚：连通测地线关联与表示输运（未提名）
+
+[英文](round-lviii/README.md) · [中文](round-lviii/README.zh.md) · [防火墙](round-lviii/firewall.md) · [五门审计](round-lviii/five-gate-audit.md) · [百年路线](round-lviii/century-map.md)。**NO-GO，十一席与第五十轮防火墙不变。** 任意字迹张量分解与连接足点奇性；实际闭亏格二及算术 H³ 十二面体、四元数轴对；无限等长连接弧双胞（S3 迹2与−1、稠密 SU(2) 分离）；算术谱窗障碍、固定商 PP 双陪集概率 |AqB|/|Q|、近平凡平坦丛隙 Θ(t²)、PGT 勘误与新版防火墙。211,444 项精确检验，58/58 轮通过，1,086 个历史对象不变。下一轮 R4 跨特征联合源—目标有效有限见证律，不预提名。
