@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round LII — Campaign XIV Path A: marked integral spectral geometry (no nomination)
+
+[Report](conjectures/next-century-agenda/round-lii/README.md) · [中文](conjectures/next-century-agenda/round-lii/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-lii/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-lii/five-gate-audit.md) · [Campaign XV screen](conjectures/next-century-agenda/round-lii/century-map.md).
+
+**All eleven Master seats and Round L firewall unchanged; no new SSS+ nomination.** Optimal quaternion size-four single radicals; rational d≥3 multiplicity1, exact (2,7) integral m2 vs rational m1 and marked order scaling, degree-eight subpair cure. E8²/D16⁺ all-shell first theta-current blindness vs exact split square, genuine growing-degree multiplicity-one trace ideals with marked mean gap16/9, critical pullback discriminants. Rational isotypic resultant/gcd glue bound and sharp indices, primitive mod-p codimension and marked Vandermonde entropy/Gram law; scale-free metric attachment subsumed. Exact rational Serre–Smith admissible generic joint law moment963/500<2 rules out every uniformly bounded Euclidean integral spectral limit, even stabilization; bounded ancillary lower bound and escaped second moment. Elgamal v2, Davis Dec27, high-dimensional packing and marked neighbor firewalls. No independent open B pillar; gates4–5 fail. **134,967 exact checks; 52/52 suites.** LIII recommendation: Hamiltonian iteration–perturbation filtered persistence, subject to fresh five-gate screen.
+
 ## Round LI — Campaign XIII Path B: shape–normal-Jacobi transport (no nomination)
 
 [Report](conjectures/next-century-agenda/round-li/README.md) · [中文](conjectures/next-century-agenda/round-li/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-li/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-li/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-li/century-map.md).

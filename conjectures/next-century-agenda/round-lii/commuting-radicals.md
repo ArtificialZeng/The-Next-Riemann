@@ -1,0 +1,42 @@
+# Exact Euclidean multiplicities for commuting quadratic radicals
+
+Let a_1,…,a_d positive integers with independent squareclasses in Q×/Q×², K=Q(√a_1,…,√a_d), D=2^d. Define m_Q,m_Z minimal positive m admitting commuting symmetric Q or Z matrices M_j on I_{mD}, M_j²=a_j I. The unital algebra map from K=Q[t_j]/(t_j²−a_j) injective, V K-module rank m; all sign embeddings occur m times, zero ancillary. This is stronger than arbitrary positive integral metric. Classical [Bender 1968 Lemma1, Thm2](https://msp.org/pjm/1968/25-3/pjm-v25-n3-p03-p.pdf) trace forms/rational congruence antecedent. No blanket local-global integral claim.
+
+## 1. Explicit Clifford lifts and a sharper universal one-radical optimum
+
+Take user-provided 4×4 symmetric M=[[1,1,1,0],[1,-1,0,1],[1,0,-1,-1],[0,1,-1,1]]; row squared norms3 and pairwise dot0, trace0, so charpoly (X²−3)². No 2×2 Euclidean integer square3 (a²+b²=3 impossible mod4). At 8×8 use X=[[0,1],[1,0]], Z=diag(1,−1), E1=X⊗Z⊗I, E2=X⊗X⊗Z, E3=X⊗X⊗X,E4=Z⊗I⊗I. Each symmetric signed integer tracezero squares I, every pair anticommutes (first differing anti-commuting factor, other factors commute). By four squares M=Σc_i E_i squares (Σc_i²)I, trace0. For positive integer a, charpoly (X²−a)^4, including square a. This verifies the supplied examples exactly, but better exists.
+
+**Theorem 1.** For every positive integer a a symmetric integral square root of aI exists in dimension4. For nonsquare a, m_Z=m_Q=1 iff a is an integer sum of two squares, otherwise both=2.
+
+Proof. On Lipschitz quaternions H_Z, pure i,j,k, left/right multiplications L_u,R_v commute, are skew for pure vectors, square −||u||²I and −||v||²I. Product symmetric integral and square ||u||²||v||² I, tracezero by multiplication table. If a three-square sum, take u=i, v pure of norm a. Otherwise by Legendre a=4^k b,b≡7 mod8. Then 2b three-square sum and exactly two odd coordinates (mod4); reorder v≡i+j mod2. (L_{i+j}R_v)/2 integral: modulo2 Lipschitz quaternion algebra commutative, (i+j)^2=0, so (i+j)qv vanishes mod2. Its square bI and scaling by2^k realizes a. In dimension2 square root nonsquare tracezero, hence [[x,y],[y,−x]], x²+y²=a. Rational representation forces all valuations at primes3 mod4 even (clear denominators, −1 nonsquare mod such prime), then integer two-square theorem. QED.
+
+For d independent radicals tensor separate minimal one-radical factors, m_Z≤2^s, s number not integer sums of two squares, hence ≤2^d. General sharpness not asserted. Empirical measures alone cannot detect this multiplicity penalty; exact lattice indices/metrics can.
+
+## 2. Rational Euclidean multiplicity, exact Hasse criterion in degree four
+
+Normalized trace form q_K=D^{-1}Tr(xy) diagonal in radical monomial basis q_d=<a_S:S⊂[d]>, a_S product. Positive and self-adjoint multiplications. For d≥3, q_d=q_{d−1}⊕a_d q_{d−1}, previous rank R=2^{d−1} divisible4 and det square. Every place Hasse ε(cq)=ε(q)(c,c)^{R(R−1)/2}(c,det q)^{R−1}=ε(q). Cross determinant term trivial, so ε(q_d)=1, determinant square, real positive. Hasse–Minkowski gives q_d≅I_D, hence simultaneous rational symmetric realization and **m_Q=1 for all d≥3**. Not integral congruence. For d=2, q2⊕q2 likewise trivial Hasse, m_Q≤2. Untwisted ε(q2)=(a,b)(a,−1)(b,−1)=(-1,-1)(-a,-b), so q2≅I4 iff quaternion (−a,−b) Hamilton; sufficient not necessary for m_Q=1.
+
+**Exact degree-four rational criterion.** For independent a,b positive, m_Q=1 iff ∃x,y∈Q_{>0} such that both quaternions (−x,−y) and (−a/x,−b/y) are Hamilton H_Q=(−1,−1), equivalently each ramified exactly {2,∞}. Else m_Q=2. Proof: identify Q⁴ with H. Nine L_iR_j for pure units form basis of tracezero symmetric matrices, orthogonality Tr(L_iR_j L_kR_l)=4δikδjl by multiplication table. For T=Σcij L_iR_j, scalar part of square Σc², cross terms with one index shared cancel, rest coefficients ±2 complementary 2×2 minors of C. Thus T²=aI iff C rank1 and Σc²=a, i.e. T=L_uR_v for pure rational vectors with norm product a. Commuting pair T,S similarly gives uu′⊗v′v=u′u⊗vv′ by isomorphism H⊗H^op→End(H) (basis I, six one-sided pure multiplication, nine double). Equality of nonzero simple tensors gives ± relative scalar by real multiplicative norms. Plus means each pure pair parallel, making T,S proportional impossible independent squareclasses. Minus means each pair perpendicular, so squared norms x,y and a/x,b/y produce two anti-commuting pure bases generating Hamilton. Conversely quaternion isomorphisms supply such pure generators (zero scalar by trace, anticommute), hence products commute. This is an existential Hilbert-symbol criterion; no assertion all pairs pass.
+
+## 3. Sharp integral degree-four obstruction and order sensitivity
+
+**Theorem 2.** (2,7) has m_Z=2,m_Q=1. For rational witness u=(0,1,−3),u′=(5,−3,−1),v=(0,1,−2),v′=(0,2,1) as pure quaternion coordinates: each pair perpendicular, squared norms 10,35 and5,5. L_uR_v/5,L_u′R_v′/5 commute and square2,7. Multiplying by5 makes matrices integral for (50,175), same field but m_Z=1. Hence minimal integral multiplicity depends on generated marked order, not field alone. Upper m_Z≤2 for (2,7) by tensor 2×2 sqrt2 and 4×4 sqrt7.
+
+Lower in size4 is exact finite theorem: generating every possible row with integer squared norm2 or7 (entry magnitudes bounded by floor√a), enforcing symmetric constraints on already selected entries and orthogonality to earlier rows, and requiring trace0 produces respectively 72 and 192 matrices. Exhaustively checking all 72·192 pairs gives no commute. Completeness: every symmetric integer square-a matrix has row norms a and orthogonal rows, tracezero for nonsquare a, and therefore is generated by this recursion; conversely these conditions imply square aI. The exact stdlib verifier independently reproduces counts and every commutation failure without floating point. In particular no change in integer basis can cure m=1 on standard Euclidean lattice.
+
+For an analytic check, A²=2I implies row supports identical or disjoint (one shared coordinate gives nonzero dot), hence two 2-sets each used twice; symmetry and signed permutations give diag(H,H) or [[0,H],[H,0]], H=[[1,1],[1,−1]]. In diagonal case commute requires B=X⊗I+Y⊗H with symmetric integer 2×2 X,Y (integral centralizer of H). B²=7I forces each row x,y satisfy ||x||²+2||y||²=7, x·y=0; y norm²0,1,2,3 each impossible (7,3 not two squares; norm1 forces x only one coordinate with squared length5; norm3 not two squares). In offdiag case write B=[[U,V],[Vᵀ,W]], W=HUH/2, S=VH symmetric. Every B row has magnitudes(2,1,1,1), mod2 B=all-ones+permutation P of even positions. P commutes mod2 A and preserves/exchanges two row-support classes. If preserves U,W have each row one even2 one odd1, V all±1. U=[[a,b],[b,d]], W offdiag (a−d)/2≠0 and |a|=|d| force a=−d. S/2 symmetric signed permutation matrix; B² offdiag implies US+SU=0, impossible (a,b both nonzero, diagonal permutation would require a=0 or U=0, swap b=0). If exchanges, U,W all±1 and V each row/column one ±2,one ±1. Again a=−d. V=[[e,f],[g,h]], VH symmetric ⇒e−h=f+g. Even positions diagonal/offdiag give distinct nonzero magnitudes4 vs2, so e=h,f=−g. S traceless with diag e+f/offdiag e−f magnitudes1,3; US+SU=0 would require ±1 times one plus ±1 times other zero, impossible. QED.
+
+## 4. Degree-eight stabilization: a negative pair is cured by an independent radical
+
+For (2,3,5), take commuting 4×4 A=diag(H,H), B0=[[-1,-1,-1,0],[-1,1,0,-1],[-1,0,1,1],[0,-1,1,-1]], tensor separate 2×2 sqrt5 [[1,2],[2,−1]]. For (2,3,7), take A=diag(H,H,H,H), B=diag(B0,B0), C=
+```
+-2  0 -1 -1 -1  0  0  0
+ 0 -2 -1  1  0 -1  0  0
+-1 -1  2  0  0  0 -1  0
+-1  1  0  2  0  0  0 -1
+-1  0  0  0  2  0  1  1
+ 0 -1  0  0  0  2  1 -1
+ 0  0 -1  0  1  1 -2  0
+ 0  0  0 -1  1 -1  0 -2
+```
+Exact multiplication yields symmetric, commute, squares2,3,7. Independent prime squareclasses ensure joint multiplicity1. Hence these triples are sharp m_Z=1, despite (2,7) subpair obstruction in rank4. A dimension8 obstruction cannot be inferred from any failing subpair; larger field dimension effectively stabilizes it. General d3 upper 2^s≤8 and exact rational m_Q=1, but no universal integral m_Z classification or general negative triple witness established here. This is an explicit structural limitation on requested sharp multiplicities, not a claimed full answer for all triples. Older scalar realization results and classical quadratic form tools credited; no independent priority certification.
