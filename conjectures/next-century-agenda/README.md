@@ -4,6 +4,12 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round LVI — Campaign XVIII: oriented heat/current atlas (unranked)
+
+[Report](round-lvi/README.md) · [中文](round-lvi/README.zh.md) · [Primary-source firewall](round-lvi/firewall.md) · [Five-gate audit](round-lvi/five-gate-audit.md) · [Century map](round-lvi/century-map.md).
+
+**NO-GO for nomination; all eleven Master seats and Round L firewall unchanged.** Exact all-positive-energy chirality equivalence and top split (χ±σ)/2, compact-dual signature ratios, nonflat magnetic Landau heat/index separation. Full nonidentity orbital chirality vanishes; finite cutoff fake signal, Heisenberg marked central exponent and circle delocalized eta. Genuine Bloch higher signature family invisible to unsigned and scalar-chiral heat; critical t/N² theta/grid obstruction and commuting-shift higher-cochain defect. Actual all-order integrated negative short-time gamma on warped aspherical metrics with preserved positive middle L² topology (outside NPC). CAT(0) Novikov domain, Singer and December Fried hazards audited. **584,536 exact supporting checks; 56/56 suites; 1,047 historical blobs unchanged.** LVII recommendation: next-generation AMCA polynomial norm-locus moving angular/conductor marks, no preapproved rank.
+
 ## Round LV — Campaign XVII: marked matroid transport (unranked)
 
 [Report](round-lv/README.md) · [中文](round-lv/README.zh.md) · [Primary-source firewall](round-lv/firewall.md) · [Five-gate audit](round-lv/five-gate-audit.md) · [Century map](round-lv/century-map.md).

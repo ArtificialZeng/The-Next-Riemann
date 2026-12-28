@@ -1,0 +1,6 @@
+chiral spectrum and products: 43,967 exact supporting checks passed
+magnetic Clifford and Landau kernels: 338,274 exact supporting checks passed
+orbital cutoffs and secondary eta: 118,885 exact supporting checks passed
+higher-index finite cochains: 80,970 exact supporting checks passed
+warped integrated gamma: 2,440 exact supporting checks passed
+TOTAL: 584,536 exact supporting checks passed.
