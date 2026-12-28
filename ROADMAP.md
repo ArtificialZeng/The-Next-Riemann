@@ -41,6 +41,12 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round LV — Campaign XVII (28 December 2026 UTC)
+
+[Report](conjectures/next-century-agenda/round-lv/README.md) · [中文](conjectures/next-century-agenda/round-lv/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-lv/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-lv/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-lv/century-map.md).
+
+**NO-GO for nomination; all eleven Master seats and Round L firewall unchanged.** Exact labeled quotient and White–Rota endpoint subsumption; Larson 5,568-state full regrouping repair with 82,944 distance-two bridges; cyclic and transversal contingency support, no unrefined Q hole proved; sub-Latin sparse-paving density 3/98 and non-Fano 1/21, raw midpoint counts 1,3,11 and fixed-rainbow slice disconnection. Connected direct-sum exponential normalized-gap obstruction O((13/18)^q) with exact pair-bath gap 1/3; uniform gap, finite-time marked kernels and same-graph 24-vs-30 separation. **414,737 exact checks; 55/55 suites; 1,025 historical blobs unchanged.** LVI recommendation: BSP × oriented index/character heat currents, fresh five-gate screen only.
+
 ### Round LIV — Campaign XVI (28 December 2026 UTC)
 
 [Report](conjectures/next-century-agenda/round-liv/README.md) · [中文](conjectures/next-century-agenda/round-liv/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-liv/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-liv/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-liv/century-map.md).
