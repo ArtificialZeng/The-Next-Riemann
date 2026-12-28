@@ -41,6 +41,10 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round LVIII — Campaign XIX (28 December 2026 UTC)
+
+[Round LVIII report](conjectures/next-century-agenda/round-lviii/README.md). Exact closed equal-length transporter towers, arbitrary-word factorization and singular kernels, primitive arithmetic matrix lattices, dense SU(2) separation and near-trivial gap, fixed finite quotient PP subsumption, arithmetic spectral atom barriers. NO-GO for new nomination. 211,444 exact supporting checks, 58/58 suites and 1,086 historical blobs intact. Keep the 48-row bilingual register first; all eleven Master seats unchanged. LIX: R4 joint source-target finite-witness uniformity across characteristics; a focused research probe only.
+
 ### Round LVII — Next-generation AMCA norm-locus development (28 December 2026 UTC)
 
 The consolidated bilingual [century register](conjectures/next-century-agenda/README.md) now leads with all 11 locked Original Master seats, 20 Selected targets (including formulation reserves) and 17 historical Original reserves; there is no 21-question cap. Later round reports follow the table. No new Master seat or rating inflation.

@@ -1,0 +1,9 @@
+Tensor contraction and singular geometry: 13750 exact supporting checks
+Closed genus-two exact incidence and matrix geometry: 16781 exact supporting checks
+Closed arithmetic dodecahedral equal-length incidences: 811 exact supporting checks
+Quaternion-geodesic arithmetic: 27253 exact supporting checks
+Dense holonomy and cycle trace identities: 11797 exact supporting checks
+Spectral windows, erratum and finite quotient multiplicities: 141052 exact supporting checks
+TOTAL: 211,444 exact supporting checks
+All mathematical counts are finite algebraic certificates; the infinite statements follow from the manuscripts and explicitly credited classical results.
+Editorial register: 48 ordered rows, identical across all three first-position tables.

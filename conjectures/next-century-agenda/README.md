@@ -46,7 +46,7 @@
 | R1 | `S* reserve` | Original | [Robust Entropy Undecidability](sss-frontier/robust-entropy-undecidability.md) | Constant-error computability boundary; fixed-variable barriers |
 | R2 | `S* reserve` | Original | [Finite-Relational Second-Order Law](sss-frontier/finite-relational-law.md) | Finite-block asymptotic deficit; conditional reductions |
 | R3 | `S* reserve` | Original | [Pairwise Capacity Universality](round-iii/pairwise-capacity.md) | Speculative pairwise encoding of finite-relational capacities |
-| R4 | `S* reserve` | Original | [Effective finite-witness law](tensor-finite-witness.md) | Computable block modulus; uniformity open |
+| R4 | `S* reserve` | Original | [Effective finite-witness law](tensor-finite-witness.md) | Computable block modulus; uniformity open; [LIX recommended probe](round-lviii/century-map.md) |
 | R5 | `S* reserve` | Original | [Bounded-VC Entropy Compression](round-iii/entropy-vc-compression.md) | Restricted models; naive extension refuted |
 | R6 | `S* reserve` | Original | [Uniform Radial-Variation](round-iii/radial-variation.md) | Tangent-cone uniqueness conditional |
 | R7 | `S* reserve` | Original | [Yamabe–Smoothness Universality](sss-frontier/yamabe-smoothness.md) | Speculative; no established smooth S4 hardness |
@@ -384,3 +384,6 @@ Neither is claimed as a first-ever formulation without a complete literature aud
 
 [Report](round-lvii/README.md) · [中文](round-lvii/README.zh.md) · [Firewall](round-lvii/firewall.md) · [Five-gate audit](round-lvii/five-gate-audit.md) · [Century map](round-lvii/century-map.md). **Open * extension of M1, no new seat.** All-integer exact Vandermonde r-wise Haar/next-site locking, mixed Chebyshev 2^(-r), sharp independent-weight 2J−1 jets, class/ray nonreconstruction, Kummer active conductor–weight lock with both marginals Haar; local-density full-arity separation and conditional LGA block transfer. 173,914 exact checks; 57/57 suites; 1,066 historical blobs intact. LVIII: connected geometric-incidence geodesic and relative representation transport, no preapproval.
 
+## Round LVIII — Campaign XIX: connected geometric incidence and representation transport (unranked)
+
+[Report](round-lviii/README.md) · [中文](round-lviii/README.zh.md) · [Firewall](round-lviii/firewall.md) · [Five-gate audit](round-lviii/five-gate-audit.md) · [Century map](round-lviii/century-map.md). **NO-GO for nomination; all eleven Master seats and Round L firewall unchanged.** Exact tensor-current factorization, singular connector Hessian, explicit genus-two and closed arithmetic H³ norm/axis realizations, infinitely many equal-length dodecahedral pair/self transporter twins (S3 trace 2 vs −1 and dense SU(2) separation), arithmetic trace/complex distance and atomic window barriers, exact finite-cover PP subsumption |AqB|/|Q|, near-trivial flat gap Θ(t²), PGT erratum and late-2026 version audit. 211,444 exact supporting checks; 58/58 suites; 1,086 historical blobs intact. LIX recommendation: R4 jointly moving source-target effective finite-witness law, no preapproval.
