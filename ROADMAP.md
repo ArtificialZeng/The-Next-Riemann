@@ -41,6 +41,12 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round XLVIII — Campaign XI five-gate pre-flight (28 December 2026 UTC)
+
+[Report](conjectures/next-century-agenda/round-xlviii/README.md) · [中文](conjectures/next-century-agenda/round-xlviii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlviii/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlviii/century-map.md).
+
+**No new SSS+ nomination; all eleven Master seats locked.** Exact global two-map canonical-height minimum log b/d for even degree and denominators b inside a stable hyperbolic parameter neighborhood, and uniform cross-height errors O((a/b)^κ); equal bad radii admit an exact intermediate separation log Δ/d, attained globally at a rational fixed point for Δ=p^k. All-place finite-iterate/bifurcation blindness under cyclic twists, exact return/Frobenius holonomy and nonzero power-map energy. Untwisted normalized Pin(2) BF blindness on integral homology 4-spheres versus exact representation-marked cover ranks; arbitrary-arity spherical-subgroup cycle obstruction and reconstruction. December DAO/MLC/line-field and SW simple-type claims, BZSV and other primary-source scopes audited. Gates 4–5 unpassed; no independent two-open-pillar law and no Phase II. 438,798 exact checks; 48/48 suites. Future work: exact equal-radius and moving-place cross-energy, minimal period/graph marks and anti-subsumption against relative dynamical geometry.
+
 ### Round XLVII — Campaign X five-gate pre-flight (28 December 2026 UTC)
 
 [Report](conjectures/next-century-agenda/round-xlvii/README.md) · [中文](conjectures/next-century-agenda/round-xlvii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlvii/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlvii/century-map.md).
