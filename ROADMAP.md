@@ -41,6 +41,12 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round LVII — Next-generation AMCA norm-locus development (28 December 2026 UTC)
+
+The consolidated bilingual [century register](conjectures/next-century-agenda/README.md) now leads with all 11 locked Original Master seats, 20 Selected targets (including formulation reserves) and 17 historical Original reserves; there is no 21-question cap. Later round reports follow the table. No new Master seat or rating inflation.
+
+[Round LVII report](conjectures/next-century-agenda/round-lvii/README.md): all-integer Vandermonde r-wise independence and next-site locking, exact critical trace observables, 2J−1 independent-weight jets, ray and class phases, active conductor-weight locking, exact local density. Optional AMCA-NL discrete prime-comparison law remains conjectural; LGA conditional block transfer covers slow modes. 173,914 exact supporting checks, 57/57 suites, 1,066 historical blobs unchanged. Next probe: connected geodesic/orthogeodesic incidence and representation transporter, no preapproval.
+
 ### Round LVI — Campaign XVIII (28 December 2026 UTC)
 
 [Report](conjectures/next-century-agenda/round-lvi/README.md) · [中文](conjectures/next-century-agenda/round-lvi/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-lvi/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-lvi/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-lvi/century-map.md).

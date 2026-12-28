@@ -1,0 +1,7 @@
+Vandermonde expansion and sampling: 11333 exact supporting checks
+Trace Chebyshev locking: 13056 exact supporting checks
+Cross-field jets and inverse geometry: 22535 exact supporting checks
+Ray-class, reciprocity and Kummer compatibility: 28034 exact supporting checks
+Local density and norm geometry: 98956 exact supporting checks
+TOTAL: 173,914 exact supporting checks
+Analytic proofs and classical cited theorems are in manuscripts; no finite checks prove thin-prime asymptotics.
