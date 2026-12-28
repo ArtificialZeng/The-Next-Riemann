@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round LI — Campaign XIII Path B: shape–normal-Jacobi transport (no nomination)
+
+[Report](conjectures/next-century-agenda/round-li/README.md) · [中文](conjectures/next-century-agenda/round-li/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-li/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-li/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-li/century-map.md).
+
+**No new SSS+ nomination; eleven Master seats and Round L firewall unchanged.** Exact localized shape-commutator Weyl Gram and Cartan even-mark blindness, g=4 principal simplex triple recovery from one mark, Clifford null-projector quartic reconstruction, cylindrical three-window directional axis recovery and exponential finite-domain calibration; sharp Gaussian moving-basepoint threshold and static Hardy-cone equivalence, actual collapsing spherical Clifford MCF modal transport with evolving density. Quantitative smooth sheet-current multiplication; compact sphere positive-parabolic/negative-Jacobi correction, grim reaper weighted sign reversal, exact intersheet Gaussian capacity, and same initial full Jacobi snapshot with opposite spectral motion in curvature-bounded warped ambient models. December Chern n=4,5 claims and Sun–Wang–Xue/Han–Wang mixed antecedents constrain scope; no two independent open-pillar reductions, Gates 4–5 fail. **512,741 exact checks; 51/51 freshly run.** Pivot separately to JASR × integral metrics in LII.
+
 ## Round L — 50-round Grand Milestone: eleven-seat firewall and new legacy theorems
 
 [Milestone report](conjectures/next-century-agenda/round-l/README.md) · [中文](conjectures/next-century-agenda/round-l/README.zh.md) · [December 28 firewall](conjectures/next-century-agenda/round-l/firewall.md) · [50-round Master ledger](conjectures/next-century-agenda/round-l/milestone-ledger.md) · [Campaign XIII blueprint](conjectures/next-century-agenda/round-l/campaign-xiii-blueprint.md).

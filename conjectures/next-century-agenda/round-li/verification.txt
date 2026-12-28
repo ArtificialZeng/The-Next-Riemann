@@ -1,0 +1,6 @@
+Clifford, principal mark Gram and simplex: 102,846 exact assertions
+Cylindrical three-window and moments: 126,096 exact assertions
+Gaussian moving center, cone and product-flow transport: 196,213 exact assertions
+Parabolic separation, translator, warped time and sheet blocks: 87,586 exact assertions
+TOTAL: 512,741 exact supporting checks passed.
+Finite calculations verify identities; analytic proofs and classical theorem inputs are separate. No general Chern or MCF conjecture certified.
