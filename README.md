@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round XLVII — Campaign X five-gate pre-flight: no nomination
+
+[Report](conjectures/next-century-agenda/round-xlvii/README.md) · [中文](conjectures/next-century-agenda/round-xlvii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlvii/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlvii/century-map.md).
+
+**No new SSS+ nomination; all eleven Master seats locked.** Fixed-range Anderson × flux: exact first-winding order L, oriented L+2 trace coefficient, actual zero-flux spectral nonreconstruction, and signed curvature cancellation uniformly in all real diagonal potentials. Positive current-measure Tauberian equivalence at every 0<α≤2, fixed-time heat transfer, explicit all-height strong-disorder flux bound. A stationary cubic-symmetric pure-point model with smooth average DOS and exact linear MSD coefficient 504ζ(3)/π⁵ has trivial heat-scale law; mesoscopic Stieltjes resolution cannot determine microscopic spacing. September AC and December GOE/transport/orbital priority hazards narrow the genuinely open fixed-disorder target. No independent second open pillar or strict Gate-5 theorem; no Phase II. 35,264 checks, 47/47 suites.
+
 ## Round XLVI — Campaign IX five-gate pre-flight: no nomination
 
 [Report](conjectures/next-century-agenda/round-xlvi/README.md) · [中文](conjectures/next-century-agenda/round-xlvi/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlvi/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlvi/century-map.md).

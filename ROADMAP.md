@@ -41,6 +41,12 @@ Priority: (1) establish or refute a logarithmic dyadic prime-density ceiling for
 
 Priority: OCRD's Taylor upper bound or a tractable exponential optimal-revision counterexample (non-Taylor direction and three positive cases already proved); positive arithmetic parallelization rate for unrestricted genus≥2 curve tuples (rational-coordinate hyperelliptic slice conditionally exact); finite Gaussian hybrid attainment at fixed mass (relaxed infimum and unbounded-dimension warning proved); and unrestricted actionwise word-trace compilation (same-character obstruction and constrained-fiber representation proved). Keep the structural programs useful after each resolution. All current Round V nominations remain S*, while the prior QLPE SSS* nomination and 21-seat historical edition are preserved.
 
+### Round XLVII — Campaign X five-gate pre-flight (28 December 2026 UTC)
+
+[Report](conjectures/next-century-agenda/round-xlvii/README.md) · [中文](conjectures/next-century-agenda/round-xlvii/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlvii/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlvii/century-map.md).
+
+**No new SSS+ nomination; all eleven Master seats locked.** Fixed-range Anderson × flux: exact first-winding order L, oriented L+2 trace coefficient, actual zero-flux spectral nonreconstruction, and signed curvature cancellation uniformly in all real diagonal potentials. Positive current-measure Tauberian equivalence at every 0<α≤2, fixed-time heat transfer, explicit all-height strong-disorder flux bound. A stationary cubic-symmetric pure-point model with smooth average DOS and exact linear MSD coefficient 504ζ(3)/π⁵ has trivial heat-scale law; mesoscopic Stieltjes resolution cannot determine microscopic spacing. September AC and December GOE/transport/orbital priority hazards narrow the genuinely open fixed-disorder target. No independent second open pillar or strict Gate-5 theorem; no Phase II. 35,264 checks, 47/47 suites. Future work: actual fixed-λ current limits, tail-uniform spatial heat laws and microscopic joint flux scaling, not scalar signed curvatures.
+
 ### Round XLVI — Campaign IX five-gate pre-flight (28 December 2026 UTC)
 
 [Report](conjectures/next-century-agenda/round-xlvi/README.md) · [中文](conjectures/next-century-agenda/round-xlvi/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlvi/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlvi/century-map.md).
