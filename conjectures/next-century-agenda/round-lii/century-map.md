@@ -1,0 +1,40 @@
+# 2027–2127 marked integral-lattice research map and Campaign XV screen
+
+Round LII is unranked. No forced Phase II; no independent SSS+ architecture earned. Mathematical research agenda remains useful after a future general realization solution:
+
+1. 2027–2040 exact marked arithmetic order atlas: classify compatible positive trace metrics, simultaneous Euclidean multiplicity, Hasse conditions vs true integral obstructions.
+2. 2040–2060 multivariate capacity and metric entropy: weighted Vandermonde equalities, higher rank matrix weights, vanishing outsider mass vs escaped moment cost; sharp compact limits and sparse commutation.
+3. 2060–2080 theta-shell inverse geometry: first nonvisible moments, higher split shells, primitive ideal shortest vectors, integral isotypic gluing and discriminant/genus.
+4. 2080–2100 arithmetic symmetry and packing: genuinely scale-controlled metric families, p-neighbor statistics with growing rank rather than fixed genus; distinguish local extremality and global optimality.
+5. 2100–2127 arithmetic spectral reconstruction and algorithmic certificates: decide finite order lift feasibility under actual primitive constraints, quantify class/genus and complexity of exact witnesses, explore high-dimensional genuine joint law classification. No known logical independence of all these programs.
+
+## Fresh frontier screen: rank by single-carrier strength and Gate 4/5 viability
+
+| Rank | Frontier | Decision |
+|---:|---|---|
+| 1 | (iii) Hamiltonian iteration-perturbation × filtered Floer/microlocal persistence | Recommend focused LIII investigation. Two plausible residual targets, but real new local-to-iterated law needed. |
+| 2 | (i) Lorentzian/matroid–Chow × tropical realizability | Rich unconditional geometry, direct existing quantitative bridge and sharp realizability counterexamples; second independent pillar not ready. |
+| 3 | (ii) hybrid Berkovich–Arakelov × regulator/polylogarithm | Deep but significant overlap XLVIII–XLIX, avoid static motivic wrapper. |
+| 4 | (iv) Operator-algebra deformation × transport/free entropy | Major priority collisions, including Sept23 free group factor claim; existing entropy-transport machinery. |
+
+These were previously mentioned or screened (not truly unmentioned subjects). The proposed precise (iii) iteration–perturbation carrier has not received its own dedicated proof campaign; do not claim the entire field has zero prior research.
+
+### 1. LIII target: higher-dimensional Hamiltonian iteration–perturbation persistence
+
+[Alizadeh–Shelukhin 2610.12279v1](https://arxiv.org/pdf/2610.12279) Thms A/B reports spectral nonrecurrence for nonidentity Hamiltonian diffeomorphisms on closed positive-genus surfaces, and nonconstant autonomous Hamiltonians on symplectically hyperbolic manifolds. Prime-iterate/generic results precede; higher-dimensional aspherical nonautonomous/arbitrary-iterate residual should be screened. [Mak–Seyfaddini–Smith 2502.11290](https://arxiv.org/pdf/2502.11290) and [2512.00454](https://arxiv.org/abs/2512.00454) orbifold Floer invariants, symmetric-product Weyl laws and closing criteria already couple local detection with spectra, with higher-dimensional link challenges. [Çineli–Ginzburg–Gürel 2507.13215](https://arxiv.org/pdf/2507.13215) 2026 published Theorem2.3/Cor2.4 relative barcode entropy bounds metric entropy of specified pseudo-chord measure, §2.1 already gives positive topological but zero absolute barcode entropy on symplectic aspherical examples. [Gong 2606.19071](https://arxiv.org/abs/2606.19071) reports persistent entropy coincidence with corresponding barcode entropy. [Asano–Ike 2201.02598](https://arxiv.org/abs/2201.02598) completion of derived interleaving metric and sheaf quantization of certain homeomorphisms; [2211.13945](https://arxiv.org/abs/2211.13945) gamma-support/reduced-microsupport identification in stated cotangent spectral completion. [Atallah–Mak–Wu 2508.20285](https://arxiv.org/abs/2508.20285) C⁰-closedness for specified symplectic rational surfaces. [2612.39742](https://arxiv.org/abs/2612.39742) Dec23 smooth Hamiltonian Seifert counterexample claim in dim4: arbitrary regular autonomous energy-level periodicity is unsafe. [Annals 2024 simplicity result](https://annals.math.princeton.edu/2024/199-1/p03) surface homeomorphism nonsimplicity/infinite twists already not open. Avoid Viterbo/nearby Lagrangian hazards and R34 unfiltered Fukaya blindness.
+
+Carrier (M,ω; φ,K_s,k,a,b): closed symplectically aspherical manifold, Hamiltonian diffeomorphism φ, supported smooth Hamiltonian perturbation K_s, iteration k, finite action windows (a,b). Action-filtered Floer complexes for φ^k and (φ∘φ_{K_s}^1)^k, actual continuation/composition maps retained and only spatial kernels with established comparison. Don't pre-assume universal sheaf/Floer equivalence. Test remaining higher-dimensional spectral nonrecurrence and supported smooth Hamiltonian **diffeomorphism** closing (not general autonomous flow energy levels), plus mixed local perturbation spectral response under iterations. Exact possible conditional mechanism: if no periodic orbit enters support along entire perturbation family, exterior action data unchanged; prove invariants continuous and constant in unchanged action spectra before any local response contradiction. No reduction to arbitrary-iterate nonrecurrence proved yet. Apply Day1 (1) existence typed filtration/maps, (2) compare existing nonrecurrence and orbifold strategy, (3) refresh full December firewall, (4) rotations, positive entropy zero barcode, displaceable supports and local perturbation tails, two actual conditional reductions, (5) no syntax-as-nonimplication. If one fails archive without nomination.
+
+### 2. Lorentzian and tropical
+
+[Baker–Huh–Kummer–Lorscheid 2607.15375v2](https://arxiv.org/pdf/2607.15375) Thm1.1 quantitative Lorentzian/triangular-hyperfield thin-Schubert-cell relation with normalization; no uniform positive q across all matroids (q(U2,n)=Θ(1/n)); Conj1.5 sharp bounds. Thus bare bridge already exists. [Nakajima 2609.08793v1](https://arxiv.org/pdf/2609.08793) Vámos no second symmetric power hence associated tropical linear space not variety of tropical ideal; positivity does not force realizability. [Jackson–Tanigawa 2607.06228](https://arxiv.org/abs/2607.06228) Mason symmetric powers definitions coincide degree2 but not3; [Cheng–Lin 2603.21680](https://arxiv.org/abs/2603.21680) Chow polynomial moments/Chern inequalities. Candidate future full degree-graded valuated matroid with actual multiplication and lifting constraints, no two proved independent reductions; no repeat raw moment polytope traps.
+
+### 3. Hybrid arithmetic
+
+[Goncharov–Rudenko 1803.08585](https://arxiv.org/abs/1803.08585) weight4 number-field Zagier proved; [Sato 2611.06002](https://arxiv.org/abs/2611.06002) enhanced weight2 imaginary quadratic ray-class claim; [Charlton 2405.13853](https://arxiv.org/abs/2405.13853) specific weight6/depth3 functional equations. Beilinson–Soulé number-field known, broader vanishing not fresh by restating motivic category. A genuine new law would need hybrid regulator/residue/boundary maps with both real/nonarchimedean geometries, beyond XLVIII adelic energy blindness and XLIX integral K comparisons. No new law established.
+
+### 4. Operator transport
+
+[September23 primary free-group-factor manuscript](https://github.com/openai/math/tree/main/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026) claims L(F2)≅L(F3) and interpolated factors; not clean open endpoint pending assessment. [Jekel 2604.12212](https://arxiv.org/abs/2604.12212) chronological microstate free entropy/optimal transport plus gradient-flow heat characterization already joins named mechanisms. Exclude χ=χ*, positive-char Lück, general soficity/hyperlinearity, scalar strong convergence and undecidable quantum correlation interfaces. No fresh independent second pillar under supplied gates.
+
+**Recommend only frontier (iii) in LIII, not a preapproved nomination.** 

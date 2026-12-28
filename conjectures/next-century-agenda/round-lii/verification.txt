@@ -1,0 +1,6 @@
+Clifford/quaternion lifts, Hilbert symbols and complete rank-four enumeration: 47,773 exact assertions passed
+Theta-shell moments and exact pullback/ideal lattices: 62,932 exact assertions passed
+Joint rational isotypic gluing and metric/genus calibration: 22,202 exact assertions passed
+Capacity, cyclotomic marked Gram and ancillary trace boundaries: 2,060 exact assertions passed
+TOTAL: 134,967 exact supporting checks passed.
+No finite test certifies the unproved general JASR, Lehmer or packing conjectures.
