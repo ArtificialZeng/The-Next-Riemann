@@ -1,0 +1,44 @@
+Chebyshev quotient: 114
+Frobenius fixed counts: 58
+Frobenius root order: 26720
+Frobenius splitting iff mth power: 26720
+Lattes fixed branch: 56
+Lattes involutive branch: 56
+abstract stable class ceiling: 995
+all proper spherical systems: 6072
+arch orbit comparison envelope: 1956
+binary icosahedral generation: 1
+bounded arch orbits: 450
+common iterate: 106074
+cycle boundary alpha: 24
+cycle positive Gram: 24
+cycle trace separation: 24
+cyclic quotient: 106074
+degree120 cover: 50
+denominator valuations: 2908
+equal-radius denominators: 450
+equal-radius displacement: 450
+equal-radius outside shell: 1800
+exact endomorphism enumeration: 1
+finite field Frobenius lift: 26720
+first-image ultrametric wall: 450
+lift period: 40711
+local escape inside: 11734
+local escape outside: 8524
+partial twist exact ranks: 1275
+pointwise sum floor: 20356
+power radius energy: 900
+quotient return root of unity: 9391
+rational conjugator identical Gram: 2
+rational fixed minimizer: 450
+rational fixed point switched: 280
+rational fixed-point obstruction: 280
+rational triple period: 1
+real orbit invariant interval: 1956
+root-unity count: 8352
+signed power transfer: 25056
+stable disk derivative: 4
+stable disk image: 4
+twisted Betti Euler: 1275
+TOTAL EXACT SUPPORTING ASSERTIONS: 438798
+PASS (finite exact checks of supporting identities only)
