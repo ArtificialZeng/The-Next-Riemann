@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round L — 50-round Grand Milestone: eleven-seat firewall and new legacy theorems
+
+[Milestone report](conjectures/next-century-agenda/round-l/README.md) · [中文](conjectures/next-century-agenda/round-l/README.zh.md) · [December 28 firewall](conjectures/next-century-agenda/round-l/firewall.md) · [50-round Master ledger](conjectures/next-century-agenda/round-l/milestone-ledger.md) · [Campaign XIII blueprint](conjectures/next-century-agenda/round-l/campaign-xiii-blueprint.md).
+
+**All eleven historical research seats retained; AMCA remains sole internal SSS+ target; all cores Open*.** Critical-line, elliptic/symmetric-power and ordinary Sato–Tate claims, CM/low-dimensional Hodge and two-dimensional marked dominance are excluded from fresh open-pillar credit. CCNR integral parity and qualitative abelian/products-of-curves equivalence clarified; December Kammeyer, Strong Atiyah, Lück, anisotropic gauge and QER/QUE scopes checked. No exact limiting core collision found in this targeted audit. New unconditional strict BSP heat positivity on quaternionic m=3–5 and Cayley plane, exact negative gamma split-minimal SL4 packet; JASR critical resultant/all-real-fibers dichotomy; CSSC tight block-dimension current approximation, all virtually abelian groups and quantitative small-singular-value tail. **108,071 exact supporting checks; 50/50 suites freshly run.** Next: Shape–normal-Jacobi spectral transport (B); JASR integral-lattice marks (A) reserve; not a pre-certified SSS+ nomination.
+
 ## Round XLIX — Campaign XII five-gate pre-flight: no nomination
 
 [Report](conjectures/next-century-agenda/round-xlix/README.md) · [中文](conjectures/next-century-agenda/round-xlix/README.zh.md) · [Audit](conjectures/next-century-agenda/round-xlix/five-gate-audit.md) · [Research map](conjectures/next-century-agenda/round-xlix/century-map.md).

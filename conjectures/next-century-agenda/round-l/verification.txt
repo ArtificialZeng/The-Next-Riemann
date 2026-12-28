@@ -1,0 +1,7 @@
+BSP quaternionic m=3,4,5 and split rank-three packet: 1,194 exact supporting checks pass
+BSP exceptional Cayley plane: 297 exact supporting checks pass
+JASR critical pullback fibers and moments: 102,312 exact supporting checks pass
+CSSC dihedral determinants and sharp Jordan slice: 2,002 exact supporting checks pass
+Strategy exact lattice and warped slice identities: 2,266 exact supporting checks pass
+TOTAL: 108,071 exact supporting checks
+These check finite rational/algebraic certificates; external classical theorems and infinite proofs appear in the manuscripts.
