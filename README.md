@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round LIII — Campaign XV: Hamiltonian iteration–perturbation persistence (no nomination)
+
+[Report](conjectures/next-century-agenda/round-liii/README.md) · [中文](conjectures/next-century-agenda/round-liii/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-liii/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-liii/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-liii/century-map.md).
+
+**No new SSS+ nomination; all eleven Master seats and Round L firewall unchanged.** Exact zero-visit concise barcode and selector translation, actual continuation energy-defect obstruction and established recurrence-to-closing direction. Single smooth radial family: exactly 2 floor(kθ) finite bars, linear fixed-positive-threshold growth despite zero absolute barcode entropy and bounded spectral norm; quadratic primitive resonance and distinct action crossing currents. Actual torus split Floer calculation, threshold 4^n(2^r−1)/2, same dynamics/volume 24 vs 8 long bars. Marked continuation rank gaps and exact L/2 interleaving (including monotone CW inclusions), genuine local kick response 0 vs ks with identical unmarked iterate atlas. Gates 4–5 do not pass. **1,272,011 exact supporting checks; 53/53 suites; 985 historical blobs unchanged.** Campaign XVI recommendation: classical inhomogeneous kinetic transport × collision-correlation probe; no preapproved nominee.
+
 ## Round LII — Campaign XIV Path A: marked integral spectral geometry (no nomination)
 
 [Report](conjectures/next-century-agenda/round-lii/README.md) · [中文](conjectures/next-century-agenda/round-lii/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-lii/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-lii/five-gate-audit.md) · [Campaign XV screen](conjectures/next-century-agenda/round-lii/century-map.md).
