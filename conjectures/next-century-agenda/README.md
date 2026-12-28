@@ -4,6 +4,12 @@
 
 [中文导读](README.zh.md) · [Original candidate: Effective finite-witness law](tensor-finite-witness.md) · [Second corridor: Activated Entropy](activated-entropy.md) · [Red-team scorecard and rejection log](selection-audit.md)
 
+## Round LIV — Campaign XVI: kinetic-current atlas (unranked)
+
+[Report](round-liv/README.md) · [中文](round-liv/README.zh.md) · [Primary-source firewall](round-liv/firewall.md) · [Five-gate audit](round-liv/five-gate-audit.md) · [Century map](round-liv/century-map.md).
+
+**No SSS+ nomination; all eleven Master seats and Round L firewall unchanged.** Full free shear Fisher tensor plus actual Coulomb entropy-production ignition liminf 4A/(5√π), nonlinear commutators, weighted Fisher obstruction and sharp Rutherford logarithmic weak error. Actual hard-sphere full bulk TV/entropy blindness to arbitrarily amplified initial contact flux; exact exchangeable equal-time and genuine collision-rate matching but distinct marked history O(N^-k) vs constant. Exact OU full operator exponent 1/12 vs density 1/3, linear VPFP and driven echo/drag threshold, relativistic field finite-moment jet and classical Landau energy incompatibility. September VM claim, Shunia/Goel tail firewall and 2508.17420 mixed comparator. Gates 4–5 fail. **195,238 exact supporting checks; 54/54 suites; 1,004 historical blobs unchanged.** LV recommendation: color-marked full quadratic matroid basis-decomposition transport (residual White/Rota), fresh five-gate screen only.
+
 ## Round LIII — Campaign XV: Hamiltonian persistence atlas (unranked)
 
 [Report](round-liii/README.md) · [中文](round-liii/README.zh.md) · [Primary-source firewall](round-liii/firewall.md) · [Five-gate audit](round-liii/five-gate-audit.md) · [Century map](round-liii/century-map.md).

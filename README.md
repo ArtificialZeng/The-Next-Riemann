@@ -12,6 +12,12 @@ Here, humans set the ambition. Two adversarial AI roles—an author proposing fo
 
 [Research plan](ROADMAP.md) · [Adversarial selection archive](conjectures/s-tier-arena/reviews/ACCEPTANCE-14.md) · [Reproduce all calculations](checks/README.md) · [Disproved and withdrawn ideas](#what-our-red-team-arena-disproved-along-the-way)
 
+## Round LIV — Campaign XVI: inhomogeneous kinetic-current atlas (no nomination)
+
+[Report](conjectures/next-century-agenda/round-liv/README.md) · [中文](conjectures/next-century-agenda/round-liv/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-liv/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-liv/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-liv/century-map.md).
+
+**No SSS+ nomination; all eleven Master seats and Round L firewall unchanged.** Full free shear Fisher tensor plus actual Coulomb entropy-production ignition liminf 4A/(5√π), nonlinear commutators, weighted Fisher obstruction and sharp Rutherford logarithmic weak error. Actual hard-sphere full bulk TV/entropy blindness to arbitrarily amplified initial contact flux; exact exchangeable equal-time and genuine collision-rate matching but distinct marked history O(N^-k) vs constant. Exact OU full operator exponent 1/12 vs density 1/3, linear VPFP and driven echo/drag threshold, relativistic field finite-moment jet and classical Landau energy incompatibility. September VM claim, Shunia/Goel tail firewall and 2508.17420 mixed comparator. Gates 4–5 fail. **195,238 exact supporting checks; 54/54 suites; 1,004 historical blobs unchanged.** LV recommendation: color-marked full quadratic matroid basis-decomposition transport (residual White/Rota), fresh five-gate screen only.
+
 ## Round LIII — Campaign XV: Hamiltonian iteration–perturbation persistence (no nomination)
 
 [Report](conjectures/next-century-agenda/round-liii/README.md) · [中文](conjectures/next-century-agenda/round-liii/README.zh.md) · [Primary-source firewall](conjectures/next-century-agenda/round-liii/firewall.md) · [Five-gate audit](conjectures/next-century-agenda/round-liii/five-gate-audit.md) · [Century map](conjectures/next-century-agenda/round-liii/century-map.md).

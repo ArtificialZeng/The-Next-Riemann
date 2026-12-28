@@ -1,0 +1,7 @@
+Shear Fisher, angular ignition, hypocoercive coefficients: 48,862
+Landau tensors, Gaussian moments and grazing exponents: 41,234
+Contact-coating bounds and cyclic exclusion marks: 9,000
+Exact finite collision histories and correlation generators: 20,186
+OU propagators, Hermite, echo and relativistic field jets: 57,442
+Relativistic/classical collision energy compatibility: 18,514
+TOTAL EXACT SUPPORTING CHECKS: 195,238
