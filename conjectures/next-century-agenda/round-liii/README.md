@@ -1,0 +1,23 @@
+# Round LIII — Hamiltonian iteration–perturbation persistence atlas
+
+**Campaign XV Phase I: NO-GO for nomination.** Archive as unranked unconditional mathematics; all eleven Master seats and the Round L live firewall are unchanged. This round is entirely on the requested high-dimensional symplectically aspherical Hamiltonian frontier.
+
+## Theorems and sharp boundaries
+
+| Manuscript | Result and scope |
+|---|---|
+| [Zero-visit persistence](zero-visit-persistence.md) | Fixed compact null action spectrum without nondegeneracy; entire concise barcode and all selectors rigid after exact normalization shift $-ks\bar K$. Actual continuation cylinders can visit the kick despite zero periodic visits. Reverse nonnegative continuation is triangular in the nondegenerate setting (credit Çineli–Seyfaddini). Quantitative finite-horizon bound $c_{\rm un}(sK)\le\gamma(\varphi^k)$ under zero visits; this is the direction of the existing strong closing mechanism, not a new proof of nonrecurrence. |
+| [Radial-shell current](radial-shell-currents.md) | A single smooth radial Hamiltonian, irrational $\theta=f'/\pi$ on a shell, generic plateau width chosen avoiding countably many action collisions. Exactly $2\lfloor k\theta\rfloor$ genuine finite bars using isolated-set and clean Morse–Bott local Floer homology, with linearly many above a fixed positive threshold and zero absolute barcode entropy. $\delta\le\beta(kH)\le\gamma(kH)\le e(U)$ eventually, by the established Kislev–Shelukhin bound and the new action-gap count. Arbitrarily many short finite bars at arbitrarily small Hofer norm; primitive shell resonance counting $(6d/\pi^2)K^2+O(K\log K)$ and exact disjoint-copy/dyadic action crossing constructions. Resonation is not itself barcode-wall detection. |
+| [Split Floer products](split-floer-products.md) | Direct small-autonomous flat-torus Floer–Morse argument including regularity; exact finite-bar tensor rule retaining the shifted Tor interval. $N_{>\eta}=4^n(2^r-1)/2$, signed degree and endpoint currents, $\gamma=(27/8)\sum c_i$, $\beta=(9/8)\max c_i$. Same dynamics and total volume, 24 vs 8 long bars after split form dilation. Explicit finite-iteration window, not asymptotic entropy. |
+| [Continuation diagrams](continuation-diagrams.md) | Sharp long-map rank interval, arbitrary proper consecutive-arity blindness with exact marked interleaving gap $L/2$ and chain return homotopy cost $L$; actual monotone sublevel inclusions on fixed star tree. Formal/topological models, not claimed realizable by Hamiltonian continuation. Ordinary one-parameter barcode isometry remains intact. |
+| [Actual local response](local-response-atlas.md) | Two genuine Hamiltonian maps with identical complete unperturbed iteration persistence and all selectors, but common supported kick produces precisely zero vs $ks$ spectral norm response on any chosen finite period window; action derivative equals weighted visit count. Window-dependent construction, not an all-power lower bound. |
+
+## Five gates
+
+[Primary-source firewall, 28 Dec 2026](firewall.md) · [Two-way comparator and gate verdict](five-gate-audit.md) · [2027–2127 map and Campaign XVI recommendation](century-map.md).
+
+The typed carrier exists, but no non-conjunctive law gives both supported higher-dimensional closing and arbitrary non-autonomous spectral nonrecurrence. The direct recurrence-to-closing direction is already established by Çineli–Seyfaddini (2024), surveyed by Irie (2026); higher-dimensional orbifold Weyl link construction remains its own bottleneck. The loss of local marks or morphisms in ordinary persistence is not a proof of logical independence. Gates 4–5 do not pass. No phase II or new SSS+ target. Recommend a single future research probe on classical inhomogeneous kinetic transport × collision correlations with finite-particle/grazing scales, subject to a new full five-gate screen.
+
+## Reproduce
+
+Run `python verify.py` from this directory, standard library only. The five modules generate 1,272,011 exact supporting arithmetic and filtered-complex checks; independent Gaussian reduction tests a 4096-generator model. These checks are not computer proofs of analytic Floer theorems. All 52 historical verification scripts were separately run and their Git blob identities checked against the Round LII merge; the fresh verification log contains all 53 results. SHA-256 manifests cover the new files. Only the five intended root/agenda ledgers change; 985 other previously existing Git blobs remain identical. See [verification.txt](verification.txt), [verification-all-rounds.txt](verification-all-rounds.txt), [SHA256SUMS](SHA256SUMS).

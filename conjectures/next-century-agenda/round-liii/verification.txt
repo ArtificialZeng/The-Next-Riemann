@@ -1,0 +1,6 @@
+Zero-visit rank reconstruction and normalization: 166,668
+Radial shell resonance, action gaps, exact rank counts: 163,385
+Split Floer tensor/Morse differential and threshold: 132,136
+Coherent marked diagrams and monotone CW inclusions: 215,510
+Actual finite-horizon local response arithmetic: 594,312
+TOTAL EXACT SUPPORTING CHECKS: 1,272,011
