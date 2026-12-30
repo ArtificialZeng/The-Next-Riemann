@@ -13,7 +13,7 @@ With Elan, Lean v4.37.1 and Python 3.11+:
 
 ```sh
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
-lake exe cache get $(sed -n 's/^public import \(Mathlib[^ ]*\)$/\1/p' NextRiemannChallenge/Challenge.lean NextRiemannChallenge/SanityCheck.lean NextRiemannChallenge/QuantumPCP.lean NextRiemannChallenge/QuantumPCPSanity.lean NextRiemannChallenge/PolyUFZTFImplications.lean NextRiemannChallenge/PolyUFZTFToSchinzelH.lean NextRiemannChallenge/QLPEImplications.lean | sort -u)
+lake exe cache get $(sed -n 's/^public import \(Mathlib[^ ]*\)$/\1/p' NextRiemannChallenge/Challenge.lean NextRiemannChallenge/SanityCheck.lean NextRiemannChallenge/QuantumPCP.lean NextRiemannChallenge/QuantumPCPSanity.lean NextRiemannChallenge/PolyUFZTFImplications.lean NextRiemannChallenge/PolyUFZTFToSchinzelH.lean NextRiemannChallenge/QLPEImplications.lean NextRiemannChallenge/ExtendedFregeCompleteness.lean | sort -u)
 lake build
 python3 audit_spec.py --kernel
 sha256sum -c SHA256SUMS
@@ -94,3 +94,14 @@ The six previous proof/specification modules are now all locked by exact SHA-256
 Unconditional synthesis and magnitude bounds include binary signed constant construction, every register's bound 2^(2^s), an actual reused-wire factorial trace, and Fermat factor products. The source [firewall](../conjectures/next-century-agenda/round-lxiv/firewall.md) distinguishes Zhang's unconditional threshold-exponent obstruction below 3/2 from his fixed-zero-free-strip obstruction below 2. Even if RH holds, neither upper construction refutes exponent 2+ε. No direct counterexample was located, and QLPE remains open. See the [report](../conjectures/next-century-agenda/round-lxiv/README.md) and [verification](../conjectures/next-century-agenda/round-lxiv/verification.txt).
 
 Verified on x86_64 Linux: 6,901 build jobs, zero warnings/errors, 319/319 audited theorem declarations (72 new), 14/14 SHA256 entries. QLPEImplications.lean has 1,054 physical lines, while the two frozen specification files remain 185 and 116 lines.
+
+
+## Round LXV — complete Extended Frege and exact wire extension semantics
+
+All seven previously accepted proof/specification modules are byte-locked. The new [ExtendedFregeCompleteness.lean](NextRiemannChallenge/ExtendedFregeCompleteness.lean) proves Hilbert deduction for exactly the frozen schemata, including contextual replay into an existing frozen EF budget, ordinary extension-free trace completeness, finite signed truth-table elimination, literal `efrege_complete` and `efrege_sound_and_complete`. The hard-tautology lower-bound witness now provably has at least one actual proof; the explicitly non-vacuous formulation is equivalent to the frozen one. EF lower bounds also imply ordinary Frege lower bounds with the same length measure, without proving either conjecture.
+
+The actual frozen Boolean DAG compiles to one fresh legal extension line per wire, at most 23 symbols per line. All extensions are satisfiable and enforce the exact Boolean gate semantics; their active finite valuation is unique, while inactive variables are unrestricted unless fixed false. Repeated reuse of one wire in a conjunction chain gives exact linear extension-context size 11+23k versus unrolled tree size 6·2^k−5. This is a naive-tree expansion witness, not a lower bound on shortest equivalent formula size or shortest proofs.
+
+See the [Round LXV report](../conjectures/next-century-agenda/round-lxv/README.md), [priority firewall](../conjectures/next-century-agenda/round-lxv/firewall.md), and [verification](../conjectures/next-century-agenda/round-lxv/verification.txt). The strict claims firewall documents an October 2026 unverified NP≠coNP claim with an EF consequence if valid, and distinguishes that claim from accepted resolution. The lower-bound targets remain unproved here.
+
+Verified on x86_64 Linux: 6,903 build jobs, zero warnings/errors, 386/386 audited theorem declarations (67 new), 15/15 SHA256 entries. ExtendedFregeCompleteness.lean has 874 physical lines. The frozen specifications remain 185 and 116 lines.
