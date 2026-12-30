@@ -35,3 +35,23 @@ public import NextRiemannChallenge.SanityCheck
 #print axioms NextRiemannChallenge.rota_one
 #print axioms NextRiemannChallenge.rota_pair
 #print axioms NextRiemannChallenge.rota_two
+
+#print axioms NextRiemannChallenge.prime_powers_of_polyPartition_zero_ne
+#print axioms NextRiemannChallenge.integer_polynomial_eval_eventually_ge_two
+#print axioms NextRiemannChallenge.primePolynomialFamily_eval_eventually_ge_two
+#print axioms NextRiemannChallenge.polyUFZTF_implies_simultaneous_prime_powers
+#print axioms NextRiemannChallenge.primePolynomialFamily_twin
+#print axioms NextRiemannChallenge.twin_pairwise_nonassociate
+#print axioms NextRiemannChallenge.primePolynomialFamily_landau
+#print axioms NextRiemannChallenge.polyUFZTF_implies_twin_prime_powers
+#print axioms NextRiemannChallenge.polyUFZTF_implies_landau_prime_powers
+#print axioms NextRiemannChallenge.not_primePolynomialFamily_nonprimitive
+#print axioms NextRiemannChallenge.not_primePolynomialFamily_reducible
+#print axioms NextRiemannChallenge.multiPointChowla_of_Icc
+#print axioms NextRiemannChallenge.Formula.exists_bounded
+#print axioms NextRiemannChallenge.efrege_ex_falso
+#print axioms NextRiemannChallenge.efrege_dne
+#print axioms NextRiemannChallenge.efrege_uses_extend
+#print axioms NextRiemannChallenge.boolCircuit_zero_clique
+#print axioms NextRiemannChallenge.boolCircuit_one_clique
+#print axioms NextRiemannChallenge.cliqueLowerBound_nondegenerate

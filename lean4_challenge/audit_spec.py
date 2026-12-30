@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent
 CHALLENGE = ROOT / "NextRiemannChallenge/Challenge.lean"
 SANITY = ROOT / "NextRiemannChallenge/SanityCheck.lean"
 AUDIT = ROOT / "NextRiemannChallenge/Audit.lean"
-FORBIDDEN = re.compile(r"\b(?:sorry|admit|axiom|sorryAx)\b")
+FORBIDDEN = re.compile(r"\b(?:sorry|admit|axiom|sorryAx|native_decide|ofReduceBool)\b")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 REQUIRED = {
     "admissible_twin_primes", "not_admissible_consecutive", "admissible_landau",
@@ -24,6 +24,24 @@ REQUIRED = {
     "boolCircuit_two_clique", "boolCircuit_wire_reuse", "efrege_identity",
     "rota_one", "rota_two", "polyPartition_at_one", "efrege_not_bot",
     "qlpe_factorial_log_bound", "qlpe_factorial_superpolylog",
+    "Formula.bounded_mono", "Formula.eval_congr", "Formula.bounded_equiv",
+    "Formula.eval_equiv", "FregeRule.sound", "ExtendedFrege.bounds",
+    "ExtendedFrege.model_extension", "rota_pair",
+    "efrege_ex_falso", "efrege_dne", "efrege_uses_extend",
+    "polyUFZTF_implies_simultaneous_prime_powers",
+    "not_primePolynomialFamily_nonprimitive", "not_primePolynomialFamily_reducible",
+    "boolCircuit_zero_clique", "boolCircuit_one_clique",
+    "prime_powers_of_polyPartition_zero_ne",
+    "integer_polynomial_eval_eventually_ge_two",
+    "primePolynomialFamily_eval_eventually_ge_two",
+    "primePolynomialFamily_twin",
+    "twin_pairwise_nonassociate",
+    "primePolynomialFamily_landau",
+    "polyUFZTF_implies_twin_prime_powers",
+    "polyUFZTF_implies_landau_prime_powers",
+    "multiPointChowla_of_Icc",
+    "Formula.exists_bounded",
+    "cliqueLowerBound_nondegenerate",
 }
 
 TARGETS = {
@@ -45,7 +63,13 @@ def main():
     n = len(challenge.splitlines())
     require(n < 300, f"Challenge.lean has {n} lines (limit 299)")
     definitions = set(re.findall(r"^def\s+(\w+)\s*:\s*Prop\s*:=", challenge, re.M))
-    require(TARGETS <= definitions, "target proposition(s) missing: " + str(TARGETS - definitions))
+    require(TARGETS == definitions, "target proposition register differs: " + str(TARGETS ^ definitions))
+    require("-- [QUARANTINED CALIBRATION ONLY: Dec 11 external claim over Qbar]\n"
+            "def OddZetaAlgebraicIndependence : Prop :=" in challenge,
+            "missing inline odd-zeta quarantine label")
+    require("-- [QUARANTINED CALIBRATION ONLY: Dec 14 external all-orders correlation claim]\n"
+            "def MultiPointChowla : Prop :=" in challenge,
+            "missing inline Chowla quarantine label")
     lean_files = sorted(f for f in ROOT.rglob("*.lean")
                         if not any(part.startswith(".") for part in f.relative_to(ROOT).parts))
     require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT},
@@ -55,6 +79,7 @@ def main():
         require(not re.search(r"^(?:public )?import Mathlib\s*$", f.read_text(), re.M),
                 f"monolithic Mathlib import in {f.name}")
     config = tomllib.loads((ROOT / "lakefile.toml").read_text())
+    require(config["version"] == "2.0.0", "package version differs")
     require(config["leanOptions"]["autoImplicit"] is False, "autoImplicit is not false")
     require(config["leanOptions"]["relaxedAutoImplicit"] is False, "relaxedAutoImplicit is not false")
     require(any(d["name"] == "mathlib" and d["rev"] == "v4.37.1" for d in config["require"]),

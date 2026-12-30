@@ -42,6 +42,7 @@ def PolyUFZTF : Prop :=
 def StrongGoldbach : Prop :=
   ∀ n : ℕ, 4 ≤ n → Even n → ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p + q = n
 
+-- [QUARANTINED CALIBRATION ONLY: Dec 14 external all-orders correlation claim]
 def MultiPointChowla : Prop :=
   ∀ k : ℕ, 3 ≤ k → ∀ h : Fin k → ℕ, Function.Injective h →
     Tendsto (fun N : ℕ => ((∑ n ∈ Finset.range N,
@@ -51,6 +52,7 @@ noncomputable def oddZetaFamily : Option ℕ → ℂ
   | none => (Real.pi : ℂ)
   | some n => riemannZeta ((2 * n + 3 : ℕ) : ℂ)
 
+-- [QUARANTINED CALIBRATION ONLY: Dec 11 external claim over Qbar]
 def OddZetaAlgebraicIndependence : Prop :=
   AlgebraicIndependent ℚ oddZetaFamily
 

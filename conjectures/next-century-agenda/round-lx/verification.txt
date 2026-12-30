@@ -1,0 +1,146 @@
+Round LX — pinned kernel verification (30 December 2026; x86_64 Linux)
+Baseline commit: bd6599e20711dab1ab6e3b41ec0bfaa7f253fe8b
+
+$ lean --version
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+
+$ git -C lean4_challenge/.lake/packages/mathlib rev-parse HEAD
+58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+$ lake build
+✔ [6703/6709] Built NextRiemannChallenge.SanityCheck (4.2s)
+ℹ [6705/6709] Replayed NextRiemannChallenge.Audit
+info: NextRiemannChallenge/Audit.lean:5:0: 'NextRiemannChallenge.admissible_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:6:0: 'NextRiemannChallenge.not_admissible_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:7:0: 'NextRiemannChallenge.admissible_landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:8:0: 'NextRiemannChallenge.schinzel_implies_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:9:0: 'NextRiemannChallenge.schinzel_implies_landau_n2_plus_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:10:0: 'NextRiemannChallenge.goldbach_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:11:0: 'NextRiemannChallenge.goldbach_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:12:0: 'NextRiemannChallenge.goldbach_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:13:0: 'NextRiemannChallenge.goldbach_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:14:0: 'NextRiemannChallenge.liouville_multiplicativity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:15:0: 'NextRiemannChallenge.liouville_small_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:16:0: 'NextRiemannChallenge.odd_zeta_indep_implies_zeta3_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:17:0: 'NextRiemannChallenge.odd_zeta_indep_implies_zeta5_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:18:0: 'NextRiemannChallenge.intSLP_repeated_squaring' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:19:0: 'NextRiemannChallenge.qlpe_implies_factorial_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:20:0: 'NextRiemannChallenge.qlpe_factorial_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:21:0: 'NextRiemannChallenge.qlpe_factorial_superpolylog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:22:0: 'NextRiemannChallenge.polyPartition_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:23:0: 'NextRiemannChallenge.boolCircuit_two_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:24:0: 'NextRiemannChallenge.boolCircuit_wire_reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:25:0: 'NextRiemannChallenge.Formula.bounded_mono' does not depend on any axioms
+info: NextRiemannChallenge/Audit.lean:26:0: 'NextRiemannChallenge.Formula.eval_congr' does not depend on any axioms
+info: NextRiemannChallenge/Audit.lean:27:0: 'NextRiemannChallenge.Formula.bounded_equiv' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:28:0: 'NextRiemannChallenge.Formula.eval_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:29:0: 'NextRiemannChallenge.FregeRule.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:30:0: 'NextRiemannChallenge.ExtendedFrege.bounds' depends on axioms: [propext, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:31:0: 'NextRiemannChallenge.ExtendedFrege.model_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:32:0: 'NextRiemannChallenge.efrege_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:33:0: 'NextRiemannChallenge.efrege_not_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:34:0: 'NextRiemannChallenge.efrege_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:35:0: 'NextRiemannChallenge.rota_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:36:0: 'NextRiemannChallenge.rota_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:37:0: 'NextRiemannChallenge.rota_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:39:0: 'NextRiemannChallenge.prime_powers_of_polyPartition_zero_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:40:0: 'NextRiemannChallenge.integer_polynomial_eval_eventually_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:41:0: 'NextRiemannChallenge.primePolynomialFamily_eval_eventually_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:42:0: 'NextRiemannChallenge.polyUFZTF_implies_simultaneous_prime_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:43:0: 'NextRiemannChallenge.primePolynomialFamily_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:44:0: 'NextRiemannChallenge.twin_pairwise_nonassociate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:45:0: 'NextRiemannChallenge.primePolynomialFamily_landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:46:0: 'NextRiemannChallenge.polyUFZTF_implies_twin_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:47:0: 'NextRiemannChallenge.polyUFZTF_implies_landau_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:48:0: 'NextRiemannChallenge.not_primePolynomialFamily_nonprimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:49:0: 'NextRiemannChallenge.not_primePolynomialFamily_reducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:50:0: 'NextRiemannChallenge.multiPointChowla_of_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:51:0: 'NextRiemannChallenge.Formula.exists_bounded' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:52:0: 'NextRiemannChallenge.efrege_ex_falso' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:53:0: 'NextRiemannChallenge.efrege_dne' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:54:0: 'NextRiemannChallenge.efrege_uses_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:55:0: 'NextRiemannChallenge.boolCircuit_zero_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:56:0: 'NextRiemannChallenge.boolCircuit_one_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:57:0: 'NextRiemannChallenge.cliqueLowerBound_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6709 jobs).
+
+$ python3 audit_spec.py --kernel
+PASS: Challenge.lean = 185 total lines; forbidden tokens = 0
+PASS: 52 sanity declarations; 52 axiom audit commands
+PASS: 9 SHA256 entries; Lean and Mathlib v4.37.1 pinned
+'NextRiemannChallenge.admissible_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.not_admissible_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.admissible_landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.schinzel_implies_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.schinzel_implies_landau_n2_plus_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.goldbach_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.goldbach_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.goldbach_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.goldbach_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.liouville_multiplicativity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.liouville_small_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.odd_zeta_indep_implies_zeta3_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.odd_zeta_indep_implies_zeta5_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.intSLP_repeated_squaring' depends on axioms: [propext]
+'NextRiemannChallenge.qlpe_implies_factorial_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.qlpe_factorial_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.qlpe_factorial_superpolylog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyPartition_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.boolCircuit_two_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.boolCircuit_wire_reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.Formula.bounded_mono' does not depend on any axioms
+'NextRiemannChallenge.Formula.eval_congr' does not depend on any axioms
+'NextRiemannChallenge.Formula.bounded_equiv' depends on axioms: [propext]
+'NextRiemannChallenge.Formula.eval_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.FregeRule.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.ExtendedFrege.bounds' depends on axioms: [propext, Quot.sound]
+'NextRiemannChallenge.ExtendedFrege.model_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.efrege_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.efrege_not_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.efrege_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.rota_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.rota_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.rota_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.prime_powers_of_polyPartition_zero_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.integer_polynomial_eval_eventually_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.primePolynomialFamily_eval_eventually_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.polyUFZTF_implies_simultaneous_prime_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.primePolynomialFamily_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.twin_pairwise_nonassociate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.primePolynomialFamily_landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyUFZTF_implies_twin_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyUFZTF_implies_landau_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.not_primePolynomialFamily_nonprimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.not_primePolynomialFamily_reducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.multiPointChowla_of_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.Formula.exists_bounded' depends on axioms: [propext]
+'NextRiemannChallenge.efrege_ex_falso' depends on axioms: [propext]
+'NextRiemannChallenge.efrege_dne' depends on axioms: [propext]
+'NextRiemannChallenge.efrege_uses_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.boolCircuit_zero_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.boolCircuit_one_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.cliqueLowerBound_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: kernel axiom whitelist for all 52 named sanity lemmas
+
+Warning/error diagnostics in final build: 0
+All original 33 sanity theorem declarations retained.
