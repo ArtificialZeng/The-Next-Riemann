@@ -29,6 +29,7 @@ NEW_MODULES = (
     "NativeTM2Headers", "NativeTM2Packet", "NativeTM2Register", "NativeTM2StateParser",
     "NativeTM2MPBranch", "NativeTM2Dispatch", "OptimalProofSystem", "OptimalProofSystemSanity",
     "CampaignXIXPhaseOne",
+    "CampaignXXPhaseOne",
 )
 NEW_FILES = {name: ROOT / f"NextRiemannChallenge/{name}.lean" for name in NEW_MODULES}
 OPT = NEW_FILES["OptimalProofSystem"]
@@ -330,6 +331,8 @@ def main():
     ):
         require(hashlib.sha256(NEW_FILES[module].read_bytes()).hexdigest() == digest,
                 f"frozen {module}.lean differs")
+    require(hashlib.sha256(NEW_FILES["CampaignXIXPhaseOne"].read_bytes()).hexdigest() ==
+            "c2c08aedce8c73ce8c9ea1b64b5e353c837b12a3c20dc30a21613765ce0a4c41", "frozen CampaignXIXPhaseOne.lean differs")
     require(hashlib.sha256(LICENSE.read_bytes()).hexdigest() ==
             "a35ef45b0cfb4ae5808bef8a3ee8e470fd1db762d866dca557251c91b03d8321", "third-party license differs")
     qpcp = QPCP.read_text()
@@ -429,6 +432,13 @@ def main():
             root_body, campaign_body = source.split("namespace CampaignXIX", 1)
             found = re.findall(pat, root_body, re.M) + [
                 "CampaignXIX." + t for t in re.findall(pat, campaign_body, re.M)]
+        elif mod == "CampaignXXPhaseOne":
+            root_body, rest = source.split("namespace CampaignXIX", 1)
+            degree_body, rest = rest.split("end CampaignXIX", 1)
+            other_body, campaign_body = rest.split("namespace CampaignXX", 1)
+            found = (re.findall(pat, root_body + other_body, re.M) +
+                     ["CampaignXIX." + t for t in re.findall(pat, degree_body, re.M)] +
+                     ["CampaignXX." + t for t in re.findall(pat, campaign_body, re.M)])
         else:
             found = re.findall(pat, source, re.M)
         counts[mod] = len(found)
@@ -442,7 +452,7 @@ def main():
              "noOptimalProofSystem_implies_noPOptimalProofSystem",
              "noOptimalProofSystem_implies_noPolyBoundedProofSystem"} <= set(new_names),
             "missing unconditional proof-system closure or hierarchy theorem")
-    require(sum(v for k, v in counts.items() if k != "CampaignXIXPhaseOne") == 245,
+    require(sum(v for k, v in counts.items() if k not in {"CampaignXIXPhaseOne", "CampaignXXPhaseOne"}) == 245,
             "frozen LXIX proof count differs")
     require(counts["CampaignXIXPhaseOne"] == 60, "Round LXX proof count differs")
     require({"dyadicPrimeCard_log_bound", "exists_dyadic_prime_density_ratio",
@@ -456,6 +466,25 @@ def main():
              "CampaignXIX.mixedMarks_sameMarginals_differentJoint",
              "CampaignXIX.mixedTube_mixed_slice"} <= set(new_names),
             "missing kernel-checked Campaign XIX crucible theorem")
+    require(counts["CampaignXXPhaseOne"] == 86, "Round LXXI proof count differs")
+    require({"fermatCapture_arbitrarily_large", "fermatCapture_not_uniform_all_escape",
+             "captureLandauSLP_eval", "captureValueScaleHalf", "captureLandauOddPowerNotPrime",
+             "CampaignXIX.capturedTuples_card_degree_primeFactors",
+             "CampaignXIX.capturedTuples_card_slp_sharp",
+             "CampaignXX.signed_capture_disk_root_iff",
+             "CampaignXX.omegaCaptureSLP_finite_signed_zero",
+             "CampaignXX.conditional_count_iff_primeSlice",
+             "CampaignXX.conditionalEscape_implies_QLPE",
+             "CampaignXX.conditionalEscape_implies_schinzelH",
+             "CampaignXX.QLPE_iff_singleton_conditionalEscape",
+             "CampaignXX.schinzelH_iff_fixedOutputEscape",
+             "CampaignXX.conditionalEscape_modularWitness",
+             "CampaignXX.conditionalEscape_shiftedPrimeRootWitness",
+             "CampaignXX.polyUFZTF_elementary_mixed_escape",
+             "CampaignXX.landau_conditional_count_finite_failure",
+             "CampaignXX.landau_conditional_count_finite_positive",
+             "CampaignXX.singleton_conditional_all_escape_refuted"} <= set(new_names),
+            "missing Campaign XX crucible boundary or bridge theorem")
     names += new_names
     require(len(names) == len(set(names)), "duplicate fully qualified proof names")
     expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
@@ -476,9 +505,9 @@ def main():
                ROOT / "audit_spec.py", ROOT / "lake-manifest.json", LICENSE] if f.is_file()}
     require(actual == set(entries), "manifest coverage differs from package files")
     print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
-    print(f"PASS: QuantumPCP.lean = {qn} total lines; all twenty-three frozen module hashes match")
+    print(f"PASS: QuantumPCP.lean = {qn} total lines; all twenty-four frozen module hashes match")
     print(f"PASS: OptimalProofSystem.lean = {opt_lines} total lines; all six required definitions and native inhabitant audit present")
-    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + 245 LXIX + {counts['CampaignXIXPhaseOne']} LXX); {len(expected)} axiom audit commands")
+    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + 245 LXIX + {counts['CampaignXIXPhaseOne']} LXX + {counts['CampaignXXPhaseOne']} LXXI); {len(expected)} axiom audit commands")
     print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
     if args.kernel:
         result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
