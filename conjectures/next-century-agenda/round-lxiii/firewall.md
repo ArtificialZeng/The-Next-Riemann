@@ -1,0 +1,48 @@
+# Round LXIII — Proper-prime-power deletion and conditional implication: antecedents audit
+Primary-source screen performed 30 December 2026.
+
+**Disposition:** the unrestricted numerical count of proper prime powers is classical and already appears in public Lean source. The fixed-polynomial power-saving count and the analytic implication from the diagonal Poly-UFZT-F tube to genuine simultaneous primes have explicit mathematical antecedents, including the project's own locked Round XV. A new kernel-checked assembly is a formalization advance, not a new classical conjecture or an unconditional proof of Schinzel H. No independent exact duplicate of the project's entire diagonal-tube implication formalization was located in this targeted search; that is not a world-first guarantee.
+
+- Author: Zijian Zeng
+- Affiliation: PhD in Computer Science, Institute of Computer Science and Digital Innovation, UCSI University, Kuala Lumpur, 56000, MALAYSIA
+- ORCID: 0000-0002-6038-5155
+- Email: ShawnZengAI@outlook.com
+
+## 1. Exact pre-existing Lean work and Mathlib interfaces
+
+- Mathlib v4.37.1 already contains [Data/Nat/Factorization/PrimePow.lean](https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/Data/Nat/Factorization/PrimePow.lean), including `isPrimePow_iff_card_primeFactors_eq_one` and `isPrimePow_iff_unique_prime_dvd`. These establish the mathematical meaning of a singleton set of distinct prime factors. They do not assert primality of every prime power.
+- The [goldbach-proofs source file PowerIndexCount.lean](https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/main/lean/Conjectures/Goldbach/PowerIndexCount.lean) contains an actual 49-line proof of `Conjectures.Goldbach.PowerIndexCount`: for every natural X, the number of k≤X with nonzero von Mangoldt value and not prime is at most `(Nat.sqrt X+1)*(Nat.log 2 X+1)`. The proof covers the counted integers by the image of a finite base–exponent product, using p≤sqrt X and j≤log₂ X for every proper prime power p^j. Its [project task record](https://www.movan.tech/goldbach/?lang=en&lemma=L-goldbach-power-index-count) labels it verified. No proof placeholders were seen in that file, but this round has not independently replayed its pinned environment.
+- [cyanseek, November 30 2026, QuadraticRootPrimeCount.lean](https://gist.github.com/cyanseek/0bc481cc1693cc379457d9a02b1cc9ae) gives `mangoldt_le_primeCount_add`, a weighted proper-prime-power deletion bound for any finite subset of [1,m], and an application to primes in root residue classes under a supplied Dirichlet zero-line hypothesis. Its public audit records Lean 4.36 and standard logical axioms; independent replay not performed here. The weighted integer-value bound is related but not a polynomial-input counting theorem.
+- [TamakoHe/GoldbachResearch](https://github.com/TamakoHe/GoldbachResearch) reports a checked higher-prime-power error bound for its Goldbach representation sums. It does not prove a general fixed-family polynomial-value density statement or the current Poly-UFZT-F implication.
+
+These primary source findings rule out claiming novelty for basic finite integer-value prime-power counting or for the Mathlib factorization correspondence. An independently implemented proof with different imports may still be useful for a self-contained challenge package. A direct exact prior formalization of the general polynomial-preimage count together with the project's tube-to-Schinzel chain was not located; searches are incomplete and no claim of first Lean proof is made.
+
+## 2. Classical mathematical antecedents
+
+**Elementary integer values.** For m≥2, every proper power m=p^j (p prime, j≥2) up to Y satisfies p≤sqrt Y and j≤log₂ Y. Mapping the finite base–exponent product onto the possible powers immediately yields at most (floor(sqrt Y)+1)(floor(log₂ Y)+1) values. This elementary bound applies to distinct *values*. It is not automatically a small count in [X,2X) for an integer polynomial of high degree: Y can be O(X^d), and the naive bound is O(X^{d/2} log X), even superlinear for d>2. One needs a preimage argument using the polynomial's geometry or arithmetic, not an appeal to the integer bound alone.
+
+**Bombieri–Pila.** [Bombieri and Pila, The number of integral points on arcs and ovals, Duke Math. J. 59 (1989), 337–357](https://doi.org/10.1215/S0012-7094-89-05915-2); see also [Pila, Density of integer points on plane algebraic curves (1996), theorem on p.1](https://people.maths.ox.ac.uk/pila/alcurves.pdf). The latter gives an explicit coefficient-uniform integral-point upper bound of (3d)^(4d+8) N^(1/d)(log N)^(2d+3) in a square of side N≥2 for an absolutely irreducible plane curve of degree d≥2. Consequently, for a fixed degree-d irreducible positive-leading P, and fixed j with 2≤j≤d, the curve y^j−P(x)=0 is absolutely irreducible by Eisenstein over C[x] at a simple root of P. On [X,2X), put N=O_P(X^(d/j)), so integral points are O_{P,j,ε}(X^(1/j+ε)). For j>d a crude base-count bound O_P(X^(d/(d+1)) log X) suffices; d=1 uses direct counting. Together these yield O_P(X^{1−η}) proper powers for some η>0 for each fixed P. This is a standard consequence of established results, not a new Diophantine theorem.
+
+**Power sieve.** [Heath-Brown, The square sieve and consecutive square-free numbers, Math. Ann. 266 (1984)](https://ora.ox.ac.uk/objects/uuid%3A4d2b6b75-64f4-4c6a-ad4d-b931628aa2d7) and [Heath-Brown–Pierce, Counting rational points on smooth cyclic covers, arXiv:1109.1455](https://arxiv.org/abs/1109.1455), especially the explicit power-sieve lemma in §2 of the [authors' paper](https://sites.math.duke.edu/~pierce/papers/CyclicCovers_RHB_LBP_2012.pdf), show the classical method of detecting powers using multiplicative characters. Their exact multivariate hypotheses should not be silently substituted for a different one-variable statement. For fixed or polynomial-height one-variable P, the locked Round XV proof deliberately controls the exceptional-prime set, finite exponents, complete versus incomplete residue blocks and bad leading coefficients/discriminants separately.
+
+**Exponent bounds.** [Schinzel–Tijdeman, On the equation y^m=P(x), Acta Arith. 31 (1976), 199–204](https://doi.org/10.4064/aa-31-2-199-204) bounds m effectively in terms of a fixed rational polynomial with at least two distinct roots when |y|>1. [Tijdeman's ICM exposition (1978)](https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1978.1/ICM1978.1.ocr.pdf#page=385) states the result. This is a separate route to restricting exponents for fixed nonlinear polynomials, not a replacement for all power-preimage bounds (quadratic Pell-type equations may have infinitely many power values), and has a different uniformity profile from the moving-family result.
+
+## 3. Locked project antecedent: Round XV
+
+The locked [Poly-UFZT root-profile report](../round-xv/poly-ufzt-root-profile.md) already contains:
+
+- §3 equation (4), an unconditional real positive-activity pressure estimate for the finite generating polynomial;
+- §4 equation (5), the fixed family's root-sum estimate from classical Dedekind zeta facts;
+- §5 equation (6), a conditional analytic transfer from a zero-free diagonal tube to quantitative mass at its origin;
+- §6 equation (7), a power-sieve deletion bound O_{D,A}(X^(2/3)log X) even for polynomial-height moving irreducible P; additionally a Bombieri–Pila argument on natural-degree-height families;
+- Theorem A, which combines the above to conclude X(log X)^(-k+o(1)) actual simultaneous prime values on the dyadic interval for each fixed admissible k-tuple.
+
+Round XV is the mathematical source of the conditional conclusion. A fresh formal proof of a subset of these implications must identify precisely which of the analytic pressure, complex propagation, polynomial-power bound and arithmetic cardinality transfer are proved in the kernel, and which remain explicit hypotheses or external arguments.
+
+## 4. Semantic and provenance checks for the new bridge
+
+For positive values ≥2, the zero corner of the LIX diagonal partition function counts simultaneous prime powers divided by X. The positivity constraint is indispensable because Nat subtraction truncates at zero. The equalities at z=0 and z=1 check semantics; they are not lower bounds at z=0. If Z(0)≠0, a single survivor exists, but the survivor might be a proper prime power. E.g. P(x)=x at n=4 has one distinct prime factor and is composite. Thus neither zero-free origin alone nor even a uniform lower bound asserting only one survivor justifies Schinzel.
+
+To delete proper powers, the exact finite implication is that if the number of simultaneous prime-power indices exceeds the sum of bad-index upper bounds for all coordinates, some index is simultaneously prime in every coordinate. For arbitrary high-degree P, those bad bounds must count *indices*, not merely distinct values. To obtain Schinzel one needs the inequality for arbitrarily large blocks, and actual nonnegative/positive values so that Nat absolute-value or toNat conversions do not produce semantic drift.
+
+A family-dependent power saving O(X^(1−η)) suffices once a quantitative tube consequence gives X(log X)^(-C) prime-power indices. Even if the exact exponent k is not formalized, this weaker quantitative origin mass is enough; a proof still has to derive it from the tube, rather than assume the desired conclusion. The open conjecture remains the zero-free tube itself. All external classical inputs must remain cited and any unformalized dependency clearly disclosed. A proof of a conditional implication, even with zero custom axioms, is not a proof of its conjectural hypothesis.

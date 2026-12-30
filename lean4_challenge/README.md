@@ -13,7 +13,7 @@ With Elan, Lean v4.37.1 and Python 3.11+:
 
 ```sh
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
-lake exe cache get $(sed -n 's/^public import \(Mathlib[^ ]*\)$/\1/p' NextRiemannChallenge/Challenge.lean NextRiemannChallenge/SanityCheck.lean NextRiemannChallenge/QuantumPCP.lean NextRiemannChallenge/QuantumPCPSanity.lean NextRiemannChallenge/PolyUFZTFImplications.lean | sort -u)
+lake exe cache get $(sed -n 's/^public import \(Mathlib[^ ]*\)$/\1/p' NextRiemannChallenge/Challenge.lean NextRiemannChallenge/SanityCheck.lean NextRiemannChallenge/QuantumPCP.lean NextRiemannChallenge/QuantumPCPSanity.lean NextRiemannChallenge/PolyUFZTFImplications.lean NextRiemannChallenge/PolyUFZTFToSchinzelH.lean | sort -u)
 lake build
 python3 audit_spec.py --kernel
 sha256sum -c SHA256SUMS
@@ -74,3 +74,14 @@ The original four specification/sanity modules are now all byte-locked: 185-line
 The module then deletes proper prime powers using exact finite counting and proves genuine `Nat.Prime` conclusions for Dickson's affine family conjecture (including repeated entries via proved deduplication), Twin Primes, and Landau's n²+1. The [Round LXII report](../conjectures/next-century-agenda/round-lxii/README.md) supplies a stronger classical disk/Harnack argument and an elementary all-fixed-degree determinant deletion proof, explicitly distinguished from the kernel-verified results. Exact CRT holes and close negative roots show why family-dependent thresholds cannot be ignored. The finite tests do not establish PolyUFZTF; the classical implications remain conditional on it. A new [priority firewall](../conjectures/next-century-agenda/round-lxii/firewall.md) records overlapping unverified claims for Twin and Landau and an exact countermodel to a false counting lemma in the latter claim, not a counterexample to Landau itself.
 
 The all-block prime-count theorems `affine_family_primeCount_toNat_lower` and `polyUFZTF_landau_primeCount_lower` preserve the same exponent 1−η after exact proper-power deletion, with no restriction to a dyadic subsequence. The new module contains 50 checked declarations (191 total across all three proof modules). See the Round LXII replay log for the exact build and digest output.
+
+
+## Round LXIII — all-degree PolyUFZTF-to-Schinzel H bridge
+
+All five previous Lean specification/proof modules are frozen by exact SHA-256. The new [PolyUFZTFToSchinzelH.lean](NextRiemannChallenge/PolyUFZTFToSchinzelH.lean) proves unconditional fixed-polynomial proper-power deletion using the exact iterated derivative polynomial recurrence, native Taylor remainder, rational Lagrange interpolation with integer common denominator, Gauss's lemma over the rationals, finite root counts, and high-exponent injective base-pair counts. It handles every fixed positive-leading irreducible integer polynomial, including nonmonic and small negative-value cases. The saving and threshold depend on the fixed polynomial, with no varying-height uniformity claim.
+
+The headline theorem is the literal conditional `polyUFZTF_implies_schinzelH (h : PolyUFZTF) : SchinzelH`. The stronger checked `polyUFZTF_schinzel_primeCount_lower` gives at least X^(1−η) simultaneous actual prime tuples for every η>0 in every sufficiently large integer block [X,2X) for every admissible finite family, with arbitrary degree and repeated entries. No extra hypotheses beyond the frozen conjecture and frozen family predicates are imported. The conjecture itself remains open.
+
+See the [Round LXIII report](../conjectures/next-century-agenda/round-lxiii/README.md), [antecedents firewall](../conjectures/next-century-agenda/round-lxiii/firewall.md), and [verification](../conjectures/next-century-agenda/round-lxiii/verification.txt). The formalization uses classical determinant-method antecedents rather than claiming a novel classical prime-power estimate.
+
+Verified on x86_64 Linux: 6,879 build jobs, zero warnings/errors, 247/247 audited theorem declarations (56 new), 13/13 SHA256 entries. The new proof module has 1,342 physical lines; the frozen specification remains 185 lines and the QuantumPCP specification remains 116 lines.
