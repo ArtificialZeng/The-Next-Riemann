@@ -1,0 +1,718 @@
+Round LXII verification on x86_64 Linux (30 December 2026)
+Author: Zijian Zeng
+Affiliation: PhD in Computer Science, Institute of Computer Science and Digital Innovation, UCSI University, Kuala Lumpur, 56000, MALAYSIA
+ORCID: 0000-0002-6038-5155
+Email: ShawnZengAI@outlook.com
+
+Baseline: 7d58b0a894fd02e40b1b033ebdac9e9772deaabe
+
+$ lean --version
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+
+$ git -C lean4_challenge/.lake/packages/mathlib rev-parse HEAD
+58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+$ lake build
+✔ [6797/6811] Built NextRiemannChallenge.QuantumPCP (1.1s)
+✔ [6799/6811] Built NextRiemannChallenge.Challenge (1.7s)
+✔ [6801/6811] Built NextRiemannChallenge.QuantumPCPSanity (2.8s)
+✔ [6803/6811] Built NextRiemannChallenge.SanityCheck (4.0s)
+✔ [6805/6811] Built NextRiemannChallenge.PolyUFZTFImplications (3.2s)
+ℹ [6807/6811] Built NextRiemannChallenge.Audit (911ms)
+info: NextRiemannChallenge/Audit.lean:7:0: 'NextRiemannChallenge.admissible_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:8:0: 'NextRiemannChallenge.not_admissible_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:9:0: 'NextRiemannChallenge.admissible_landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:10:0: 'NextRiemannChallenge.schinzel_implies_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:11:0: 'NextRiemannChallenge.schinzel_implies_landau_n2_plus_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:12:0: 'NextRiemannChallenge.goldbach_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:13:0: 'NextRiemannChallenge.goldbach_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:14:0: 'NextRiemannChallenge.goldbach_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:15:0: 'NextRiemannChallenge.goldbach_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:16:0: 'NextRiemannChallenge.liouville_multiplicativity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:17:0: 'NextRiemannChallenge.liouville_small_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:18:0: 'NextRiemannChallenge.odd_zeta_indep_implies_zeta3_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:19:0: 'NextRiemannChallenge.odd_zeta_indep_implies_zeta5_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:20:0: 'NextRiemannChallenge.intSLP_repeated_squaring' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:21:0: 'NextRiemannChallenge.qlpe_implies_factorial_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:22:0: 'NextRiemannChallenge.qlpe_factorial_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:23:0: 'NextRiemannChallenge.qlpe_factorial_superpolylog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:24:0: 'NextRiemannChallenge.polyPartition_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:25:0: 'NextRiemannChallenge.boolCircuit_two_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:26:0: 'NextRiemannChallenge.boolCircuit_wire_reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:27:0: 'NextRiemannChallenge.Formula.bounded_mono' does not depend on any axioms
+info: NextRiemannChallenge/Audit.lean:28:0: 'NextRiemannChallenge.Formula.eval_congr' does not depend on any axioms
+info: NextRiemannChallenge/Audit.lean:29:0: 'NextRiemannChallenge.Formula.bounded_equiv' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:30:0: 'NextRiemannChallenge.Formula.eval_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:31:0: 'NextRiemannChallenge.FregeRule.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:32:0: 'NextRiemannChallenge.ExtendedFrege.bounds' depends on axioms: [propext, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:33:0: 'NextRiemannChallenge.ExtendedFrege.model_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:34:0: 'NextRiemannChallenge.efrege_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:35:0: 'NextRiemannChallenge.efrege_not_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:36:0: 'NextRiemannChallenge.efrege_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:37:0: 'NextRiemannChallenge.rota_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:38:0: 'NextRiemannChallenge.rota_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:39:0: 'NextRiemannChallenge.rota_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:41:0: 'NextRiemannChallenge.prime_powers_of_polyPartition_zero_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:42:0: 'NextRiemannChallenge.integer_polynomial_eval_eventually_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:43:0: 'NextRiemannChallenge.primePolynomialFamily_eval_eventually_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:44:0: 'NextRiemannChallenge.polyUFZTF_implies_simultaneous_prime_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:45:0: 'NextRiemannChallenge.primePolynomialFamily_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:46:0: 'NextRiemannChallenge.twin_pairwise_nonassociate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:47:0: 'NextRiemannChallenge.primePolynomialFamily_landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:48:0: 'NextRiemannChallenge.polyUFZTF_implies_twin_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:49:0: 'NextRiemannChallenge.polyUFZTF_implies_landau_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:50:0: 'NextRiemannChallenge.not_primePolynomialFamily_nonprimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:51:0: 'NextRiemannChallenge.not_primePolynomialFamily_reducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:52:0: 'NextRiemannChallenge.multiPointChowla_of_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:53:0: 'NextRiemannChallenge.Formula.exists_bounded' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:54:0: 'NextRiemannChallenge.efrege_ex_falso' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:55:0: 'NextRiemannChallenge.efrege_dne' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:56:0: 'NextRiemannChallenge.efrege_uses_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:57:0: 'NextRiemannChallenge.boolCircuit_zero_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:58:0: 'NextRiemannChallenge.boolCircuit_one_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:59:0: 'NextRiemannChallenge.cliqueLowerBound_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:61:0: 'NextRiemannChallenge.QuantumPCP.localSplit_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:62:0: 'NextRiemannChallenge.QuantumPCP.localSplit_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:63:0: 'NextRiemannChallenge.QuantumPCP.stateEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:64:0: 'NextRiemannChallenge.QuantumPCP.join_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:65:0: 'NextRiemannChallenge.QuantumPCP.join_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:66:0: 'NextRiemannChallenge.QuantumPCP.normSq_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:67:0: 'NextRiemannChallenge.QuantumPCP.termEnergy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:68:0: 'NextRiemannChallenge.QuantumPCP.hamSum_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:69:0: 'NextRiemannChallenge.QuantumPCP.hamEnergy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:70:0: 'NextRiemannChallenge.QuantumPCP.complexNormSq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:71:0: 'NextRiemannChallenge.QuantumPCP.complexLocalEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:72:0: 'NextRiemannChallenge.QuantumPCP.complexTermEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:73:0: 'NextRiemannChallenge.QuantumPCP.complexHamEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:74:0: 'NextRiemannChallenge.QuantumPCP.complexHamEnergy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:75:0: 'NextRiemannChallenge.QuantumPCP.complexLocalExpectation_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:76:0: 'NextRiemannChallenge.QuantumPCP.complexLocalExpectation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:77:0: 'NextRiemannChallenge.QuantumPCP.complexTermExpectation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:78:0: 'NextRiemannChallenge.QuantumPCP.complexHamExpectation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:79:0: 'NextRiemannChallenge.QuantumPCP.complexHamExpectation_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:80:0: 'NextRiemannChallenge.QuantumPCP.normSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:81:0: 'NextRiemannChallenge.QuantumPCP.normSq_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:82:0: 'NextRiemannChallenge.QuantumPCP.hamEnergy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:83:0: 'NextRiemannChallenge.QuantumPCP.normSq_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:84:0: 'NextRiemannChallenge.QuantumPCP.localEnergy_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:85:0: 'NextRiemannChallenge.QuantumPCP.termEnergy_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:86:0: 'NextRiemannChallenge.QuantumPCP.hamEnergy_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:87:0: 'NextRiemannChallenge.QuantumPCP.real_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:88:0: 'NextRiemannChallenge.QuantumPCP.complexNormSq_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:89:0: 'NextRiemannChallenge.QuantumPCP.complexHamEnergy_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:90:0: 'NextRiemannChallenge.QuantumPCP.yesReal_iff_yesComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:91:0: 'NextRiemannChallenge.QuantumPCP.noReal_iff_noComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:92:0: 'NextRiemannChallenge.QuantumPCP.bitUnframe_delimiter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:93:0: 'NextRiemannChallenge.QuantumPCP.bitUnframe_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:94:0: 'NextRiemannChallenge.QuantumPCP.bitFrame_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:95:0: 'NextRiemannChallenge.QuantumPCP.bitPack_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:96:0: 'NextRiemannChallenge.QuantumPCP.natBits_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:97:0: 'NextRiemannChallenge.QuantumPCP.natBits_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:98:0: 'NextRiemannChallenge.QuantumPCP.encodeRat_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:99:0: 'NextRiemannChallenge.QuantumPCP.qubitWords_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:100:0: 'NextRiemannChallenge.QuantumPCP.qubitWords_length' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:101:0: 'NextRiemannChallenge.QuantumPCP.encodeTerm_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:102:0: 'NextRiemannChallenge.QuantumPCP.encode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:103:0: 'NextRiemannChallenge.QuantumPCP.bitFrame_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:104:0: 'NextRiemannChallenge.QuantumPCP.bitPack_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:105:0: 'NextRiemannChallenge.QuantumPCP.encodeRat_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:106:0: 'NextRiemannChallenge.QuantumPCP.bitPack_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:107:0: 'NextRiemannChallenge.QuantumPCP.encodeTerm_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:108:0: 'NextRiemannChallenge.QuantumPCP.encode_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:109:0: 'NextRiemannChallenge.QuantumPCP.encode_length_ge_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:110:0: 'NextRiemannChallenge.QuantumPCP.encode_length_ge_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:111:0: 'NextRiemannChallenge.QuantumPCP.projectorVector_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:112:0: 'NextRiemannChallenge.QuantumPCP.projectorVector_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:113:0: 'NextRiemannChallenge.QuantumPCP.projectorVector_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:114:0: 'NextRiemannChallenge.QuantumPCP.projectorQ_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:115:0: 'NextRiemannChallenge.QuantumPCP.projectorP_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:116:0: 'NextRiemannChallenge.QuantumPCP.projectorQ_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:117:0: 'NextRiemannChallenge.QuantumPCP.projectorP_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:118:0: 'NextRiemannChallenge.QuantumPCP.projectorQ_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:119:0: 'NextRiemannChallenge.QuantumPCP.projector_psd_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:120:0: 'NextRiemannChallenge.QuantumPCP.rational_projectors_contractions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:121:0: 'NextRiemannChallenge.QuantumPCP.projectors_common_kernel_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:122:0: 'NextRiemannChallenge.QuantumPCP.projectorE2_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:123:0: 'NextRiemannChallenge.QuantumPCP.projector_mean_energy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:124:0: 'NextRiemannChallenge.QuantumPCP.projector_arbitrarily_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:125:0: 'NextRiemannChallenge.QuantumPCP.oneQubit_energy_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:126:0: 'NextRiemannChallenge.QuantumPCP.oneQubit_norm_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:127:0: 'NextRiemannChallenge.QuantumPCP.oneQubitTerm_valid_of_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:128:0: 'NextRiemannChallenge.QuantumPCP.projectors_localTerm_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:129:0: 'NextRiemannChallenge.QuantumPCP.yes_no_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:130:0: 'NextRiemannChallenge.QuantumPCP.lh_identity_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:131:0: 'NextRiemannChallenge.QuantumPCP.zeroTerm_localEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:132:0: 'NextRiemannChallenge.QuantumPCP.identityTerm_localEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:133:0: 'NextRiemannChallenge.QuantumPCP.zeroTerm_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:134:0: 'NextRiemannChallenge.QuantumPCP.identityTerm_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:135:0: 'NextRiemannChallenge.QuantumPCP.zeroLH_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:136:0: 'NextRiemannChallenge.QuantumPCP.identityLH_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:137:0: 'NextRiemannChallenge.QuantumPCP.zeroLH_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:138:0: 'NextRiemannChallenge.QuantumPCP.identityLH_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:139:0: 'NextRiemannChallenge.QuantumPCP.oneQubit_termEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:140:0: 'NextRiemannChallenge.QuantumPCP.projectorState_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:141:0: 'NextRiemannChallenge.QuantumPCP.projector_ham_energy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:142:0: 'NextRiemannChallenge.QuantumPCP.projector_ham_no_normalized_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:143:0: 'NextRiemannChallenge.QuantumPCP.projector_ham_arbitrarily_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:144:0: 'NextRiemannChallenge.QuantumPCP.complex_hamiltonian_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NextRiemannChallenge/Audit.lean:145:0: 'NextRiemannChallenge.QuantumPCP.yes_iff_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:146:0: 'NextRiemannChallenge.QuantumPCP.no_iff_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:147:0: 'NextRiemannChallenge.QuantumPCP.extendedMatrix_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:148:0: 'NextRiemannChallenge.QuantumPCP.termEnergy_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:149:0: 'NextRiemannChallenge.QuantumPCP.extendedMatrix_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:150:0: 'NextRiemannChallenge.root_norm_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:151:0: 'NextRiemannChallenge.zero_free_disk_polynomial_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:152:0: 'NextRiemannChallenge.primeFactors_card_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:153:0: 'NextRiemannChallenge.polynomial_eval_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:154:0: 'NextRiemannChallenge.polynomial_primeFactors_sublog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:155:0: 'NextRiemannChallenge.primeExponent_sublog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:156:0: 'NextRiemannChallenge.primeExponent_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:157:0: 'NextRiemannChallenge.partitionPolynomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:158:0: 'NextRiemannChallenge.partitionPolynomial_eval_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:159:0: 'NextRiemannChallenge.partitionPolynomial_eval_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:160:0: 'NextRiemannChallenge.polyUFZTF_powerCount_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:161:0: 'NextRiemannChallenge.primePower_nonprime_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:162:0: 'NextRiemannChallenge.properPowerCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:163:0: 'NextRiemannChallenge.properPowerCount_linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:164:0: 'NextRiemannChallenge.square_add_one_ne_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:165:0: 'NextRiemannChallenge.square_add_one_proper_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:166:0: 'NextRiemannChallenge.square_add_one_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:167:0: 'NextRiemannChallenge.square_add_one_bad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:168:0: 'NextRiemannChallenge.linear_bad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:169:0: 'NextRiemannChallenge.twice_linear_lt_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:170:0: 'NextRiemannChallenge.quadratic_bad_bound_lt_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:171:0: 'NextRiemannChallenge.linear_family_bad_bound_lt_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:172:0: 'NextRiemannChallenge.familyBadCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:173:0: 'NextRiemannChallenge.familyCount_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:174:0: 'NextRiemannChallenge.familyPrimeExists_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:175:0: 'NextRiemannChallenge.positive_associated_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:176:0: 'NextRiemannChallenge.prime_family_dedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:177:0: 'NextRiemannChallenge.affine_eval_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:178:0: 'NextRiemannChallenge.affine_eval_natAbs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:179:0: 'NextRiemannChallenge.affine_eval_natAbs_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:180:0: 'NextRiemannChallenge.finite_coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:181:0: 'NextRiemannChallenge.dyadic_rpow_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:182:0: 'NextRiemannChallenge.dyadic_lower_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:183:0: 'NextRiemannChallenge.affine_family_primes_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:184:0: 'NextRiemannChallenge.landau_primes_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:185:0: 'NextRiemannChallenge.polyUFZTF_implies_dickson' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:186:0: 'NextRiemannChallenge.polyUFZTF_implies_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:187:0: 'NextRiemannChallenge.landau_count_identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:188:0: 'NextRiemannChallenge.polyUFZTF_implies_landau_n2_plus_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:189:0: 'NextRiemannChallenge.external_landau_count_countermodel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:190:0: 'NextRiemannChallenge.external_landau_count_exceeds_square_root' depends on axioms: [propext]
+info: NextRiemannChallenge/Audit.lean:191:0: 'NextRiemannChallenge.powerSaving_count_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:192:0: 'NextRiemannChallenge.affine_bad_absorb_allX' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:193:0: 'NextRiemannChallenge.affine_family_bad_allX' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:194:0: 'NextRiemannChallenge.affine_family_primeCount_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:195:0: 'NextRiemannChallenge.affine_family_primeCount_lower_dedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:196:0: 'NextRiemannChallenge.landau_bad_absorb_allX' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:197:0: 'NextRiemannChallenge.landau_family_bad_allX' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:198:0: 'NextRiemannChallenge.polyUFZTF_landau_primeCount_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NextRiemannChallenge/Audit.lean:199:0: 'NextRiemannChallenge.affine_family_primeCount_toNat_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6809/6811] Built NextRiemannChallenge (720ms)
+Build completed successfully (6811 jobs).
+
+$ python3 audit_spec.py --kernel
+PASS: Challenge.lean = 185 total lines; forbidden tokens = 0
+PASS: QuantumPCP.lean = 116 total lines; all four frozen module hashes match
+PASS: 191 sanity declarations (52 core + 89 QuantumPCP + 50 PolyUFZTF); 191 axiom audit commands
+PASS: 12 SHA256 entries; Lean and Mathlib v4.37.1 pinned
+'NextRiemannChallenge.admissible_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.not_admissible_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.admissible_landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.schinzel_implies_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.schinzel_implies_landau_n2_plus_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.goldbach_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.goldbach_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.goldbach_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.goldbach_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.liouville_multiplicativity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.liouville_small_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.odd_zeta_indep_implies_zeta3_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.odd_zeta_indep_implies_zeta5_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.intSLP_repeated_squaring' depends on axioms: [propext]
+'NextRiemannChallenge.qlpe_implies_factorial_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.qlpe_factorial_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.qlpe_factorial_superpolylog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyPartition_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.boolCircuit_two_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.boolCircuit_wire_reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.Formula.bounded_mono' does not depend on any axioms
+'NextRiemannChallenge.Formula.eval_congr' does not depend on any axioms
+'NextRiemannChallenge.Formula.bounded_equiv' depends on axioms: [propext]
+'NextRiemannChallenge.Formula.eval_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.FregeRule.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.ExtendedFrege.bounds' depends on axioms: [propext, Quot.sound]
+'NextRiemannChallenge.ExtendedFrege.model_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.efrege_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.efrege_not_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.efrege_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.rota_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.rota_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.rota_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.prime_powers_of_polyPartition_zero_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.integer_polynomial_eval_eventually_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.primePolynomialFamily_eval_eventually_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.polyUFZTF_implies_simultaneous_prime_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.primePolynomialFamily_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.twin_pairwise_nonassociate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.primePolynomialFamily_landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyUFZTF_implies_twin_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyUFZTF_implies_landau_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.not_primePolynomialFamily_nonprimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.not_primePolynomialFamily_reducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.multiPointChowla_of_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.Formula.exists_bounded' depends on axioms: [propext]
+'NextRiemannChallenge.efrege_ex_falso' depends on axioms: [propext]
+'NextRiemannChallenge.efrege_dne' depends on axioms: [propext]
+'NextRiemannChallenge.efrege_uses_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.boolCircuit_zero_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.boolCircuit_one_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.cliqueLowerBound_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.localSplit_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.localSplit_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.stateEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.join_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.join_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.normSq_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.termEnergy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.hamSum_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.hamEnergy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexNormSq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexLocalEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexTermEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexHamEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexHamEnergy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexLocalExpectation_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexLocalExpectation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexTermExpectation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexHamExpectation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexHamExpectation_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.normSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.normSq_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.hamEnergy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.normSq_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.localEnergy_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.termEnergy_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.hamEnergy_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.real_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexNormSq_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complexHamEnergy_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.yesReal_iff_yesComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.noReal_iff_noComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.bitUnframe_delimiter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.bitUnframe_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.bitFrame_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.bitPack_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.natBits_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.natBits_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.encodeRat_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.qubitWords_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.qubitWords_length' depends on axioms: [propext]
+'NextRiemannChallenge.QuantumPCP.encodeTerm_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.encode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.bitFrame_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.bitPack_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.encodeRat_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.bitPack_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.encodeTerm_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.encode_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.encode_length_ge_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.encode_length_ge_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectorVector_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectorVector_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectorVector_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectorQ_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectorP_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectorQ_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectorP_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectorQ_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projector_psd_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.rational_projectors_contractions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectors_common_kernel_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectorE2_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projector_mean_energy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projector_arbitrarily_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.oneQubit_energy_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.oneQubit_norm_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.oneQubitTerm_valid_of_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectors_localTerm_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.yes_no_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.lh_identity_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.zeroTerm_localEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.identityTerm_localEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.zeroTerm_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.identityTerm_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.zeroLH_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.identityLH_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.zeroLH_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.identityLH_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.oneQubit_termEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projectorState_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projector_ham_energy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projector_ham_no_normalized_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.QuantumPCP.projector_ham_arbitrarily_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.QuantumPCP.complex_hamiltonian_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NextRiemannChallenge.QuantumPCP.yes_iff_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.no_iff_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.extendedMatrix_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.termEnergy_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.QuantumPCP.extendedMatrix_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.root_norm_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.zero_free_disk_polynomial_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.primeFactors_card_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polynomial_eval_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polynomial_primeFactors_sublog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.primeExponent_sublog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.primeExponent_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.partitionPolynomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.partitionPolynomial_eval_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.partitionPolynomial_eval_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyUFZTF_powerCount_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.primePower_nonprime_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.properPowerCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.properPowerCount_linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.square_add_one_ne_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.square_add_one_proper_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.square_add_one_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.square_add_one_bad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.linear_bad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.twice_linear_lt_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.quadratic_bad_bound_lt_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.linear_family_bad_bound_lt_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.familyBadCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.familyCount_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.familyPrimeExists_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.positive_associated_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.prime_family_dedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.affine_eval_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.affine_eval_natAbs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.affine_eval_natAbs_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.finite_coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.dyadic_rpow_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.dyadic_lower_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.affine_family_primes_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.landau_primes_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyUFZTF_implies_dickson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyUFZTF_implies_twin_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.landau_count_identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyUFZTF_implies_landau_n2_plus_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.external_landau_count_countermodel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.external_landau_count_exceeds_square_root' depends on axioms: [propext]
+'NextRiemannChallenge.powerSaving_count_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.affine_bad_absorb_allX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.affine_family_bad_allX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.affine_family_primeCount_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.affine_family_primeCount_lower_dedup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.landau_bad_absorb_allX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.landau_family_bad_allX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.polyUFZTF_landau_primeCount_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NextRiemannChallenge.affine_family_primeCount_toNat_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: kernel axiom whitelist for all 191 named sanity lemmas
+
+$ sha256sum -c SHA256SUMS
+NextRiemannChallenge/Audit.lean: OK
+NextRiemannChallenge/Challenge.lean: OK
+NextRiemannChallenge/PolyUFZTFImplications.lean: OK
+NextRiemannChallenge/QuantumPCP.lean: OK
+NextRiemannChallenge/QuantumPCPSanity.lean: OK
+NextRiemannChallenge/SanityCheck.lean: OK
+NextRiemannChallenge.lean: OK
+README.md: OK
+audit_spec.py: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK
+
+$ python3 zero_screen.py --max-power 20 --no-roots --output /tmp/exact.json
+X 16 deg 2 c0 8 dist None
+X 32 deg 2 c0 9 dist None
+X 64 deg 2 c0 17 dist None
+X 128 deg 3 c0 26 dist None
+X 256 deg 3 c0 47 dist None
+X 512 deg 3 c0 81 dist None
+X 1024 deg 3 c0 142 dist None
+X 2048 deg 4 c0 264 dist None
+X 4096 deg 4 c0 474 dist None
+X 8192 deg 4 c0 883 dist None
+X 16384 deg 5 c0 1629 dist None
+X 32768 deg 5 c0 3045 dist None
+X 65536 deg 5 c0 5735 dist None
+X 131072 deg 5 c0 10780 dist None
+X 262144 deg 6 c0 20429 dist None
+X 524288 deg 6 c0 38688 dist None
+X 1048576 deg 6 c0 73654 dist None
+X,X+2 16 deg 3 c0 5 dist None
+X,X+2 32 deg 3 c0 3 dist None
+X,X+2 64 deg 3 c0 6 dist None
+X,X+2 128 deg 4 c0 9 dist None
+X,X+2 256 deg 5 c0 8 dist None
+X,X+2 512 deg 5 c0 14 dist None
+X,X+2 1024 deg 6 c0 28 dist None
+X,X+2 2048 deg 6 c0 48 dist None
+X,X+2 4096 deg 6 c0 74 dist None
+X,X+2 8192 deg 7 c0 117 dist None
+X,X+2 16384 deg 7 c0 222 dist None
+X,X+2 32768 deg 7 c0 362 dist None
+X,X+2 65536 deg 8 c0 671 dist None
+X,X+2 131072 deg 8 c0 1159 dist None
+X,X+2 262144 deg 9 c0 2082 dist None
+X,X+2 524288 deg 9 c0 3800 dist None
+X,X+2 1048576 deg 10 c0 6982 dist None
+X^2+1 16 deg 2 c0 4 dist None
+X^2+1 32 deg 3 c0 4 dist None
+X^2+1 64 deg 3 c0 10 dist None
+X^2+1 128 deg 3 c0 18 dist None
+X^2+1 256 deg 4 c0 28 dist None
+X^2+1 512 deg 4 c0 44 dist None
+X^2+1 1024 deg 4 c0 98 dist None
+X^2+1 2048 deg 5 c0 181 dist None
+X^2+1 4096 deg 5 c0 320 dist None
+X^2+1 8192 deg 5 c0 588 dist None
+X^2+1 16384 deg 6 c0 1158 dist None
+X^2+1 32768 deg 6 c0 2156 dist None
+X^2+1 65536 deg 6 c0 3803 dist None
+X^2+1 131072 deg 7 c0 7449 dist None
+X^2+1 262144 deg 7 c0 13976 dist None
+X^2+1 524288 deg 7 c0 26691 dist None
+X^2+1 1048576 deg 7 c0 50253 dist None
+CRT-4 16 deg 6 c0 2 dist None
+CRT-4 32 deg 6 c0 0 dist None
+CRT-4 64 deg 7 c0 2 dist None
+CRT-4 128 deg 8 c0 2 dist None
+CRT-4 256 deg 9 c0 1 dist None
+CRT-4 512 deg 10 c0 2 dist None
+CRT-4 1024 deg 10 c0 5 dist None
+CRT-4 2048 deg 11 c0 4 dist None
+CRT-4 4096 deg 12 c0 3 dist None
+CRT-4 8192 deg 12 c0 2 dist None
+CRT-4 16384 deg 13 c0 8 dist None
+CRT-4 32768 deg 14 c0 16 dist None
+CRT-4 65536 deg 14 c0 20 dist None
+CRT-4 131072 deg 15 c0 34 dist None
+CRT-4 262144 deg 15 c0 63 dist None
+CRT-4 524288 deg 16 c0 81 dist None
+CRT-4 1048576 deg 16 c0 144 dist None
+CRT-6 16 deg 9 c0 0 dist None
+CRT-6 32 deg 10 c0 0 dist None
+CRT-6 64 deg 11 c0 0 dist None
+CRT-6 128 deg 11 c0 0 dist None
+CRT-6 256 deg 12 c0 0 dist None
+CRT-6 512 deg 13 c0 0 dist None
+CRT-6 1024 deg 14 c0 0 dist None
+CRT-6 2048 deg 15 c0 1 dist None
+CRT-6 4096 deg 16 c0 1 dist None
+CRT-6 8192 deg 17 c0 0 dist None
+CRT-6 16384 deg 17 c0 0 dist None
+CRT-6 32768 deg 18 c0 0 dist None
+CRT-6 65536 deg 19 c0 1 dist None
+CRT-6 131072 deg 20 c0 2 dist None
+CRT-6 262144 deg 21 c0 2 dist None
+CRT-6 524288 deg 22 c0 1 dist None
+CRT-6 1048576 deg 23 c0 2 dist None
+CRT-10 16 deg 19 c0 0 dist None
+CRT-10 32 deg 19 c0 0 dist None
+CRT-10 64 deg 20 c0 0 dist None
+CRT-10 128 deg 21 c0 0 dist None
+CRT-10 256 deg 21 c0 0 dist None
+CRT-10 512 deg 22 c0 0 dist None
+CRT-10 1024 deg 23 c0 0 dist None
+CRT-10 2048 deg 24 c0 0 dist None
+CRT-10 4096 deg 25 c0 0 dist None
+CRT-10 8192 deg 27 c0 0 dist None
+CRT-10 16384 deg 28 c0 0 dist None
+CRT-10 32768 deg 29 c0 0 dist None
+CRT-10 65536 deg 31 c0 0 dist None
+CRT-10 131072 deg 31 c0 0 dist None
+CRT-10 262144 deg 33 c0 0 dist None
+CRT-10 524288 deg 33 c0 0 dist None
+CRT-10 1048576 deg 35 c0 0 dist None
+CRT-16 16 deg 40 c0 0 dist None
+CRT-16 32 deg 43 c0 0 dist None
+CRT-16 64 deg 39 c0 0 dist None
+CRT-16 128 deg 42 c0 0 dist None
+CRT-16 256 deg 43 c0 0 dist None
+CRT-16 512 deg 45 c0 0 dist None
+CRT-16 1024 deg 44 c0 0 dist None
+CRT-16 2048 deg 46 c0 0 dist None
+CRT-16 4096 deg 46 c0 0 dist None
+CRT-16 8192 deg 47 c0 0 dist None
+CRT-16 16384 deg 48 c0 0 dist None
+CRT-16 32768 deg 49 c0 0 dist None
+CRT-16 65536 deg 49 c0 0 dist None
+CRT-16 131072 deg 49 c0 0 dist None
+CRT-16 262144 deg 50 c0 0 dist None
+CRT-16 524288 deg 54 c0 0 dist None
+CRT-16 1048576 deg 54 c0 0 dist None
+Exact histogram and CRT certificates PASS; 119 polynomials; 2252 independent factor count comparisons.
+
+$ python3 zero_screen.py --max-power 20 --output screen.json --svg-output distance.svg
+X 16 deg 2 c0 8 dist 1.4384471871911697
+X 32 deg 2 c0 9 dist 0.4476568219253635
+X 64 deg 2 c0 17 dist 0.5723000081163977
+X 128 deg 3 c0 26 dist 0.43680199068783876
+X 256 deg 3 c0 47 dist 0.48603698573775367
+X 512 deg 3 c0 81 dist 0.4888985864750687
+X 1024 deg 3 c0 142 dist 0.4516362245453311
+X 2048 deg 4 c0 264 dist 0.6655496139274041
+X 4096 deg 4 c0 474 dist 0.532118362276394
+X 8192 deg 4 c0 883 dist 0.6850528974777593
+X 16384 deg 5 c0 1629 dist 0.704162116770772
+X 32768 deg 5 c0 3045 dist 0.7074969324252978
+X 65536 deg 5 c0 5735 dist 0.7105134539373046
+X 131072 deg 5 c0 10780 dist 0.7514779392937041
+X 262144 deg 6 c0 20429 dist 0.7547042418366433
+X 524288 deg 6 c0 38688 dist 0.8169156914383295
+X 1048576 deg 6 c0 73654 dist 0.8040998831268531
+X,X+2 16 deg 3 c0 5 dist 0.9593093953497214
+X,X+2 32 deg 3 c0 3 dist 0.4069296691827464
+X,X+2 64 deg 3 c0 6 dist 0.5259289133802308
+X,X+2 128 deg 4 c0 9 dist 0.5858628807367278
+X,X+2 256 deg 5 c0 8 dist 0.15800040280279268
+X,X+2 512 deg 5 c0 14 dist 0.1835762100071754
+X,X+2 1024 deg 6 c0 28 dist 0.3741180009011755
+X,X+2 2048 deg 6 c0 48 dist 0.5012160519368557
+X,X+2 4096 deg 6 c0 74 dist 0.4253230504188563
+X,X+2 8192 deg 7 c0 117 dist 0.25212504053592066
+X,X+2 16384 deg 7 c0 222 dist 0.46872963574512655
+X,X+2 32768 deg 7 c0 362 dist 0.2887310150232611
+X,X+2 65536 deg 8 c0 671 dist 0.4511593430110247
+X,X+2 131072 deg 8 c0 1159 dist 0.34794792021370835
+X,X+2 262144 deg 9 c0 2082 dist 0.3462465468606681
+X,X+2 524288 deg 9 c0 3800 dist 0.3895780390413398
+X,X+2 1048576 deg 10 c0 6982 dist 0.46784376185203336
+X^2+1 16 deg 2 c0 4 dist 0.8944271909999159
+X^2+1 32 deg 3 c0 4 dist 0.21579636368866634
+X^2+1 64 deg 3 c0 10 dist 0.680751278905975
+X^2+1 128 deg 3 c0 18 dist 0.6896639579454845
+X^2+1 256 deg 4 c0 28 dist 0.4008006133467265
+X^2+1 512 deg 4 c0 44 dist 0.3172786923783069
+X^2+1 1024 deg 4 c0 98 dist 0.5812949514298545
+X^2+1 2048 deg 5 c0 181 dist 0.5659844105108711
+X^2+1 4096 deg 5 c0 320 dist 0.7726968075888299
+X^2+1 8192 deg 5 c0 588 dist 0.5849052076050036
+X^2+1 16384 deg 6 c0 1158 dist 0.7170201822578632
+X^2+1 32768 deg 6 c0 2156 dist 0.77449856554906
+X^2+1 65536 deg 6 c0 3803 dist 0.7181837442331598
+X^2+1 131072 deg 7 c0 7449 dist 0.7812325147182719
+X^2+1 262144 deg 7 c0 13976 dist 0.7670585626352612
+X^2+1 524288 deg 7 c0 26691 dist 0.7570120008848739
+X^2+1 1048576 deg 7 c0 50253 dist 0.7483316148600988
+CRT-4 16 deg 6 c0 2 dist 0.8090880626411452
+CRT-4 32 deg 6 c0 0 dist 0.0
+CRT-4 64 deg 7 c0 2 dist 0.5086777532043683
+CRT-4 128 deg 8 c0 2 dist 0.23074395066331238
+CRT-4 256 deg 9 c0 1 dist 0.11892598432047134
+CRT-4 512 deg 10 c0 2 dist 0.1517466408940629
+CRT-4 1024 deg 10 c0 5 dist 0.32193310510197676
+CRT-4 2048 deg 11 c0 4 dist 0.24341136119042792
+CRT-4 4096 deg 12 c0 3 dist 0.11862619292047615
+CRT-4 8192 deg 12 c0 2 dist 0.031141863161255997
+CRT-4 16384 deg 13 c0 8 dist 0.14676359781518303
+CRT-4 32768 deg 14 c0 16 dist 0.26733247612224664
+CRT-4 65536 deg 14 c0 20 dist 0.110969614237992
+CRT-4 131072 deg 15 c0 34 dist 0.21400725195672096
+CRT-4 262144 deg 15 c0 63 dist 0.2865389766090034
+CRT-4 524288 deg 16 c0 81 dist 0.14204635869908125
+CRT-4 1048576 deg 16 c0 144 dist 0.2820584051490448
+CRT-6 16 deg 9 c0 0 dist 0.0
+CRT-6 32 deg 10 c0 0 dist 0.0
+CRT-6 64 deg 11 c0 0 dist 0.0
+CRT-6 128 deg 11 c0 0 dist 0.0
+CRT-6 256 deg 12 c0 0 dist 0.0
+CRT-6 512 deg 13 c0 0 dist 0.0
+CRT-6 1024 deg 14 c0 0 dist 0.0
+CRT-6 2048 deg 15 c0 1 dist 0.29808207281240473
+CRT-6 4096 deg 16 c0 1 dist 0.24085565283245478
+CRT-6 8192 deg 17 c0 0 dist 0.0
+CRT-6 16384 deg 17 c0 0 dist 0.0
+CRT-6 32768 deg 18 c0 0 dist 0.0
+CRT-6 65536 deg 19 c0 1 dist 0.11155546875785924
+CRT-6 131072 deg 20 c0 2 dist 0.17937619572422062
+CRT-6 262144 deg 21 c0 2 dist 0.10519758479274839
+CRT-6 524288 deg 22 c0 1 dist 0.02284594933218677
+CRT-6 1048576 deg 23 c0 2 dist 0.052683613311990486
+CRT-10 16 deg 19 c0 0 dist 0.0
+CRT-10 32 deg 19 c0 0 dist 0.0
+CRT-10 64 deg 20 c0 0 dist 0.0
+CRT-10 128 deg 21 c0 0 dist 0.0
+CRT-10 256 deg 21 c0 0 dist 0.0
+CRT-10 512 deg 22 c0 0 dist 0.0
+CRT-10 1024 deg 23 c0 0 dist 0.0
+CRT-10 2048 deg 24 c0 0 dist 0.0
+CRT-10 4096 deg 25 c0 0 dist 0.0
+CRT-10 8192 deg 27 c0 0 dist 0.0
+CRT-10 16384 deg 28 c0 0 dist 0.0
+CRT-10 32768 deg 29 c0 0 dist 0.0
+CRT-10 65536 deg 31 c0 0 dist 0.0
+CRT-10 131072 deg 31 c0 0 dist 0.0
+CRT-10 262144 deg 33 c0 0 dist 0.0
+CRT-10 524288 deg 33 c0 0 dist 0.0
+CRT-10 1048576 deg 35 c0 0 dist 0.0
+CRT-16 16 deg 40 c0 0 dist 0.0
+CRT-16 32 deg 43 c0 0 dist 0.0
+CRT-16 64 deg 39 c0 0 dist 0.0
+CRT-16 128 deg 42 c0 0 dist 0.0
+CRT-16 256 deg 43 c0 0 dist 0.0
+CRT-16 512 deg 45 c0 0 dist 0.0
+CRT-16 1024 deg 44 c0 0 dist 0.0
+CRT-16 2048 deg 46 c0 0 dist 0.0
+CRT-16 4096 deg 46 c0 0 dist 0.0
+CRT-16 8192 deg 47 c0 0 dist 0.0
+CRT-16 16384 deg 48 c0 0 dist 0.0
+CRT-16 32768 deg 49 c0 0 dist 0.0
+CRT-16 65536 deg 49 c0 0 dist 0.0
+CRT-16 131072 deg 49 c0 0 dist 0.0
+CRT-16 262144 deg 50 c0 0 dist 0.0
+CRT-16 524288 deg 54 c0 0 dist 0.0
+CRT-16 1048576 deg 54 c0 0 dist 0.0
+Exact histogram and CRT certificates PASS; 119 polynomials; 2252 independent factor count comparisons.
+
+Exact coefficient arrays agree across both runs (119 polynomials).
+
+Four frozen SHA256 digests:
+f1961be61706d6ff80a7631578ac3d7082f92abe2bc5d7f6b320c196701c4b78  NextRiemannChallenge/Challenge.lean
+502d34f2985a371d9cea1923022b74a17d0b562d2bc9b80176970b522317e3a6  NextRiemannChallenge/SanityCheck.lean
+955d073213df94d8910abf762368348b44a6a5ece42a213f3336ae704ffaf382  NextRiemannChallenge/QuantumPCP.lean
+718c70de6ff4a9f28ed0d51395405bb51837638f013617d0ad3e66d79f687038  NextRiemannChallenge/QuantumPCPSanity.lean
