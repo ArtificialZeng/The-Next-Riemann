@@ -8,6 +8,8 @@
 
 **Register: 11 locked Original flagships, 20 Selected targets (including formulation reserves), 17 historical Original reserves.**
 
+**Post-gln status overlay (30 December 2026):** [Round LIX firewall and Gate 6](conjectures/next-century-agenda/round-lix/firewall.md) supersede the historical fresh-open-credit labels below (S1 and S20 conditionally overtaken; M1's 2.5 overlapping pillar credits removed). [Minimal Lean 4 Century Challenge](lean4_challenge/README.md). Historical statements are unchanged.
+
 [English](conjectures/next-century-agenda/README.md) · [中文](conjectures/next-century-agenda/README.zh.md) · [Round L firewall](conjectures/next-century-agenda/round-l/firewall.md) · [LVII](conjectures/next-century-agenda/round-lvii/README.md) · [Round III snapshot](conjectures/next-century-agenda/round-iii/README.md)
 
 | ID | Tier | Origin | Central question / manuscript | Scope, status and century value |

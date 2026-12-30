@@ -1,0 +1,37 @@
+module
+
+public import NextRiemannChallenge.SanityCheck
+
+#print axioms NextRiemannChallenge.admissible_twin_primes
+#print axioms NextRiemannChallenge.not_admissible_consecutive
+#print axioms NextRiemannChallenge.admissible_landau
+#print axioms NextRiemannChallenge.schinzel_implies_twin_primes
+#print axioms NextRiemannChallenge.schinzel_implies_landau_n2_plus_1
+#print axioms NextRiemannChallenge.goldbach_four
+#print axioms NextRiemannChallenge.goldbach_six
+#print axioms NextRiemannChallenge.goldbach_eight
+#print axioms NextRiemannChallenge.goldbach_ten
+#print axioms NextRiemannChallenge.liouville_multiplicativity
+#print axioms NextRiemannChallenge.liouville_small_values
+#print axioms NextRiemannChallenge.odd_zeta_indep_implies_zeta3_transcendental
+#print axioms NextRiemannChallenge.odd_zeta_indep_implies_zeta5_transcendental
+#print axioms NextRiemannChallenge.intSLP_repeated_squaring
+#print axioms NextRiemannChallenge.qlpe_implies_factorial_lower_bound
+#print axioms NextRiemannChallenge.qlpe_factorial_log_bound
+#print axioms NextRiemannChallenge.qlpe_factorial_superpolylog
+#print axioms NextRiemannChallenge.polyPartition_at_one
+#print axioms NextRiemannChallenge.boolCircuit_two_clique
+#print axioms NextRiemannChallenge.boolCircuit_wire_reuse
+#print axioms NextRiemannChallenge.Formula.bounded_mono
+#print axioms NextRiemannChallenge.Formula.eval_congr
+#print axioms NextRiemannChallenge.Formula.bounded_equiv
+#print axioms NextRiemannChallenge.Formula.eval_equiv
+#print axioms NextRiemannChallenge.FregeRule.sound
+#print axioms NextRiemannChallenge.ExtendedFrege.bounds
+#print axioms NextRiemannChallenge.ExtendedFrege.model_extension
+#print axioms NextRiemannChallenge.efrege_sound
+#print axioms NextRiemannChallenge.efrege_not_bot
+#print axioms NextRiemannChallenge.efrege_identity
+#print axioms NextRiemannChallenge.rota_one
+#print axioms NextRiemannChallenge.rota_pair
+#print axioms NextRiemannChallenge.rota_two

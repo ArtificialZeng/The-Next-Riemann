@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Integrity and optional independent kernel-axiom audit of the specification."""
+import argparse
+import hashlib
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tomllib
+
+ROOT = Path(__file__).resolve().parent
+CHALLENGE = ROOT / "NextRiemannChallenge/Challenge.lean"
+SANITY = ROOT / "NextRiemannChallenge/SanityCheck.lean"
+AUDIT = ROOT / "NextRiemannChallenge/Audit.lean"
+FORBIDDEN = re.compile(r"\b(?:sorry|admit|axiom|sorryAx)\b")
+ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
+REQUIRED = {
+    "admissible_twin_primes", "not_admissible_consecutive", "admissible_landau",
+    "schinzel_implies_twin_primes", "schinzel_implies_landau_n2_plus_1",
+    "odd_zeta_indep_implies_zeta3_transcendental", "odd_zeta_indep_implies_zeta5_transcendental",
+    "intSLP_repeated_squaring", "qlpe_implies_factorial_lower_bound", "efrege_sound",
+    "goldbach_four", "goldbach_six", "goldbach_eight", "goldbach_ten",
+    "liouville_multiplicativity", "liouville_small_values",
+    "boolCircuit_two_clique", "boolCircuit_wire_reuse", "efrege_identity",
+    "rota_one", "rota_two", "polyPartition_at_one", "efrege_not_bot",
+    "qlpe_factorial_log_bound", "qlpe_factorial_superpolylog",
+}
+
+TARGETS = {
+    "SchinzelH", "PolyUFZTF", "StrongGoldbach", "MultiPointChowla",
+    "OddZetaAlgebraicIndependence", "QLPE", "CliqueLowerBound",
+    "ExtendedFregeLowerBound", "RotaBasisConjecture",
+}
+
+def require(condition, message):
+    if not condition:
+        raise SystemExit("FAIL: " + message)
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--kernel", action="store_true",
+                   help="Run the pinned Lean axiom audit after lake build.")
+    args = p.parse_args()
+    challenge = CHALLENGE.read_text()
+    n = len(challenge.splitlines())
+    require(n < 300, f"Challenge.lean has {n} lines (limit 299)")
+    definitions = set(re.findall(r"^def\s+(\w+)\s*:\s*Prop\s*:=", challenge, re.M))
+    require(TARGETS <= definitions, "target proposition(s) missing: " + str(TARGETS - definitions))
+    lean_files = sorted(f for f in ROOT.rglob("*.lean")
+                        if not any(part.startswith(".") for part in f.relative_to(ROOT).parts))
+    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT},
+            "unexpected Lean source module")
+    for f in lean_files:
+        require(not FORBIDDEN.search(f.read_text()), f"forbidden token in {f.name}")
+        require(not re.search(r"^(?:public )?import Mathlib\s*$", f.read_text(), re.M),
+                f"monolithic Mathlib import in {f.name}")
+    config = tomllib.loads((ROOT / "lakefile.toml").read_text())
+    require(config["leanOptions"]["autoImplicit"] is False, "autoImplicit is not false")
+    require(config["leanOptions"]["relaxedAutoImplicit"] is False, "relaxedAutoImplicit is not false")
+    require(any(d["name"] == "mathlib" and d["rev"] == "v4.37.1" for d in config["require"]),
+            "Mathlib pin differs")
+    require((ROOT / "lean-toolchain").read_text().strip() == "leanprover/lean4:v4.37.1",
+            "Lean toolchain differs")
+    names = re.findall(r"^\s*(?:private\s+)?(?:theorem|lemma)\s+([\w.]+)", SANITY.read_text(), re.M)
+    require(REQUIRED <= set(names), "missing required theorem name(s): " + str(REQUIRED - set(names)))
+    require(len(names) == len(set(names)), "duplicate sanity declaration name")
+    expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
+    require(len(expected) == len(set(expected)), "duplicate axiom checks")
+    require(set(names) == {s.removeprefix("NextRiemannChallenge.") for s in expected},
+            "Audit does not cover every named sanity lemma")
+    manifest = ROOT / "SHA256SUMS"
+    entries = {}
+    for line in manifest.read_text().splitlines():
+        sha, rel = line.split("  ", 1)
+        require(rel not in entries and not Path(rel).is_absolute() and ".." not in Path(rel).parts,
+                "invalid manifest entry")
+        entries[rel] = sha
+        require(hashlib.sha256((ROOT / rel).read_bytes()).hexdigest() == sha, f"hash mismatch: {rel}")
+    actual = {str(f.relative_to(ROOT)) for f in list(ROOT.glob("*.lean")) +
+              list(CHALLENGE.parent.glob("*.lean")) +
+              [ROOT / "README.md", ROOT / "lean-toolchain", ROOT / "lakefile.toml",
+               ROOT / "audit_spec.py", ROOT / "lake-manifest.json"] if f.is_file()}
+    require(actual == set(entries), "manifest coverage differs from package files")
+    print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
+    print(f"PASS: {len(names)} sanity declarations; {len(expected)} axiom audit commands")
+    print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
+    if args.kernel:
+        result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
+                                cwd=ROOT, text=True, stdout=subprocess.PIPE,
+                                stderr=subprocess.STDOUT, check=False)
+        print(result.stdout, end="")
+        require(result.returncode == 0, "kernel audit exited nonzero")
+        seen = set()
+        for match in re.finditer(
+            r"'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)",
+            result.stdout,
+        ):
+            name, ax = match.groups()
+            short = name.removeprefix("NextRiemannChallenge.")
+            require(short not in seen, f"duplicate axiom output for {name}")
+            seen.add(short)
+            actual_axioms = set() if ax is None or not ax.strip() else {x.strip() for x in ax.split(",")}
+            require(actual_axioms <= ALLOWED, f"unexpected axioms for {name}: {actual_axioms - ALLOWED}")
+        require(set(names) == seen, "kernel output coverage mismatch: " + str(set(names) ^ seen))
+        print(f"PASS: kernel axiom whitelist for all {len(names)} named sanity lemmas")
+    else:
+        print("NOTE: static compliance only; use --kernel after lake build for actual proof checks.")
+
+if __name__ == "__main__":
+    main()
