@@ -13,7 +13,7 @@ With Elan, Lean v4.37.1 and Python 3.11+:
 
 ```sh
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
-lake exe cache get $(sed -n 's/^public import \(Mathlib[^ ]*\)$/\1/p' NextRiemannChallenge/Challenge.lean NextRiemannChallenge/SanityCheck.lean | sort -u)
+lake exe cache get $(sed -n 's/^public import \(Mathlib[^ ]*\)$/\1/p' NextRiemannChallenge/Challenge.lean NextRiemannChallenge/SanityCheck.lean NextRiemannChallenge/QuantumPCP.lean NextRiemannChallenge/QuantumPCPSanity.lean | sort -u)
 lake build
 python3 audit_spec.py --kernel
 ```
@@ -58,3 +58,10 @@ The seven original buckets still contain nine explicit proposition definitions, 
 - `audit_spec.py --kernel`: 52 audited theorem dependencies, each restricted to the permitted standard set; no extra assumptions. All 9 manifest entries verified.
 
 See the [Round LX replay output](../conjectures/next-century-agenda/round-lx/verification.txt) and [Round LIX historical verification](../conjectures/next-century-agenda/round-lix/verification.txt). This certifies the checked proof package and selected semantic consequences, not the truth of the target propositions or global priority.
+
+
+## Round LXI — Hamiltonian Quantum PCP companion
+
+The 185-line core and its 52 sanity declarations are frozen, including their SHA-256 digests. The additional [QuantumPCP.lean](NextRiemannChallenge/QuantumPCP.lean) is a 116-line **deterministic classical gap-amplification** open proposition, using real rational two-local qubit source instances, fixed rational output thresholds, sparse ordered local matrices, canonical finite bit serialization, and Mathlib's native `TM2ComputableInPolyTime`. This avoids both a QMA oracle and a dense exponential input representation. Real-vs-complex unit-state equivalence is proved for real symmetric Hamiltonians. The classical source QMA-completeness and realification bridges are documented by primary sources, not postulated in Lean. No equivalence to all quantum-reduction or games formulations is asserted.
+
+The companion contains 89 named kernel-checked sanity theorems: exact tensor embedding and contraction, true complex Hermitian expectations and YES/NO equivalences, rational projector energy/collision countermodel, zero/identity valid YES/NO instances, canonical binary encoding injectivity and polynomial length bounds, and actual native TM2 identity computation. Total **141 named theorem checks** (52 + 89), no extra axioms, no forbidden tokens. Full `lake build`: **6743 jobs, zero warnings/errors**. Manifest: 11 entries. See [Round LXI report and replay](../conjectures/next-century-agenda/round-lxi/README.md), [scope firewall](../conjectures/next-century-agenda/round-lxi/firewall.md), and [verification output](../conjectures/next-century-agenda/round-lxi/verification.txt). The companion does not alter the frozen core targets or claim their proof.

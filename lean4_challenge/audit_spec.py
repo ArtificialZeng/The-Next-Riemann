@@ -12,6 +12,8 @@ ROOT = Path(__file__).resolve().parent
 CHALLENGE = ROOT / "NextRiemannChallenge/Challenge.lean"
 SANITY = ROOT / "NextRiemannChallenge/SanityCheck.lean"
 AUDIT = ROOT / "NextRiemannChallenge/Audit.lean"
+QPCP = ROOT / "NextRiemannChallenge/QuantumPCP.lean"
+QPCP_SANITY = ROOT / "NextRiemannChallenge/QuantumPCPSanity.lean"
 FORBIDDEN = re.compile(r"\b(?:sorry|admit|axiom|sorryAx|native_decide|ofReduceBool)\b")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 REQUIRED = {
@@ -44,6 +46,18 @@ REQUIRED = {
     "cliqueLowerBound_nondegenerate",
 }
 
+QPCP_REQUIRED = {
+    "rational_projectors_contractions", "projectors_common_kernel_zero",
+    "projector_mean_energy_exact", "projector_ham_energy_exact",
+    "projector_ham_arbitrarily_small", "projector_ham_no_normalized_zero",
+    "hamEnergy_bounds", "complex_hamiltonian_contraction", "normSq_fibers",
+    "encode_injective", "encode_length_le", "encode_length_ge_n",
+    "encode_length_ge_terms", "lh_identity_polytime", "yes_no_disjoint",
+    "zeroLH_valid", "zeroLH_yes", "identityLH_valid", "identityLH_no",
+    "yes_iff_complex", "no_iff_complex", "bitUnframe_frame", "qubitWords_complete",
+    "termEnergy_matrix", "extendedMatrix_symmetric",
+}
+
 TARGETS = {
     "SchinzelH", "PolyUFZTF", "StrongGoldbach", "MultiPointChowla",
     "OddZetaAlgebraicIndependence", "QLPE", "CliqueLowerBound",
@@ -61,7 +75,18 @@ def main():
     args = p.parse_args()
     challenge = CHALLENGE.read_text()
     n = len(challenge.splitlines())
-    require(n < 300, f"Challenge.lean has {n} lines (limit 299)")
+    require(n == 185 and n < 300, f"frozen Challenge.lean has {n} lines (expected 185)")
+    require(hashlib.sha256(CHALLENGE.read_bytes()).hexdigest() ==
+            "f1961be61706d6ff80a7631578ac3d7082f92abe2bc5d7f6b320c196701c4b78", "frozen Challenge.lean differs")
+    require(hashlib.sha256(SANITY.read_bytes()).hexdigest() ==
+            "502d34f2985a371d9cea1923022b74a17d0b562d2bc9b80176970b522317e3a6", "frozen SanityCheck.lean differs")
+    qpcp = QPCP.read_text()
+    qn = len(qpcp.splitlines())
+    require(qn < 250, f"QuantumPCP.lean has {qn} lines (limit 249)")
+    require(re.search(r"^def HamiltonianQuantumPCP : Prop :=", qpcp, re.M),
+            "missing companion proposition")
+    require("Turing.TM2ComputableInPolyTime encode encode f" in qpcp,
+            "missing native uniform polynomial-time reduction")
     definitions = set(re.findall(r"^def\s+(\w+)\s*:\s*Prop\s*:=", challenge, re.M))
     require(TARGETS == definitions, "target proposition register differs: " + str(TARGETS ^ definitions))
     require("-- [QUARANTINED CALIBRATION ONLY: Dec 11 external claim over Qbar]\n"
@@ -72,7 +97,7 @@ def main():
             "missing inline Chowla quarantine label")
     lean_files = sorted(f for f in ROOT.rglob("*.lean")
                         if not any(part.startswith(".") for part in f.relative_to(ROOT).parts))
-    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT},
+    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT, QPCP, QPCP_SANITY},
             "unexpected Lean source module")
     for f in lean_files:
         require(not FORBIDDEN.search(f.read_text()), f"forbidden token in {f.name}")
@@ -89,6 +114,10 @@ def main():
     names = re.findall(r"^\s*(?:private\s+)?(?:theorem|lemma)\s+([\w.]+)", SANITY.read_text(), re.M)
     require(REQUIRED <= set(names), "missing required theorem name(s): " + str(REQUIRED - set(names)))
     require(len(names) == len(set(names)), "duplicate sanity declaration name")
+    qnames = re.findall(r"^\s*(?:private\s+)?(?:theorem|lemma)\s+([\w.]+)", QPCP_SANITY.read_text(), re.M)
+    require(QPCP_REQUIRED <= set(qnames), "missing companion sanity name(s): " + str(QPCP_REQUIRED - set(qnames)))
+    require(len(qnames) == len(set(qnames)), "duplicate companion sanity declaration name")
+    names = names + ["QuantumPCP." + t for t in qnames]
     expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
     require(len(expected) == len(set(expected)), "duplicate axiom checks")
     require(set(names) == {s.removeprefix("NextRiemannChallenge.") for s in expected},
@@ -107,7 +136,8 @@ def main():
                ROOT / "audit_spec.py", ROOT / "lake-manifest.json"] if f.is_file()}
     require(actual == set(entries), "manifest coverage differs from package files")
     print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
-    print(f"PASS: {len(names)} sanity declarations; {len(expected)} axiom audit commands")
+    print(f"PASS: QuantumPCP.lean = {qn} total lines; frozen core hashes match")
+    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} companion); {len(expected)} axiom audit commands")
     print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
     if args.kernel:
         result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
