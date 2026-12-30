@@ -23,6 +23,20 @@ The Lake library uses targeted Mathlib imports, with both implicit-inference opt
 
 ## Semantic register
 
+### Minimal specification modules (Post-gln)
+
+| Specification | Standalone Lean source | Physical lines | Status |
+|---|---|---:|---|
+| #1 | [Challenge.lean](NextRiemannChallenge/Challenge.lean) | 185 | Frozen core, open targets and inline quarantined calibrations |
+| #2 | [QuantumPCP.lean](NextRiemannChallenge/QuantumPCP.lean) | 116 | Hamiltonian Quantum PCP, scoped deterministic classical reduction; Open* |
+| #3 | [OptimalProofSystem.lean](NextRiemannChallenge/OptimalProofSystem.lean) | 67 | Native Cook–Reckhow / Krajíček–Pudlák specifications; Open* |
+| #4 | [TwoDefectNormalForm.lean](NextRiemannChallenge/TwoDefectNormalForm.lean) | 75 | **Original, Open*, 3-Phase Crucible Verified**; referee-approved benchmark promotion, not a unilateral SSS+ seat |
+
+Specification #4 uses actual Mathlib bases and labelled occurrences, with all
+blocks valid throughout and a common rainbow endpoint at cap D(P)+2. Its
+separate audited sanity layer proves literal equivalence with the frozen
+Campaign XXVII proposition. The generic represented law remains open.
+
 | Bucket | Proposition(s) | Meaning and scope |
 |---|---|---|
 | 1A | SchinzelH, PolyUFZTF | Nonempty positive-leading irreducible integer-polynomial systems without a fixed prime divisor. The original M2 fixed-family diagonal tube averages the exact distinct-prime-factor exponents over `[X,2X)`, with eventual positive values. No moving-height generalization or full complex GRH asserted. |
@@ -234,3 +248,23 @@ peak witness rules out length-preserving local compression, not the
 normal-form law. Outcome C is a recommendation for independent
 benchmark-promotion review, not a unilateral new seat, a proof of the
 unrestricted conjecture, or a claim of logical independence.
+
+## Round LXXXI — approved standalone specification #4
+
+Author: Zijian Zeng
+Affiliation: PhD in Computer Science, Institute of Computer Science and Digital Innovation, UCSI University, Kuala Lumpur, 56000, MALAYSIA
+ORCID: 0000-0002-6038-5155
+Email: ShawnZengAI@outlook.com
+
+[Promotion dossier](../conjectures/next-century-agenda/round-lxxxi/promotion-dossier.md).
+The 75-line [standalone specification](NextRiemannChallenge/TwoDefectNormalForm.lean)
+imports only three targeted Mathlib modules, contains no proof declarations,
+and has exact definitional equivalence with the frozen constant-two
+Campaign XXVII law. The separate sanity module adds 106 named theorems:
+native symmetry/path invariances, same-labelled-matroid independence
+transport even across fields, the intrinsic common complete flag theorem
+and field-uniform strictness witnesses, together with direct re-exports
+of the three-phase flagship results. The stronger all-rank common-root
+cap is max(D,2) for intrinsic complete flags. The unrestricted
+representable statement remains Open*: this is approved benchmark
+promotion, not unilateral SSS+ admission or a universal proof.
