@@ -17,6 +17,7 @@ QPCP_SANITY = ROOT / "NextRiemannChallenge/QuantumPCPSanity.lean"
 POLY = ROOT / "NextRiemannChallenge/PolyUFZTFImplications.lean"
 SCHINZEL = ROOT / "NextRiemannChallenge/PolyUFZTFToSchinzelH.lean"
 QLPE = ROOT / "NextRiemannChallenge/QLPEImplications.lean"
+EF = ROOT / "NextRiemannChallenge/ExtendedFregeCompleteness.lean"
 FORBIDDEN = re.compile(r"\b(?:sorry|admit|axiom|sorryAx|native_decide|ofReduceBool)\b")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 REQUIRED = {
@@ -103,6 +104,24 @@ QLPE_REQUIRED = {
     "specializationTrapSLP_nonzero_and_roots",
 }
 
+EF_REQUIRED = {
+    "hilbert_deduction", "hilbert_deduction_iff", "hilbert_ex_falso", "hilbert_dne",
+    "hilbert_to_plain_proof", "plainFrege_to_extended", "plainFrege_to_efProof",
+    "hilbert_deduction_efProof", "hilbert_replay_context", "hilbert_deduction_replay_context",
+    "hilbert_eval_signed", "hilbert_cases", "hilbert_literal_elimination",
+    "hilbert_complete", "efrege_complete", "efrege_sound_and_complete",
+    "extendedFregeLowerBound_iff_nonvacuous",
+    "extendedFregeLowerBound_implies_plain", "extendedFregeLowerBound_implies_plain_nonvacuous",
+    "hilbert_sound_and_complete_finite", "plainFrege_sound_and_complete",
+    "boolGate_formula_eval", "tseitinGateBody_bounded", "tseitin_extendedFrege",
+    "tseitin_length", "tseitin_total_size", "tseitin_wire_iff",
+    "tseitin_model_exists", "tseitin_model_unique", "tseitinModel_satisfies",
+    "tseitinModel_unique_normalized", "extendedFrege_outside_bound_not_unique",
+    "boolCircuit_treeFormula_eval", "boolCircuit_treeFormula_bounded",
+    "repeatedConjCircuit_tree_size_exact", "repeatedConjCircuit_tseitin_size_exact",
+    "repeatedConjCircuit_tseitin_compression",
+}
+
 TARGETS = {
     "SchinzelH", "PolyUFZTF", "StrongGoldbach", "MultiPointChowla",
     "OddZetaAlgebraicIndependence", "QLPE", "CliqueLowerBound",
@@ -133,6 +152,8 @@ def main():
             "309e1f6523aeb581d6d3e9ccbd97a6cddb23ad058c054186807f514dad800667", "frozen PolyUFZTFImplications.lean differs")
     require(hashlib.sha256(SCHINZEL.read_bytes()).hexdigest() ==
             "aafee1684ed56195e3cccddd0e3426beab8082eddcc683e262cec0fa658fd24a", "frozen PolyUFZTFToSchinzelH.lean differs")
+    require(hashlib.sha256(QLPE.read_bytes()).hexdigest() ==
+            "2a7e64afcc50fb9d332941cec5a870ffde7463b199437f41893bf62ac0d7cb70", "frozen QLPEImplications.lean differs")
     qpcp = QPCP.read_text()
     qn = len(qpcp.splitlines())
     require(qn == 116 and qn < 250, f"frozen QuantumPCP.lean has {qn} lines (expected 116)")
@@ -150,7 +171,7 @@ def main():
             "missing inline Chowla quarantine label")
     lean_files = sorted(f for f in ROOT.rglob("*.lean")
                         if not any(part.startswith(".") for part in f.relative_to(ROOT).parts))
-    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT, QPCP, QPCP_SANITY, POLY, SCHINZEL, QLPE},
+    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT, QPCP, QPCP_SANITY, POLY, SCHINZEL, QLPE, EF},
             "unexpected Lean source module")
     for f in lean_files:
         require(not FORBIDDEN.search(f.read_text()), f"forbidden token in {f.name}")
@@ -179,10 +200,13 @@ def main():
     lnames = re.findall(r"^\s*(?:private\s+)?(?:theorem|lemma)\s+([\w.]+)", QLPE.read_text(), re.M)
     require(QLPE_REQUIRED <= set(lnames), "missing QLPE theorem(s): " + str(QLPE_REQUIRED - set(lnames)))
     require(len(lnames) == len(set(lnames)), "duplicate QLPE declaration name")
-    require(len(names) == 52 and len(qnames) == 89 and len(pnames) == 50 and len(snames) == 56, "frozen proof counts differ")
+    enames = re.findall(r"^\s*(?:private\s+)?(?:theorem|lemma)\s+([\w.]+)", EF.read_text(), re.M)
+    require(EF_REQUIRED <= set(enames), "missing completeness theorem(s): " + str(EF_REQUIRED - set(enames)))
+    require(len(enames) == len(set(enames)), "duplicate EF companion declaration name")
+    require(len(names) == 52 and len(qnames) == 89 and len(pnames) == 50 and len(snames) == 56 and len(lnames) == 72, "frozen proof counts differ")
     require("theorem polyUFZTF_implies_schinzelH (h : PolyUFZTF) : SchinzelH" in SCHINZEL.read_text(),
             "literal headline signature missing")
-    names = names + ["QuantumPCP." + t for t in qnames] + pnames + snames + lnames
+    names = names + ["QuantumPCP." + t for t in qnames] + pnames + snames + lnames + enames
     require(len(names) == len(set(names)), "duplicate fully qualified proof names")
     expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
     require(len(expected) == len(set(expected)), "duplicate axiom checks")
@@ -202,8 +226,8 @@ def main():
                ROOT / "audit_spec.py", ROOT / "lake-manifest.json"] if f.is_file()}
     require(actual == set(entries), "manifest coverage differs from package files")
     print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
-    print(f"PASS: QuantumPCP.lean = {qn} total lines; all six frozen module hashes match")
-    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE); {len(expected)} axiom audit commands")
+    print(f"PASS: QuantumPCP.lean = {qn} total lines; all seven frozen module hashes match")
+    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF); {len(expected)} axiom audit commands")
     print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
     if args.kernel:
         result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
