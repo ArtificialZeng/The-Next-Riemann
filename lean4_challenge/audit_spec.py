@@ -25,6 +25,12 @@ TREE = ROOT / "NextRiemannChallenge/TreeHilbertSemantics.lean"
 INF = ROOT / "NextRiemannChallenge/NativeTM2Inference.lean"
 LOOP = ROOT / "NextRiemannChallenge/NativeTM2BoundedLoop.lean"
 PIPE = ROOT / "NextRiemannChallenge/NativeTM2TreePipeline.lean"
+NEW_MODULES = (
+    "NativeTM2Headers", "NativeTM2Packet", "NativeTM2Register", "NativeTM2StateParser",
+    "NativeTM2MPBranch", "NativeTM2Dispatch", "OptimalProofSystem", "OptimalProofSystemSanity",
+)
+NEW_FILES = {name: ROOT / f"NextRiemannChallenge/{name}.lean" for name in NEW_MODULES}
+OPT = NEW_FILES["OptimalProofSystem"]
 LICENSE = ROOT / "THIRD_PARTY_LICENSE_APACHE_2_0.txt"
 FORBIDDEN = re.compile(r"\b(?:sorry|admit|axiom|sorryAx|native_decide|ofReduceBool|trustCompiler)\b")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
@@ -303,6 +309,14 @@ def main():
             "38ea31f4290e349c7e4c73567b1bd31363134a3af1e1e6e7e363abd558ddc582", "frozen NativeTM2Composition.lean differs")
     require(hashlib.sha256(PRIM.read_bytes()).hexdigest() ==
             "3bf9e516d7c16a2eeaed559a0447090e1002075761dc99f7c64d42dde4218a43", "frozen NativeTM2Primitives.lean differs")
+    for path, digest in (
+        (TREE, "a24453963e92151c69fff8c16c10a72fb00fa072cf274969cdd3528cddfb4784"),
+        (INF, "2cafe4fba69fe88127a9d80c8cb272638040d008e648858db4756339bc32ba52"),
+        (LOOP, "c7732d41ebdc6a010bea3bf0f24b841b994d5a2c814d21825d862c548d954b67"),
+        (PIPE, "8e9b9b58a7c7aab8bf99b9f9d0f26934fbe2b06cb2294e67065968c03c70ce14"),
+    ):
+        require(hashlib.sha256(path.read_bytes()).hexdigest() == digest,
+                f"frozen {path.name} differs")
     require(hashlib.sha256(LICENSE.read_bytes()).hexdigest() ==
             "a35ef45b0cfb4ae5808bef8a3ee8e470fd1db762d866dca557251c91b03d8321", "third-party license differs")
     qpcp = QPCP.read_text()
@@ -322,7 +336,7 @@ def main():
             "missing inline Chowla quarantine label")
     lean_files = sorted(f for f in ROOT.rglob("*.lean")
                         if not any(part.startswith(".") for part in f.relative_to(ROOT).parts))
-    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT, QPCP, QPCP_SANITY, POLY, SCHINZEL, QLPE, EF, PS, COMP, PRIM, TREE, INF, LOOP, PIPE},
+    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT, QPCP, QPCP_SANITY, POLY, SCHINZEL, QLPE, EF, PS, COMP, PRIM, TREE, INF, LOOP, PIPE, *NEW_FILES.values()},
             "unexpected Lean source module")
     for f in lean_files:
         require(not FORBIDDEN.search(f.read_text()), f"forbidden token in {f.name}")
@@ -366,7 +380,15 @@ def main():
     require("Turing.TM2ComputableInPolyTime.comp" in compnames, "exact native composition theorem missing")
     require(len(compnames) == len(set(compnames)) and len(primnames) == len(set(primnames)), "duplicate native theorem names")
     require(PRIM_REQUIRED <= set(primnames), "missing native primitive theorem(s): " + str(PRIM_REQUIRED - set(primnames)))
-    require(not (ROOT / "NextRiemannChallenge/OptimalProofSystem.lean").exists(), "uninhabited new specification is forbidden")
+    opt = OPT.read_text()
+    opt_lines = len(opt.splitlines())
+    require(opt_lines <= 180, f"OptimalProofSystem.lean exceeds 180 lines: {opt_lines}")
+    for target in ("IsProofSystem", "Simulates", "PSimulates", "NoOptimalProofSystem",
+                   "NoPOptimalProofSystem", "NoPolyBoundedProofSystem"):
+        require(re.search(r"^def " + target + r"\b[^\n]*: Prop :=", opt, re.M),
+                f"missing literal proof-system definition: {target}")
+    require("Nonempty (TM2ComputableInPolyTime id id P)" in opt,
+            "missing native raw-bit proof-system channel")
     require(len(compnames) == 20 and len(primnames) == 125, "frozen native theorem counts differ")
     pat = r"^\s*(?:private\s+)?(?:theorem|lemma)\s+([\w.]+)"
     treenames = re.findall(pat, TREE.read_text(), re.M)
@@ -379,6 +401,31 @@ def main():
     require(LOOP_REQUIRED <= set(loopnames), "missing native loop proof")
     require(PIPE_REQUIRED <= set(pipenames), "missing native pipeline proof")
     names = names + ["QuantumPCP." + t for t in qnames] + pnames + snames + lnames + enames + psnames + compnames + primnames + treenames + infnames + loopnames + pipenames
+    require((len(treenames), len(infnames), len(loopnames), len(pipenames)) == (47, 131, 36, 20),
+            "frozen LXVIII theorem counts differ")
+    new_names = []
+    counts = {}
+    for mod, path in NEW_FILES.items():
+        source = path.read_text()
+        if mod == "NativeTM2Register":
+            found = ["NativeRegister." + t for t in re.findall(pat, source, re.M)]
+        elif mod == "NativeTM2Dispatch":
+            body, top = source.split("end NativeDispatch", 1)
+            found = ["NativeDispatch." + t for t in re.findall(pat, body, re.M)] + re.findall(pat, top, re.M)
+        else:
+            found = re.findall(pat, source, re.M)
+        counts[mod] = len(found)
+        new_names.extend(found)
+    require({"treeHilbertSerializedStep_native", "treeHilbertCandidate_native",
+             "treeHilbertNativeStep_eq", "treeHilbert_isProofSystem", "proofSystem_exists",
+             "treeHilbertProofSystem_image", "simulates_refl", "simulates_trans",
+             "pSimulates_refl", "pSimulates_trans", "pSimulates_implies_simulates",
+             "pSimulates_output_power_bound", "PconstBits_not_proofSystem",
+             "PbadBits_not_proofSystem", "PchainBits_not_proofSystem",
+             "noOptimalProofSystem_implies_noPOptimalProofSystem",
+             "noOptimalProofSystem_implies_noPolyBoundedProofSystem"} <= set(new_names),
+            "missing unconditional proof-system closure or hierarchy theorem")
+    names += new_names
     require(len(names) == len(set(names)), "duplicate fully qualified proof names")
     expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
     require(len(expected) == len(set(expected)), "duplicate axiom checks")
@@ -398,8 +445,9 @@ def main():
                ROOT / "audit_spec.py", ROOT / "lake-manifest.json", LICENSE] if f.is_file()}
     require(actual == set(entries), "manifest coverage differs from package files")
     print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
-    print(f"PASS: QuantumPCP.lean = {qn} total lines; all eleven frozen module hashes match")
-    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline); {len(expected)} axiom audit commands")
+    print(f"PASS: QuantumPCP.lean = {qn} total lines; all fifteen frozen module hashes match")
+    print(f"PASS: OptimalProofSystem.lean = {opt_lines} total lines; all six required definitions and native inhabitant audit present")
+    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + {len(new_names)} LXIX); {len(expected)} axiom audit commands")
     print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
     if args.kernel:
         result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],

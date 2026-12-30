@@ -1,0 +1,19 @@
+# Round LXIX — priority and semantics firewall
+
+Author: Zijian Zeng
+Affiliation: PhD in Computer Science, Institute of Computer Science and Digital Innovation, UCSI University, Kuala Lumpur, 56000, MALAYSIA
+ORCID: 0000-0002-6038-5155
+Email: ShawnZengAI@outlook.com
+
+## Primary sources and provenance (30 December 2026 UTC)
+
+- Cook and Reckhow, [The Relative Efficiency of Propositional Proof Systems](https://www.cs.toronto.edu/~sacook/homepage/cook_reckhow.pdf), JSL 44 (1979), Definition 1.3 and Propositions 1.1, 1.4, establish the classical range-based polynomial-time proof system and the equivalence of polynomially bounded proof systems with closure of NP under complementation. This equivalent mathematical specification does not assert the classical conjecture; the general machine-model equivalence with standard single-tape complexity theory and the full NP/coNP equivalence are not new Lean theorems in this round.
+- Krajíček and Pudlák, [Propositional proof systems, the consistency of first order theories and the complexity of computations](https://users.math.cas.cz/~pudlak/propositional.pdf), JSL 54 (1989), distinguish length simulation from polynomial-time proof translation. The companion's quantifiers use exactly this distinction. Its convention is source-first, not a reversed optimality quantifier.
+- Native machine model: [Mathlib pinned Computable.lean](https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Mathlib/Computability/TuringMachine/Computable.lean) and [pinned Wanted composition](https://github.com/leanprover-community/mathlib4/blob/v4.37.1/Wanted/Computability/TuringMachine/Computable.lean). Upstream Brian Bernard Taylor [Mathlib PR #47216](https://github.com/leanprover-community/mathlib4/pull/47216) is the credited Apache-2.0 composition antecedent, ported and verified in Round LXVII; source and license retained byte-for-byte. This round reuses that accepted port, the previous canonical syntax/parser modules, and the original native loop compiler. No external implementation is silently copied.
+- The [Round LXVI priority screen](../round-lxvi/firewall.md) and [Round LXVII provenance](../round-lxvii/firewall.md) already identify external complexity claims and native compiler antecedents. The present engineering theorem does not need, import, validate or refute those claims. A new targeted primary-source search retrieved the classical papers and native Mathlib interface. It did not establish global priority or prove the absence of all other formalizations. The Krajíček–Pudlák propositions and Cook–Reckhow nonexistence statement are classical open targets, not new original conjectures. The earlier conflicting 2026 NP/coNP claims remain unverified comparators.
+
+## Adversarial scope
+
+The gate distinguishes three objects: a formula recognizer, a total semantic proof candidate, and an actual native polynomially clocked machine with *identity raw input and output encodings*. Only the third, paired with the exact sound-and-complete range theorem, establishes the native proof-system inhabitant. The new dispatcher handles invalid raw states and malformed certificate words, genuine all-opcode semantics and precise haltList cleanup. It uses neither an arbitrary Lean evaluator treated as one machine step nor a custom complexity oracle. The finite-control template AST has fixed size for each compiled formula schema.
+
+The native proof-system class has an unconditional inhabitant, but this places no upper bound on the shortest proof of a tautology. Tree expansion may be exponential, and the formalized implications do not identify any of the new nonexistence propositions with the frozen ExtendedFregeLowerBound. No new proof of NP ≠ coNP, optimal-system nonexistence, p-optimal-system nonexistence, or an open challenge is claimed. The formal result is the actual machine and the non-vacuous complexity-language specification.
