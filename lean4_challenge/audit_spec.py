@@ -28,6 +28,7 @@ PIPE = ROOT / "NextRiemannChallenge/NativeTM2TreePipeline.lean"
 NEW_MODULES = (
     "NativeTM2Headers", "NativeTM2Packet", "NativeTM2Register", "NativeTM2StateParser",
     "NativeTM2MPBranch", "NativeTM2Dispatch", "OptimalProofSystem", "OptimalProofSystemSanity",
+    "CampaignXIXPhaseOne",
 )
 NEW_FILES = {name: ROOT / f"NextRiemannChallenge/{name}.lean" for name in NEW_MODULES}
 OPT = NEW_FILES["OptimalProofSystem"]
@@ -317,6 +318,18 @@ def main():
     ):
         require(hashlib.sha256(path.read_bytes()).hexdigest() == digest,
                 f"frozen {path.name} differs")
+    for module, digest in (
+        ("NativeTM2Headers", "60c275036c88d1ae25a9b083348c2cb492abe172223b46af556d401b13fab696"),
+        ("NativeTM2Packet", "ea597ac082793a3f0dfd7c94932989c4740a92781a0b0fe463fcd2bb56899fbc"),
+        ("NativeTM2Register", "93683cc30a61e18fcba0ee9f02c0b5393b3b8b61e66d84587a1ca611e089106a"),
+        ("NativeTM2StateParser", "dae384551c6dc29d36af1a4566cdce6f56384ec9d794c1c9ea215f04e100a61c"),
+        ("NativeTM2MPBranch", "003a1fd8d2014b80ee871d54264f7c69eb15ab3cb1017a19391ff7574835244d"),
+        ("NativeTM2Dispatch", "3b407311aaca6fe02b075cca5ecd619c01823fc1f83092dd06d2167985860893"),
+        ("OptimalProofSystem", "e38d3aa819f332ebcec9d2d10fb9cd3b3a8413e93db592d876b73c866d4c615c"),
+        ("OptimalProofSystemSanity", "3b1029852888599c3e09f88b6e791ca5c06acb23ddcef268eb98252622531636"),
+    ):
+        require(hashlib.sha256(NEW_FILES[module].read_bytes()).hexdigest() == digest,
+                f"frozen {module}.lean differs")
     require(hashlib.sha256(LICENSE.read_bytes()).hexdigest() ==
             "a35ef45b0cfb4ae5808bef8a3ee8e470fd1db762d866dca557251c91b03d8321", "third-party license differs")
     qpcp = QPCP.read_text()
@@ -412,6 +425,10 @@ def main():
         elif mod == "NativeTM2Dispatch":
             body, top = source.split("end NativeDispatch", 1)
             found = ["NativeDispatch." + t for t in re.findall(pat, body, re.M)] + re.findall(pat, top, re.M)
+        elif mod == "CampaignXIXPhaseOne":
+            root_body, campaign_body = source.split("namespace CampaignXIX", 1)
+            found = re.findall(pat, root_body, re.M) + [
+                "CampaignXIX." + t for t in re.findall(pat, campaign_body, re.M)]
         else:
             found = re.findall(pat, source, re.M)
         counts[mod] = len(found)
@@ -425,6 +442,20 @@ def main():
              "noOptimalProofSystem_implies_noPOptimalProofSystem",
              "noOptimalProofSystem_implies_noPolyBoundedProofSystem"} <= set(new_names),
             "missing unconditional proof-system closure or hierarchy theorem")
+    require(sum(v for k, v in counts.items() if k != "CampaignXIXPhaseOne") == 245,
+            "frozen LXIX proof count differs")
+    require(counts["CampaignXIXPhaseOne"] == 60, "Round LXX proof count differs")
+    require({"dyadicPrimeCard_log_bound", "exists_dyadic_prime_density_ratio",
+             "CampaignXIX.affinePartition_disk_iff",
+             "CampaignXIX.mixedTube_implies_polyUFZTF",
+             "CampaignXIX.mixedTube_implies_QLPE",
+             "CampaignXIX.mixedTube_implies_schinzelH",
+             "CampaignXIX.QLPE_iff_singletonSlice",
+             "CampaignXIX.singletonX_binaryMarker_no_uniform_disk",
+             "CampaignXIX.mixedPrimeEscapeTube_refuted",
+             "CampaignXIX.mixedMarks_sameMarginals_differentJoint",
+             "CampaignXIX.mixedTube_mixed_slice"} <= set(new_names),
+            "missing kernel-checked Campaign XIX crucible theorem")
     names += new_names
     require(len(names) == len(set(names)), "duplicate fully qualified proof names")
     expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
@@ -445,9 +476,9 @@ def main():
                ROOT / "audit_spec.py", ROOT / "lake-manifest.json", LICENSE] if f.is_file()}
     require(actual == set(entries), "manifest coverage differs from package files")
     print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
-    print(f"PASS: QuantumPCP.lean = {qn} total lines; all fifteen frozen module hashes match")
+    print(f"PASS: QuantumPCP.lean = {qn} total lines; all twenty-three frozen module hashes match")
     print(f"PASS: OptimalProofSystem.lean = {opt_lines} total lines; all six required definitions and native inhabitant audit present")
-    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + {len(new_names)} LXIX); {len(expected)} axiom audit commands")
+    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + 245 LXIX + {counts['CampaignXIXPhaseOne']} LXX); {len(expected)} axiom audit commands")
     print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
     if args.kernel:
         result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
