@@ -39,6 +39,7 @@ NEW_MODULES = (
     "CampaignXXVIIPhaseOne",
     "CampaignXXVIIPhaseTwo",
     "CampaignXXVIIPhaseThree",
+    "TwoDefectNormalForm", "TwoDefectNormalFormSanity",
 )
 NEW_FILES = {name: ROOT / f"NextRiemannChallenge/{name}.lean" for name in NEW_MODULES}
 OPT = NEW_FILES["OptimalProofSystem"]
@@ -360,6 +361,8 @@ def main():
             "5d8beddf3084688f5091a6b64ff5fdbc13a091c4128e5aba1b2b448b41bf5a45", "frozen CampaignXXVIIPhaseOne.lean differs")
     require(hashlib.sha256(NEW_FILES["CampaignXXVIIPhaseTwo"].read_bytes()).hexdigest() ==
             "169967c94a91e584d7af95791fc9d0b4e119b087a77c04ae6895395b01b70e2d", "frozen CampaignXXVIIPhaseTwo.lean differs")
+    require(hashlib.sha256(NEW_FILES["CampaignXXVIIPhaseThree"].read_bytes()).hexdigest() ==
+            "6c7ec02ff3ae38a46db912ac9b6dca4164f1e079d5f05f34c5014144c17b9e34", "frozen CampaignXXVIIPhaseThree.lean differs")
     require(hashlib.sha256(LICENSE.read_bytes()).hexdigest() ==
             "a35ef45b0cfb4ae5808bef8a3ee8e470fd1db762d866dca557251c91b03d8321", "third-party license differs")
     qpcp = QPCP.read_text()
@@ -385,6 +388,27 @@ def main():
         require(not FORBIDDEN.search(f.read_text()), f"forbidden token in {f.name}")
         require(not re.search(r"^(?:public )?import Mathlib\s*$", f.read_text(), re.M),
                 f"monolithic Mathlib import in {f.name}")
+    two_spec = NEW_FILES["TwoDefectNormalForm"].read_text()
+    two_lines = len(two_spec.splitlines())
+    require(two_lines <= 85, f"TwoDefectNormalForm.lean exceeds 85 physical lines: {two_lines}")
+    imports = re.findall(r"^\s*(?:public\s+)?import\b[^\n]*", two_spec, re.M)
+    require(bool(imports) and all(re.fullmatch(r"public import Mathlib(?:\.\w+)+", line.strip())
+                                  for line in imports),
+            "TwoDefectNormalForm.lean must have only targeted public Mathlib imports")
+    require("NextRiemannChallenge." not in " ".join(imports), "standalone spec imports project module")
+    require("set_option autoImplicit false" in two_spec and
+            "set_option relaxedAutoImplicit false" in two_spec, "standalone implicit options differ")
+    require("namespace NextRiemannChallenge.TwoDefectNormalForm" in two_spec,
+            "standalone namespace differs")
+    standalone_defs = set(re.findall(r"^\s*(?:def|abbrev)\s+(\w+)", two_spec, re.M))
+    require({"PackState", "packValid", "twoBlockMove", "packStep", "packRainbow",
+             "packColours", "packDefect", "defectStep", "InstanceNormalForm",
+             "RainbowNormalForm", "TwoDefectNormalForm", "SquareQuadraticConnectivity"} <= standalone_defs,
+            "missing required standalone definition")
+    require(not re.search(r"^\s*(?:theorem|lemma|example|opaque|instance)\b", two_spec, re.M),
+            "standalone specification must contain no proof declarations")
+    require("def TwoDefectNormalForm : Prop := RainbowNormalForm.{u,v} (fun _ => 2)" in two_spec,
+            "constant-two standalone target altered")
     config = tomllib.loads((ROOT / "lakefile.toml").read_text())
     require(config["version"] == "2.0.0", "package version differs")
     require(config["leanOptions"]["autoImplicit"] is False, "autoImplicit is not false")
@@ -484,6 +508,8 @@ def main():
             found = ["CampaignXXVIIPhaseTwo." + t for t in re.findall(pat, source, re.M)]
         elif mod == "CampaignXXVIIPhaseThree":
             found = ["CampaignXXVIIPhaseThree." + t for t in re.findall(pat, source, re.M)]
+        elif mod == "TwoDefectNormalFormSanity":
+            found = ["TwoDefectNormalForm." + t for t in re.findall(pat, source, re.M)]
         else:
             found = re.findall(pat, source, re.M)
         counts[mod] = len(found)
@@ -497,7 +523,7 @@ def main():
              "noOptimalProofSystem_implies_noPOptimalProofSystem",
              "noOptimalProofSystem_implies_noPolyBoundedProofSystem"} <= set(new_names),
             "missing unconditional proof-system closure or hierarchy theorem")
-    require(sum(v for k, v in counts.items() if k not in {"CampaignXIXPhaseOne", "CampaignXXPhaseOne", "CampaignXXIPhaseOne", "CampaignXXIIPhaseOne", "CampaignXXIIIPhaseOne", "CampaignXXIVPhaseOne", "CampaignXXVPhaseOne", "CampaignXXVIPhaseOne", "CampaignXXVIIPhaseOne", "CampaignXXVIIPhaseTwo", "CampaignXXVIIPhaseThree"}) == 245,
+    require(sum(v for k, v in counts.items() if k not in {"CampaignXIXPhaseOne", "CampaignXXPhaseOne", "CampaignXXIPhaseOne", "CampaignXXIIPhaseOne", "CampaignXXIIIPhaseOne", "CampaignXXIVPhaseOne", "CampaignXXVPhaseOne", "CampaignXXVIPhaseOne", "CampaignXXVIIPhaseOne", "CampaignXXVIIPhaseTwo", "CampaignXXVIIPhaseThree", "TwoDefectNormalForm", "TwoDefectNormalFormSanity"}) == 245,
             "frozen LXIX proof count differs")
     require(counts["CampaignXIXPhaseOne"] == 60, "Round LXX proof count differs")
     require({"dyadicPrimeCard_log_bound", "exists_dyadic_prime_density_ratio",
@@ -723,6 +749,50 @@ def main():
             "missing Phase 3 direct Latin closure, counted path, common flag, or compression obstruction")
     require("instanceNormalForm (latinBases K n)" in NEW_FILES["CampaignXXVIIPhaseThree"].read_text(),
             "missing literal unconditional all-rank Latin normal form")
+    require(counts["TwoDefectNormalForm"] == 0, "proof declarations in standalone spec")
+    require(counts["TwoDefectNormalFormSanity"] == 106, "Round LXXXI proof count differs")
+    require({"TwoDefectNormalForm.standalone_instance_iff_frozen",
+             "TwoDefectNormalForm.standalone_rainbowNormalForm_iff_frozen",
+             "TwoDefectNormalForm.standalone_twoDefectNormalForm_iff_frozen",
+             "TwoDefectNormalForm.standalone_squareQuadratic_iff_frozen",
+             "TwoDefectNormalForm.twoDefectNormalForm_implies_rota",
+             "TwoDefectNormalForm.twoDefectNormalForm_implies_white_multiset_ge",
+             "TwoDefectNormalForm.oneDefectNormalForm_refuted",
+             "TwoDefectNormalForm.unrestrictedNormalForm_iff",
+             "TwoDefectNormalForm.latin_allRank_twoDefectNormalForm",
+             "TwoDefectNormalForm.latin_allRank_pair_path_counted",
+             "TwoDefectNormalForm.instanceNormalForm_failure_dichotomy",
+             "TwoDefectNormalForm.peakRankFive_shortest_vs_bounded",
+             "TwoDefectNormalForm.rainbow_twoStep_zero_compress",
+             "TwoDefectNormalForm.nonMatroid_saddle_three_barrier",
+             "TwoDefectNormalForm.instanceNormalForm_mapLinearEquiv",
+             "TwoDefectNormalForm.instanceNormalForm_unitsSMul",
+             "TwoDefectNormalForm.instanceNormalForm_reindexColors",
+             "TwoDefectNormalForm.instanceNormalForm_reindexSlots",
+             "TwoDefectNormalForm.packDefect_reindexColors",
+             "TwoDefectNormalForm.packRainbow_reindexColors",
+             "TwoDefectNormalForm.defectStep_reindexColors",
+             "TwoDefectNormalForm.defectPath_reindexColors",
+             "TwoDefectNormalForm.packDefect_reindexSlots",
+             "TwoDefectNormalForm.packRainbow_reindexSlots",
+             "TwoDefectNormalForm.defectStep_reindexSlots",
+             "TwoDefectNormalForm.defectPath_reindexSlots",
+             "TwoDefectNormalForm.mapBasisFamily_defectStep",
+             "TwoDefectNormalForm.mapBasisFamily_defectPath",
+             "TwoDefectNormalForm.unitScaleBasisFamily_defectStep",
+             "TwoDefectNormalForm.unitScaleBasisFamily_defectPath",
+             "TwoDefectNormalForm.instanceNormalForm_labelIndependence",
+             "TwoDefectNormalForm.commonFlagAligned_implies_intrinsic",
+             "TwoDefectNormalForm.intrinsicAligned_coordinates",
+             "TwoDefectNormalForm.intrinsicCompleteFlag_common_root_max",
+             "TwoDefectNormalForm.intrinsicCompleteFlag_twoDefectNormalForm",
+             "TwoDefectNormalForm.intrinsicFlag_witness_not_commonFlagAligned"} <= set(new_names),
+            "missing standalone equivalence, flagship bridge, invariance or intrinsic flag theorem")
+    two_sanity = NEW_FILES["TwoDefectNormalFormSanity"].read_text()
+    require("def HasCommonCompleteFlag" in two_sanity and
+            "public import NextRiemannChallenge.TwoDefectNormalForm" in two_sanity and
+            "public import NextRiemannChallenge.CampaignXXVIIPhaseThree" in two_sanity,
+            "missing intrinsic flag definition or exact sanity imports")
     names += new_names
     require(len(names) == len(set(names)), "duplicate fully qualified proof names")
     expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
@@ -743,9 +813,10 @@ def main():
                ROOT / "audit_spec.py", ROOT / "lake-manifest.json", LICENSE] if f.is_file()}
     require(actual == set(entries), "manifest coverage differs from package files")
     print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
-    print(f"PASS: QuantumPCP.lean = {qn} total lines; all thirty-three frozen module hashes match")
+    print(f"PASS: QuantumPCP.lean = {qn} total lines; all thirty-four frozen module hashes match")
+    print(f"PASS: TwoDefectNormalForm.lean = {two_lines} physical lines; pure targeted Mathlib imports; all twelve required definitions; no proofs")
     print(f"PASS: OptimalProofSystem.lean = {opt_lines} total lines; all six required definitions and native inhabitant audit present")
-    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + 245 LXIX + {counts['CampaignXIXPhaseOne']} LXX + {counts['CampaignXXPhaseOne']} LXXI + {counts['CampaignXXIPhaseOne']} LXXII + {counts['CampaignXXIIPhaseOne']} LXXIII + {counts['CampaignXXIIIPhaseOne']} LXXIV + {counts['CampaignXXIVPhaseOne']} LXXV + {counts['CampaignXXVPhaseOne']} LXXVI + {counts['CampaignXXVIPhaseOne']} LXXVII + {counts['CampaignXXVIIPhaseOne']} LXXVIII + {counts['CampaignXXVIIPhaseTwo']} LXXIX + {counts['CampaignXXVIIPhaseThree']} LXXX); {len(expected)} axiom audit commands")
+    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + 245 LXIX + {counts['CampaignXIXPhaseOne']} LXX + {counts['CampaignXXPhaseOne']} LXXI + {counts['CampaignXXIPhaseOne']} LXXII + {counts['CampaignXXIIPhaseOne']} LXXIII + {counts['CampaignXXIIIPhaseOne']} LXXIV + {counts['CampaignXXIVPhaseOne']} LXXV + {counts['CampaignXXVPhaseOne']} LXXVI + {counts['CampaignXXVIPhaseOne']} LXXVII + {counts['CampaignXXVIIPhaseOne']} LXXVIII + {counts['CampaignXXVIIPhaseTwo']} LXXIX + {counts['CampaignXXVIIPhaseThree']} LXXX + {counts['TwoDefectNormalFormSanity']} LXXXI); {len(expected)} axiom audit commands")
     print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
     if args.kernel:
         result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
