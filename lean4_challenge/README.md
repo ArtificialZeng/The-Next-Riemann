@@ -13,7 +13,7 @@ With Elan, Lean v4.37.1 and Python 3.11+:
 
 ```sh
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
-lake exe cache get $(sed -n 's/^public import \(Mathlib[^ ]*\)$/\1/p' NextRiemannChallenge/Challenge.lean NextRiemannChallenge/SanityCheck.lean NextRiemannChallenge/QuantumPCP.lean NextRiemannChallenge/QuantumPCPSanity.lean NextRiemannChallenge/PolyUFZTFImplications.lean NextRiemannChallenge/PolyUFZTFToSchinzelH.lean | sort -u)
+lake exe cache get $(sed -n 's/^public import \(Mathlib[^ ]*\)$/\1/p' NextRiemannChallenge/Challenge.lean NextRiemannChallenge/SanityCheck.lean NextRiemannChallenge/QuantumPCP.lean NextRiemannChallenge/QuantumPCPSanity.lean NextRiemannChallenge/PolyUFZTFImplications.lean NextRiemannChallenge/PolyUFZTFToSchinzelH.lean NextRiemannChallenge/QLPEImplications.lean | sort -u)
 lake build
 python3 audit_spec.py --kernel
 sha256sum -c SHA256SUMS
@@ -85,3 +85,12 @@ The headline theorem is the literal conditional `polyUFZTF_implies_schinzelH (h 
 See the [Round LXIII report](../conjectures/next-century-agenda/round-lxiii/README.md), [antecedents firewall](../conjectures/next-century-agenda/round-lxiii/firewall.md), and [verification](../conjectures/next-century-agenda/round-lxiii/verification.txt). The formalization uses classical determinant-method antecedents rather than claiming a novel classical prime-power estimate.
 
 Verified on x86_64 Linux: 6,879 build jobs, zero warnings/errors, 247/247 audited theorem declarations (56 new), 13/13 SHA256 entries. The new proof module has 1,342 physical lines; the frozen specification remains 185 lines and the QuantumPCP specification remains 116 lines.
+
+
+## Round LXIV — QLPE exponent and complexity implications
+
+The six previous proof/specification modules are now all locked by exact SHA-256. The new [QLPEImplications.lean](NextRiemannChallenge/QLPEImplications.lean) proves the exact strict-majority inverse threshold from frozen QLPE, a common stretched-exponential-in-log lower bound for nonzero multiples of factorial, primorial and native LCM, and a genuine two-input polynomial DAG reduction from consecutive roots to a nonzero factorial multiple of linear gate overhead. Both resulting superpolylog lower bounds quantify over arbitrary fixed real constants and exponents. The small-prime witness and native ZMod register semantics prove a conditional quasipolynomial modular identity-test criterion; the algorithmic time bound is accounted for classically, not a separate formalized Turing machine theorem.
+
+Unconditional synthesis and magnitude bounds include binary signed constant construction, every register's bound 2^(2^s), an actual reused-wire factorial trace, and Fermat factor products. The source [firewall](../conjectures/next-century-agenda/round-lxiv/firewall.md) distinguishes Zhang's unconditional threshold-exponent obstruction below 3/2 from his fixed-zero-free-strip obstruction below 2. Even if RH holds, neither upper construction refutes exponent 2+ε. No direct counterexample was located, and QLPE remains open. See the [report](../conjectures/next-century-agenda/round-lxiv/README.md) and [verification](../conjectures/next-century-agenda/round-lxiv/verification.txt).
+
+Verified on x86_64 Linux: 6,901 build jobs, zero warnings/errors, 319/319 audited theorem declarations (72 new), 14/14 SHA256 entries. QLPEImplications.lean has 1,054 physical lines, while the two frozen specification files remain 185 and 116 lines.
