@@ -21,6 +21,10 @@ EF = ROOT / "NextRiemannChallenge/ExtendedFregeCompleteness.lean"
 PS = ROOT / "NextRiemannChallenge/ProofSystemFoundations.lean"
 COMP = ROOT / "NextRiemannChallenge/NativeTM2Composition.lean"
 PRIM = ROOT / "NextRiemannChallenge/NativeTM2Primitives.lean"
+TREE = ROOT / "NextRiemannChallenge/TreeHilbertSemantics.lean"
+INF = ROOT / "NextRiemannChallenge/NativeTM2Inference.lean"
+LOOP = ROOT / "NextRiemannChallenge/NativeTM2BoundedLoop.lean"
+PIPE = ROOT / "NextRiemannChallenge/NativeTM2TreePipeline.lean"
 LICENSE = ROOT / "THIRD_PARTY_LICENSE_APACHE_2_0.txt"
 FORBIDDEN = re.compile(r"\b(?:sorry|admit|axiom|sorryAx|native_decide|ofReduceBool|trustCompiler)\b")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
@@ -199,6 +203,66 @@ PRIM_REQUIRED = {
     'rawFormulaOK_native_time',
 }
 
+TREE_REQUIRED = {
+    'treeHilbertCandidate_sound',
+    'treeHilbertCandidate_complete',
+    'treeHilbertSerializedCandidate_eq',
+    'treeHilbertSerializedRun_all_workspace',
+    'treeHilbertSerializedRun_iterate',
+    'treeHilbertSerializedOrbit_polynomial',
+    'treeHilbertSerializedCandidate_sound',
+    'treeHilbertSerializedCandidate_complete',
+}
+
+INF_REQUIRED = {
+    'rawFormulaSplit_iff',
+    'rawFormulaSplit_decode',
+    'splitRawPacket_native',
+    'splitNativeRev_clock',
+    'splitRawPacket_success_iff',
+    'splitRawPacket_failure_iff',
+    'splitRawPacket_preserves_suffix',
+    'emitAx1_hilbert',
+    'emitAx2_hilbert',
+    'emitAx3_hilbert',
+    'emitAx1_empty_invalid_witness',
+    'rawMP_canonical_pair',
+    'rawMP_mismatch',
+    'mpPairFormula_sound',
+    'encodeMPPair_injective',
+    'rawMP_malformed_boundary',
+    'rawFormulaGuard_exact',
+    'rawFormulaGuard_valid',
+    'finishPacket_hit',
+    'finishPacket_bad_suffix',
+    'finishPacket_native_time',
+    'stripFinalHeader_native_time',
+}
+
+LOOP_REQUIRED = {
+    'NativeLoop.boundedIterate_native',
+    'NativeLoop.boundedIterate_native_clock',
+    'NativeLoop.linear_workspace_native_clock',
+    'NativeLoop.splitFuel_length',
+    'NativeLoop.iterateRaw_encode',
+    'bounded_reverse_native',
+    'unary_duplicate_exponential',
+    'unary_duplicate_not_native_polytime',
+}
+
+PIPE_REQUIRED = {
+    'treeHilbertInitWord_explicit',
+    'treeHilbertLoopInit_eq',
+    'treeHilbert_pipeline_eq',
+    'treeHilbertCandidate_native_of_pipeline',
+    'treeHilbertLoop_native_clock_of_step',
+    'treeHilbertInitialize_clock',
+    'treeHilbertFinalState_split_iff',
+    'treeHilbertFinishViaSplit_eq',
+    'treeHilbertFinishWord_native',
+    'treeHilbertCandidate_native_of_step',
+}
+
 TARGETS = {
     "SchinzelH", "PolyUFZTF", "StrongGoldbach", "MultiPointChowla",
     "OddZetaAlgebraicIndependence", "QLPE", "CliqueLowerBound",
@@ -235,6 +299,12 @@ def main():
             "c15d01d37e16b68c0d58d1f2db60f74672949510625cb9c0f55c65e94f8fd0f0", "frozen ExtendedFregeCompleteness.lean differs")
     require(hashlib.sha256(PS.read_bytes()).hexdigest() ==
             "04ffb6afe13ec0dd49fc0a1f188dfa4348c69ff8d53b15421b98f6026e476da7", "frozen ProofSystemFoundations.lean differs")
+    require(hashlib.sha256(COMP.read_bytes()).hexdigest() ==
+            "38ea31f4290e349c7e4c73567b1bd31363134a3af1e1e6e7e363abd558ddc582", "frozen NativeTM2Composition.lean differs")
+    require(hashlib.sha256(PRIM.read_bytes()).hexdigest() ==
+            "3bf9e516d7c16a2eeaed559a0447090e1002075761dc99f7c64d42dde4218a43", "frozen NativeTM2Primitives.lean differs")
+    require(hashlib.sha256(LICENSE.read_bytes()).hexdigest() ==
+            "a35ef45b0cfb4ae5808bef8a3ee8e470fd1db762d866dca557251c91b03d8321", "third-party license differs")
     qpcp = QPCP.read_text()
     qn = len(qpcp.splitlines())
     require(qn == 116 and qn < 250, f"frozen QuantumPCP.lean has {qn} lines (expected 116)")
@@ -252,7 +322,7 @@ def main():
             "missing inline Chowla quarantine label")
     lean_files = sorted(f for f in ROOT.rglob("*.lean")
                         if not any(part.startswith(".") for part in f.relative_to(ROOT).parts))
-    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT, QPCP, QPCP_SANITY, POLY, SCHINZEL, QLPE, EF, PS, COMP, PRIM},
+    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT, QPCP, QPCP_SANITY, POLY, SCHINZEL, QLPE, EF, PS, COMP, PRIM, TREE, INF, LOOP, PIPE},
             "unexpected Lean source module")
     for f in lean_files:
         require(not FORBIDDEN.search(f.read_text()), f"forbidden token in {f.name}")
@@ -297,7 +367,18 @@ def main():
     require(len(compnames) == len(set(compnames)) and len(primnames) == len(set(primnames)), "duplicate native theorem names")
     require(PRIM_REQUIRED <= set(primnames), "missing native primitive theorem(s): " + str(PRIM_REQUIRED - set(primnames)))
     require(not (ROOT / "NextRiemannChallenge/OptimalProofSystem.lean").exists(), "uninhabited new specification is forbidden")
-    names = names + ["QuantumPCP." + t for t in qnames] + pnames + snames + lnames + enames + psnames + compnames + primnames
+    require(len(compnames) == 20 and len(primnames) == 125, "frozen native theorem counts differ")
+    pat = r"^\s*(?:private\s+)?(?:theorem|lemma)\s+([\w.]+)"
+    treenames = re.findall(pat, TREE.read_text(), re.M)
+    infnames = re.findall(pat, INF.read_text(), re.M)
+    loopbody, rootbody = LOOP.read_text().split("end NativeLoop", 1)
+    loopnames = ["NativeLoop." + t for t in re.findall(pat, loopbody, re.M)] + re.findall(pat, rootbody, re.M)
+    pipenames = re.findall(pat, PIPE.read_text(), re.M)
+    require(TREE_REQUIRED <= set(treenames), "missing Tree-Hilbert semantic proof")
+    require(INF_REQUIRED <= set(infnames), "missing native inference proof")
+    require(LOOP_REQUIRED <= set(loopnames), "missing native loop proof")
+    require(PIPE_REQUIRED <= set(pipenames), "missing native pipeline proof")
+    names = names + ["QuantumPCP." + t for t in qnames] + pnames + snames + lnames + enames + psnames + compnames + primnames + treenames + infnames + loopnames + pipenames
     require(len(names) == len(set(names)), "duplicate fully qualified proof names")
     expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
     require(len(expected) == len(set(expected)), "duplicate axiom checks")
@@ -317,8 +398,8 @@ def main():
                ROOT / "audit_spec.py", ROOT / "lake-manifest.json", LICENSE] if f.is_file()}
     require(actual == set(entries), "manifest coverage differs from package files")
     print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
-    print(f"PASS: QuantumPCP.lean = {qn} total lines; all nine frozen module hashes match")
-    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives); {len(expected)} axiom audit commands")
+    print(f"PASS: QuantumPCP.lean = {qn} total lines; all eleven frozen module hashes match")
+    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline); {len(expected)} axiom audit commands")
     print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
     if args.kernel:
         result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
