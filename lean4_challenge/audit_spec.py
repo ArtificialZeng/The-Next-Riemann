@@ -30,6 +30,7 @@ NEW_MODULES = (
     "NativeTM2MPBranch", "NativeTM2Dispatch", "OptimalProofSystem", "OptimalProofSystemSanity",
     "CampaignXIXPhaseOne",
     "CampaignXXPhaseOne",
+    "CampaignXXIPhaseOne",
 )
 NEW_FILES = {name: ROOT / f"NextRiemannChallenge/{name}.lean" for name in NEW_MODULES}
 OPT = NEW_FILES["OptimalProofSystem"]
@@ -333,6 +334,8 @@ def main():
                 f"frozen {module}.lean differs")
     require(hashlib.sha256(NEW_FILES["CampaignXIXPhaseOne"].read_bytes()).hexdigest() ==
             "c2c08aedce8c73ce8c9ea1b64b5e353c837b12a3c20dc30a21613765ce0a4c41", "frozen CampaignXIXPhaseOne.lean differs")
+    require(hashlib.sha256(NEW_FILES["CampaignXXPhaseOne"].read_bytes()).hexdigest() ==
+            "bc7e9afc5bc76635318d3be18a6a42ad5b20d4e36ff5792e4785946b56268d90", "frozen CampaignXXPhaseOne.lean differs")
     require(hashlib.sha256(LICENSE.read_bytes()).hexdigest() ==
             "a35ef45b0cfb4ae5808bef8a3ee8e470fd1db762d866dca557251c91b03d8321", "third-party license differs")
     qpcp = QPCP.read_text()
@@ -439,6 +442,8 @@ def main():
             found = (re.findall(pat, root_body + other_body, re.M) +
                      ["CampaignXIX." + t for t in re.findall(pat, degree_body, re.M)] +
                      ["CampaignXX." + t for t in re.findall(pat, campaign_body, re.M)])
+        elif mod == "CampaignXXIPhaseOne":
+            found = ["CampaignXXI." + t for t in re.findall(pat, source, re.M)]
         else:
             found = re.findall(pat, source, re.M)
         counts[mod] = len(found)
@@ -452,7 +457,7 @@ def main():
              "noOptimalProofSystem_implies_noPOptimalProofSystem",
              "noOptimalProofSystem_implies_noPolyBoundedProofSystem"} <= set(new_names),
             "missing unconditional proof-system closure or hierarchy theorem")
-    require(sum(v for k, v in counts.items() if k not in {"CampaignXIXPhaseOne", "CampaignXXPhaseOne"}) == 245,
+    require(sum(v for k, v in counts.items() if k not in {"CampaignXIXPhaseOne", "CampaignXXPhaseOne", "CampaignXXIPhaseOne"}) == 245,
             "frozen LXIX proof count differs")
     require(counts["CampaignXIXPhaseOne"] == 60, "Round LXX proof count differs")
     require({"dyadicPrimeCard_log_bound", "exists_dyadic_prime_density_ratio",
@@ -485,6 +490,20 @@ def main():
              "CampaignXX.landau_conditional_count_finite_positive",
              "CampaignXX.singleton_conditional_all_escape_refuted"} <= set(new_names),
             "missing Campaign XX crucible boundary or bridge theorem")
+    require(counts["CampaignXXIPhaseOne"] == 115, "Round LXXII proof count differs")
+    require({"CampaignXXI.hall_identity_matrix2", "CampaignXXI.hall_matrix3_nonzero",
+             "CampaignXXI.inverseCommutator_scalar_undefined", "CampaignXXI.inverseCommutator_matrix2_defined",
+             "CampaignXXI.invZeroDAG_vacuous_but_not_identity", "CampaignXXI.inverseProduct_not_same_partial_map",
+             "CampaignXXI.repeatedSquareDAG_input_tree_size", "CampaignXXI.productReflexivityDAG_bad_idempotents",
+             "CampaignXXI.centralBitCliqueLowerBound_iff", "CampaignXXI.intSLPEmbed_registers",
+             "CampaignXXI.qlpe_intSLPEmbed_half_modular_nonzero",
+             "CampaignXXI.independent_sidecar_optimality_collapse", "CampaignXXI.independent_sidecar_pOptimality_collapse",
+             "CampaignXXI.doubleSquareDAG_tableau_length", "CampaignXXI.doubleSquareDAG_short_nonidentity",
+             "CampaignXXI.no_native_exact_register_materializer", "CampaignXXI.polynomialExplicitTableau_refuted",
+             "CampaignXXI.explicitRatTape_injective", "CampaignXXI.ncDAGCode_injective",
+             "CampaignXXI.inverseDoubleSquareDAG_last_den", "CampaignXXI.inverseDoubleSquareDAG_final_entry_abs_le_one",
+             "CampaignXXI.invertPrimeDAG_rational_defined", "CampaignXXI.invertPrimeDAG_mod_undefined"} <= set(new_names),
+            "missing Campaign XXI semantic or certificate obstruction")
     names += new_names
     require(len(names) == len(set(names)), "duplicate fully qualified proof names")
     expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
@@ -505,9 +524,9 @@ def main():
                ROOT / "audit_spec.py", ROOT / "lake-manifest.json", LICENSE] if f.is_file()}
     require(actual == set(entries), "manifest coverage differs from package files")
     print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
-    print(f"PASS: QuantumPCP.lean = {qn} total lines; all twenty-four frozen module hashes match")
+    print(f"PASS: QuantumPCP.lean = {qn} total lines; all twenty-five frozen module hashes match")
     print(f"PASS: OptimalProofSystem.lean = {opt_lines} total lines; all six required definitions and native inhabitant audit present")
-    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + 245 LXIX + {counts['CampaignXIXPhaseOne']} LXX + {counts['CampaignXXPhaseOne']} LXXI); {len(expected)} axiom audit commands")
+    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + 245 LXIX + {counts['CampaignXIXPhaseOne']} LXX + {counts['CampaignXXPhaseOne']} LXXI + {counts['CampaignXXIPhaseOne']} LXXII); {len(expected)} axiom audit commands")
     print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
     if args.kernel:
         result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
