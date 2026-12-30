@@ -13,7 +13,7 @@ With Elan, Lean v4.37.1 and Python 3.11+:
 
 ```sh
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
-lake exe cache get $(sed -n 's/^public import \(Mathlib[^ ]*\)$/\1/p' NextRiemannChallenge/Challenge.lean NextRiemannChallenge/SanityCheck.lean NextRiemannChallenge/QuantumPCP.lean NextRiemannChallenge/QuantumPCPSanity.lean NextRiemannChallenge/PolyUFZTFImplications.lean NextRiemannChallenge/PolyUFZTFToSchinzelH.lean NextRiemannChallenge/QLPEImplications.lean NextRiemannChallenge/ExtendedFregeCompleteness.lean | sort -u)
+lake exe cache get $(sed -n 's/^public import \(Mathlib[^ ]*\)$/\1/p' NextRiemannChallenge/Challenge.lean NextRiemannChallenge/SanityCheck.lean NextRiemannChallenge/QuantumPCP.lean NextRiemannChallenge/QuantumPCPSanity.lean NextRiemannChallenge/PolyUFZTFImplications.lean NextRiemannChallenge/PolyUFZTFToSchinzelH.lean NextRiemannChallenge/QLPEImplications.lean NextRiemannChallenge/ExtendedFregeCompleteness.lean NextRiemannChallenge/ProofSystemFoundations.lean | sort -u)
 lake build
 python3 audit_spec.py --kernel
 sha256sum -c SHA256SUMS
@@ -105,3 +105,10 @@ The actual frozen Boolean DAG compiles to one fresh legal extension line per wir
 See the [Round LXV report](../conjectures/next-century-agenda/round-lxv/README.md), [priority firewall](../conjectures/next-century-agenda/round-lxv/firewall.md), and [verification](../conjectures/next-century-agenda/round-lxv/verification.txt). The strict claims firewall documents an October 2026 unverified NP≠coNP claim with an EF consequence if valid, and distinguishes that claim from accepted resolution. The lower-bound targets remain unproved here.
 
 Verified on x86_64 Linux: 6,903 build jobs, zero warnings/errors, 386/386 audited theorem declarations (67 new), 15/15 SHA256 entries. ExtendedFregeCompleteness.lean has 874 physical lines. The frozen specifications remain 185 and 116 lines.
+
+
+## Round LXVI — native Cook–Reckhow foundations (Outcome B)
+
+Eight previous proof/specification modules are SHA-256 locked. [ProofSystemFoundations.lean](NextRiemannChallenge/ProofSystemFoundations.lean) adds 114 checked foundational theorems (500 total), not a new open proof-system specification. Canonical binary formula/proof serialization is injective and has exact bit-width-sensitive length bounds; the raw, total executable PlainFrege candidate is verified sound and complete for frozen Formula/FregeRule and rejects malformed input. Native TM2 resource theorems show a finite reachable symbol catalogue and exact polynomial output length from actual machine syntax and step iteration. Real native constant and infinite-image input-dependent transducers expose the independence of soundness, completeness and polynomial clock. Conditional length-simulation hierarchy theorems are verified.
+
+The decisive missing step remains a native `TM2ComputableInPolyTime` witness for the entire sound-and-complete raw Frege candidate. The pinned library explicitly leaves generic composition in `Wanted/`; executable Lean alone does not constitute a uniform TM2 clock. Accordingly **no OptimalProofSystem.lean or new universal open proof-system proposition is admitted**. This is a checked engineering frontier, not a mathematical impossibility result or a proof of NP vs coNP. See [Round LXVI report](../conjectures/next-century-agenda/round-lxvi/README.md), [firewall](../conjectures/next-century-agenda/round-lxvi/firewall.md) and [verification](../conjectures/next-century-agenda/round-lxvi/verification.txt).

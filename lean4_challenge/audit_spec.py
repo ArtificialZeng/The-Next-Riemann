@@ -18,6 +18,7 @@ POLY = ROOT / "NextRiemannChallenge/PolyUFZTFImplications.lean"
 SCHINZEL = ROOT / "NextRiemannChallenge/PolyUFZTFToSchinzelH.lean"
 QLPE = ROOT / "NextRiemannChallenge/QLPEImplications.lean"
 EF = ROOT / "NextRiemannChallenge/ExtendedFregeCompleteness.lean"
+PS = ROOT / "NextRiemannChallenge/ProofSystemFoundations.lean"
 FORBIDDEN = re.compile(r"\b(?:sorry|admit|axiom|sorryAx|native_decide|ofReduceBool)\b")
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 REQUIRED = {
@@ -122,6 +123,54 @@ EF_REQUIRED = {
     "repeatedConjCircuit_tseitin_compression",
 }
 
+PS_REQUIRED = {
+    'tm2_stepAux_length_bound',
+    'tm2_exists_step_length_bound',
+    'tm2_iterate_length_bound',
+    'tm2_output_length_bound',
+    'tm2_polytime_encoded_output_length_bound',
+    'tm2_polytime_output_length_bound',
+    'tm2_polytime_encoded_output_power_bound',
+    'finite_reachable_symbols',
+    'empty_encoding_accepts_every_function',
+    'empty_bit_encoding_not_injective',
+    'encodeFormula_injective',
+    'encodeFormula_exact_length',
+    'encodeFormula_length_bound',
+    'encodeFormula_unbounded_variable_index',
+    'encodeFormulaList_injective',
+    'efrege_binary_record_bit_width_bound',
+    'decodeFormula_iff',
+    'checkFregeRule_iff',
+    'checkPlainFrege_iff',
+    'parsedProofOutput_sound',
+    'parsedProofOutput_complete',
+    'decodePlainCertificate_iff',
+    'encodePlainCertificate_injective',
+    'rawFregeCandidate_sound',
+    'rawFregeCandidate_complete',
+    'rawFregeCandidate_invalid_bottom',
+    'rawFregeCandidate_valid_axiom',
+    'polybounded_proofs_simulate_native',
+    'native_translation_implies_length_simulation',
+    'constWordOutputs_steps',
+    'Pconst_sound',
+    'Pconst_incomplete',
+    'Pconst_native_time',
+    'Pbad_unsound',
+    'Pbad_native_time',
+    'Pchain_native_time',
+    'Pchain_sound',
+    'Pchain_incomplete',
+    'Pchain_replicate_injective',
+    'Pchain_bit_distinct',
+    'no_length_optimal_implies_no_polybounded',
+    'no_length_optimal_implies_no_native_poptimal',
+    'decodePlainCertificate_reject_trailing',
+    'decodeNatBinaryPrefix_reject_noncanonical_zero',
+    'decodeFormula_reject_unused_tag',
+}
+
 TARGETS = {
     "SchinzelH", "PolyUFZTF", "StrongGoldbach", "MultiPointChowla",
     "OddZetaAlgebraicIndependence", "QLPE", "CliqueLowerBound",
@@ -154,6 +203,8 @@ def main():
             "aafee1684ed56195e3cccddd0e3426beab8082eddcc683e262cec0fa658fd24a", "frozen PolyUFZTFToSchinzelH.lean differs")
     require(hashlib.sha256(QLPE.read_bytes()).hexdigest() ==
             "2a7e64afcc50fb9d332941cec5a870ffde7463b199437f41893bf62ac0d7cb70", "frozen QLPEImplications.lean differs")
+    require(hashlib.sha256(EF.read_bytes()).hexdigest() ==
+            "c15d01d37e16b68c0d58d1f2db60f74672949510625cb9c0f55c65e94f8fd0f0", "frozen ExtendedFregeCompleteness.lean differs")
     qpcp = QPCP.read_text()
     qn = len(qpcp.splitlines())
     require(qn == 116 and qn < 250, f"frozen QuantumPCP.lean has {qn} lines (expected 116)")
@@ -171,7 +222,7 @@ def main():
             "missing inline Chowla quarantine label")
     lean_files = sorted(f for f in ROOT.rglob("*.lean")
                         if not any(part.startswith(".") for part in f.relative_to(ROOT).parts))
-    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT, QPCP, QPCP_SANITY, POLY, SCHINZEL, QLPE, EF},
+    require(set(lean_files) == {ROOT / "NextRiemannChallenge.lean", CHALLENGE, SANITY, AUDIT, QPCP, QPCP_SANITY, POLY, SCHINZEL, QLPE, EF, PS},
             "unexpected Lean source module")
     for f in lean_files:
         require(not FORBIDDEN.search(f.read_text()), f"forbidden token in {f.name}")
@@ -203,10 +254,13 @@ def main():
     enames = re.findall(r"^\s*(?:private\s+)?(?:theorem|lemma)\s+([\w.]+)", EF.read_text(), re.M)
     require(EF_REQUIRED <= set(enames), "missing completeness theorem(s): " + str(EF_REQUIRED - set(enames)))
     require(len(enames) == len(set(enames)), "duplicate EF companion declaration name")
-    require(len(names) == 52 and len(qnames) == 89 and len(pnames) == 50 and len(snames) == 56 and len(lnames) == 72, "frozen proof counts differ")
+    psnames = re.findall(r"^\s*(?:private\s+)?(?:theorem|lemma)\s+([\w.]+)", PS.read_text(), re.M)
+    require(PS_REQUIRED <= set(psnames), "missing proof-system foundation theorem(s): " + str(PS_REQUIRED - set(psnames)))
+    require(len(psnames) == len(set(psnames)), "duplicate foundation declaration name")
+    require(len(names) == 52 and len(qnames) == 89 and len(pnames) == 50 and len(snames) == 56 and len(lnames) == 72 and len(enames) == 67, "frozen proof counts differ")
     require("theorem polyUFZTF_implies_schinzelH (h : PolyUFZTF) : SchinzelH" in SCHINZEL.read_text(),
             "literal headline signature missing")
-    names = names + ["QuantumPCP." + t for t in qnames] + pnames + snames + lnames + enames
+    names = names + ["QuantumPCP." + t for t in qnames] + pnames + snames + lnames + enames + psnames
     require(len(names) == len(set(names)), "duplicate fully qualified proof names")
     expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
     require(len(expected) == len(set(expected)), "duplicate axiom checks")
@@ -226,8 +280,8 @@ def main():
                ROOT / "audit_spec.py", ROOT / "lake-manifest.json"] if f.is_file()}
     require(actual == set(entries), "manifest coverage differs from package files")
     print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
-    print(f"PASS: QuantumPCP.lean = {qn} total lines; all seven frozen module hashes match")
-    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF); {len(expected)} axiom audit commands")
+    print(f"PASS: QuantumPCP.lean = {qn} total lines; all eight frozen module hashes match")
+    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations); {len(expected)} axiom audit commands")
     print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
     if args.kernel:
         result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
