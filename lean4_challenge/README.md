@@ -198,3 +198,21 @@ Email: ShawnZengAI@outlook.com
 [CampaignXXVIIPhaseOne.lean](NextRiemannChallenge/CampaignXXVIIPhaseOne.lean) uses actual Mathlib basis partitions of labelled occurrences and arbitrary two-block repartitions. TwoDefectNormalForm asks for one rainbow root accessible from every valid partition with maximum color defect ≤starting defect+2. Actual field-uniform greedy dead-end, full Fano characteristic profile and representation obstruction, no zero/one-defect Latin path, explicit two-defect path and a complete 216-state kernel certificate of rank-three identical-basis normal form calibrate the law. Conditional projections give frozen one-copy Rota and quadratic White label-multiset paths for represented bases in degrees k≥rank through exact rank padding and occurrence matching. Unrestricted n² allowance is precisely Rota plus square quadratic connectivity; +2 remains open and survives reported finite searches. This is a Phase-2 falsification target, not a new SSS+ seat, full White resolution or established logical independence. Symmetric White is excluded.
 
 143 new named theorems, 2,249 total. All 31 inherited Lean modules and Apache license byte-locked. See [report and finite replay](../conjectures/next-century-agenda/round-lxxviii/README.md), [firewall](../conjectures/next-century-agenda/round-lxxviii/firewall.md), [six-gate decision](../conjectures/next-century-agenda/round-lxxviii/six-gate-audit.md), [verification](../conjectures/next-century-agenda/round-lxxviii/verification.txt).
+
+## Round LXXIX — Campaign XXVII Phase 2 (provisional pass)
+
+Author: Zijian Zeng
+Affiliation: PhD in Computer Science, Institute of Computer Science and Digital Innovation, UCSI University, Kuala Lumpur, 56000, MALAYSIA
+ORCID: 0000-0002-6038-5155
+Email: ShawnZengAI@outlook.com
+
+[Phase 2 crucible and reproducibility appendix](../conjectures/next-century-agenda/round-lxxix/README.md).
+No core statement or inherited module changed. CampaignXXVIIPhaseTwo.lean
+adds 132 named theorems: exact basin/level-two equivalence, symmetric basis
+swap and field-uniform plateau, all-rank identical-basis monotone repair,
+local improper-square repair, unconditional rank-four zero-excess common
+root, nonmatroidal exact defect-three saddle, and a genuine low-degree
+buffer projection obstruction. The global all-rank signed Latin-square
+connectivity ingredient is published external mathematics (not a new
+kernel theorem). No proof or refutation of the frozen universal +2 law,
+no collapse from the unbounded represented conjunction, no SSS+ admission.
