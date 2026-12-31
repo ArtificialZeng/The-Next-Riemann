@@ -294,3 +294,7 @@ The [standalone law](NextRiemannChallenge/ThreeComplementCurrent.lean) asks for 
 ## Round LXXXVI: correction to Specification #5
 
 The [refutation](NextRiemannChallenge/ThreeComplementCurrentRefutation.lean) proves that expanding six Petersen vertices into triangles can force exactly four rows. Expanding all ten eliminates every compatible sum over ℤ/5 even with all six rows. Both classical conclusions still hold on that graph. The prior projected implications and family theorems stand; the universal law does not. [Post-mortem](../conjectures/next-century-agenda/round-lxxxvi/refutation-dossier.md) · [Exact finite replay](../conjectures/next-century-agenda/round-lxxxvi/six-gate-audit.md).
+
+## Round LXXXVII · Boolean Fourier analysis and XOR communication
+
+**Outcome A: spectral flat routing is refuted.** [CampaignXXIXPhaseOne](NextRiemannChallenge/CampaignXXIXPhaseOne.lean) derives FEI and the monochromatic affine formulation of XOR log-rank from one exponential moment. Odd majority defeats even the unpenalized first moment, and also rules out linear influence bounds for either exact positive conical fibre cost. Neither classical conjecture is refuted. [Proof guide and scope](../conjectures/next-century-agenda/round-lxxxvii/README.md).
