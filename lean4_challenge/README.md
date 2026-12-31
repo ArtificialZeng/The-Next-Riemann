@@ -310,3 +310,13 @@ tests one signed flow with cap 4 on edges in small cuts and cap 2 elsewhere.
 Both Tutte projections are conditional. The integral cut criterion, modular lift,
 sharp parallel-core obstruction and JLPT prescribed-boundary separation are
 unconditional. The universal mixed-cap assertion remains unresolved. No promotion.
+
+## Round XC — Sharpness and reductions for cut-localized flows
+
+[Campaign XXXI, Phase 2](../conjectures/next-century-agenda/round-xc/README.md)
+keeps the Phase 1 law unchanged. Each coordinate of (3,4,2) is necessary.
+A two-cut contraction can tighten the surviving mate, but any localized
+solution downstairs lifts, so it suffices to test graphs without one- or
+two-edge cuts. Block factorization, subdivision and loop reductions, the
+even and two-odd cases, and exact interface tests are kernel theorems.
+The finite searches are separate evidence. The universal law remains open.
