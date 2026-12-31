@@ -390,3 +390,12 @@ proves equivalence with the frozen Campaign XXXII law, the reduced-domain
 criterion, and conditional implications to Berge–Fulkerson, Fan–Raspaud
 and five-row cycle double covers, including arbitrary bridgeless multigraphs.
 The law remains unproved. [Promotion dossier](../conjectures/next-century-agenda/round-xcvi/promotion-dossier.md).
+
+## Round XCVII · Campaign XXXIII Phase 1: Outcome A
+
+[The 53-vertex obstruction](../conjectures/next-century-agenda/round-xcvii/README.md)
+refutes PrefixTriBalancedCSS. Any order balanced at every step incurs at least
+114 backward arcs against 227 missing pairs, even without intermediate budget
+checks. Both classical conclusions hold on this graph. The single-vertex and
+two weaker ordering tests pass here, not necessarily universally. The module
+adds 28 audited proofs; there is no new standalone registration.

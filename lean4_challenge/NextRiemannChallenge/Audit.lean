@@ -51,6 +51,7 @@ public import NextRiemannChallenge.CampaignXXXIIPhaseOne
 public import NextRiemannChallenge.CampaignXXXIIPhaseTwo
 public import NextRiemannChallenge.CampaignXXXIIPhaseThree
 public import NextRiemannChallenge.AlternatingSeamCoverSanity
+public import NextRiemannChallenge.CampaignXXXIIIPhaseOne
 
 #print axioms NextRiemannChallenge.admissible_twin_primes
 #print axioms NextRiemannChallenge.not_admissible_consecutive
@@ -4430,3 +4431,32 @@ public import NextRiemannChallenge.AlternatingSeamCoverSanity
 #print axioms NextRiemannChallenge.AlternatingSeamCover.spec_petersen_sharp
 #print axioms NextRiemannChallenge.AlternatingSeamCover.spec_celmins_swart_obstruction
 #print axioms NextRiemannChallenge.AlternatingSeamCover.spec_cdc_nonextendable
+
+#print axioms NextRiemannChallenge.CampaignXXXIII.step_partition_eq_t
+#print axioms NextRiemannChallenge.CampaignXXXIII.total_of_good
+#print axioms NextRiemannChallenge.CampaignXXXIII.missing_invariant
+#print axioms NextRiemannChallenge.CampaignXXXIII.block_rules
+#print axioms NextRiemannChallenge.CampaignXXXIII.sizes
+#print axioms NextRiemannChallenge.CampaignXXXIII.degree_bounds
+#print axioms NextRiemannChallenge.CampaignXXXIII.profile
+#print axioms NextRiemannChallenge.CampaignXXXIII.profile_totals
+#print axioms NextRiemannChallenge.CampaignXXXIII.earlier_block
+#print axioms NextRiemannChallenge.CampaignXXXIII.last_outside
+#print axioms NextRiemannChallenge.CampaignXXXIII.forced_tail
+#print axioms NextRiemannChallenge.CampaignXXXIII.balanced_cost
+#print axioms NextRiemannChallenge.CampaignXXXIII.trap_missing
+#print axioms NextRiemannChallenge.CampaignXXXIII.balance_excludes_total
+#print axioms NextRiemannChallenge.CampaignXXXIII.trap_no_order
+#print axioms NextRiemannChallenge.CampaignXXXIII.prefixTriBalancedCSS_refuted
+#print axioms NextRiemannChallenge.CampaignXXXIII.natural_prefix
+#print axioms NextRiemannChallenge.CampaignXXXIII.trap_prefixCHCCSS
+#print axioms NextRiemannChallenge.CampaignXXXIII.trap_global
+#print axioms NextRiemannChallenge.CampaignXXXIII.trap_vertex
+#print axioms NextRiemannChallenge.CampaignXXXIII.trap_chc
+#print axioms NextRiemannChallenge.CampaignXXXIII.trap_css
+#print axioms NextRiemannChallenge.CampaignXXXIII.trap_balanced_only
+#print axioms NextRiemannChallenge.CampaignXXXIII.exact_diagnosis
+#print axioms NextRiemannChallenge.CampaignXXXIII.prefixTriBalancedCSS_implies_hereditary_chc3
+#print axioms NextRiemannChallenge.CampaignXXXIII.prefixTriBalancedCSS_implies_css
+#print axioms NextRiemannChallenge.CampaignXXXIII.prefixCHCCSS_implies_chc3
+#print axioms NextRiemannChallenge.CampaignXXXIII.prefixTriBalancedCSS_implies_chc3
