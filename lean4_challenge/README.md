@@ -368,3 +368,14 @@ compatible witnesses. A connected Celmins–Swart cover fails all twenty
 designations, but another cover on that graph works. A four-cover does
 not justify appending two rows. The graph-level index-four implication
 and the universal law remain open. [Evidence and limits](../conjectures/next-century-agenda/round-xciv/README.md).
+
+## Round XCV — AlternatingSeamCover, Phase 3
+
+[CampaignXXXIIPhaseThree](NextRiemannChallenge/CampaignXXXIIPhaseThree.lean)
+proves a seven-bit gluing calculus, the crossed W-chain separation for every
+length, and closure under arbitrary binary sums and reversed fusion of the
+Petersen fragment. The latter gives simple connected non-Tait examples of
+order 12n + 22. Cubic five-row covers project to arbitrary bridgeless
+multigraphs, including loops, so the frozen seam conjecture implies the
+general five-row conjecture. These are family results and conditional
+implications, not a universal existence proof. [Evidence and scope](../conjectures/next-century-agenda/round-xcv/README.md).
