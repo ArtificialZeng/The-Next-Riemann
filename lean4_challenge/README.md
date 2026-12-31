@@ -33,6 +33,7 @@ The Lake library uses targeted Mathlib imports, with both implicit-inference opt
 | #4 | [TwoDefectNormalForm.lean](NextRiemannChallenge/TwoDefectNormalForm.lean) | 75 | **Original, Open*, 3-Phase Crucible Verified**; referee-approved benchmark promotion, not a unilateral SSS+ seat |
 | #5 | [ThreeComplementCurrent.lean](NextRiemannChallenge/ThreeComplementCurrent.lean) | 79 | **REFUTED (Round LXXXVI: 22-vertex kernel counterexample to k=3; 30-vertex Truncated Petersen refutes ALL budgets k over ZMod 5; frozen spec preserved byte-identical)** |
 | #6 | [CutLocalizedFiveFlow.lean](NextRiemannChallenge/CutLocalizedFiveFlow.lean) | 70 | **Original, Open*, 3-Phase Crucible Verified**; referee-approved benchmark, not an SSS+ seat |
+| #7 | [AlternatingSeamCover.lean](NextRiemannChallenge/AlternatingSeamCover.lean) | 72 | **Original, Open*, 3-Phase Crucible Verified**; referee-authorized benchmark, not an SSS+ seat |
 
 Specification #4 uses actual Mathlib bases and labelled occurrences, with all
 blocks valid throughout and a common rainbow endpoint at cap D(P)+2. Its
@@ -379,3 +380,13 @@ order 12n + 22. Cubic five-row covers project to arbitrary bridgeless
 multigraphs, including loops, so the frozen seam conjecture implies the
 general five-row conjecture. These are family results and conditional
 implications, not a universal existence proof. [Evidence and scope](../conjectures/next-century-agenda/round-xcv/README.md).
+
+## Round XCVI — Specification #7: AlternatingSeamCover
+
+Six perfect matchings double-cover the edges. The first three determine
+which edges three even subgraphs must avoid, hit once, or hit once or twice.
+The [sanity module](NextRiemannChallenge/AlternatingSeamCoverSanity.lean)
+proves equivalence with the frozen Campaign XXXII law, the reduced-domain
+criterion, and conditional implications to Berge–Fulkerson, Fan–Raspaud
+and five-row cycle double covers, including arbitrary bridgeless multigraphs.
+The law remains unproved. [Promotion dossier](../conjectures/next-century-agenda/round-xcvi/promotion-dossier.md).
