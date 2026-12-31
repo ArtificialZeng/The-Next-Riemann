@@ -399,3 +399,13 @@ refutes PrefixTriBalancedCSS. Any order balanced at every step incurs at least
 checks. Both classical conclusions hold on this graph. The single-vertex and
 two weaker ordering tests pass here, not necessarily universally. The module
 adds 28 audited proofs; there is no new standalone registration.
+
+## Round XCVIII · Campaign XXXIV Phase 1
+
+[PrefixCHCCSS](../conjectures/next-century-agenda/round-xcviii/README.md)
+uses the exact frozen ordering predicate, not the refuted split inequalities.
+The 71 audited results include both projections, initial restrictions, strong
+connectivity reduction, homogeneous lexicographic substitution, sharp recursive
+four-cycle powers with optimality, and failures of individual ordering methods.
+Universal terminal-only CSS under every-step CHC is equivalent to the full law.
+Finite tests are not proofs of the universal law. No standalone registration.
