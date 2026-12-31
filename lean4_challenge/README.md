@@ -268,3 +268,7 @@ of the three-phase flagship results. The stronger all-rank common-root
 cap is max(D,2) for intrinsic complete flags. The unrestricted
 representable statement remains Open*: this is approved benchmark
 promotion, not unilateral SSS+ admission or a universal proof.
+
+## Round LXXXII — Campaign XXVIII: post-Petersen three-complement current crucible
+
+The new [CampaignXXVIIIPhaseOne](NextRiemannChallenge/CampaignXXVIIIPhaseOne.lean) module proposes the **Three Complement Current Law** on actual finite bridgeless cubic multigraphs: a six-perfect-matching double cover supports a nowhere-zero sum of at most three complement-supported modular-5 circulations. It projects to both TutteFiveFlow and BergeFulkerson, has exact threshold two iff Class 1, and has kernel-checked Petersen, Flower J5 and primary 52-vertex witnesses. Exact fixed-cover/fixed-triple obstructions and disjoint edge-occurrence semantics prevent a vacuous wrapper. This is a provisional Phase-1 research candidate, not a proof of either universal conjecture, a new minimal specification, Master Seat or SSS+ tier. See the [Round LXXXII dossier](../conjectures/next-century-agenda/round-lxxxii/README.md) and source firewall for precise antecedents (notably Ulyanov's oriented-cover programme), reproducible finite search, and open reverse implication.
