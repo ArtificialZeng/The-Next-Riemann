@@ -341,3 +341,18 @@ loopless inputs with every nonempty cut of size at least three and at least
 four odd-degree vertices. The two Tutte implications are conditional.
 [Promotion dossier](../conjectures/next-century-agenda/round-xcii/promotion-dossier.md).
 Neither universal truth nor logical independence is claimed.
+
+### Round XCIII · Campaign XXXII, Phase 1
+
+[Alternating seam covers](NextRiemannChallenge/CampaignXXXIIPhaseOne.lean)
+couple a six-matching double cover to a five-row cycle double cover.
+The diagonal avoidance strengthening is **equivalent to Petersen coloring**.
+The unstrengthened condition holds on the non-Petersen-colorable 52-vertex
+chain base. Neither arbitrary five-row covers nor arbitrary unordered six-row
+covers always extend. These are witness-level separations, not independence
+of the universal statements. [Phase 1 dossier](../conjectures/next-century-agenda/round-xciii/README.md).
+No new standalone specification.
+
+In fact, the other three matchings always give the residual Klein flow.
+For a fixed ordered BF cover the exact remaining test is one binary circulation
+forced to 1 on D₀ and 0 on D₂ (`extension_iff_parity_fill`).
