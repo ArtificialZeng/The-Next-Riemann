@@ -276,3 +276,12 @@ The new [CampaignXXVIIIPhaseOne](NextRiemannChallenge/CampaignXXVIIIPhaseOne.lea
 ## Round LXXXIII — Campaign XXVIII Phase 2: cuts, hyperplanes and all odd Flowers
 
 The [Phase Two module](NextRiemannChallenge/CampaignXXVIIIPhaseTwo.lean) keeps the frozen threshold-three candidate exactly unchanged. It proves actual cubic three-cut cap reduction under joint current compatibility, automatic matching-only port alignment, index/scale/isomorphism invariance, and a genuine Petersen multi-cut marginal-vs-joint obstruction. **Every odd Isaacs Flower J_(2m+1), m ≥ 2, is simple, connected, bridgeless, non-Class-1 and has exact active threshold three**, with a uniform native six-cover/current construction. An actual J7 fixed cover has exact threshold four, and the linear hyperplane characterization has a sharp five-versus-six field-size boundary. The all-cover and hard-snark gauntlet supports provisional Phase 3 advancement, not a universal theorem or a new benchmark/seat. See the [Round LXXXIII dossier](../conjectures/next-century-agenda/round-lxxxiii/README.md).
+
+## Round LXXXIV — Campaign XXVIII Phase 3: exact two-cut closure, all crossed W-chains and oriented-cover separation
+
+Author: Zijian Zeng
+Affiliation: PhD in Computer Science, Institute of Computer Science and Digital Innovation, UCSI University, Kuala Lumpur, 56000, MALAYSIA
+ORCID: 0000-0002-6038-5155
+Email: ShawnZengAI@outlook.com
+
+The [Phase Three module](NextRiemannChallenge/CampaignXXVIIIPhaseThree.lean) adds 170 audited named theorems, preserving the frozen three-current law. It gives actual cubic bridgeless two-cut caps, exact restriction and compatible gluing, and unconditional same-budget reductions at 2- and 3-cuts with an explicit bipartite Tait-colored opposite cap. The normalized marked-edge alphabet has ten possible local codes. Every source crossed W-chain of order 52+8k has exact active minimum three, is bridgeless and is not Petersen-colorable, proved uniformly in the kernel with native incidence and boundary relations. Fixed-cover integer o6c4c and active-three feasibility separate in both directions; the distinct-six-matching reverse example has exact minimum three. The [Phase Three dossier](../conjectures/next-century-agenda/round-lxxxiv/README.md) records 101 exact graph instances and orientation/profile replay. Outcome C is a recommendation for independent benchmark-promotion review only: no universal proof, new standalone specification, seat, or unilateral promotion is made.
