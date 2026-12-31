@@ -32,6 +32,7 @@ The Lake library uses targeted Mathlib imports, with both implicit-inference opt
 | #3 | [OptimalProofSystem.lean](NextRiemannChallenge/OptimalProofSystem.lean) | 67 | Native Cook–Reckhow / Krajíček–Pudlák specifications; Open* |
 | #4 | [TwoDefectNormalForm.lean](NextRiemannChallenge/TwoDefectNormalForm.lean) | 75 | **Original, Open*, 3-Phase Crucible Verified**; referee-approved benchmark promotion, not a unilateral SSS+ seat |
 | #5 | [ThreeComplementCurrent.lean](NextRiemannChallenge/ThreeComplementCurrent.lean) | 79 | **REFUTED (Round LXXXVI: 22-vertex kernel counterexample to k=3; 30-vertex Truncated Petersen refutes ALL budgets k over ZMod 5; frozen spec preserved byte-identical)** |
+| #6 | [CutLocalizedFiveFlow.lean](NextRiemannChallenge/CutLocalizedFiveFlow.lean) | 70 | **Original, Open*, 3-Phase Crucible Verified**; referee-approved benchmark, not an SSS+ seat |
 
 Specification #4 uses actual Mathlib bases and labelled occurrences, with all
 blocks valid throughout and a common rainbow endpoint at cap D(P)+2. Its
@@ -329,3 +330,14 @@ parallel-bundle capacities, and two unbounded mixed families. In the
 triangular family every solution needs a magnitude at least three in every
 cell. Cyclic and planar computations are separate finite tests.
 The frozen universal law remains open; registration is a separate decision.
+
+## Round XCII — CutLocalizedFiveFlow, Specification #6
+
+One signed integer circulation must be nonzero everywhere, bounded by four
+on edges in cuts of size at most three, and by two elsewhere. The
+[standalone sanity layer](NextRiemannChallenge/CutLocalizedFiveFlowSanity.lean)
+identifies this target with Campaign XXXI and reduces it to connected,
+loopless inputs with every nonempty cut of size at least three and at least
+four odd-degree vertices. The two Tutte implications are conditional.
+[Promotion dossier](../conjectures/next-century-agenda/round-xcii/promotion-dossier.md).
+Neither universal truth nor logical independence is claimed.
