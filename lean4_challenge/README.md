@@ -416,3 +416,10 @@ Finite tests are not proofs of the universal law. No standalone registration.
 a smallest failure is strong, dense and strictly exceeds every eligible deletion budget.
 Unequal four-cycle substitutions preserve the frozen prefix law. The step constraint
 can increase the optimum from four to five without violating CSS. The universal law remains open.
+
+### Round C · Campaign XXXIV Phase 3
+
+[PrefixCHCCSS final tests](../conjectures/next-century-agenda/round-c/README.md):
+saturated reduction, unequal directed-cycle substitutions, prime circulant powers,
+and the exact quadratic price of imposing all steps. No counterexample found.
+The universal law remains open; no standalone registration in this round.
