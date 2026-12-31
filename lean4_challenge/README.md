@@ -320,3 +320,12 @@ solution downstairs lifts, so it suffices to test graphs without one- or
 two-edge cuts. Block factorization, subdivision and loop reductions, the
 even and two-odd cases, and exact interface tests are kernel theorems.
 The finite searches are separate evidence. The universal law remains open.
+
+## Round XCI — Three-cut gluing and mixed flow families
+
+[Campaign XXXI, Phase 3](../conjectures/next-century-agenda/round-xci/README.md)
+proves orientation-independent transport, exact shore gluing on three-cuts,
+parallel-bundle capacities, and two unbounded mixed families. In the
+triangular family every solution needs a magnitude at least three in every
+cell. Cyclic and planar computations are separate finite tests.
+The frozen universal law remains open; registration is a separate decision.
