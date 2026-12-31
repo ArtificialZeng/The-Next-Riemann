@@ -31,7 +31,7 @@ The Lake library uses targeted Mathlib imports, with both implicit-inference opt
 | #2 | [QuantumPCP.lean](NextRiemannChallenge/QuantumPCP.lean) | 116 | Hamiltonian Quantum PCP, scoped deterministic classical reduction; Open* |
 | #3 | [OptimalProofSystem.lean](NextRiemannChallenge/OptimalProofSystem.lean) | 67 | Native Cook–Reckhow / Krajíček–Pudlák specifications; Open* |
 | #4 | [TwoDefectNormalForm.lean](NextRiemannChallenge/TwoDefectNormalForm.lean) | 75 | **Original, Open*, 3-Phase Crucible Verified**; referee-approved benchmark promotion, not a unilateral SSS+ seat |
-| #5 | [ThreeComplementCurrent.lean](NextRiemannChallenge/ThreeComplementCurrent.lean) | 79 | **Original, Open*, 3-Phase Crucible Verified**; referee-approved benchmark promotion, not a unilateral SSS+ seat |
+| #5 | [ThreeComplementCurrent.lean](NextRiemannChallenge/ThreeComplementCurrent.lean) | 79 | **REFUTED (Round LXXXVI: 22-vertex kernel counterexample to k=3; 30-vertex Truncated Petersen refutes ALL budgets k over ZMod 5; frozen spec preserved byte-identical)** |
 
 Specification #4 uses actual Mathlib bases and labelled occurrences, with all
 blocks valid throughout and a common rainbow endpoint at cap D(P)+2. Its
@@ -290,3 +290,7 @@ The [Phase Three module](NextRiemannChallenge/CampaignXXVIIIPhaseThree.lean) add
 ## Round LXXXV: ThreeComplementCurrent
 
 The [standalone law](NextRiemannChallenge/ThreeComplementCurrent.lean) asks for a single six-matching double cover with at most three nonzero complementary circulations whose sum is nowhere zero modulo five. [Sanity proofs](NextRiemannChallenge/ThreeComplementCurrentSanity.lean) identify it exactly with Campaign XXVIII, transport witnesses through unoriented isomorphisms, and prove componentwise factorization for every budget. The [promotion dossier](../conjectures/next-century-agenda/round-lxxxv/promotion-dossier.md) distinguishes verified calibrations from the open universal statement.
+
+## Round LXXXVI: correction to Specification #5
+
+The [refutation](NextRiemannChallenge/ThreeComplementCurrentRefutation.lean) proves that expanding six Petersen vertices into triangles can force exactly four rows. Expanding all ten eliminates every compatible sum over ℤ/5 even with all six rows. Both classical conclusions still hold on that graph. The prior projected implications and family theorems stand; the universal law does not. [Post-mortem](../conjectures/next-century-agenda/round-lxxxvi/refutation-dossier.md) · [Exact finite replay](../conjectures/next-century-agenda/round-lxxxvi/six-gate-audit.md).
