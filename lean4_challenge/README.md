@@ -31,6 +31,7 @@ The Lake library uses targeted Mathlib imports, with both implicit-inference opt
 | #2 | [QuantumPCP.lean](NextRiemannChallenge/QuantumPCP.lean) | 116 | Hamiltonian Quantum PCP, scoped deterministic classical reduction; Open* |
 | #3 | [OptimalProofSystem.lean](NextRiemannChallenge/OptimalProofSystem.lean) | 67 | Native Cook–Reckhow / Krajíček–Pudlák specifications; Open* |
 | #4 | [TwoDefectNormalForm.lean](NextRiemannChallenge/TwoDefectNormalForm.lean) | 75 | **Original, Open*, 3-Phase Crucible Verified**; referee-approved benchmark promotion, not a unilateral SSS+ seat |
+| #5 | [ThreeComplementCurrent.lean](NextRiemannChallenge/ThreeComplementCurrent.lean) | 79 | **Original, Open*, 3-Phase Crucible Verified**; referee-approved benchmark promotion, not a unilateral SSS+ seat |
 
 Specification #4 uses actual Mathlib bases and labelled occurrences, with all
 blocks valid throughout and a common rainbow endpoint at cap D(P)+2. Its
@@ -285,3 +286,7 @@ ORCID: 0000-0002-6038-5155
 Email: ShawnZengAI@outlook.com
 
 The [Phase Three module](NextRiemannChallenge/CampaignXXVIIIPhaseThree.lean) adds 170 audited named theorems, preserving the frozen three-current law. It gives actual cubic bridgeless two-cut caps, exact restriction and compatible gluing, and unconditional same-budget reductions at 2- and 3-cuts with an explicit bipartite Tait-colored opposite cap. The normalized marked-edge alphabet has ten possible local codes. Every source crossed W-chain of order 52+8k has exact active minimum three, is bridgeless and is not Petersen-colorable, proved uniformly in the kernel with native incidence and boundary relations. Fixed-cover integer o6c4c and active-three feasibility separate in both directions; the distinct-six-matching reverse example has exact minimum three. The [Phase Three dossier](../conjectures/next-century-agenda/round-lxxxiv/README.md) records 101 exact graph instances and orientation/profile replay. Outcome C is a recommendation for independent benchmark-promotion review only: no universal proof, new standalone specification, seat, or unilateral promotion is made.
+
+## Round LXXXV: ThreeComplementCurrent
+
+The [standalone law](NextRiemannChallenge/ThreeComplementCurrent.lean) asks for a single six-matching double cover with at most three nonzero complementary circulations whose sum is nowhere zero modulo five. [Sanity proofs](NextRiemannChallenge/ThreeComplementCurrentSanity.lean) identify it exactly with Campaign XXVIII, transport witnesses through unoriented isomorphisms, and prove componentwise factorization for every budget. The [promotion dossier](../conjectures/next-century-agenda/round-lxxxv/promotion-dossier.md) distinguishes verified calibrations from the open universal statement.
