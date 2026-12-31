@@ -356,3 +356,15 @@ No new standalone specification.
 In fact, the other three matchings always give the residual Klein flow.
 For a fixed ordered BF cover the exact remaining test is one binary circulation
 forced to 1 on D₀ and 0 on D₂ (`extension_iff_parity_fill`).
+
+### Round XCIV · Campaign XXXII, Phase 2
+
+[The parity test](NextRiemannChallenge/CampaignXXXIIPhaseTwo.lean) now holds
+in the kernel for closed shores and individual components. Even shore size
+alone is automatic and insufficient. The universal seam law reduces to
+connected simple non-Tait cubic graphs with minimum cut at least three.
+Triangle expansion is reversible; arbitrary three-cut gluing requires
+compatible witnesses. A connected Celmins–Swart cover fails all twenty
+designations, but another cover on that graph works. A four-cover does
+not justify appending two rows. The graph-level index-four implication
+and the universal law remain open. [Evidence and limits](../conjectures/next-century-agenda/round-xciv/README.md).

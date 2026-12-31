@@ -43,7 +43,7 @@ NEW_MODULES = (
     "CampaignXXVIIIPhaseOne", "CampaignXXVIIIPhaseTwo", "CampaignXXVIIIPhaseThree",
     "ThreeComplementCurrent", "ThreeComplementCurrentSanity", "ThreeComplementCurrentRefutation",
     "CampaignXXIXPhaseOne", "CampaignXXXPhaseOne", "CampaignXXXIPhaseOne", "CampaignXXXIPhaseTwo", "CampaignXXXIPhaseThree", "CutLocalizedFiveFlow", "CutLocalizedFiveFlowSanity",
-    "CampaignXXXIIPhaseOne",
+    "CampaignXXXIIPhaseOne", "CampaignXXXIIPhaseTwo",
 )
 NEW_FILES = {name: ROOT / f"NextRiemannChallenge/{name}.lean" for name in NEW_MODULES}
 OPT = NEW_FILES["OptimalProofSystem"]
@@ -549,6 +549,9 @@ def main():
             found = ["CampaignXXVIIIPhaseThree." + t for t in re.findall(pat, source, re.M)]
         elif mod == "CampaignXXVIIIPhaseOne":
             found = ["CampaignXXVIII." + t for t in re.findall(pat, source, re.M)]
+        elif mod == "CampaignXXXIIPhaseTwo":
+            require(not re.search(r"\bpartial\b", source), "recursive escape in XCIV")
+            found = ["CampaignXXXIIPhaseTwo." + t for t in re.findall(pat, source, re.M)]
         elif mod == "CampaignXXXIIPhaseOne":
             require(not re.search(r"\bpartial\b", source), "recursive escape in XCIII")
             found = ["CampaignXXXII." + t for t in re.findall(pat, source, re.M)]
@@ -587,7 +590,7 @@ def main():
              "noOptimalProofSystem_implies_noPOptimalProofSystem",
              "noOptimalProofSystem_implies_noPolyBoundedProofSystem"} <= set(new_names),
             "missing unconditional proof-system closure or hierarchy theorem")
-    require(sum(v for k, v in counts.items() if k not in {"CampaignXIXPhaseOne", "CampaignXXPhaseOne", "CampaignXXIPhaseOne", "CampaignXXIIPhaseOne", "CampaignXXIIIPhaseOne", "CampaignXXIVPhaseOne", "CampaignXXVPhaseOne", "CampaignXXVIPhaseOne", "CampaignXXVIIPhaseOne", "CampaignXXVIIPhaseTwo", "CampaignXXVIIPhaseThree", "TwoDefectNormalForm", "TwoDefectNormalFormSanity", "CampaignXXVIIIPhaseOne", "CampaignXXVIIIPhaseTwo", "CampaignXXVIIIPhaseThree", "ThreeComplementCurrent", "ThreeComplementCurrentSanity", "ThreeComplementCurrentRefutation", "CampaignXXIXPhaseOne", "CampaignXXXPhaseOne", "CampaignXXXIPhaseOne", "CampaignXXXIPhaseTwo", "CampaignXXXIPhaseThree", "CutLocalizedFiveFlow", "CutLocalizedFiveFlowSanity", "CampaignXXXIIPhaseOne"}) == 245,
+    require(sum(v for k, v in counts.items() if k not in {"CampaignXIXPhaseOne", "CampaignXXPhaseOne", "CampaignXXIPhaseOne", "CampaignXXIIPhaseOne", "CampaignXXIIIPhaseOne", "CampaignXXIVPhaseOne", "CampaignXXVPhaseOne", "CampaignXXVIPhaseOne", "CampaignXXVIIPhaseOne", "CampaignXXVIIPhaseTwo", "CampaignXXVIIPhaseThree", "TwoDefectNormalForm", "TwoDefectNormalFormSanity", "CampaignXXVIIIPhaseOne", "CampaignXXVIIIPhaseTwo", "CampaignXXVIIIPhaseThree", "ThreeComplementCurrent", "ThreeComplementCurrentSanity", "ThreeComplementCurrentRefutation", "CampaignXXIXPhaseOne", "CampaignXXXPhaseOne", "CampaignXXXIPhaseOne", "CampaignXXXIPhaseTwo", "CampaignXXXIPhaseThree", "CutLocalizedFiveFlow", "CutLocalizedFiveFlowSanity", "CampaignXXXIIPhaseOne", "CampaignXXXIIPhaseTwo"}) == 245,
             "frozen LXIX proof count differs")
     require(counts["CampaignXIXPhaseOne"] == 60, "Round LXX proof count differs")
     require({"dyadicPrimeCard_log_bound", "exists_dyadic_prime_density_ratio",
@@ -1071,6 +1074,14 @@ def main():
         petersenAlternatingSeam g52AlternatingSeam_nonPetersen avoid_iff_petersen avoidance_strict
         cdc_unpairable93 bad93_residual_bridgeless automatic_four_flow extension_iff_parity_fill alternating_seam_iff_parity residual_insufficient93 extension_iff_flow_and_fill bad93_no_parity_fill copies93_noExtend copies93_hasASC""".split()
     require({"CampaignXXXII." + t for t in required93} <= set(new_names), "missing ASC theorem")
+    require(counts["CampaignXXXIIPhaseTwo"] == 130, "Round XCIV proof count differs")
+    required94 = """parity_fill_iff_closed_shore parity_fill_iff_component94 parity_fill_complement_iff
+        marked_cut_zero_two_parity94 marked_cut_seam_vertices94 closed_shore_even_card94
+        even_closed_shores_not_sufficient94 cel94_connected cel94_hasASC cel94_noParityFill cel94_noExtend
+        seamLaw_connected_iff reduce_two_cut94 seamLaw_reduced_iff94 seam_threeCut_iff
+        seam_triangle_expansion_iff94 seamK4FixedPortNoAlignment94 four_external_extends94
+        four_cover_not_appendable94 flowerFiveTriple_noBF94 eight_completion_boundary94""".split()
+    require({"CampaignXXXIIPhaseTwo." + t for t in required94} <= set(new_names), "missing phase two result")
     names += new_names
     require(len(names) == len(set(names)), "duplicate fully qualified proof names")
     expected = re.findall(r"^#print axioms\s+(\S+)", AUDIT.read_text(), re.M)
@@ -1089,9 +1100,18 @@ def main():
               list(CHALLENGE.parent.glob("*.lean")) +
               [ROOT / "README.md", ROOT / "lean-toolchain", ROOT / "lakefile.toml",
                ROOT / "audit_spec.py", ROOT / "lake-manifest.json", LICENSE] if f.is_file()}
-    require(len(entries) == 58 and actual == set(entries), "manifest coverage differs from package files")
+    require(len(entries) == 59 and actual == set(entries), "manifest coverage differs from package files")
     # Reconstruct the exact old manifest, retaining even the three superseded digests.
     previous = dict(entries)
+    del previous["NextRiemannChallenge/CampaignXXXIIPhaseTwo.lean"]
+    previous.update({
+        "NextRiemannChallenge/Audit.lean": "fb45ad80307b9e814836602fda67e9b5b0d4c96cc0b5f045df5969218ecd8ba8",
+        "README.md": "6ea6bd83f4922be4d33f56c419f76471d86b601b221a14eeab875f5a08777787",
+        "audit_spec.py": "076a4c0f5d9e9b050c69625956eede26151a5fd32c967b9713adeeb840a01924",
+    })
+    baseline93 = "".join(f"{previous[path]}  {path}\n" for path in sorted(previous))
+    require(len(previous) == 58 and hashlib.sha256(baseline93.encode()).hexdigest() ==
+            "b83ba7743b6e2f801d3346c021ad358fad77f8ab558389383c4ba1e82b70710d", "XCIII baseline differs")
     del previous["NextRiemannChallenge/CampaignXXXIIPhaseOne.lean"]
     previous.update({
         "NextRiemannChallenge/Audit.lean": "739d35ef2067dab30a4f350d97e289e7fe4711b3a311064ea2b11f5d2f37395e",
@@ -1114,10 +1134,10 @@ def main():
     print(f"PASS: CutLocalizedFiveFlow.lean = {lines6} lines; targeted Mathlib only; 16 declarations; no proofs")
     print(f"PASS: ThreeComplementCurrent.lean = {lines5} physical lines; targeted Mathlib only; 14 declarations; no proofs")
     print(f"PASS: Challenge.lean = {n} total lines; forbidden tokens = 0")
-    print(f"PASS: QuantumPCP.lean = {qn} total lines; all forty-nine frozen module hashes match")
+    print(f"PASS: QuantumPCP.lean = {qn} total lines; all fifty frozen module hashes match")
     print(f"PASS: TwoDefectNormalForm.lean = {two_lines} physical lines; pure targeted Mathlib imports; all twelve required definitions; no proofs")
     print(f"PASS: OptimalProofSystem.lean = {opt_lines} total lines; all six required definitions and native inhabitant audit present")
-    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + 245 LXIX + {counts['CampaignXIXPhaseOne']} LXX + {counts['CampaignXXPhaseOne']} LXXI + {counts['CampaignXXIPhaseOne']} LXXII + {counts['CampaignXXIIPhaseOne']} LXXIII + {counts['CampaignXXIIIPhaseOne']} LXXIV + {counts['CampaignXXIVPhaseOne']} LXXV + {counts['CampaignXXVPhaseOne']} LXXVI + {counts['CampaignXXVIPhaseOne']} LXXVII + {counts['CampaignXXVIIPhaseOne']} LXXVIII + {counts['CampaignXXVIIPhaseTwo']} LXXIX + {counts['CampaignXXVIIPhaseThree']} LXXX + {counts['TwoDefectNormalFormSanity']} LXXXI + {counts['CampaignXXVIIIPhaseOne']} LXXXII + {counts['CampaignXXVIIIPhaseTwo']} LXXXIII + {counts['CampaignXXVIIIPhaseThree']} LXXXIV + {counts['ThreeComplementCurrentSanity']} LXXXV + {counts['ThreeComplementCurrentRefutation']} LXXXVI + {counts['CampaignXXIXPhaseOne']} LXXXVII + {counts['CampaignXXXPhaseOne']} LXXXVIII + {counts['CampaignXXXIPhaseOne']} LXXXIX + {counts['CampaignXXXIPhaseTwo']} XC + {counts['CampaignXXXIPhaseThree']} XCI + {counts['CutLocalizedFiveFlowSanity']} XCII + {counts['CampaignXXXIIPhaseOne']} XCIII); {len(expected)} axiom audit commands")
+    print(f"PASS: {len(names)} sanity declarations (52 core + {len(qnames)} QuantumPCP + {len(pnames)} PolyUFZTF + {len(snames)} Schinzel + {len(lnames)} QLPE + {len(enames)} EF + {len(psnames)} proof-system foundations + {len(compnames)} native composition + {len(primnames)} native primitives + {len(treenames)} Tree-Hilbert semantics + {len(infnames)} native inference + {len(loopnames)} native loops + {len(pipenames)} native pipeline + 245 LXIX + {counts['CampaignXIXPhaseOne']} LXX + {counts['CampaignXXPhaseOne']} LXXI + {counts['CampaignXXIPhaseOne']} LXXII + {counts['CampaignXXIIPhaseOne']} LXXIII + {counts['CampaignXXIIIPhaseOne']} LXXIV + {counts['CampaignXXIVPhaseOne']} LXXV + {counts['CampaignXXVPhaseOne']} LXXVI + {counts['CampaignXXVIPhaseOne']} LXXVII + {counts['CampaignXXVIIPhaseOne']} LXXVIII + {counts['CampaignXXVIIPhaseTwo']} LXXIX + {counts['CampaignXXVIIPhaseThree']} LXXX + {counts['TwoDefectNormalFormSanity']} LXXXI + {counts['CampaignXXVIIIPhaseOne']} LXXXII + {counts['CampaignXXVIIIPhaseTwo']} LXXXIII + {counts['CampaignXXVIIIPhaseThree']} LXXXIV + {counts['ThreeComplementCurrentSanity']} LXXXV + {counts['ThreeComplementCurrentRefutation']} LXXXVI + {counts['CampaignXXIXPhaseOne']} LXXXVII + {counts['CampaignXXXPhaseOne']} LXXXVIII + {counts['CampaignXXXIPhaseOne']} LXXXIX + {counts['CampaignXXXIPhaseTwo']} XC + {counts['CampaignXXXIPhaseThree']} XCI + {counts['CutLocalizedFiveFlowSanity']} XCII + {counts['CampaignXXXIIPhaseOne']} XCIII + {counts['CampaignXXXIIPhaseTwo']} XCIV); {len(expected)} axiom audit commands")
     print(f"PASS: {len(entries)} SHA256 entries; Lean and Mathlib v4.37.1 pinned")
     if args.kernel:
         result = subprocess.run(["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
