@@ -298,3 +298,7 @@ The [refutation](NextRiemannChallenge/ThreeComplementCurrentRefutation.lean) pro
 ## Round LXXXVII · Boolean Fourier analysis and XOR communication
 
 **Outcome A: spectral flat routing is refuted.** [CampaignXXIXPhaseOne](NextRiemannChallenge/CampaignXXIXPhaseOne.lean) derives FEI and the monochromatic affine formulation of XOR log-rank from one exponential moment. Odd majority defeats even the unpenalized first moment, and also rules out linear influence bounds for either exact positive conical fibre cost. Neither classical conjecture is refuted. [Proof guide and scope](../conjectures/next-century-agenda/round-lxxxvii/README.md).
+
+## Round LXXXVIII · Finite posets and linear extensions
+
+**Outcome A: fair gap transport is refuted.** [CampaignXXXPhaseOne](NextRiemannChallenge/CampaignXXXPhaseOne.lean) projects a comparison tilt to both exact balance and positive-gap CPC. A five-element width-two order satisfies both but rejects every fair two-level endpoint. Adding a chain above it preserves failure. Neither classical statement is refuted. [Dossier](../conjectures/next-century-agenda/round-lxxxviii/README.md) · [December balance priority correction](../conjectures/next-century-agenda/round-lxxxviii/firewall.md).
