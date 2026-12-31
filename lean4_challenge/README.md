@@ -409,3 +409,10 @@ connectivity reduction, homogeneous lexicographic substitution, sharp recursive
 four-cycle powers with optimality, and failures of individual ordering methods.
 Universal terminal-only CSS under every-step CHC is equivalent to the full law.
 Finite tests are not proofs of the universal law. No standalone registration.
+
+### Round XCIX · Campaign XXXIV Phase 2
+
+[Obstructions and cost gaps](../conjectures/next-century-agenda/round-xcix/README.md):
+a smallest failure is strong, dense and strictly exceeds every eligible deletion budget.
+Unequal four-cycle substitutions preserve the frozen prefix law. The step constraint
+can increase the optimum from four to five without violating CSS. The universal law remains open.
